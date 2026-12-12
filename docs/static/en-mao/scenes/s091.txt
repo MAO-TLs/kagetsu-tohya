@@ -1,0 +1,38 @@
+monocro off
+wavestop
+wave se_17
+bg "bg/bg_34a",notrans,0
+`Just then, at a lull in the conversation, the clock began to chime.@
+`The nine o'clock bell also marked the end of morning tea.
+\
+play "*14"
+ld l,"tachi/aki_t16b",crossfade,400
+`"There's the time.@ Kohaku, did it come?"@
+ld r,"tachi/koha_t03b",crossfade,400
+`"Yes, I have it.@ Shall I bring it to your room so you can try it on?"@
+`"Yes, please.@ I doubt I will ever use it, but I would like to try it once."@
+cl a,crossfade,400
+`Akiha rose from her seat.@ Apparently she intended to spend the morning resting in her room.@
+ld c,"tachi/aki_t01b",crossfade,400
+`"I'll be in my room for a while. What about you, Brother?"@
+`"Me?@ I haven't decided yet, but I'll probably stay around the mansion."@
+ld c,"tachi/aki_t09b",crossfade,400
+`"Very well.@ Then I shall see you at lunch."
+\
+cl a,lshutter,400
+!w1000
+ld c,"tachi/his_t01",crossfade,400
+`"If you'll excuse me, too.@ I'm to put the guest rooms in order this morning."@
+cl a,lshutter,400
+`That left only Kohaku and me in the sitting room.@
+`Kohaku had already begun clearing away everyone's cups and the teapot.@
+`"Oh, I can manage that much.@ You've been on your feet all morning, Kohaku. You need to rest sometime."@
+ld c,"tachi/koha_t02b",crossfade,400
+`"Oh, thank you.@ But I have the rest of the morning off.@ This is the last thing I have to do, so please go ahead and relax."@
+cl a,lshutter,400
+`With practiced hands, Kohaku gathered the dishes and disappeared into the kitchen.
+\
+playstop
+`Now then.@
+`What should I do this morning?
+\

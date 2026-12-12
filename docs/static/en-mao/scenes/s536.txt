@@ -1,0 +1,1537 @@
+bg #ffffff,crossfade,1500
+bg "bg/bg_53",crossfade,1500
+play "*13"
+ld c,"tachi/koha_t05b",crossfade,400
+`"What lovely weather."@
+`Kohaku sipped tea from her plastic cup, quite at her ease.
+\
+cl a,crossfade,400
+ld c,"tachi/aki_t08b",crossfade,400
+`"It really is.@ We ought to have lunch outside once in a while."@
+`The lunch box was nearly empty. Akiha tipped the thermos and poured herself some tea.
+\
+cl a,crossfade,400
+`"Hisui, want an apple?"@
+ld c,"tachi/his_t20",crossfade,400
+`"No, thank you..."@
+`I pointed to one of the rabbit-shaped apple slices still in the box. Hisui ducked her head, looking shy.
+\
+cl a,crossfade,400
+`It was Saturday afternoon.@
+`We'd made plans that morning, so I'd come home early from school to have lunch in the garden with Akiha and the others.@
+`Hisui and Kohaku usually ate separately from Akiha and me. But lunch outside was Kohaku's idea in the first place, and I said a meal like this was for everyone. So here we all were, the four of us around one tiered lunch box.
+\
+`"Come to think of it..."@
+`A memory from long ago suddenly came back to me.@
+ld c,"tachi/aki_t04b",crossfade,400
+`"What is it, Brother?"@
+`"It's nothing.@ I was just thinking how we used to run ourselves ragged, then come over here for rice balls."@
+ld c,"tachi/aki_t12b",crossfade,400
+`"We ate them, did we? You ate most of them, Brother.@ I doubt Hisui and I got more than one each."
+\
+`"Did I?@ Well, I did the most running around. Of course I was hungry."@
+ld c,"tachi/aki_t13b",crossfade,400
+`"Yes, while you boys dragged the rest of us everywhere."@
+`"If we played tag now, you'd probably catch us in a second."@
+`The instant I muttered that, Akiha's hair turned red.@
+ld c,"tachi/aki_t18c",crossfade,400
+`"Did you say something, Brother?"@
+`"...Not a word."
+\
+cl a,crossfade,400
+`I turned to Hisui in a hurry.@
+`"H-Hisui, you had plenty of energy back then, too."@
+ld l,"tachi/his_t05",crossfade,400
+`"That was... I was only trying to keep up with you, Master Shiki.@ I never was much good at running about..."@
+ld r,"tachi/aki_t21b",crossfade,400
+`"No excuses, Hisui.@ You always took Brother's side too."@
+ld l,"tachi/his_t04",crossfade,400
+`"But Lady Akiha..."@
+`Hisui looked positively wounded.
+\
+`"I remember who always got tagged first.@ Yes, I'm quite sure both you and Hisui used to catch me in no time."@
+`"Akiha... You're still holding that against us?"@
+ld r,"tachi/aki_t28",crossfade,400
+`"Certainly not.@ Though I can't help smiling whenever I imagine how a rematch would go now."@
+`...Her hair was going red again.
+\
+cl a,crossfade,400
+`"Hisui... That's a serious grudge."@
+ld c,"tachi/his_t05",crossfade,400
+`When I whispered to her, Hisui gave a tiny nod.@
+`"It is@ true that Lady Akiha was the slowest runner."@
+`"In tag, you always go for the slowest runner. Everybody knows that."@
+ld c,"tachi/his_t22",crossfade,400
+`"I-I could not possibly comment."
+\
+cl a,crossfade,400
+ld l,"tachi/aki_t02b",crossfade,400
+`"You two!@ What are you muttering about over there?@ Kohaku, say something!"@
+ld r,"tachi/koha_t12",crossfade,400
+`"I'm not sure what I can say.@ I never joined in."@
+`Kohaku said it so simply that the rest of us went still.
+\
+cl a,crossfade,400
+playstop
+`Of course.@
+`While the rest of us ran around the garden, Kohaku was kept shut up in the mansion.@ I hadn't forgotten. I'd just gotten carried away and left her out without even noticing.
+\
+`"I'm sorry, Kohaku... I wasn't thinking."@
+ld c,"tachi/koha_t02b",crossfade,400
+`"There's nothing to apologize for.@ I enjoy hearing your stories too."@
+`"Still..."@
+cl a,crossfade,400
+`I groped for something to say.@ The more I talked, the deeper I'd sink.@ But I couldn't just leave us sitting there in that awful silence...
+\
+`Then inspiration struck.@
+`"I know..."@
+`I seized on the idea immediately.
+\
+bg "bg/bg_53",crossfade,400
+play "*14"
+`"Since we're all here, Kohaku, why don't we play tag?"@
+ld r,"tachi/koha_t14",crossfade,400
+`"Pardon?"@
+`Kohaku smiled as if she didn't know quite what to do.@
+ld l,"tachi/aki_t01b",crossfade,400
+`"Brother, what on earth are you suggesting?"@
+`"Tag.@ Eight years ago I couldn't bring Kohaku out to play with us.@ I can't do anything about that now.@ It's not like I can turn back time."@
+`I paused for breath, then continued.
+\
+`"But we could do something together now.@ Then next time the four of us sit down like this, we'll have something we can all laugh about. What do you think, Kohaku?"@
+`"W-Well... I..."@
+`Kohaku was at a loss.@
+`...Hardly surprising, when I'd sprung it on her out of nowhere.@
+cl l,crossfade,400
+`I turned to Hisui.
+\
+`"What do you think, Hisui?"@
+ld l,"tachi/his_t01",crossfade,400
+`"I support Master Shiki's proposal."@
+`Kohaku stared at Hisui in surprise.@
+ld r,"tachi/koha_t10",crossfade,400
+`"H-Hisui..."@
+`"Right, that's one vote for yes.@ Akiha?"@
+cl l,crossfade,400
+ld l,"tachi/aki_t08b",crossfade,400
+`"It's less that I'm in favor than that I can't think of a single reason to object.@ So of course I'm in favor."@
+`Akiha smiled brightly.
+\
+ld l,"tachi/aki_t04b",crossfade,400
+`"Kohaku, I order you to play tag.@ By majority vote or by order of the head of the family, either way you have no choice."@
+`"..."@
+`Kohaku thought for a while. Then at last—
+ld r,"tachi/koha_t05b",crossfade,400
+`"All right.@ Then I would be happy to join you."@
+`"Settled.@ Let's get started—"@
+`Just as I began to stand, Hisui spoke up.
+\
+cl a,crossfade,400
+ld l,"tachi/his_t01",crossfade,400
+`"However, Lady Akiha..."@
+ld r,"tachi/aki_t01b",crossfade,400
+`"What is it, Hisui?@ Is there a problem?"@
+`"Nothing wrong with the proposal itself, Lady Akiha.@ I only thought we might be a little short of players."@
+ld r,"tachi/aki_t16b",crossfade,400
+`"That's true..."@
+`"Yeah.@ We could use a few more people."@
+`I sat back down.
+\
+`"Akiha, are we using our old house rules?"@
+ld r,"tachi/aki_t04b",crossfade,400
+`"Naturally."@
+cl l,crossfade,400
+ld l,"tachi/koha_t14",crossfade,400
+`"What are these house rules?"@
+`"Oh, that's right. You wouldn't know.@ In Tohno tag, the player who's It is the oni.@ When the oni tags someone, that person becomes an oni too. The first one stays an oni."@
+`"Wait...@ So once you're an oni, you stay one?"@
+`"Yes.@ Any humans left when time runs out win.@ If everyone turns into an oni, the first oni wins."
+\
+`"Hey, Akiha.@ Who came up with these rules again?"@
+`"I was told it's a time-honored form of tag, passed down through generations of Tohnos."@
+`"I see.@ But doesn't it sound like..."@
+ld r,"tachi/aki_t01b",crossfade,400
+`"Like what, Brother?"@
+`"Nothing..."@
+cl a,crossfade,400
+`I shook my head.@ It had never crossed my mind as a kid, but now I couldn't hear those rules without thinking of a certain species.
+\
+ld l,"tachi/his_t23",crossfade,400
+`"Does that mean we are using the prize rule too...?"@
+`I nodded at Hisui.@
+`"Of course.@ Here's how it works, Kohaku: everybody puts up something they treasure.@ That's what we play for, so nobody takes it easy."@
+ld r,"tachi/koha_t12",crossfade,400
+`"It sounds fun, but a little frightening."@
+`"Wouldn't be much of a contest with nothing at stake.@ As for players, I could ask a few people we know. You don't mind, do you, Akiha?"
+\
+cl a,crossfade,400
+ld c,"tachi/aki_t09b",crossfade,400
+`"Not at all.@ You do seem to know a surprising number of people, Brother.@ Tomorrow's Sunday. Why not give it the whole day?"@
+`"Good idea.@ It'll take time to round everyone up anyway."@
+`I nodded and began counting potential players in my head.
+\
+bg #ffffff,crossfade,1500
+playstop
+bg "word/ssb_01",crossfade,1500
+!w2000
+bg #000000,crossfade,1500
+!w1000
+bg "bg/bg_34a",crossfade,1500
+`The next day.@
+`At nine in the morning, clouds hid nearly all of the sun.@
+ld c,"tachi/aki_t03b",crossfade,400
+`"...Brother."@
+`Akiha addressed me with the expression of someone suppressing a headache.@
+`"This lot, Brother. Who on earth are they?"
+\
+cl a,crossfade,400
+play "*3"
+ld l,"tachi/ari_t02",crossfade,400
+`"‘This lot’? That's a little harsh, Akiha."@
+ld r,"tachi/cel_t04",crossfade,400
+`"Quite right, Inui."@
+cl l,crossfade,400
+ld l,"tachi/ark_t03",crossfade,400
+`"Yeah!@ You can't invite people over and then talk like that, little sister."@
+cl a,crossfade,400
+ld c,"tachi/aki_t06b",crossfade,400
+`"I didn't invite you!@ Brother did!@ And would you please stop calling me your little sister, Arcueid?"@
+ld c,"tachi/aki_t18b",crossfade,400
+`Then Akiha fixed me with a glare.
+\
+`"Would you care to explain, Brother?"@
+`"R-Right.@ About that..."@
+`I counted on my fingers as I went over what I'd done since we talked yesterday.
+\
+cl a,crossfade,400
+`"First I called Arihiko.@ Ciel happened to be there and said she wanted to play too... and once she was coming, I could hardly leave Arcueid out."@
+ld c,"tachi/ark_t04",crossfade,400
+`"Of course not.@ If you invited Ciel and left me out, I'd haunt your descendants to the end of the line."@
+`"You really would hold a grudge till the last Tohno was dead."@
+`I sighed.
+\
+cl a,crossfade,400
+`"Then Yumizuka decided to play too. She's in my class.@ She might be the only normal one here."@
+ld l,"tachi/stk_t07",crossfade,400
+`"Hello. Sorry to intrude.@ I'm Satsuki Yumizuka, a classmate of Tohno's.@ It's nice to meet you."@
+ld r,"tachi/aki_t09b",crossfade,400
+`"It's nice to meet you too."@
+cl a,crossfade,400
+`After giving her a perfectly courteous greeting for appearances' sake, Akiha glared at me again.
+\
+`"Brother, may I have a word?"@
+`Akiha beckoned, a tight smile on her face.@
+`"W-What?"@
+`When I leaned in,@ she put her mouth right up to my ear and whispered.
+\
+ld c,"tachi/aki_t07b",crossfade,400
+`"In what world is she normal?@ Her eyes are red—she's in full vampire mode!@
+`How is a creature like that walking around in broad daylight?"@
+cl a,crossfade,400
+`I glanced out the window.@
+`Probably the clouds, I thought. I couldn't be sure, and it wasn't as if I could ask.@ For all I knew, she was trying to play innocent.
+\
+`"She's still more normal than the rest of you!@ Look at Arcueid with her Marble Phantasm, or you when you go Crimson Red Vermilion!@ If you're that bothered, why didn't you invite your own friends?@ That roommate you told me about, or Akira?"@
+ld c,"tachi/aki_t16b",crossfade,400
+`"Y-Yes, but what was I supposed to do, Brother? They're at boarding school!@ I can hardly ask them to come all the way from the next prefecture!"
+\
+`"All right,@ fair enough.@ But there's something else I want to ask you."@
+ld c,"tachi/aki_t21b",crossfade,400
+`"What a coincidence.@ So do I."@
+`We spoke at once and looked in the same direction.
+\
+cl a,crossfade,400
+playstop
+`"Was it you who invited that?"@
+`"Was it Brother who invited that?"@
+`We were looking at a ridiculously muscular middle-aged man and a boy in a kimono.
+\
+play "*15"
+ld l,"tachi/nero_t02a",crossfade,400
+`"Calling a man over and then referring to him as 'that' is rather rude, boy."@
+`"Didn't invite you.@ No, sir. At least I didn't."@
+ld r,"tachi/hal_t01",crossfade,400
+`"Is that any way to speak of your own brother, Akiha?@ Go on—don't be shy. You can call me Big Brother SHIKI!"@
+`"Absolutely not!@ He is my only brother!@ And I certainly don't remember inviting you!"
+\
+cl a,crossfade,400
+`"Arcueid, was this your doing?!"@
+ld c,"tachi/ark_t16",crossfade,400
+`"A-Are you joking?@ Why would I ever invite Nrvnqsr?!"@
+cl a,crossfade,400
+`"Then Ciel must've— Uh, could you please stop pointing those Black Keys at me?"@
+ld c,"tachi/cel_t06a",crossfade,400
+`"There are things one simply doesn't say, Tohno.@ Why would I go out of my way to invite a Dead Apostle in?@ To lure him into a trap and destroy him, perhaps."
+\
+`"R-Right, of course!@ But those Black Keys really don't go with your school uniform, so how about putting them away?"@
+`She put the Black Keys away just like that.@ W-Whew...@
+ld c,"tachi/cel_t09",crossfade,400
+`"I suppose not.@ Still, who did invite them?@ Roa, of all people—or rather, in this case, SHIKI Tohno..."
+\
+cl a,crossfade,400
+playstop
+ld c,"tachi/koha_t02b",crossfade,400
+`"Oh, that was me."@
+`"K-Kohaku?"@
+play "*14"
+ld c,"tachi/koha_t05b",crossfade,400
+`"Yes.@ Since this was a special occasion, I thought we should invite people with close ties to us.@ So I sent them invitations."@
+cl a,crossfade,400
+ld c,"tachi/aki_t13b",crossfade,400
+`"Close ties? In their case, I think you mean old grudges."@
+`"Don't say it, Akiha.@ Just be grateful the other one didn't show up and make it three."@
+`"I suppose I will."@
+`Oh, no.@ Now I was talking like I knew I was in a story, too.
+\
+cl a,crossfade,400
+ld c,"tachi/koha_t16",crossfade,400
+`"I did send one more invitation, but it came back."@
+`Kohaku sounded disappointed. In her hand was a white envelope.@
+`It was addressed to Ms. Aoko Aozaki.@
+cl a,crossfade,400
+ld c,"tachi/ark_t11",crossfade,400
+`"...If you invite Blue here, Shiki, there won't be a mansion left standing."@
+`"For the last time, I didn't invite her!"
+\
+cl a,crossfade,400
+`"Very well."@
+`With a sigh, Akiha surveyed everyone in the sitting room.@
+ld c,"tachi/aki_t02b",crossfade,400
+`"I realize many of you have grievances with one another, but this is the Tohno residence.@ I must ask you to refrain from bloodshed."@
+cl a,crossfade,400
+`That goes for you, too. I kept that to myself.@ I wasn't in any hurry to die.
+\
+bg #000000,tshutter,1500
+playstop
+bg "bg/bg_34a",tshutter,1500
+play "*12"
+ld c,"tachi/aki_t01b",crossfade,400
+`"Now then. It appears everyone is here.@ I, Akiha Tohno, will explain the rules.@ We're playing tag by Tohno house rules.@ We choose the first oni by rock-paper-scissors. When that person tags someone, they stay an oni.@ Which gives us two oni."@
+cl a,crossfade,400
+ld l,"tachi/ark_t08",crossfade,400
+`"Ooh! Question, little sister!"@
+ld r,"tachi/aki_t10b",crossfade,400
+`"Stop calling me—!"@
+`Akiha cleared her throat and addressed Arcueid.
+\
+ld r,"tachi/aki_t01b",crossfade,400
+`"We won't get anywhere at this rate, so we'll have a nice long talk about that later.@ Your question, Arcueid?"@
+`"So the oni keep multiplying, right?@ What happens once the last human becomes one?"@
+`"There is a time limit. It's nine thirty now.@ We start at ten this morning and finish at four this afternoon. That's six hours.@ If you make it to the end without being tagged, you win.@ You have all brought the treasures required to enter, I trust?"
+\
+ld l,"tachi/ark_t03",crossfade,400
+`"In my case, 'brought' isn't exactly the word... but could you keep going for now?"@
+`"...?@ Very well.@ If more than one human survives, the prizes will be divided among them.@ If everyone becomes an oni, the first oni wins."@
+`"Oh, I get it.@ The first oni's the vampire, and they just keep making more of the Dead."@
+`At Arcueid's remark, Ciel's cheek twitched.
+\
+cl a,crossfade,400
+`Right.@ I'd had the same thought.@ The oni spread like an infection. If anything, we ought to call it vampire tag.
+\
+ld l,"tachi/ark_t09",crossfade,400
+`"Then Ciel absolutely cannot let herself be caught.@ A member of the Burial Agency playing the vampire would be no laughing matter."@
+ld r,"tachi/aki_t01b",crossfade,400
+`"One more thing, for those of us with unusual abilities, myself included. Please don't do anything too outrageous.@ At least keep your outrages within the bounds of what a human might do."@
+`"Wait, Akiha.@ What does that even mean?"@
+`"It means Brother's Mystic Eyes of Death Perception and Nrvnqsr's familiars are permitted, but my Plundering and Arcueid's Marble Phantasm are not."@
+`That almost made sense.
+\
+ld l,"tachi/ark_t03",crossfade,400
+`"Little sister,@ doesn't that seem awfully vague? For example, can we jump from a second-story window?"@
+`"Yes.@ Ultimately, we must rely upon the judgment of the ability users themselves.@ Before using any power, please remember that ordinary people are taking part as well."@
+cl a,crossfade,400
+`I looked instinctively at Arihiko.@
+`"Well, a jump from the second floor isn't out of the question. Not for you, anyway."@
+ld c,"tachi/ari_t03",crossfade,400
+`"What the hell's that supposed to mean?"@
+`Exactly what I said.
+\
+cl a,crossfade,400
+play "*15"
+ld l,"tachi/nero_t03",crossfade,400
+`"I understand, woman."@
+`Of all people, Nrvnqsr was the first to grasp it.@ He was a professor, after all.@
+`He was staring down at Akiha, eyes wide. Was that his way of saying he agreed?@
+`"So the Soil of Genesis would be a foul.@ One point I'd like to settle beforehand: should I happen to become an oni, does it count if a familiar tags someone for me?"
+\
+ld r,"tachi/aki_t01b",crossfade,400
+`"No.@ If we allowed that, the game might end instantaneously."@
+ld l,"tachi/nero_t02c",crossfade,400
+`"Understood."
+\
+cl a,crossfade,400
+play "*12"
+ld c,"tachi/aki_t01b",crossfade,400
+`"That covers the rules.@ Now, if you'll all put up your treasures, please.@ That's your entry fee."@
+`"We used to bet marbles and things..."@
+`Muttering to myself, I took out my knife.@
+`"Mine is the Nanaya knife. I can keep it during the game, right?@ I may need it."@
+`"That is acceptable.@ Who is next?"
+\
+cl a,crossfade,400
+`At Akiha's invitation, Nrvnqsr stepped forward and opened his coat.@ A black shadow sprang out and resolved itself into a black dog.@
+play "*15"
+ld c,"tachi/kemo_t01",crossfade,400
+`"Then I shall put up my dear Courtaud.@ He should be treasure enough."@
+cl a,crossfade,400
+ld c,"tachi/cel_t10a",crossfade,400
+`"C-Courtaud...?"@
+`Ciel's face tightened.@
+`"You know that name?"@
+ld c,"tachi/cel_t07a",crossfade,400
+`"The legendary wolf king. They say he led a pack of nearly three hundred around Paris in the fifteenth century, during the Hundred Years' War.@ But that's a dog, so I suppose it can't be the same one."
+\
+cl a,crossfade,400
+ld l,"tachi/nero_t02c",crossfade,400
+`"If that does not satisfy you, I could offer Bête and Lobo as well.@ I have no objection."@
+`Bête I didn't know, but even I'd heard of Seton's famous story about Lobo.@ They were only named after the originals. At least, I wanted to believe that.@ The old man did count his age in millennia.@
+ld r,"tachi/aki_t01b",crossfade,400
+`"One will suffice.@ Unless you insist, of course."
+\
+cl a,crossfade,400
+play "*12"
+ld l,"tachi/stk_t01",crossfade,400
+`"My turn, then.@ Is a Tomoyo Harada album all right?@ I don't have much else of value at home."@
+ld r,"tachi/aki_t04b",crossfade,400
+`"Of course.@ If it's precious to you, it counts."@
+ld l,"tachi/stk_t03",crossfade,400
+`"Good.@ Then I'm officially in."@
+cl a,crossfade,400
+ld c,"tachi/cel_t09",crossfade,400
+`"I suppose curry bread... wouldn't count."@
+`Ciel muttered it right beside me. I did her the kindness of not hearing.
+\
+cl a,crossfade,400
+`Once Akiha had taken the CD from Yumizuka and set it on the table, Ciel stepped forward.@
+ld l,"tachi/cel_t07a",crossfade,400
+`"Then I will wager the Seventh Holy Scripture."@
+wave se_10
+quakey 2,250
+`With a tremendous thud, an enormous firearm appeared from nowhere and landed before Akiha.@
+ld r,"tachi/aki_t15b",crossfade,400
+`"A-Are you certain...?"@
+ld l,"tachi/cel_t08",crossfade,400
+`"My other treasure is hardly suitable.@ Everyone else is risking something of value, so I cannot very well be the exception."@
+cl a,crossfade,400
+`A vampire might have a use for it. What was anybody else supposed to do with the thing?
+\
+ld r,"tachi/aki_t16b",crossfade,400
+`"Now, who has yet to—"@
+ld l,"tachi/ark_t08",crossfade,400
+`"Me!@ I haven't put mine up yet!"@
+`Arcueid had one hand raised high and was waving it furiously.@
+ld r,"tachi/aki_t01b",crossfade,400
+`"Yes, Arcueid?@ You do not appear to have brought anything."@
+ld l,"tachi/ark_t01a",crossfade,400
+`"Heh heh..."@
+`Grinning, Arcueid looked at me.
+\
+cl a,crossfade,400
+playstop
+`A chill.@
+`An extraordinarily unpleasant chill.@
+`"Sorry.@ Bathroom."@
+`I wheeled around and made for the door.@!w1000 But I was too late.@
+`Arcueid seized me by the collar and presented me to Akiha.
+\
+play "*3"
+ld c,"tachi/ark_t09",crossfade,400
+`"Here's my treasure!@ If Nrvnqsr can put up a dog, there's no rule against a human, right?"@
+cl a,crossfade,400
+ld l,"tachi/aki_t15b",notrans,0
+`"Wh—?!"@
+ld r,"tachi/cel_t10a",notrans,0
+`"What?!"@
+`That was Akiha and Ciel.@ Nobody else said a word, but there were plenty of open mouths, and the others didn't look much calmer.
+\
+cl a,crossfade,400
+ld l,"tachi/nero_t02c",crossfade,400
+`"Hm. The princess has a point."@
+`...Well, there was one exception.@
+`"If my Chaos is allowed, it stands to reason that a human can be a prize too."@
+ld r,"tachi/ark_t08",crossfade,400
+`"See?@ I thought about the Millennium Castle, or a ton of gold, but those are so tacky. And boring.@ Anyway, Shiki really is what I care about most right now—"@
+`"The hell@ you can!@ Stop treating me like an object!"@
+ld r,"tachi/ark_t01a",crossfade,400
+`"Oh, don't worry, Shiki.@ I can be an oni or a runner.@ I'm going to win either way!"@
+`I was extremely worried.
+\
+cl a,crossfade,400
+ld l,"tachi/aki_t10b",crossfade,400
+`"Y-You cannot be serious!@ Who would ever permit such an outrage?"@
+ld r,"tachi/cel_t10d",crossfade,400
+`"Exactly!@ O-Of all the people to offer as a prize, Tohno—"@
+`As expected, the two leaders of the opposition rounded on Arcueid.@
+cl a,crossfade,400
+ld l,"tachi/his_t07",crossfade,400
+`Hisui looked troubled too.@
+ld r,"tachi/koha_t05b",crossfade,400
+`...Kohaku, why do you look like you're having so much fun?
+\
+cl a,crossfade,400
+ld l,"tachi/ari_t04",crossfade,400
+`"But hold on."@
+`Arihiko hadn't quite stepped between the three of them, who looked ready to kill each other, but he did speak up.@ Was there anything my self-proclaimed best friend was afraid of?@
+ld r,"tachi/aki_t29",crossfade,400
+`"What is it?@ We are rather busy."@
+`Akiha's hair was scarlet and she was moments from exploding, yet she turned an annoyed look on Arihiko.
+\
+cl a,crossfade,400
+playstop
+`"Doesn't matter to me, but let me get this straight.@ Tohno's the prize, so whoever wins gets to keep him, right?@ I mean, what would I do with a guy like that?"@
+`"..."@
+`"..."@
+`Neither of them had thought of that.
+\
+!w1000
+play "*14"
+ld l,"tachi/aki_t25",crossfade,400
+`Akiha gave a small cough.@
+`"W-Well, if living creatures are accepted as prizes,@ perhaps I should admit that letting my personal feelings interfere was rather childish."@
+`Hey, Akiha.@
+ld r,"tachi/cel_t08b",crossfade,400
+`"Yes.@ Perhaps I was being unreasonable.@ Very well.@ I will accept Arcueid's argument and agree that Tohno may serve as a prize."@
+`Oh, come on, Ciel.
+\
+cl a,crossfade,400
+`"D-Do I get a say in this?"@
+ld l,"tachi/ark_t03",crossfade,400
+`"No."@
+ld r,"tachi/cel_t12",crossfade,400
+`"You do not."@
+cl a,crossfade,400
+ld c,"tachi/aki_t08b",crossfade,400
+`"Would you prefer to be overruled by democracy, by the authority of the head of the family, or by that of the presiding official, Brother?"@
+`"..."@
+`I gazed heavenward in despair.
+\
+bg #000000,tshutter,1500
+playstop
+bg "bg/bg_34a",tshutter,1500
+play "*12"
+`"Right, then. For Arcueid's treasure, we have Brother.@ Since we can hardly put him on the table, the winner will take possession after the game."@
+ld c,"tachi/ari_t01",crossfade,400
+`"Worked out pretty well for you,@ didn't it, buddy?"@
+`"...Yeah.@ Thanks for making me the prize, Arihiko. And for the ‘guy like that.’"@
+ld c,"tachi/ari_t02",crossfade,400
+`"Ha ha ha!@ Don't worry, Tohno.@ If I win, I'll only make you run errands for a week before I set you free."
+\
+`Astonishingly, Arihiko appeared certain of victory.@
+`How could he look at this lot and still think he was going to win?@
+`I could never tell whether he was something special or just an idiot.
+\
+cl a,crossfade,400
+`"Akiha!"@
+ld l,"tachi/hal_t02",crossfade,400
+`It was SHIKI who shouted.@
+ld r,"tachi/aki_t01b",crossfade,400
+`"Oh, yes. You haven't submitted anything yet either.@ What is your prize?"@
+playstop
+ld l,"tachi/hal_t01",crossfade,400
+`"You."@
+`SHIKI thrust a finger at Akiha.@
+play "*3"
+ld r,"tachi/aki_t12b",crossfade,400
+`"Excuse me?"@
+`"You heard me, Akiha.@ You're what I treasure most."@
+`Was it just me, or was this starting to look an awful lot like human trafficking?
+\
+ld r,"tachi/aki_t15b",crossfade,400
+`"B-Brother!@ Please say something to him!"@
+`"I would, but I'm a prize too."@
+cl a,crossfade,400
+`Not that I could say so out loud, but on this one I was actually more on SHIKI's side.
+\
+ld c,"tachi/aki_t23b",crossfade,400
+`"I-I suppose it can't be helped.@ If you've agreed to be a prize, Brother, it would hardly be fair of me to refuse..."@
+`"I didn't agree. I didn't agree at all.@ You just decided for me."@
+ld c,"tachi/aki_t06b",crossfade,400
+`"That changes nothing!@ Now, who else has yet to submit a prize?"@
+`"What about you, Akiha?"@
+ld c,"tachi/aki_t08b",crossfade,400
+`"Oh, mine is one day as head of the Tohno family.@ It's not something you can put on the table, but I trust that'll do?"@
+`Akiha said something terrifying as if it were nothing.@ Why did it still sound more reasonable than anyone else's treasure?
+\
+bg #000000,tshutter,1500
+playstop
+play "*12"
+bg "bg/bg_34a",tshutter,1500
+ld l,"tachi/koha_t02b",crossfade,400
+`"Then I will offer this ribbon."@
+`Kohaku set a white ribbon on the table.@ "Hisui?"@
+ld r,"tachi/his_t01",crossfade,400
+`"I'm afraid I won't be playing.@ Lady Akiha has asked me to announce over the radio who gets caught and where."@
+`"Oh...@ That's too bad.@ I was looking forward to playing tag with you again."@
+ld r,"tachi/his_t22",crossfade,400
+`"My apologies..."
+\
+ld l,"tachi/koha_t05b",crossfade,400
+`"Next time, Hisui, we'll all play together."@
+ld r,"tachi/his_t03",crossfade,400
+`"Yes, Kohaku.@ Here, one for you and one for Master Shiki."@
+`Hisui handed me a radio.
+\
+ld r,"tachi/his_t01",crossfade,400
+`"The grounds are so large that otherwise we couldn't tell who was caught or where.@ We considered letting newly turned oni sneak up on the humans without saying what they were, but that wouldn't be fair.@ So for this game, every time an oni tags someone, it must be reported."@
+ld r,"tachi/his_t16",crossfade,400
+`Hisui bowed.@
+`"I'll be here in the sitting room.@ Please call whenever you need me."
+\
+cl a,crossfade,400
+`"Got it.@ Now that everyone has put up their treasure—"@
+ld c,"tachi/ari_t01",crossfade,400
+`"Whoa, whoa, whoa, Tohno!@ Aren't you forgetting somebody?"@
+`"...You could've just put yours down, Arihiko.@ What is it, anyway?@ If it's ten of your most prized dirty magazines, I'm going to hit you."@
+ld c,"tachi/ari_t05",crossfade,400
+`"Ha!@ You think I'd bring something that ordinary?@ My prize... is this!"@
+wave se_10
+quakey 2,250
+`Arihiko slammed@ a thick photo album onto the table.
+\
+ld c,"tachi/ari_t01",crossfade,400
+`"Strictly speaking, it's not my treasure.@ I figured this'd make things more interesting, so I went to the trouble of digging it out from the back of the bookcase."@
+`"Come on, Arihiko.@ Your memories might be precious to you, but who on earth wants a photo album full of you?"@
+`I opened the album.@ There was Arihiko at school and at home, elementary through middle school.@ We'd spent so much time together that I was in most of the pictures... No. Way more than most.
+\
+playstop
+`"Arihiko...@ Is this what I think it is?"@
+`I pointed at the album. Arihiko grinned.@
+play "*3"
+ld c,"tachi/ari_t02",crossfade,400
+`"You got it.@ The Shiki Tohno Childhood Album, compiled by yours truly, Arihiko Inui.@ That's my prize,@ Akiha!@ You can't turn that down, can you?"@
+cl a,crossfade,400
+`Damn.@
+`If I'd known that was an option, I'd have asked the Arimas to send over an album instead of bothering with the knife.@
+`But it was too late.@ The die was cast.
+\
+ld l,"tachi/ark_t01a",crossfade,400
+`"Shiki as a little boy?@ Let me see..."@
+ld r,"tachi/cel_t08",crossfade,400
+`"Arcueid, no!@ That's for the winner! What's the point if you look at it before the game even starts?"@
+ld l,"tachi/ark_t09",crossfade,400
+`"Listen to you.@ You know you want to see it too, Ciel."@
+ld r,"tachi/cel_t10d",crossfade,400
+`"I—uh... T-That's beside the point!@ I intend to play fair and win it for myself."
+\
+ld l,"tachi/ark_t11",crossfade,400
+`"...Play fair?"@
+`"What?"@
+`"Mm, nothing.@ I was just surprised to hear ‘play fair’ from someone who's always creeping up on people, catching them off guard, raiding at night and attacking at dawn."@
+ld r,"tachi/cel_t06a",crossfade,400
+`"Are you trying to start something...?"@
+cl a,crossfade,400
+`The air between them began to warp with murderous intent.@
+`I rushed between them.@ No one else looked inclined to stop them, so I had no choice.
+\
+`"H-Hey!@ No going into battle mode!@ I told you, no killing each other today!"@
+`Arcueid and Ciel eased off so suddenly I felt a little foolish.@
+ld l,"tachi/ark_t01a",crossfade,400
+`"We know.@ That's practically how we say hello."@
+ld r,"tachi/cel_t01a",crossfade,400
+`"Of course, Tohno.@ The usual rules of etiquette don't apply today. We both know that.@ Don't we, Arcueid?"@
+ld l,"tachi/ark_t09",crossfade,400
+`"Of course.@ I won't go easy on you during the game, though."@
+ld r,"tachi/cel_t04",crossfade,400
+`"Nor I on you.@ Heh heh heh..."
+\
+`Just like that, the tension was back.@ It was like watching the Cold War.@
+`I sighed.@
+`I wished they'd find a greeting that didn't shorten my life.
+\
+bg #000000,tshutter,1500
+playstop
+bg "bg/bg_34a",tshutter,1500
+play "*12"
+`Rock-paper-scissors had spoken. Of all people, Kohaku was the first oni.@
+`"Tough luck, Kohaku."@
+ld l,"tachi/koha_t02b",crossfade,400
+`"Not at all.@ I simply have to turn everyone else into an oni, correct?@ That sounds easier than running away."@
+ld r,"tachi/aki_t04b",crossfade,400
+`"Kohaku,@ close your eyes and count to one hundred. After that, you may begin."@
+ld l,"tachi/koha_t05b",crossfade,400
+`"Understood.@ I'll start counting."@
+cl a,crossfade,400
+`Kohaku closed her eyes.@
+`Time for me to move.
+\
+ld c,"tachi/his_t16",crossfade,400
+`"Off you go, then, everyone.@ I wish you good fortune in battle."@
+`"Thanks, Hisui. Good luck with the radio."@
+cl a,crossfade,400
+`"One... two..."@
+`With Kohaku counting behind me, I left the sitting room.
+\
+playstop
+bg #000000,lcartain,800
+bg "bg/bg_33a",lcartain,800
+`Now, then.@
+`I considered my strategy as I crossed the entrance hall.@
+`There was one sure way to win at ordinary tag: know where the oni was and keep an eye on them without letting them see you.@ Ideally, you'd leave enough room to run if they did.@
+`But that wouldn't work here.@
+`Here the oni didn't trade places with the people they caught. There'd just be more and more of them. I couldn't watch them all by myself.@
+`More importantly...@
+`I looked over my shoulder.
+\
+play "*14"
+`"Why the@ hell are all of you following me?!"@
+ld l,"tachi/ark_t08",crossfade,400
+`"What?@ It's more fun with you, Shiki.@ And if an oni gets close, we can go in two different directions and lose them."@
+ld r,"tachi/cel_t03",crossfade,400
+`"Setting aside Arcueid's first reason, I agree with the second."@
+`"But that's not how you play tag!@ If one of us gets caught in a crowd this size, we'll all be oni in seconds!"
+\
+cl a,crossfade,400
+`"And what about you two?@ SHIKI, Akiha!"@
+ld l,"tachi/hal_t02",crossfade,400
+`"How should I know?@ You're headed the same way I am, that's all.@ I've been telling you that since we were kids, Shiki!"@
+`"Now that you mention it, maybe you have. What about you, Akiha?"@
+ld r,"tachi/aki_t13b",crossfade,400
+`"The trouble is, Brother, the minute you turn your back I want to run after you.@ Old habits die hard, I suppose."@
+`It was true that she'd always run along behind me, but...@
+`That wasn't an old habit. She was Pavlov's dog.
+\
+cl a,crossfade,400
+`"...Yumizuka?"@
+ld c,"tachi/stk_t07",crossfade,400
+`"Huh?@ Um... I thought I might get a little nervous on my own. Is that okay?"@
+`"No.@ Like I told Arcueid and Ciel, it's no game if we stick together.@ We all need to split up first... And while we're at it, why were you following me?"
+\
+cl a,crossfade,400
+ld c,"tachi/nero_t01a",crossfade,400
+`"I know real combat, but games of this kind are unfamiliar to me.@ I thought I'd watch those with experience before choosing a course of action.@ I see now. I need only do what I usually do."@
+`"...Please do.@ All right, everybody.@ Go on, scatter!"
+\
+cl a,crossfade,400
+`I clapped my hands and shooed everyone away.@
+ld c,"tachi/ark_t08",crossfade,400
+`"See you later, Shiki!"@
+cl a,crossfade,400
+ld c,"tachi/cel_t02",crossfade,400
+`"Be careful, Tohno."@
+cl a,crossfade,400
+ld c,"tachi/hal_t01",crossfade,400
+`"Ha ha ha ha!@ I know every inch of this estate.@ Just watch, Shiki!@ I'll be one of the last standing!"@
+cl a,crossfade,400
+ld c,"tachi/aki_t08b",crossfade,400
+`"Brother,@ I'll go to my room and think this over.@ I can always go out the window if I have to."@
+cl a,crossfade,400
+ld c,"tachi/stk_t03",crossfade,400
+`"Help me if I get in trouble, Tohno."@
+cl a,crossfade,400
+ld c,"tachi/nero_t01b",crossfade,400
+`"Farewell, human.@ The next time we meet, we may be enemies."
+\
+cl a,crossfade,400
+`Some ran outside. Some took the stairs at a sprint. The rest went down the first-floor hall. Everyone picked a way to go.@
+`Watching them go, I considered my own move.@
+`Kohaku would be on the hunt soon.@ I needed to get moving.@
+`I was just about to head outside when—@
+`Wait.@
+`Something occurred to me, and I stopped.@
+`Had we been one person short back there?
+\
+playstop
+bg #000000,lcartain,1500
+!w1000
+bg "bg/bg_44a",lcartain,1500
+`I cut across the garden to the annex.@
+`I looked back. No one was there.@
+`"Hah... hah..."@
+`Apparently no one had been caught yet.@ I relaxed a little.@
+!w1000
+`Then it happened.
+\
+`Kshh...@
+`A quiet burst of static came through the earpiece.@
+`"A second oni has been born—"
+`Hisui.@ So Kohaku had managed to catch someone.@
+`But who?
+\
+`"The current oni are Kohaku and Nrvnqsr."
+`"Nrvnqsr?!"@
+`I couldn't believe my ears.@ No.@ Of all the people here, how could Kohaku have caught him?@
+`"—I'll now report what happened."
+\
+bg #000000,crossfade,1500
+bg "bg/bg_34a",crossfade,1500
+play "*13"
+`"Ninety-nine... one hundred!"@
+ld l,"tachi/his_t01",crossfade,400
+`"Good luck, Kohaku.@ Be careful."@
+ld r,"tachi/koha_t03b",crossfade,400
+`"Hisui,@ are all the prizes on that table?"@
+`"Mm-hm.@ Kohaku, what are you looking for under there?"@
+`"Oh, just looking for something.@ There you are."@
+cl a,crossfade,400
+ld c,"tachi/kemo_t01",crossfade,400
+`"..."@
+cl a,crossfade,400
+ld l,"tachi/koha_t02b",crossfade,400
+`"Hisui,@ is this little fellow tame?"@
+ld r,"tachi/his_t17",crossfade,400
+`"I gave him some prosciutto from the kitchen earlier, so I think he'll be all right.@ Why?"
+\
+`"I'm only going to touch him."@
+`"...?@ He enjoys having his back stroked."@
+ld l,"tachi/koha_t05b",crossfade,400
+`"Good boy, good boy.@ There."@
+`"Kohaku, what was that?"@
+`"I've tagged Nrvnqsr.@ He's one of the oni now.@ Could you call him back over the radio, Hisui?"
+\
+playstop
+bg #000000,tshutter,1500
+bg "bg/bg_34a",tshutter,1500
+play "*14"
+ld l,"tachi/nero_t02a",crossfade,400
+`"Explain yourself, girl."@
+ld r,"tachi/koha_t03b",crossfade,400
+`"Well, you are Chaos, correct?"@
+`"Indeed.@ Within me are the factors of six hundred and sixty-six beasts.@ I am the swarm that is Chaos. I am Chaos itself. What of it?"@
+`"But Courtaud here is Chaos too, isn't he?@ Doesn't that make him you?"@
+`"There is one flaw in your reasoning.@ Say I tore off a piece of my arm and threw it away.@ Touching that piece wouldn't count as a tag, would it?"
+\
+ld r,"tachi/koha_t05b",crossfade,400
+`"A piece of your arm couldn't move on its own.@ Neither could a leg or a finger."@
+ld l,"tachi/nero_t02c",crossfade,400
+`"Hm..."@
+`"Suppose you split yourself in two. I'd make you an oni whichever half I touched, wouldn't I?@ If Courtaud is you, then surely tagging him counts.@ You're Chaos. He's Chaos. You're the same."
+\
+`"Hm... I see.@ A syllogism, then. To tag me, you must touch Chaos.@ My familiar Courtaud is that same Chaos.@ You touched him. Therefore I am an oni."@
+`"Exactly.@ I'm afraid you've been caught."
+\
+bg #000000,crossfade,1500
+playstop
+`"..."@
+`I cocked my head.@ Had that actually convinced him?@
+`I'll never understand scholars.@
+`Anyway, there was a deer standing right in front of me.@ One of Nrvnqsr's familiars. If I needed proof he'd joined the oni, there it was.@
+bg "bg/bg_44a",crossfade,400
+ld c,"tachi/kemo_t05",crossfade,400
+play "*4"
+`It didn't seem ready to attack.@ It was probably here to watch me, judging by the way it never took its eyes off me.@
+cl a,crossfade,400
+`So much for hiding in the annex.@
+`What kind of idiot hides while someone's watching?
+\
+`No choice.@
+`If Kohaku and Nrvnqsr were still in the mansion, the woods were my best bet for now.@
+`I turned and walked away.@
+bg #000000,lcartain,800
+bg "bg/bg_54a",lcartain,800
+`The question was how to lose the familiar.@
+`I looked back toward the annex.@
+bg "bg/bg_44a",lcartain,800
+ld c,"tachi/kemo_t05",crossfade,400
+`"...?"@
+`The deer hadn't moved.@ So it wasn't following me.
+\
+bg "bg/bg_54a",lcartain,800
+ld c,"tachi/kemo_t04",crossfade,400
+`The next moment, a black panther appeared directly ahead.@
+`"Whoa!"@
+`R-Right. Nrvnqsr had six hundred and sixty-six familiars.@ He didn't need one trailing each of us. He could just station them all over the grounds.@
+cl a,crossfade,400
+`...Akiha had been right.@
+`Without the rule requiring a tag by hand, I would've been out instantly.@
+`"Whew..."@
+`Just my luck.@ The last person I'd want after me was the first one Kohaku caught.@
+`I broke into a run.
+\
+bg #000000,lcartain,400
+playstop
+!w1000
+`About half an hour later...@
+bg "bg/bg_54a",lcartain,1500
+`I'd slipped out of sight of the familiars and was hiding behind a tree.@
+`My stomach suddenly gave a low growl.@
+`I checked my watch. Eleven thirty.@
+`Right. It was almost lunchtime.@
+`...But moving now would be foolish.@
+`I leaned back against the trunk and went slack. No sense spending what little energy I had.
+\
+!w1000
+`Then it happened.@
+`Kshh...@
+`I nearly jumped to my feet at the sound.@
+`...A third oni?@
+`"A third oni has been born—"
+`Hisui's voice came through in the same measured tone.@
+`Who was it this time?
+\
+bg #000000,crossfade,1500
+bg "bg/bg_34a",crossfade,1500
+play "*13"
+ld l,"tachi/koha_t02b",crossfade,400
+`"It's almost time for lunch, Hisui."@
+ld r,"tachi/his_t07",crossfade,400
+`"But Lady Akiha and Master Shiki won't be coming in today... What are you planning, Kohaku?"@
+ld l,"tachi/koha_t05b",crossfade,400
+`"People get hungry after running around, so I thought we'd make something simple.@ We've got all these guests—"@
+ld r,"tachi/his_t01",crossfade,400
+`"Hot pot?"@
+`"Close!@ Today's lunch will be curry!"
+\
+bg #000000,crossfade,1500
+!w1000
+`"By the way, where has Nrvnqsr gone?"@
+`"He said he'd spotted someone hiding and went outside.@ Let's finish the curry before he gets back."
+\
+playstop
+!w1000
+`I yanked out the earpiece.@
+`There was no need to hear who had been caught.@
+`Besides, something in the branches above me was watching. I couldn't think about much else.@
+`That ‘someone hiding’ Kohaku had mentioned was me. I didn't have to reason it out. I was moving as soon as I knew.
+\
+bg "bg/bg_54a",lcartain,400
+play "*4"
+`I ran between the trees, weaving back and forth, but I still felt eyes on me from above.@ I couldn't tell how many familiars Nrvnqsr had out there. Plenty, by the look of it.@
+ld c,"tachi/kemo_t01",crossfade,400
+`A black hound moved to block my path.
+\
+`"Out of my way!"@
+bg #000000,lcartain,400
+wave se_13
+bg "bg/ima_14",notrans,0
+`One stroke, and I'd ‘killed’ both front legs.@ Chaos or not, killing something in the middle of a game didn't sit right.@ The legs would only stop it from moving. Once it went back to Nrvnqsr, it should be fine... I think.@ Was I just kidding myself?@
+bg #000000,crossfade,400
+`All that went through my head in an instant.@
+`I cleared the hound in one jump and slipped into the mansion without breaking stride.
+\
+bg "bg/bg_33a",lcartain,400
+`I didn't run into anyone. Straight up the stairs.
+\
+bg #000000,lcartain,400
+bg "bg/bg_46a",lcartain,400
+`Kshh...@
+`I knew that sound by now. Another oni.@
+`"A fourth oni has been born—"
+`"Oh, come on. Ciel, and now who...?"
+\
+bg #000000,lcartain,400
+playstop
+bg "bg/bg_40a",lcartain,400
+`I closed my bedroom door behind me and slumped against it.@
+`I checked the time.@
+`Twelve thirty.
+\
+bg #000000,crossfade,1500
+play "*16"
+`"Hee hee. I've finally got you cornered, Shiki."@
+`"W-What?@"
+\
+`"First I'll tie you up with this rope.@ Then Nrvnqsr can pin your legs with his Chaos, and I'll tag you at my leisure."@
+`"Wait.@ What does that even@ mean?"
+\
+`"Well, you could kill the floor and drop through it if you had to. Or you're quite nimble enough to jump out that window.@ We can't have you running off, can we?"@
+`"Well, a jump from the second floor isn't out of the question."
+\
+`"That's right, isn't it?@ So please come quietly.@ Nrvnqsr, you heard him. Shiki's agreed to let you use your Chaos."@
+`"The@ hell you@ can!"
+\
+`"Very well.@ I shall call in everything but the ones keeping watch outside.@ It won't be the Soil of Genesis, boy, but you're welcome to savor the screaming hell of nearly three hundred beasts.@ Or would you rather join my Chaos?@ A familiar with Mystic Eyes. Not a bad idea at all."@
+`"Stop treating me like an@ object!"
+\
+`"Now hold still, Shiki. There, there.@ It won't hurt."@
+`"D-Do I get a say in@ this?"
+\
+`"You can toss that in the gutter for all I care.@ Nrvnqsr, if you'd be so kind."@
+`"Very well—"
+\
+playstop
+bg "bg/bg_46a",crossfade,400
+ld c,"tachi/aki_t07b",notrans,0
+quakey 2,250
+`"What do you think you're doing outside my room?!"
+\
+cl a,crossfade,400
+play "*14"
+ld l,"tachi/nero_t02c",crossfade,400
+`"Hm. I didn't think you'd actually come out, girl.@ Straight into our hands."@
+ld r,"tachi/aki_t15b",crossfade,400
+`"What...?@ Oh no!"@
+cl l,crossfade,400
+ld l,"tachi/koha_t05b",crossfade,400
+`"Sorry, Lady Akiha.@ Tag!@ Now you're one of us."@
+ld r,"tachi/aki_t10b",crossfade,400
+`"B-Brother... That was his voice. How did you do that?"
+\
+cl l,crossfade,400
+ld l,"tachi/nero_t02a",crossfade,400
+`"The secret to the trick is right here.@ I've lived a long time, and I've seldom met a girl this sly.@ I take my hat off to you."@
+`"A t-tape recorder?!@ Kohaku, when did you even—"@
+cl l,crossfade,400
+ld l,"tachi/koha_t02b",crossfade,400
+`"I taped it to the underside of the table before everyone came into the sitting room.@ Shiki gave me a few lines I could use, so I spliced them together.@ Old trick, but it still works, doesn't it?"@
+`"You got me, Kohaku..."@
+ld l,"tachi/koha_t05b",crossfade,400
+`"Hee hee. Sorry."
+\
+cl a,crossfade,400
+`"Still, you two..."@
+ld l,"tachi/koha_t05b",crossfade,400
+`"Yes?"@
+ld r,"tachi/nero_t02c",crossfade,400
+`"Hm?"
+\
+bg #000000,crossfade,400
+playstop
+br
+br
+br
+br
+br
+br
+`"Going by Hisui's reports, you two make a surprisingly good team."
+\
+!w1000
+bg "bg/bg_40a",crossfade,1500
+`"Damn.@ Even Akiha's an oni now."@
+play "*4"
+ld c,"tachi/hal_t02",crossfade,400
+`SHIKI stared up at the ceiling.@
+`"Now I can't afford to get caught.@ No way I'm letting anybody else have Akiha."@
+`"...Can I ask you something?"@
+ld c,"tachi/hal_t01",crossfade,400
+`"Hm?@ What is it,@ Shiki?@ Hungry? I am."@
+cl a,crossfade,400
+`SHIKI laughed. Ha ha ha. For no good reason.@
+`Never mind that.@ There was something I had to ask him first.
+\
+`"Why are you in my room?"@
+ld c,"tachi/hal_t02",crossfade,400
+`"What are@ you talking about?@ It was my room first!@ You've barely moved in!@ Forgot all about living in the annex, did you?"@
+`"Oh. Right."@
+ld c,"tachi/hal_t01",crossfade,400
+`"Don't give me 'oh, right.'@ Anyway,@ they say an army marches on its stomach.@ Want some of these?"@
+`SHIKI produced a bag full of sausages from his sleeve.
+\
+`"When did you get those?"@
+`"Before Akiha started explaining the rules.@ Figured we wouldn't have time to sit down for lunch. These were all I could find that I could carry around."@
+`"You certainly know your way around your own home."@
+`"Could use a bag of blood to wash them down, though."@
+cl a,crossfade,400
+`Apparently we'd called a truce without saying so.@ I took the chance to ask him something.
+\
+`"No thanks... SHIKI, have you noticed?"@
+ld c,"tachi/hal_t01",crossfade,400
+`"Noticed@ what?"@
+`SHIKI popped a bright red sausage into his mouth.@
+`"This game isn't just about who's quicker or who can run the longest."@
+`"Well, it's Kohaku.@ Of course she's going to outthink us.@ If Akiha or I'd been the first oni, we'd have gone at it by brute force.@ And then of all people she catches Professor Nrvnqsr.@ Here,@ have some."
+\
+`"Thanks."@
+`He held out the bag. I took about three sausages and popped them into my mouth.@
+`It was already past two.@ No wonder I was hungry.@
+`"It's not so much tag as a con game. Who can fool who.@ This lot's good at setting traps and getting people to walk right into them."@
+`"What do you think they'll try next?"@
+`"Who knows?@ Though it seems..."@
+cl a,crossfade,400
+`SHIKI glanced somewhere odd.@ Down and to the left, at the floor.
+\
+playstop
+`"What is it?"@
+ld c,"tachi/hal_t02",crossfade,400
+`"They're searching every room, one by one.@ That's bad.@ It won't be long before they reach this one."@
+`"You can see through walls?"@
+`"No. I can tell they're there, that's all.@ The footsteps and voices tell me who's on the move."@
+cl a,crossfade,400
+`We stood.@
+`The corridor was obviously a death trap.@ Which left...@
+`"I never thought I'd end up copying Arcueid."
+\
+bg #000000,lcartain,400
+`Just as I put one foot on the windowsill, a shrill cry rang through the mansion.@
+bg "bg/bg_40a",lcartain,400
+`"Eeeek!@ A c-cockroach!"@
+quakex 4,375
+`You couldn't sound any more like you were reading a script, Akiha. Nobody's going to believe that!@
+play "*3"
+ld c,"tachi/hal_t02",notrans,0
+`"What?!@ Hold on, Akiha!@ I'll kill it for you!"@
+wave se_10
+quakey 2,250
+`I pitched forward and hit my head on the floor.@
+`Up! I scrambled to my feet.
+\
+`"You idiot!@ SHIKI, don't go!"@
+`"You're the idiot!@ Akiha's in danger and you want me to abandon her?@ You heartless bastard!"@
+`"This isn't about being heartless!@ Have you forgotten?@ Akiha is an oni now!"@
+`"So what?@ I'm going to save Akiha!@ Whoever stands in my way, I'll protect her to the end!"
+\
+play "*10"
+`It might've been a moving scene. Heroic speech and all.@ Except Akiha was obviously setting a trap, and the enemy, of all things, was a cockroach. An obviously imaginary cockroach.@
+`I put both hands on SHIKI's shoulders.@
+`"All right.@ I won't say another word.@ Go protect Akiha in my place, SHIKI."@
+ld c,"tachi/hal_t01",crossfade,400
+`"I will!@ See you, Shiki.@ That conversation we had... I actually enjoyed it."@
+`"So did I."@
+`I grinned and jumped from the window into the tree.
+\
+bg #000000,lcartain,400
+playstop
+`As I reached for the third tree, Hisui delivered another now-familiar report. I sighed.@
+`"You can tell they're blood relatives.@ They fell for practically the same trap..."
+\
+bg "bg/bg_44a",lcartain,1500
+play "*4"
+`Nrvnqsr's familiars were gone from the annex.@ With so many oni now, he'd probably called them back to make himself stronger.@ Or maybe he'd gotten tired of the whole thing.
+\
+bg #000000,lcartain,400
+bg "bg/bg_45a",lcartain,400
+`I threw myself into the annex and slumped onto the tatami.@
+`"Hah... hah..."@
+`The clock pointed to three.@
+`One hour left.@
+`What was I trying so hard for, anyway?@ It was like a pillow fight.@ You could watch the whole thing without getting worked up, but the minute you joined in,@ you'd take it just as seriously as everybody else.
+\
+`I must've been pretty tired if I had time for an analysis like that.@
+`They weren't going to confine themselves to the mansion forever.@ One hour or not, I wasn't safe in the annex.@
+`How many of us were still human?@
+`I hadn't heard Arcueid announced as an oni.@
+`Then there was Yumizuka...
+\
+playstop
+`Kshh...@
+`My shoulder jerked at the now-familiar static.@
+`"A sixth oni has been born—"
+`Who?
+\
+bg #000000,crossfade,1500
+!w1000
+bg "bg/bg_46a",crossfade,1500
+ld c,"tachi/stk_t02",crossfade,400
+`"Whew... Daytime or not, it pays to have a vampire's body.@ It's not even in the same league as a human one.@ One more hour, and Tohno and I get to split the prizes!@ It'll be fine.@ I got away from Ciel once, didn't I?"@
+`"Hmph. Thinking you can always jump out that window if you have to?"@
+ld c,"tachi/stk_t11",crossfade,400
+`"W-Who's there?"@
+cl a,crossfade,400
+`"No use.@ Your Mystic Eyes of Enchantment won't work on me.@ After all..."
+\
+play "*16"
+ld c,"tachi/hal_t01",crossfade,400
+`"No... Y-You..."@
+`"That's right.@ The man who drank your blood. Your sire, if you like. SHIKI Tohno himself.@ Took us long enough to get to the vampire part, didn't it? ...Hey, no running.@ Don't move."
+\
+cl a,crossfade,400
+ld l,"tachi/stk_t11",crossfade,400
+`"I... I can't move!@ Why?"@
+ld r,"tachi/hal_t03",crossfade,400
+`"Told you already.@ I'm your sire.@ You do what I say.@ Now, if you make it through this, I've got a problem.@ I'm not letting the likes of you run the Tohno family.@ Once Akiha and I were both out, I had one move left:@ make everybody an oni.@ I don't like losing and leaving it at that."
+\
+bg #000000,crossfade,1500
+playstop
+bg "bg/bg_45a",crossfade,1500
+`So Yumizuka was out too.@
+`That left Arcueid and me...@
+`...@
+`......@
+`............@
+`Wait. Wait a second.@ Wasn't I forgetting somebody?@
+`Someone's face flashed into my mind. I looked up.
+\
+bg #000000,crossfade,400
+!w1000
+`Arihiko.@
+`His name hadn't been announced either.@
+`Come to think of it... when had he disappeared?@ He'd been in the sitting room.@ But after that...
+\
+bg "bg/bg_33a",crossfade,1500
+play "*14"
+`I clapped my hands and shooed everyone away.@
+ld c,"tachi/ark_t08",crossfade,400
+`"See you later, Shiki!"@
+cl a,crossfade,400
+ld c,"tachi/cel_t02",crossfade,400
+`"Be careful, Tohno."@
+cl a,crossfade,400
+ld c,"tachi/hal_t01",crossfade,400
+`"Ha ha ha ha!@ I know every inch of this estate.@ Just watch, Shiki!@ I'll be one of the last standing!"@
+cl a,crossfade,400
+ld c,"tachi/aki_t08b",crossfade,400
+`"Brother,@ I'll go to my room and think this over.@ I can always go out the window if I have to."@
+cl a,crossfade,400
+ld c,"tachi/stk_t03",crossfade,400
+`"Help me if I get in trouble, Tohno."@
+cl a,crossfade,400
+ld c,"tachi/nero_t01b",crossfade,400
+`"Farewell, human.@ The next time we meet, we may be enemies."
+\
+cl a,crossfade,400
+`Some ran outside. Some took the stairs at a sprint. The rest went down the first-floor hall. Everyone picked a way to go.@
+`Watching them go, I considered my own move.@
+`Kohaku would be on the hunt soon.@ I needed to get moving.@
+`I was just about to head outside when—@
+`Wait.@
+`Something occurred to me, and I stopped.@
+`Had we been one person short back there?
+\
+bg #000000,crossfade,1500
+playstop
+bg "bg/bg_45a",crossfade,1500
+`Arihiko had already vanished by then.@
+`But then where was he?@ Had we just kept missing each other, or had he found himself a hiding spot and stayed there?@ That sounded like him.
+\
+!w1000
+`Then I sensed someone outside.@
+`Without thinking, I burst through a paper screen and escaped in the opposite direction.
+\
+bg #000000,lcartain,400
+play "*15"
+bg "bg/bg_54a",lcartain,400
+`I raced between the trees.@
+ld c,"tachi/hal_t03",lshutter,400
+`"You're slow, Shiki.@ That's a human for you. Try all you want. You're still human."@
+`"You're not going to let me pass, are you?"@
+ld c,"tachi/hal_t01",crossfade,400
+`"Why would I?@ Nobody's killing anyone today.@ Hold still, and this will be over in—"
+\
+playstop
+wave se_10
+quakey 2,250
+`Clonk!@
+br
+!w1000
+`‘Clonk@!’ ...?@
+cl a,crossfade,1500
+`Still smiling, SHIKI slowly fell flat on his face.
+\
+ld c,"tachi/aki_t09b",crossfade,400
+`Akiha emerged from behind him.@
+play "*14"
+`"That was close, Brother."@
+`"Akiha...? Why?"@
+ld c,"tachi/aki_t25",crossfade,400
+`"Well, I'm an oni now. All I can do is make sure you last to the end.@ At least I'd know the Tohno family was in good hands if you won. And then... well... there's me, as a prize..."@
+`"Hm?@ What's wrong, Akiha?@ Why are you blushing?"
+\
+ld c,"tachi/aki_t21b",crossfade,400
+`"Oh, never mind!@ If you do not understand, forget I said anything!@ I am on your side, Brother, so please run!@ The others will be here soon!"@
+`"R-Right.@ Thanks,@ Akiha."@
+ld c,"tachi/aki_t08b",crossfade,400
+`"You're welcome."@
+`Was that fair? Well, we were playing tag against vampires. Surely that entitled the humans to get away with just about anything. That settled it, as far as I was concerned.
+\
+cl a,lshutter,400
+playstop
+`As I started running again, the radio crackled.
+\
+bg #000000,crossfade,1500
+!w1000
+`"It seems we have searched the mansion thoroughly."@
+`"That leaves the grounds and the annex.@ Let's split up.@ I intend to seek the princess. And the rest of you?"@
+`"I'll@ go look for Tohno!"@
+`"Lady Akiha and SHIKI have already gone outside, so we should follow them.@ Come, everyone. Let's find Arcueid and Shiki."
+\
+!w1000
+bg "bg/bg_34a",crossfade,1500
+`"...They're gone."@
+play "*14"
+ld l,"tachi/ari_t03",crossfade,400
+`"Whew... I can breathe again.@ Not that I wanted to get caught, but it'd have been nice if somebody had remembered to look for me."@
+ld r,"tachi/his_t01",crossfade,400
+`"You have been behind that sofa for over five hours. Is your back all right?"@
+ld l,"tachi/ari_t01",crossfade,400
+`"Ha! Arihiko Inui at your service.@ I could be a human chair for a week, easy!"
+\
+ld r,"tachi/his_t17",crossfade,400
+`"I believe that would kill you.@ Why have you been hiding there all this time?"@
+`"Oh, that.@ It's a sure thing in hide-and-seek, more than tag.@ People never look right under their noses.@ Nobody thinks to look for you where they just stood counting to a hundred."@
+ld r,"tachi/his_t01",crossfade,400
+`"I see. That is very instructive."@
+`"Trouble is, you can't pull it twice, and if somebody spots you at the start, you're the first one out. But I got away with it.@ Look at 'em out there, searching like their lives depend on it."
+\
+ld r,"tachi/his_t07",crossfade,400
+`"Oh..."@
+ld l,"tachi/ari_t02",crossfade,400
+`"Ah, whatever.@ They're all outside now, so I can finally stretch.@ Nnngh!"@
+`"Um..."@
+`"Hm?@ What is it, Hisui?"@
+`"Not everyone is outside."@
+`"Oh, right.@ You're still here.@ My mistake."@
+`"No.@ I meant, in the kitchen..."
+\
+cl a,crossfade,400
+ld c,"tachi/cel_t02",crossfade,400
+`"Ahh... That hit the spot.@ I haven't had that much curry in ages.@ Oh, Inui.@ There you are.@ Tag. You're an oni now."@
+cl a,crossfade,400
+ld c,"tachi/ari_t03",crossfade,400
+`"Oh..."@
+cl a,crossfade,400
+ld l,"tachi/cel_t04",crossfade,400
+`"Hisui, would you announce that Inui has become an oni?"@
+ld r,"tachi/his_t01b",crossfade,400
+`"Of course.@ I'll make the announcement now."
+\
+bg #000000,crossfade,1500
+playstop
+`"—And that leaves just two humans: Arcueid and Master Shiki.@ Ten minutes to go. Good luck."
+`This time it truly seemed to be only Arcueid and me.
+\
+bg "bg/bg_53",lcartain,1500
+play "*4"
+`I finally found Arcueid in the garden.@ How could she just stroll around like that with her guard down?
+\
+`"Arcueid!"@
+ld c,"tachi/ark_t08",crossfade,400
+`"Hi, Shiki!@ I knew you'd still be safe."@
+`"Where the hell were you hiding?"@
+ld c,"tachi/ark_t03",crossfade,400
+`"Hiding?@ I was up on the roof taking a nap the whole time.@ Only thing I had to watch for was Nrvnqsr's familiars."@
+`Why did that@ make me feel like an idiot for running all over the estate?
+\
+`"So why'd you come down with ten minutes left?@ Why not stay up there and keep doing nothing?"@
+`"Because then it's like I never played!@ I want to play tag with everybody too."@
+`"Oh, is that all?@ I've played enough tag to last me a lifetime. Want to swap?"
+\
+ld c,"tachi/ark_t09",crossfade,400
+`"I know.@ I watched you from up there the whole time.@ It was funny."@
+`...All at once I wanted to kill Arcueid, and it had nothing to do with the Nanaya blood. I couldn't help liking that about myself.
+\
+cl a,crossfade,400
+playstop
+`"Well then, Arcueid. Shall we give you the chase you've been asking for?"@
+bg #000000,lcartain,400
+wave se_13
+bg "bg/ima_14",notrans,0
+`A blast of wind went between me and Arcueid.@
+`No—a gigantic throwing blade. A Black Key.@
+bg #000000,crossfade,400
+bg "bg/bg_53",lcartain,400
+`The blade had sunk halfway into the mansion wall.@ It was still quivering. And I knew exactly one person who could've thrown it—
+\
+`"C-Ciel..."@
+play "*16"
+ld c,"tachi/cel_t01b",crossfade,400
+`"Hello, Tohno.@ Looks like your number's up."@
+`"That doesn't sound quite right coming from someone in vestments... Wait, when did you change?"@
+`"Never mind that.@ We've got everybody now.@ Inui, would you take care of Tohno?"@
+cl a,crossfade,400
+ld c,"tachi/ari_t01",crossfade,400
+`"Aye aye!@ Give it up, Tohno!"@
+`"No chance!"@
+cl a,crossfade,400
+`I slipped aside as Arihiko lunged at me.
+\
+`"Arcueid!"@
+ld c,"tachi/ark_t05b",crossfade,400
+`"Well... Nobody's letting me go anywhere.@ Go on without me, Shiki."@
+`"But—"@
+`"Don't worry about Ciel.@ As long as I keep her occupied, she can't touch you."@
+`"A-All right... Just don't start killing each other!"@
+`"I know.@ It's a game.@ But still—"@
+cl a,crossfade,400
+`Arcueid's eyes flashed.
+\
+ld c,"tachi/ark_t23",crossfade,400
+`"Wouldn't you call Black Keys cheating, Ciel?@ If that's how we're playing, I suppose I can get a little serious too."
+\
+ld c,"tachi/ark_t23b",crossfade,1500
+bg #000000,crossfade,1500
+playstop
+!w1000
+bg "bg/bg_34c",lcartain,1500
+play "*4"
+`"Haaah..."@
+`I staggered back into the sitting room.@
+`The clock read 3:59.@
+`Even if someone came back, surely I could stall for the few seconds it would take them to get a hand on me.@
+ld c,"tachi/his_t01",crossfade,400
+`"Welcome home, Master Shiki."@
+`"Hey, Hisui. I'm back... Listen to us. It's like I just got home from school."
+\
+ld c,"tachi/his_t23",crossfade,400
+`"So it is.@ And since you're back, Master Shiki, I can give you the news in person.@ Arcueid has become an oni."@
+`"Even Arcueid couldn't beat Ciel, huh?"@
+`"No. Ciel kept Arcueid looking her way, and Lady Akiha tagged her from behind."@
+`"I see.@ Then I'm the only one left."
+\
+ld c,"tachi/his_t01",crossfade,400
+`"No.@ No one will be left at the end."@
+`"What?"@
+`Before I could question her, Hisui laid a hand on my shoulder.
+\
+playstop
+ld c,"tachi/his_t19b",crossfade,400
+`"And that's the end."@
+cl a,crossfade,400
+`Hisui smiled.@
+`It took a moment for that to sink in.@
+`Hisui would almost never touch me of her own accord.@
+`More importantly, she had no reason to do so now.@
+`Which meant this wasn't Hisui. It was somebody dressed as Hisui—
+\
+`"K-Kohaku?!"@
+ld c,"tachi/his_t19",crossfade,400
+`"Yes. Just in time, too.@ Five seconds left."
+\
+bg #000000,crossfade,1500
+wave se_17
+`Hisui—no, Kohaku—bowed just as the clock rang to end the game.
+\
+!w2000
+bg "bg/bg_34b",crossfade,1500
+play "*13"
+ld l,"tachi/ari_t01",crossfade,400
+`"Let's see. Here's one with the Arimas from the sports festival. And here's Tohno passing out after the footrace. Anemia."@
+ld r,"tachi/ark_t09",crossfade,400
+`"Wow. Shiki was a child once too."@
+cl l,crossfade,400
+ld l,"tachi/cel_t10a",crossfade,400
+`"Arcueid, why are you surprised?@ Every human being was once a child."@
+`"I wasn't.@ Oh, I want this picture of Shiki!"
+\
+`"And you're not human!@ The album belongs to Kohaku now. You can't just take pictures out of it!"@
+ld r,"tachi/ark_t16",crossfade,400
+`"Oh? Then put back the five you slipped into your pocket.@ Honestly, you spend all that time lecturing me.@ I turn my back for one second..."
+\
+cl a,crossfade,400
+ld l,"tachi/ari_t03",crossfade,400
+`"Don't look so desperate, Yumizuka.@ You have pictures from middle school, don't you?"@
+ld r,"tachi/stk_t07",crossfade,400
+`"B-But I don't have very many pictures of Tohno."
+\
+cl a,crossfade,400
+ld l,"tachi/ark_t03",crossfade,400
+`"And that little sister over there is staring at the album like her life depends on it.@ Hello?@ Little sister? Come back to us."@
+ld r,"tachi/aki_t24",crossfade,400
+`"Ah... Yes?@ What is it, Arcueid?"@
+`"Oh, she's back.@ How can you stare at Shiki's pictures for so long without getting bored?@ You see him every day."@
+ld r,"tachi/aki_t25",crossfade,400
+`"That's beside the point.@ Brother and I were apart for eight years. Why wouldn't I want to see what he was like growing up?"
+\
+`"Then it worked out nicely for you.@ Kohaku won, so you can look at it whenever you want."@
+ld r,"tachi/aki_t13b",crossfade,400
+`"It galls me a little that I'll have to ask Kohaku every time.@ But I can live with that.@ I did lose, after all."
+\
+cl l,crossfade,400
+ld l,"tachi/hal_t01",crossfade,400
+`"Akiha.@ Enough of Shiki's pictures. Look at mine.@ A priceless record of your real brother growing up."@
+ld r,"tachi/aki_t15b",crossfade,400
+`"Every one of these was taken in your cell!"@
+cl l,crossfade,400
+ld l,"tachi/cel_t08",crossfade,400
+`"Wow. That's a little scary in its own way.@ Nothing behind you changes, but you keep getting older.@ Same peace sign in every picture, too. They're like ghost photos.@ Did you take these, Kohaku?"
+\
+cl a,crossfade,400
+ld l,"tachi/nero_t01b",crossfade,400
+`"I too have an album. A record of every familiar I've ever taken in.@ Take a good look.@ That's a rare volume.@ There are some extinct animals in there, and a few very unusual beasts."@
+ld r,"tachi/ari_t03",crossfade,400
+`"Whoa. This one beats even his. Though if you didn't tell me what I was looking at,@ I'd think it was just a bunch of animal photos."@
+cl r,crossfade,400
+ld r,"tachi/cel_t10a",crossfade,400
+`"A-a whole zoo of nightmares...?@ Are there six hundred and sixty-six pictures in here?"
+\
+ld l,"tachi/nero_t02c",crossfade,400
+`"No.@ It includes replacements for beasts that died. There must be well over a thousand in all.@ And when I first became a Dead Apostle there was no such thing as a camera.@ For those years I kept a record in paintings."@
+cl r,crossfade,400
+ld r,"tachi/ark_t11",crossfade,400
+`"You're right... Nrvnqsr, you painted too?"
+\
+cl a,crossfade,400
+`While everyone carried on, I sat apart on the sofa talking with Hisui.@
+`Truth be told, I didn't think I had it in me to deal with that crowd.@ I'd ask to see the album later.
+\
+`"You really got me, Hisui.@ The classic twin switch."@
+ld c,"tachi/his_t22",crossfade,400
+`"I'm sorry, Master Shiki.@ About half an hour before the game ended, Kohaku asked me if I'd switch with her. So we did."@
+`"No rule against disguises, was there? Fair enough.@ What really stings is that I let my guard down right at the end."
+\
+ld c,"tachi/his_t03",crossfade,400
+`"You came very close, Master Shiki."@
+`"Yeah.@ Come to think of it, where did our winner go?@ Do you know, Hisui?"@
+`"I saw Kohaku heading toward the courtyard a little while ago.@ I expect she went out for some air."@
+`"I see.@ I'll go find her."@
+`I rose from the sofa.
+\
+bg #000000,lcartain,1500
+playstop
+!w2000
+waveloop se_25
+bg "bg/bg_42c",crossfade,1500
+`Kohaku was sitting in the courtyard with her eyes closed.@ Hisui was right. She'd just come out to cool off.@
+`Night had fallen, and a cool breeze moved through the garden.@
+ld c,"tachi/koha_t02b",crossfade,400
+`"Oh, Shiki.@ Did you need something?"@
+`As I approached, Kohaku slowly opened her eyes and stood. She must have heard me coming.
+\
+`"No. I thought we could talk for a while,@ if that's all right."@
+`"Of course.@ What@ shall we talk about?"@
+cl a,crossfade,400
+`Of course, I hadn't actually thought of anything to talk about.
+\
+`"I can't remember the last time I ran around that much.@ I'm exhausted."@
+ld c,"tachi/koha_t03b",crossfade,400
+`"Was this how you all used to play when you were little?@
+`I mean, did you run all over the grounds like that?"@
+`"Well, we ran around wherever we felt like it. But we were kids.@ I doubt we covered anywhere near as much ground as we did today.@ The game was simpler then, too. You ran.@ The oni caught you, you were out. That was it."
+\
+ld c,"tachi/koha_t05b",crossfade,400
+`"Ha ha.@ It did turn into a rather different game halfway through, didn't it?"@
+`"Yeah.@ I don't remember anyone stopping to cook curry in the middle of it."@
+ld c,"tachi/koha_t02b",crossfade,400
+`"Mm, no.@ But I didn't think I could win playing it straight.@ I think it worked out, though.@ Hisui got to play with us in the end."@
+`Did that... count as playing?@ Well, as long as she was happy with it.
+\
+cl a,crossfade,400
+`"Oh, before I forget.@ This is yours."@
+`Kohaku drew a knife from her sleeve.@ Nanatsu-Yoru was carved into the hilt.@ My knife.@
+ld c,"tachi/koha_t03b",crossfade,400
+`"I'd better give Ciel her Seventh Holy Scripture back, too. And I don't think I'll take Lady Akiha up on that day as head of the family.@ What would I do with either of them?"@
+`"What about SHIKI's prize—Akiha?"@
+ld c,"tachi/koha_t05b",crossfade,400
+`"Tempting!@ But I don't think I'd like what came after.@ Though I might ask for one date with you, if that's all right."
+\
+`"Sure, that's fine.@ On second thought, I'm glad Arcueid didn't win.@ Knowing her, I'd be halfway to the Millennium Castle by now."@
+`"I will gratefully keep the remaining prizes.@ Pictures of you as a child are very precious, after all."@
+cl a,crossfade,400
+`I scratched my head. My album.@ In Kohaku's room.@ I didn't quite know how to feel about that.
+\
+!w1000
+`"...We should head back.@ They'll start to worry if the guest of honor stays away too long."@
+ld c,"tachi/koha_t02b",crossfade,400
+`"You're right.@ It'll get chilly if we stay out here."@
+cl a,crossfade,400
+`Kohaku and I had just started back together when—
+\
+wavestop
+`Awooooooooooo!@
+`A dog's howl echoed in the distance.@ I looked up.@
+`"A@ stray?"
+\
+play "*14"
+ld c,"tachi/koha_t03b",crossfade,400
+`"Oh, that's Courtaud, Nrvnqsr's familiar."@
+`"What?"@
+`"Well, things have been a little rough around here lately.@ Lady Akiha and I had talked about getting a guard dog.@ Isn't it perfect?"@
+`I looked back over the garden.@ She hadn't said a word about giving Courtaud back, had she?
+\
+`"You're keeping that black hound as our guard dog?"@
+ld c,"tachi/koha_t02b",crossfade,400
+`"Of course.@ What could be more reassuring?@ I'll have to get him some prosciutto for his dinner."@
+cl a,crossfade,400
+`Reassuring?@ You know that's a combat familiar, don't you, Kohaku?@ People already talk about the Tohno mansion. What were they going to say when we took in a thing like that?
+\
+`"Shiki! If you stand there much longer, you'll catch cold!"@
+`Kohaku's voice brought me back to myself.@
+`"Right! I'm coming!"@
+`I turned and headed for the mansion.
+\
+bg #000000,lcartain,1500
+`Awooooooooooo!@
+`Behind me, Courtaud's lonely howl echoed into the moonlit sky.
+\
+playstop
+bg "bg/bg_46c",lcartain,800
+`"Did you have fun?"@
+ld c,"tachi/koha_t05b",crossfade,400
+`"Very much.@ Thank you."@
+`"I'm glad. So, Kohaku.@ Out of everything you won, what were you happiest to get?"
+\
+!w1000
+ld c,"tachi/koha_t15",crossfade,800
+`"A memory we can all share. That, more than anything."
+\
+bg #000000,crossfade,1500
+wavestop
+!w2000

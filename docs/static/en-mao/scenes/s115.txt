@@ -1,0 +1,19 @@
+monocro off
+wavestop
+bg "bg/bg_40a",notrans,0
+play "*13"
+`"...Mm... I feel a little worn out."@
+`Maybe moving around all morning had left me a little tired.@
+`I didn't have any plans anyway, and with the weather this nice, a nap was practically mandatory.@
+`...Hm.@ Now that I'd thought of it, I wanted a nap something fierce.
+\
+`"Yay. Settled, settled!"@
+`I went straight down onto the bed. Why spoil a moment like this by changing into pajamas?@
+`The sheets must have been hung out that morning. They smelled of warm sunlight.@
+`"...Ah... This feels so good..."@
+`Maybe it was the faintly toasted smell of the sheets and that lovely soft cushion working together.@
+`I sank into the bed and was out just like that.
+\
+bg #000000,crossfade,1500
+playstop
+!w1000

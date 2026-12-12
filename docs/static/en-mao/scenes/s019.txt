@@ -1,0 +1,55 @@
+playstop
+monocro off
+wavestop
+bg "bg/bg_03a",notrans,0
+`I would stop by the courtyard.@
+`I still had time. A little morning air in the courtyard wouldn't hurt.
+\
+bg #000000,lcartain,800
+bg "bg/bg_04",lcartain,800
+play "*13"
+`I'd been right about the courtyard. The air was wonderful.@
+`That clean morning smell, I guess you'd call it.@
+`Most arriving students went straight from the front gate into the school building. The courtyard lay on the building's far side, and not another person was in sight.@
+`A quiet place.@
+`You could still hear the school's morning racket. I almost understood how parents feel watching their kids. Almost.
+\
+`...As I sat there thinking about nothing much, something came out of the bushes.
+`"[line=5]Hm?"@
+ld c,"tachi/ren_t12",crossfade,400
+`"...A cat.@ Hey, care to join me?@ Then let's take it easy together. Nice and easy."@
+`I beckoned it over with quick flicks of my hand.@
+ld c,"tachi/ren_t13",crossfade,400
+cl a,crossfade,400
+`The black cat turned its face away without interest and sat down.
+\
+`"...Hmm.@ Aren't we a difficult customer?"@
+`Well, that was a cat for you.@
+`The more you tried to woo a cat, the faster it got away from you. No use complaining about it.@
+`"All right. Let's see who's more patient."@
+`I sat on the bench and gazed vaguely at the clock.@
+`No point forcing it.@ Morning in the courtyard, a little lady with a glossy black coat for company. I was lucky enough already.@ Shame on me if I asked for more.
+\
+`She didn't seem interested, but she didn't seem bothered, either. She just sat there on the path, looking at me.@
+`...Somehow.@
+`Just looking at it made me feel at peace.
+\
+`"...What a beautiful coat you have.@ It looks soft and fluffy, but silky too."@
+`Ugh. I wanted to pet it so badly!@
+`I wanted to, but no. Patience, patience.@
+`We were both enjoying the peace. I shouldn't be the one to ruin it.@
+`I watched the black cat sitting on the path.
+`The black cat watched the human sitting on the bench.@
+`Wasn't that enough? More than enough, really.
+\
+!w2000
+wave se_03
+`"[line=3]Oh. Time already?"@
+`Perhaps the warning bell startled it. The black cat gave me one final glance, then slipped into the bushes.@
+`"Then I suppose it's time I returned to my own nest."@
+`I rose briskly from the bench.@
+`My nest, of course, was my classroom, second-year Class 3.
+\
+bg #000000,lcartain,1500
+playstop
+!w1000

@@ -1,0 +1,1914 @@
+bg #000000,crossfade,400
+bg "bg/ima_08",crossfade,1500
+br
+br
+br
+`[line=4]My long hair clings to my back.@
+br
+`Perhaps I've grown too used to waiting. I find myself sinking into these moods more often lately.@
+`My thoughts are all dark ones. I can scarcely persuade myself to hope anymore.@
+`Someone whispers that the one I'm waiting for was lost long ago, that this warmth I still feel is only an illusion.
+\
+br
+br
+br
+br
+`If that is so[line=3]@
+`I wondered if I ought to take a pair of scissors to this hair and be done with it. It felt like baggage anyway.@
+`...Yes.@ It might not be such a bad idea, at that.
+\
+bg #000000,crossfade,1500
+bg "word/kanwa_01",crossfade,800
+!w2000
+bg #000000,crossfade,1500
+bg "word/kanwa_02",crossfade,800
+!w1000
+bg "bg/bg_70",crossfade,1500
+play "*13"
+br
+`And so I returned to the dormitory.
+\
+`January eighth.@
+`The first three days of the new year dragged. The next five passed more slowly still. At last the dormitory reopened.@
+`I've never liked the last day before you change the calendar, or the first day after.@
+`It isn't only the air that's cold; the calendar seems frozen, too.@ Time plods like an ox. I have very little patience for it.
+\
+`"[line=5]Hah."@
+`One heavy sigh.@
+`Two days left of winter break. It's felt long[line=3]longer than summer vacation, if anything.@
+`Kohaku and Hisui wanted me to stay at the mansion until the opening ceremony. Neither said so. I ignored them both and came back early.
+\
+`One of my reasons is most unlike me.@
+`...Someone was supposed to come home. They haven't.@
+`It wasn't that I couldn't stand the empty hours. It was that I was starting to get used to them. I hated that. So I ran away to a place where the person I'm waiting for could never turn up. How very unlike me.
+\
+bg #000000,lcartain,800
+bg "bg/bg_71a",lcartain,800
+`The corridor I walk down is new enough and old-fashioned all at once.@
+`Asagami Girls' Academy is fifty years old, and its dormitory has grown old with it.@
+`The school moved a few years ago and looks every bit as grand as a school like ours ought to. The dormitory is still a wooden building much as it was fifty years ago.@ Or was until last year, when they started doing it over a little at a time.@
+`Over winter break they've been rebuilding the dormitory, starting on the first floor.@
+`At this rate it'll be finished by summer, and we'll have to say goodbye to this old place.
+\
+`Asagami is a boarding school, though there are exceptions. Most of the girls live in this dormitory.
+\
+`A copse surrounds the dormitory.@
+`A high wall surrounds the trees, with just two ways out: a big gate and a small one.@
+`The buildings reflect the same absolute control. The main gate bears an inscription with a suspiciously familiar ring: "Abandon all youth, ye who enter here."
+\
+`Two days in the dormitory and you know just how true that is.@
+`It'd be quite a joke from a staff that never makes any. Needless to say, some former students put it there.
+\
+bg #000000,lcartain,800
+bg "bg/bg_72b",lcartain,800
+`I pass a few girls in the hall, say hello, and reach my room.@
+`A few girls are already back. The student council and dorm council officers probably have work starting today.@
+`Quite a few others look as though they'd sooner be anywhere than home.@
+`I thought my roommates might be among them, but there's no sign of Soka's or Hanepin's things.
+\
+`"...Neither of them is back yet."@
+`Hanepin hates going home. She swore she'd lie low here all vacation. If she's not here, someone must've found her and forcibly repatriated her.@
+`"[line=14]"@
+`Well, I might as well enjoy having the room to myself.
+\
+`The light at the window is so dim the room might be inside a gray cloud.@
+`Not dark enough to switch on a lamp, though. This half-light suits me just fine.@
+`I walk to the window and set the bag in my hand upon my desk.@
+`There's nothing on my desk.@
+`Of course not. I tidied it before break.@ A desk ought to be as smooth and level as a freshly made pudding.
+\
+`"...An envelope?"@
+`And yet there it is. Something that doesn't belong.@
+`A violet envelope. Not a name or an address on it.@
+`No addressee, so it can't have been delivered.
+`No sender, so it can't have come back.@
+`And here it is, all by itself on my desk.@
+`A gray evening.@
+`A violet envelope left in an empty room.@
+`Well, well. Rather a good mystery, don't you think?
+\
+`"[line=8]Hmm."@
+`I pick up the violet envelope.@
+`Inside is a single blank sheet.@
+`I know what I meant to write on it.@
+`I have only one wish.@
+`I tried to put it into words. I didn't have the nerve to write so much as a letter. This blank sheet is all I have to show for it.@
+`It was the result of a little ritual I'd tried on a whim before winter break.
+\
+`Naturally, I was the one who performed it.@
+`So this is a letter from me to myself. To Akiha Tohno, with no address.@
+`A letter that meant nothing and should never have come back.
+\
+playstop
+bg #000000,tcartain,800
+!w1000
+bg "word/kanwa_03",crossfade,800
+!w2000
+bg "bg/bg_72a",crossfade,1500
+play "*14"
+`The next morning. January ninth.@
+`With classes beginning tomorrow, the dormitory bustles with returning students.@
+`And the busiest of the lot[line=3]
+ld c,"tachi/hane_t02",crossfade,400
+`"Huhhh?@ Akiha, have you seen my seven tools?@ I left them with you before break."@
+`is Hanei Misawa, otherwise known as Hanepin. She got back to our room a minute ago.
+\
+`"...Hanei.@ These ‘seven tools’ wouldn't happen to be that drawstring bag stuffed with scissors and solder, would they?"@
+ld c,"tachi/hane_t01",crossfade,400
+`"Yes, those.@ They're important, so I had you look after them, but I've decided I should carry them myself after all."
+\
+`...I should point out that Hanepin isn't short on sleep and hasn't just woken up.@
+`She's like this all day.@ It's as if she puts out alpha waves constantly. She makes life look like such fun. I envy her.
+\
+`"I see.@ You'd better hurry, then.@ They're burning all the trash from break. With any luck, you can still find it."@
+`"Huh?@ I don't really understand, but I think you just said something scary, Akiha."@
+`"Nothing scary about it.@ I found a bag I didn't recognize on the desk I'd just tidied, so I put it in the trash. That's all."@
+`"Wow.@ You definitely said something scary."@
+`Hanepin doesn't so much as flinch. She just tilts her head.
+\
+ld c,"tachi/hane_t02",crossfade,400
+`"Hmm?@ So it might be in the incinerator by now?"@
+`"With any luck.@ Otherwise it's already gone to heaven."@
+ld c,"tachi/hane_t01",crossfade,400
+`"Wow.@ You've gotten even meaner since you came back, Akiha. Oh, I know!@ Somebody back home dumped you, didn't they?"
+\
+`"[line=4]That's right.@ Now, don't you want to go and get it?@ There might still be time."@
+`"Hmm, kind of a waste, but oh well.@ I bought a new set of seven tools over break. Rest in peace, Set Number Four."@
+cl a,crossfade,400
+`She lets it go surprisingly easily and goes back to unpacking.
+\
+`"[line=4]Hanei.@ You know this already, but your stuff stays out of my space and Soka's."@
+`"Yes, I know, I know."@
+`‘I know, I know,’ she says, putting her clothes on Soka's bed. She hasn't taken in a word.@
+`...If you're wondering why she put the bag on my desk[line=4]
+\
+bg "bg/bg_95",tshutter,800
+`[line=3]it's because that's what her desk looks like.@
+br
+`There's nothing wrong with studying at night. But she sits at my desk, tells me how nice and clean it is, and now and then leaves her things there as though it were a shelf.@
+`...So if I find a drawstring bag plunked down on my desk, surely the trash is where it belongs.
+\
+bg #000000,tshutter,800
+playstop
+!w2000
+bg "bg/bg_70",crossfade,1500
+play "*12"
+`Asagami Girls' Academy is a fine old school with a pedigree.@
+`The rules are strict. No less so in the dormitory.@
+`First and foremost, curfew is absolute.@ Students in clubs must return by six in the evening; all others, by five.
+\
+`At six thirty we line up in the hall and walk to the dining room in formation. Dinner is strictly silent.@
+`Afterward, each grade receives its allotted time in the baths, and the common room opens.@
+`The common room is a large room open to all the girls. This is where we're meant to have our tea and conversation after dinner.@
+`In a dormitory where bringing in personal food or drink is strictly forbidden, it is the only place one may enjoy tea.
+\
+`One of the women who runs the dormitory is always in the common room.@ Ask her and you can have as much tea and cake as you like, free of charge. It's hard to relax with so many people watching.
+\
+`It's mainly the middle-school girls who use it. Them and the first-years who came up through the middle school.@
+`The second- and third-years have been here long enough to know the loopholes. They get their tea and sweets into their own rooms somehow and have private parties there.
+\
+`The girls have more or less sorted themselves into factions. Once a week there's a tea party just for the heads of those factions.@
+`Naturally, these factions detest one another, and a student's allegiance will alter the course of her life at the academy.
+\
+`I'm on the student council, which gets me very little say in anything here.@
+`Tradition dictates that the student council holds sway at school, while the dormitory council rules here.
+\
+`One way or another, everyone gets her three hours to herself. Then it's bedtime.@
+`You can leave your light on till eleven if you're studying. I doubt anyone takes that last part literally.
+\
+bg #000000,tshutter,800
+bg "bg/bg_72a",tshutter,800
+`Dormitory rooms house three students apiece.@
+`There are exceptions, of course. By some coincidence every senior who heads a faction has a room to herself.@
+`They think that makes them the chosen few. That should give you some idea of how small this world is.
+\
+`Last year, I transferred to another school for several weeks.@
+`It was not isolated from the outside world like Asagami Girls Academy. It was what society at large calls an ordinary school.@
+`It was disorderly and crowded and everything seemed to run into everything else. Not to my taste. But I didn't hate it.@
+`It made me see all over again how peculiar Asagami is. No, how far behind the times it is. After that I had even less interest in who ran the dormitory.
+\
+`...Oh, yes.@
+`Incidentally, Asagami has no cafeteria where you can choose your meal, and no machines that sell you a drink whenever you want one.@
+`They were useful enough. I don't miss them.
+\
+br
+br
+br
+br
+br
+br
+`[line=4]Perhaps I am an anachronism too.@
+br
+`It turns out I like it here.
+\
+playstop
+bg #000000,crossfade,1500
+!w1000
+bg "bg/bg_72b",crossfade,800
+play "*14"
+`By the time I return from my student-council business, my roommates seem to have finished unpacking.@
+`"I'm back.@ Oh, you're here, Soka."@
+ld c,"tachi/souka_t02",crossfade,400
+`"Yeah, an hour ago or so.@ Came back to Hanei making a mess of the room. Depressing, really."@
+cl a,crossfade,400
+`Soka says it in her usual low monotone.
+\
+`Soka Tsukihime.@
+`One of the two hardest girls in this dorm to mistake for anyone else. And my roommate.@
+`Her family was even stricter than mine. That might account for some of her more unusual tastes.
+\
+`Her father's a timber baron somewhere in the provinces.@ I hear the family runs a temple. A girl brought up in a house like that who goes out dressed like this can hardly be accused of going along with things.
+\
+`"...Hmm.@ Judging by the outfit, you've been to a show.@ A holiday at home got to you too, did it?"@
+ld c,"tachi/souka_t05",crossfade,400
+`"Yeah, and I happened to walk into the worst place afterward. Put me in an even worse mood.@ I'm not saying everything Western's got to be better. But come on. Know the difference between rock and pop songs, at least."@
+`Soka lets out a heavy sigh.
+\
+cl a,crossfade,400
+`I hardly need to point out what she's into.@ Apparently there's punk, and metal, and all sorts of finer distinctions I'm not qualified to make.@
+`There I am saying@ ‘been to a show’ when I've never seen one myself.@ Who am I to talk about music?
+\
+`"So we're both in a mood."@
+ld c,"tachi/souka_t02",crossfade,400
+`"Yeah, but mine doesn't run as deep as yours.@ Mine'll heal if I lick it.@ Yours won't heal no matter how much licking you do, Tohno."@
+`Soka never hesitates to go right where it hurts.@
+`"I suppose so."@
+`I give her an equally flat answer and cross the room.
+\
+cl c,crossfade,400
+`I sit down in my chair and take a box of bandages from the desk.@
+`Then I place one over each cut on my fingertips.@
+`One, two, three, four.@
+`...Oh, for heaven's sake. I'll need to ask the nurse for more tomorrow at this rate.
+\
+`"So you've both unpacked?@ You don't tend to bring anything, Soka. Hanei, didn't you have a mountain of stuff?"@
+ld l,"tachi/hane_t04",crossfade,400
+`"Hee hee. I did, and it's all taken care of!@ Soka helped me when mean old Akiha wouldn't. So it was all nice and neat in no time!"@
+`Hanepin sticks out her chest in triumph.
+\
+`"Well, aren't you kind, Soka.@ You'd barely arrived yourself and there you were taking care of Hanei. I could never."@
+ld r,"tachi/souka_t05",crossfade,400
+`"...No, you couldn't.@ I'm a sucker when she turns on the tears.@ Probably why I'm only the second most heartless person in the dorm."
+\
+ld l,"tachi/hane_t02",crossfade,400
+`"Really?@ If Soka comes second, does that make Akiha number one?"@
+`"Hanei, really.@ The younger girls say I take very good care of them, I'll have you know.@
+`It's only you and Soka I don't have any sympathy for."@
+ld r,"tachi/souka_t04",crossfade,400
+`"There. That right there."@
+`"...@What is that supposed to mean, Soka?"
+\
+`"You're the only person in the dorm who can leave Hanei to her own devices.@ If somebody's in the wrong, you won't let them off even if they're a kid."@
+`Soka looks inordinately pleased with herself for calling me merciless.@
+`...How rude. Unfortunately she's right, so what am I supposed to say?
+\
+ld r,"tachi/souka_t03",crossfade,400
+`"Word in the middle school is, none of the ghosts from the Seven Mysteries are half as scary as Tohno.@ By senior year they'll be putting you on charms to ward off evil."@
+`Soka chuckles like a boy.@
+`"[line=4]Really.@ A charm with me on it would probably have the opposite effect."@
+cl r,crossfade,400
+`I let it drop and take out a medicated patch.@
+`Soka always takes it out on me when she's in one of these moods. There's no point in giving her anything to work with.
+\
+ld l,"tachi/hane_t02",crossfade,400
+`"Ohhh,@ I know there was something I was supposed to tell you, Akiha..."@
+`She hums as she tries to remember.
+\
+`However[line=3]
+ld r,"tachi/souka_t02",crossfade,400
+`"Here we go again.@ Hanei forgetting things is nothing new. You'll be here till dark if you wait her out."@
+`Soka is perfectly right, so I decide to ignore her.@
+cl a,crossfade,400
+`I've got my cuts to see to anyway. Once she's settled down, I might hear her out.
+\
+ld c,"tachi/souka_t02",crossfade,400
+`"Speaking of which,@ Tohno, what have you been doing this whole time?"@
+`"Doesn't it show?@ I'm patching myself up."
+\
+`"...I can see that.@ I'm asking how you got all those fresh injuries.@ Has your struggle for power with the upperclassmen finally come out into the open?"@
+`Soka looks as if she half means it.@
+`I can just see her imagining the valiant, ruthless Akiha Tohno taking on the older girls.
+\
+`"Not even close.@ Anyway, if they had the nerve, Soka, I'd have taken over the student council at election time."@
+ld c,"tachi/souka_t04",crossfade,400
+`"Of course you would."@
+`Soka snorts and lets it go.@
+cl a,crossfade,400
+\
+ld l,"tachi/hane_t02",crossfade,400
+`"Huh?@ How come it'd help Akiha if the older girls came after her?@ Isn't it better if nobody picks a fight with you?"@
+ld r,"tachi/souka_t04",crossfade,400
+`"Most people wouldn't.@ But is Tohno most people, Hanei?"@
+ld l,"tachi/hane_t03",crossfade,400
+`"Mmm, Akiha doesn't always say what she means, but she's a good girl, isn't she?"
+\
+`"[line=12]"@
+`"[line=12]"@
+`For one instant, Soka and I both stop breathing.@
+`...And that's why they say Hanepin can't be beaten.@
+`Soka and I are supposed to be near the top around here. The higher you are, the more thoroughly Hanepin takes the fight out of you.
+\
+cl a,crossfade,400
+ld r,"tachi/souka_t06",crossfade,400
+`"Well... yes, that's true enough.@
+`Tohno runs a little hotter than most people, right?@ If they start it, she'll finish it about as thoroughly as anybody can.@ With me so far?"
+\
+ld l,"tachi/hane_t01",crossfade,400
+`"Oh, I know!@ They can say sorry all they want. Akiha won't let it go till she feels like it."@
+ld r,"tachi/souka_t02",crossfade,400
+`"Right.@ But Tohno isn't stupid enough to start it herself.@ That's why she doesn't run this place by terror. And why the fight stays out of sight.
+\
+`Looks peaceful. Underneath it's ugly, and it's a pain.@ It takes forever, and if you end it peacefully, who's won? You can't tell who's got the upper hand.@ That's why Tohno didn't become president, even though she'd have won the vote."
+\
+ld l,"tachi/hane_t02",crossfade,400
+`"Um... Akiha is vice president now, right?"@
+ld r,"tachi/souka_t05",crossfade,400
+`"Right.@ You know Tohno was up against the high-school girls back in middle school?@ She was setting it up so they'd come after her in the open when she moved up.@
+`They'd try to put the new girl in her place by force. That's what Tohno wanted. Turns out they were all talk. A bunch of cowards.
+\
+`They just took little shots at her from above, so she had to run for vice president instead."@
+`"Why?@ If the older girls never actually said anything, couldn't Akiha have run for president anyway?"
+\
+`"Like I said, the changing of the guard hadn't happened yet.@
+`The uglier the fight, the easier it is to see who's stronger.@ Take it from them head-on and there'll be less trouble afterward than if you do it with rumors and maneuvers.@ That's what Tohno was after. The older girls ducked it, and now all they do is complain behind her back."@
+ld r,"tachi/souka_t04",crossfade,400
+`‘Right?’ Soka gives me a sidelong look.
+\
+cl a,crossfade,400
+`"[line=13]"@
+`...Infuriating.@ She makes me sound like the most scheming person in the room. I can't argue with that, either. It's true.@
+`Since I can't answer, I go back to patching myself up.@
+`I peel the back of my uniform up and stick the patch across my aching lower back.
+\
+`"........................"@
+`Ah.@ Apparently that's more than Soka can bear to watch.
+\
+ld c,"tachi/souka_t05",crossfade,400
+`"That'd kill a hundred years of love.@ ...@I don't care, but for God's sake, don't do that in front of the younger girls.@ The day their perfect Tohno loses her shine and it costs you next year's council, don't come crying to me."@
+`Soka shrugs and makes an elaborate show of her dismay.
+\
+`"You're heartless, Soka.@ Your roommate's sitting here with her skin all red and sore, and you act like it's nothing to do with you.@ Couldn't you at least pretend to worry about how it happened?"@
+`I fold my arms and glare at her.@
+`Soka replies without hesitation—!w500
+`"I won't."@
+`—in the same tone as ever.
+\
+ld c,"tachi/souka_t02",crossfade,400
+`"Worrying might do some good with other people. With you or Hanei, what would be the point?@
+`If anything, I feel sorry for whoever did that to you.@ As a friend, I've got to ask. You didn't kill them, did you?"@
+`...Soka. Please.@
+`Why that face? You look as if you really mean it.
+\
+`"How dare you? I would never do anything so barbaric.@ And there's nobody to take revenge on.@ I fell, that's all."@
+cl a,crossfade,400
+`‘What?!’@ You'd think she'd seen a ghost. ...@The girls in middle school talk about the perfect Tohno, but I wonder if anyone believes in her as much as this one does.
+\
+ld c,"tachi/hane_t01",crossfade,400
+`"Really?@ Are you all right, Akiha?"@
+`And then Hanepin suddenly throws her arms around me!@
+cl a,crossfade,400
+`"Oh, for heaven's sake! If I wasn't all right I'd be in the infirmary.@ I hit my back. It hurts. Will you stop hanging on to me?"@
+`She won't let go. I have to peel her off.@
+`"Aww," she says, sulking.@
+`Soka cackles as I hold my back and try not to show how much it hurts.
+\
+`...Still. Just like that, I feel a little better.@
+`Around these two, I forget what's been weighing on me. Not for long, but I do forget.@
+`Maybe this was what I'd hoped for, coming back a day early.
+\
+playstop
+bg #000000,crossfade,800
+!w1000
+bg "bg/bg_72c",crossfade,1500
+play "*4"
+`I crack the window to let in a little air.@
+`The cold January air instantly cools my flushed skin.@
+`It feels as if a thin sheet of ice is forming on skin that's still warm. I like it. My roommates, to a woman, complain that it's cold.
+\
+`[line=3]After dinner.@
+`I'm back from the baths, toweling off my wet hair.
+\
+`"Hello? Is Tohno there?"@
+`Knock, knock.@
+`"....................."@
+`I don't answer. I watch the dark outside and let the cold air blow in.@
+`"She's here.@ Not entirely with us, but come in if you like."@
+`Soka answers in my place.
+\
+`The sound of the door opening.@
+`"Pardon the intrusion."@
+`It is Tamaki's familiar voice.@
+`"Oh, it's Tamaki!@ What is it? Did you bring us candy?"@
+`Hanepin's voice rises in delight.@
+`"Sorry, Chief. Ignore that one. ...@Though the one you actually came to see isn't in much of a state to help, either."@
+`Soka's voice remains utterly flat.
+\
+`I'm barely taking any of this in. I keep toying with my hair and looking out into the night.
+\
+`"Huh.@ Was Tohno always like this?"@
+`"She's been like this lately.@ A little worse every day. Tonight she's really got it bad. You'd think she was a girl in love. Doesn't suit her, does it?"@
+`"True.@ Tohno's not the type to sit at a window looking tragic.@ With her it feels like a bad omen."
+\
+`"[line=3]I can hear you, Tamaki."@
+`I speak without turning my gaze.@
+`"Oh, you're still with us.@ I might as well get to the point, then.@
+`That girl Shijo's in your class, right?@ Apparently she's been out of sorts since she came back.@ Her roommates say she started acting strange yesterday.@ In the dorm she's my problem. At school she's yours.@ I know it's a pain, but could you have a quiet word with her?"
+\
+`"................"@
+`So that is what this is about. I sigh inwardly.@
+`I've got enough on my mind already. Now that I'm back at school, though, I can't just turn a blind eye.
+\
+`...I'd thrown myself into the student council and left just about everything in the dorm to Tamaki.@
+`We've been friends since middle school. We were on the council together once.@ We agreed that when we moved up, one of us would get on the dorm council and we'd see about changing a few of Asagami's more tiresome customs.
+\
+`The councils are still at each other's throats. Tamaki and I are the ones running them, though, and we work together on the quiet. We bring each other problems like this all the time.
+\
+`"All right, all right.@ Number eight on the roll. Tsukasa Shijo, isn't it?@ I'll keep an eye on her tomorrow and try not to make it obvious."@
+`"Akiha, Tsukasa is number nine.@ I'm number ten, so Tsukasa comes one before me, remember?"@
+`Hanepin says it without looking up from her work at the desk (mine, of course).
+\
+`"Right. I forgot.@ I don't take much of an interest in Shijo."@
+`I admit it readily enough. My mind is somewhere else.
+\
+`"...Hey, you, Her Highness's sidekick.@ What's up with her? She looks like someone sucked the life out of her."@
+`Apparently unsettled by my vacant state, Tamaki nudges Soka with her elbow.@
+`"How should I know?@ She probably came back from home, took a bath, and finally let all the tension out.@ She'll be herself again by tomorrow. Don't worry about it."@
+`‘You think?’ Tamaki doesn't sound convinced as she leaves.
+\
+playstop
+bg #000000,tcartain,1500
+!w1000
+bg "bg/bg_72d",lshutter,800
+play "*10"
+`"[line=7]Hah."@
+`Lying upon my bed, I open my eyes a fraction.@
+`The air is cold.@
+`There's no heat in the dorm rooms. The winter air is enough to dry your skin all on its own.@
+`Even my miserable sigh comes out white.@
+`Autumn went by with nothing to do but wait. Now it's the middle of winter, and even the waiting has started to feel normal.@
+`There hasn't been any snow, but the season keeps turning colder.
+\
+br
+br
+br
+br
+br
+br
+`[line=4]As though it meant to freeze even the one certain warmth@
+`[right]that remains within my heart.
+\
+`"[line=7]Hah."@
+`Still lying down, I look toward the window.@
+`No moon in that dark sky. It'll be just as black tomorrow, I suppose.@
+`If it's going to stay cloudy like this, couldn't it at least give us some snow? A flurry or two?@
+`"Yes. That would be much better."@
+`Things would look brighter. It might even change the scenery in my head a little.
+\
+`"[line=6]My hair's gotten long."@
+`I scoop up the black hair I'm so proud of.@
+`...Two months. That's all the time I've spent waiting for someone who still hasn't come home.@
+`Two months, and I was so disgusted at myself for getting anxious that I came back to the dormitory.@
+`I changed schools and changed back again in less than a week. That November I all but ran away from the mansion to live here again.@
+`I still went home every weekend. I even tried to spend winter break at the mansion.@
+`Naturally, it only deepened my anxiety.
+\
+`The mansion holds too many memories.@
+`Every sound in the entryway sends me running. Every presence I sense in the corridor at night draws me from my room.@
+`It's always Kohaku or Hisui. Never once the person I came out to see.@
+`I can't even manage to see a phantom.@
+`This is the trouble with being a thoroughgoing realist.
+\
+`"...Now I remember.@ That was why I decided to do something a little unlike myself."@
+`I look over at my desk. I've put it back in order.@
+`Yesterday, a violet envelope lay there.@
+`That was a moment of weakness. Soka would probably say it was proof I could act my age.
+\
+`"[line=7]Hah."@
+`...Lately all I do after dark is sigh.@
+`I'm full of worry. I suppose I'm trying to breathe a little of it out.@
+`...It's not that I'm afraid they won't come home.
+\
+`There is only one thing I fear.@
+`I'm afraid of the person I'll be when all this desperate waiting starts to feel normal.
+\
+bg #000000,crossfade,1500
+playstop
+!w2000
+bg "word/kanwa_04",crossfade,800
+!w2000
+bg #000000,crossfade,800
+`It's time I came to the point.@
+`The trouble with trouble is that it never gives you warning. So there isn't much you can do to prepare.@
+`Once it starts, it'll end on its own if you let it. Most people would rather end it sooner.
+\
+`If it has to end anyway, why not make it quick and easy?@
+`I feel the same way. Which is how I end up doing the running around myself.
+\
+`But first, one thing.@
+`Putting trouble to rest isn't the same as ‘solving the problem.’ Most of the time you're just cleaning up the mess as quickly as you can. I'd like you to remember that[line=3]
+\
+bg #000000,tshutter,1500
+play "*12"
+bg "bg/bg_72a",bshutter,800
+ld c,"tachi/souka_t01",crossfade,400
+`"Tohno, you have a visitor outside."@
+`I'd come back after class. Soka has just come in from the school building herself.@
+`"...?@ A visitor for me?"@
+`"I think it's about yesterday.@ You don't mind if I let her in, do you?"@
+cl a,crossfade,400
+`Soka keeps the door open and calls down the hall. ‘Come in.’
+\
+ld c,"tachi/shijyo_t01",crossfade,400
+`"................"@
+`It's a girl from my class. I saw her just now. She edges inside when Soka calls.@
+`Her name is Tsukasa Shijo.@ Number nine on the class register, she belongs to no club and serves instead as our class representative—a model student.
+\
+cl a,crossfade,400
+`"Have a seat.@ You wouldn't have come here if you could say it in class, would you?@ If it'll take a while, I can make tea."@
+`"...No, thank you.@ It is nothing important, so please don't trouble yourself."
+\
+`"I thought it might be.@ Good thing I asked.@ I'd hate to go to the trouble of making tea and have nobody drink it."@
+`"......................"@
+`Tsukasa Shijo lowers her head still farther and kneels upon a cushion.
+\
+ld c,"tachi/souka_t01",crossfade,400
+`"[line=14]"@
+`Soka gives me a look like she's about to say something. Instead she pulls the curtain across and changes behind it.@
+cl a,crossfade,400
+\
+`"What brings you here, Shijo?"@
+`Straight to the point.@
+`Tsukasa Shijo keeps her head down.@ She must be rather taken with the pattern on our carpet.@
+`"[line=12]"@
+`For now I say nothing and indulge her terrible taste.
+\
+`......
+\
+`.........
+\
+`...............
+\
+`.................. And so, exactly five minutes and twenty seconds into our silent study of the carpet[line=3]
+\
+ld c,"tachi/shijyo_t01",crossfade,400
+`"Tohno... have you heard of the Seven Mysteries?"@
+`Tsukasa Shijo says something that finally makes me pay attention.
+\
+`"Just the rumors.@ The broken phone in the empty dorm room, the observation deck at school, things like that?@ Oh, and the mailbox in the back garden, or whatever it was."@
+`"Yes, that one...!@ You know the story about the mailbox? The whole thing?"@
+`Her voice rises as though she were possessed.@
+`...I know it, of course. I say ‘No idea’ and shake my head.
+\
+`"...I see.@ You never seemed interested in that sort of thing."@
+`"I'm afraid not.@ It means something to you, though, doesn't it?@ [line=2]Is that what you came to talk about?"@
+`"..............."@
+`Tsukasa Shijo lowers her head once more.@
+`This time she keeps talking, though she still won't look up. A few words at a time.@
+cl a,crossfade,400
+\
+bg "bg/ima_06",crossfade,1500
+br
+br
+`[line=4]In short, it was a ghost story.@
+br
+`Any old school is bound to have a few stories with something sinister behind them.@
+`They say a fetus floats in formaldehyde in the specimen room.!w1000
+br
+`They say the voices of the dead can be heard through a broken red telephone.!w1000
+br
+`They say you can get a wish granted by mailing a letter with no address.
+\
+`Shijo's is one of the tamer Seven Mysteries. Some girls still try it, I hear, just for something to do.
+\
+`...Embarrassing as it is to relate, the story amounts to this.
+\
+`There are mailboxes everywhere in this dormitory, left over from when it first opened, apparently.@ At both ends of every floor, beside the front desk, out in the courtyard. You can hardly go anywhere without walking into one.@
+`They say the oldest is the mailbox in the back garden.
+\
+`I don't know how anyone came up with it, but here's what you do. Put one wish in a letter. Use a violet envelope, with no name on it, yours or anybody else's. Drop it in that box.@
+`If the letter comes back to you, seven days later you'll get your wish. You'll lose something precious in return. A sweet little ghost story, isn't it? Just the thing for a girls' school.
+\
+`...Needless to say, I didn't need Tsukasa Shijo to tell me any of this.
+\
+bg #000000,tshutter,800
+bg "bg/bg_72a",tshutter,800
+`The mailbox, or the Violet Letterbox if you're telling the ghost story. As soon as she finishes explaining it, Tsukasa Shijo goes quiet again.
+\
+`"I see. In other words, your letter came back, Shijo."@
+ld c,"tachi/shijyo_t01",crossfade,400
+`"[line=4]?!"@
+`Her entire body jerks.@ ...Honestly.@ My own troubles are complicated enough. Why must someone bring me this as well?
+\
+`"T-Tohno, how did you[line=3]"@
+`"It was the only thing that made sense from what you said.@ Forget whether the Seven Mysteries are real. A letter can come back.@ If you sent one and it came back to you, that's a fact, isn't it?@
+`Believing a ghost story is another matter."@
+`"................"@
+`She timidly lowers her eyes.@
+`It appears she truly believes the legend of the Violet Letterbox.
+\
+`"So that's why you've been acting so strangely?@
+`You're usually more sure of yourself in class, Shijo.@ This didn't seem like you. Now I see why.@ But to be this frightened already... it's been a few days since the letter came back, hasn't it?"
+\
+`"...Yes. Three days ago.@ I came back the day the dormitory opened. And there it was, a violet envelope on my desk."@
+`"[line=4]Really.@ Sounds oddly familiar."@
+`The words escape me with a sigh.@
+`"...?"@
+`Perhaps she takes it for a meaningless aside. Tsukasa Shijo merely tilts her head in puzzlement.
+\
+`"And?@ I'm not a hole in the ground for you to whisper your secrets into.@ I take it you wanted more than somebody to listen. Why tell me?"@
+`"................"@
+`She bows her head, reluctant to speak.@
+`...Patience isn't my strong suit.@ I'd usually have told someone this vague to spit it out by now. It's a little different this time.
+\
+`...@Well, I'm not exactly a disinterested party. Let's say I'm curious what someone else in my position has to say.
+\
+`"...I don't know what to do."@
+`She has to force the words out.@
+`"I didn't believe in the Seven Mysteries...!@ I thought it was a game. I wasn't serious when I put the letter in...!@ It wasn't supposed to come back!@ What am I going to do? What if[line=3]"@
+`She lowers her eyes yet again, then looks up at me from beneath her lashes.
+\
+`"...What if the wish does come true? I could never face you, Tohno."@
+`The words make no sense whatsoever.
+\
+`"[line=3]Shijo.@ Could we go through this in order?@ At this rate they'll be serving dinner before we get anywhere."@
+`"...I only thought it would be nice if someone disappeared.@ I only put that stupid thought into words. I don't understand how something like that could actually come true[line=3]"@
+`Oh, for heaven's sake. Now that she's started, she's not listening to a word I say!
+\
+`"So let me get this straight.@ You came back the day the dorm opened and found a violet envelope on your desk.@ Which means you dropped it in the mailbox in the back garden before break.@
+`It had no name on it, yours or anybody else's, but it came back anyway.@ And what you'd written, unfortunately, was a wish for someone to disappear.@
+`It was meant to be a game. Now you feel awful about it.@
+`Therefore[line=3]"
+\
+`So what, exactly?@
+`I've gone through the whole thing and I still can't think what comes next.
+\
+`"...@I thought you might be able to solve it, Tohno."@
+`"[line=3]Ah, I see.@ You cannot bear to leave matters as they are, so you want me to unravel the mystery before the seventh day arrives."@
+`Well, why couldn't she have said so in the first place?@
+`It could have been expressed in a single sentence. What an utter waste of[line=3]
+\
+`"Wait a minute.@ Why is this my problem, Shijo?"@
+`"...B-Because everybody says you've been good at this kind of thing since middle school. There's only four days left. I thought maybe if I told you, it'd be all right..."@
+`Tsukasa Shijo looks up at me timidly.@
+`Is it just me, or is she more afraid of me than she is of the letter?@
+`...Which, in any number of ways, is insulting.
+\
+`"[line=14]"@
+`"............................"@
+`I fold my arms and lapse into silence. She looks up at me anxiously.@
+`...Hah.@
+`We're getting nowhere like this. And it's not as if it has nothing to do with me.@
+`She said that only four days remain.@
+`According to the legend of the Violet Letterbox, a wish is granted seven days after the letter returns.
+\
+`If the story is right, four days from now she gets her wish. So do I. And each of us loses something precious for it.
+\
+`That's assuming the Seven Mysteries really work as spells, of course.
+\
+`"...All right. I'll look into it.@ It's probably a prank, but you'll feel better if we find out who's behind it, won't you?"@
+`"...Yes. Please."@
+cl a,crossfade,400
+`Tsukasa Shijo gets up like a ghost and drifts out of the room.@
+`She wasn't exactly full of life when she came in. On the way out she has half as much.
+\
+playstop
+`"What was that?@ She's the one who asked for help. She could at least look a little happier on the way out."@
+ld c,"tachi/souka_t02",crossfade,400
+`"Now that was an unusual story."@
+`Soka parts the curtain and puts her head through.@
+`A single sheet of thin cloth was all that separated us. Naturally, she heard every word Tsukasa Shijo and I exchanged.
+\
+play "*14"
+ld c,"tachi/souka_t06",crossfade,400
+`"Good thing Hanei wasn't here.@ She'd have taken that conversation someplace stranger still."@
+`"Oh, thank goodness for small favors.@ ...Where is she, anyway?@ She's not in a club. I thought she'd be back before me."
+\
+`"Who knows?@ Seems the older girls have another job for her.@ There was work waiting the minute she got back. Didn't she mention her seven tools?"@
+`"...She did.@ Those third-years would work her into the ground if they could.@ They know she can't say no. It makes me furious.@ I'm going to get her."
+\
+ld c,"tachi/souka_t05",crossfade,400
+`"Leave it.@ Only three months left. Why pick a fight with the older girls now?@ Hanei likes the work. It's not for you to step in."@
+`"I-I know that.@ I just can't stand the way the third-years behave. Even if they're using her, if Hanei likes what she's doing[line=3]"
+\
+ld c,"tachi/souka_t04",crossfade,400
+`"Hmm."@
+`"...What is that look for?"@
+`"Just thinking how protective you are of your own.@ Cold to outsiders, soft as anything with people on your side.@ Maybe that's why the little ones on the middle-school council follow you around.@ Their lovely big sister, after all."
+\
+`"[line=3]Oh, shut up.@ I'm the one who has to deal with that. Don't bring it up."@
+ld c,"tachi/souka_t03",crossfade,400
+`"Ah. A slip of the tongue."@
+cl a,crossfade,400
+`Soka gives a wicked little cackle.
+\
+`...Ugh. There goes something I'd rather have forgotten. I don't mind being relied on.@ Having people get attached is another matter.@ Every one of the new middle-school officers follows me around, and I don't know what to do with them.
+\
+ld c,"tachi/souka_t02",crossfade,400
+`"So you really are taking this on for Shijo.@ You said you'd look into the Seven Mysteries. Got a plan?"@
+`"I wouldn't have said yes without one.@ ...There is one thing that doesn't sit right, though."@
+`"Oh?@ What is bothering you?"@
+`"Why me?@ It's not as if Shijo and I are friends."
+\
+`"[line=14]"@
+`I press one finger to my lips and gaze into empty space.@
+`Soka swallows her reply, then lets out a short laugh.@
+ld c,"tachi/souka_t04",crossfade,400
+`"Shijo wished someone would disappear. Then her letter came back and scared her half to death, right?@ It'd leave a bad taste if someone really vanished because she'd been playing a game.@
+`So the first person she goes to is the person who's going to disappear. To warn her."
+\
+`"[line=3]Wait.@ You mean..."@
+br
+ld c,"tachi/souka_t05",crossfade,400
+`"That's right. She means you."@
+`"[line=13]"@
+`...I am speechless.
+\
+ld c,"tachi/souka_t04",crossfade,400
+`"Shijo wants Akiha Tohno gone.@ And there you are, volunteering to solve the mystery for her. What a big heart you've got."@
+`‘Biggest thing in your chest, anyway. Rest of it's flat as a board.’ Soka adds this monstrous remark and snickers.
+\
+cl a,crossfade,400
+playstop
+bg #000000,crossfade,1500
+!w1000
+`After dinner and baths, we have our usual tea party.@
+`Tonight's subject is, needless to say, the Seven Mysteries.
+\
+play "*14"
+bg "event/yume_e15b",tshutter,800
+`"Superstition. Nothing more."@
+`I ask what she thinks of the Seven@ Mysteries and she dismisses the whole thing in one breath.@
+bg "event/yume_e15a",crossfade,800
+`"That's not true.@ The Seven Mysteries are real."@
+`Hanepin objects from the middle of whatever job she's doing.
+\
+`"Oh yeah?@ Seen any of them yourself, Hanei?"@
+`"No.@ Soka, you know I'm terrible with scary things.@ I'd never go looking for one of the Seven Mysteries and risk having it curse me."
+\
+`"...Relax, Hanei.@ It takes a certain kind of person to get possessed.@ With you, the ghost would be the one running away."@
+`"Really? Hooray!@ Then I can take the road past the cemetery on my way home."@
+`"...@Soka, please stop talking to Hanei. Forget getting to the point.@ We're going in the opposite direction."@
+`"...You're right.@ I'll be more careful."
+\
+`"That's so mean! You two always leave me out.@ Fine, see if I help you when you come asking.@ I've got a job from the teachers anyway!"@
+bg "event/yume_e15b",crossfade,1500
+`Snip, snip. Hanepin keeps cutting up colored paper.@
+`...I see. That little piecework is one of her duties as class representative.
+\
+`"[line=3]What about you?@ I heard what you told Shijo, but do you believe in ghost stories?"@
+`"................"@
+`I do, actually. Or rather, I'm something on that side myself.@
+`One of those people who believe a curse or a haunting can happen if the right means are in place.@
+`However[line=4]
+\
+`"Of course not.@ The Violet Letterbox is probably what happens when people keep embellishing the sequel to some old story."@
+`"Mm, I agree.@ It's an old school, but it's never had much of a bloody past.@ There's nothing to come back as a ghost, and no cause for one either, is there?"@
+`Oh.@ How unusual. Soka has slipped into a feminine manner of speech.
+\
+`"Then you share my opinion?"@
+`"Of course.@ Shijo didn't see a cat flying or hear the dead speak.@ The tricky thing is working out where to return a letter with no sender. Once you've done that, anybody could pull the prank.@ That's no mystery."@
+`"Right.@ Tomorrow I can ask around about Shijo and take a look at the mailbox. That ought to do it."@
+`A sound conclusion, Soka agrees with a nod.@
+`Hanepin continues working her scissors, still protesting that the Seven Mysteries are real.
+\
+`"Hanei.@ What are you making, anyway?"@
+bg "event/yume_e15a",crossfade,800
+`"This?@ Don't be surprised—I'm making Akiha and Soka."@
+`Hanepin proudly puffs out her chest.@
+`...The colored scraps she's sticking to the cardboard do look vaguely human, if you're charitable.@
+`In neat serif type above them are the words ‘STUDENT COUNCIL ROOM — RIGHT HERE.’
+\
+`"[line=13]"@
+`"[line=13]"@
+`Soka and I exchange a silent look.@
+`...I don't know who asked her to make a sign, but whoever it was is either spectacularly dense or has a better sense of humor than I'd have given the faculty credit for.
+\
+playstop
+bg #000000,crossfade,800
+!w2000
+bg "bg/bg_72d",crossfade,800
+play "*10"
+`"[line=8]Hah."@
+`I am awake again.@
+`My insomnia record is still going up.@ At this rate they might put me in a book.@
+bg #000000,crossfade,800
+ld c,"tachi/shijyo_t01",crossfade,800
+bg "bg/bg_72d",crossfade,800
+`"...Honestly.@ Didn't I say I had enough problems of my own?"@
+`I'm about to say this is the last thing I need when I remember what Soka said.
+\
+br
+`[line=3]You're cold to outsiders.@
+br
+`...She's probably right.@
+`I've always been that sort of person.@ No. If it weren't for the one I'm waiting for, I'd have been cold to everyone.
+\
+`I was made in a cold shape.@
+`Nobody could ever take a liking to me. Or so I thought.@
+`When did I start to be like everyone else, finding a little pleasure in all the trouble we get into?
+\
+`...I didn't want to be hated.@
+`With Tohno blood in me, I could never be the same as everyone else.@
+`It was no use.@ If faking it wouldn't make me the same, I'd admit I was different and put up a wall.@ I'd understood that this was how things like us got by. How we kept ourselves safe.
+\
+`But I didn't want to be hated.@
+`So I stayed that cold person and copied the one I missed whenever I felt like it.@
+`I suppose I thought if I smiled at people and made them laugh, I could at least feel as they did.
+\
+`So I put on a disguise.@
+`But I liked the disguise more than I'd thought I would. Before I knew it, I couldn't tell where the act ended and how I really felt began. And before I knew it, there I was. Akiha Tohno.
+\
+`In the end, perhaps[line=3]@
+`Maybe I was only talking tough when I said I was made in a cold shape. Look a little closer and there might be more warmth in me than I'd allowed.
+\
+`Even so[line=3]
+`I only learned how warm another person's body could feel because of the one I'm waiting for.@
+`To Akiha Tohno, that person is her other half. Nothing could take their place.@ I think if I lost them, I'd go back to being the girl who stubbornly insisted there was no other way to be.
+\
+`"[line=8]Hah."@
+`It was that soft part of me that talked me into sending the letter.@
+`I got a violet envelope and put my letter in the mailbox that was supposed to hatch wishes.@
+`...But I still thought it was just a way of wishing for luck. In the end I didn't write a thing.@
+`The page inside the envelope was blank.@
+`...If the Seven Mysteries were real, and there really was something haunting that mailbox, it must've thought Akiha Tohno was terribly cold.
+\
+`"[line=8]"@
+`When the letter came back, a thought crossed my mind.@
+`The wish was blank.@
+`Maybe some god had sent it back to teach me a lesson. Making a wish when I claimed I didn't want anything.@
+`"...Hah.@ And which lovesick girl is this supposed to be?"@
+`I run my fingers through my black hair. It slides right through.@
+`...Time to sleep.@ I'll only doze, in and out, but it's better than lying here with my eyes open.
+\
+bg #000000,crossfade,1500
+`The room squeaks and creaks.@
+`The dry winter air is hard on the old wood.
+\
+`And amid those sounds, a thought comes to me.@
+`A wish granted in exchange for something precious.@
+`The one I can't afford to lose is the one I'm waiting for.@
+`Taking them away from me so they can come back? I'd call that a breach of contract.
+\
+br
+br
+br
+br
+`Then[line=3]if I'm going to lose something, perhaps it'll be my life.@
+`Or no. This black hair, maybe.@
+`After all[line=3]@
+`a woman's hair is her life, as they've always said[line=4]
+\
+playstop
+bg #000000,crossfade,1500
+!w1000
+bg "word/kanwa_05",crossfade,800
+!w1000
+bg #000000,crossfade,1500
+play "*14"
+bg "bg/bg_77",tcartain,800
+wave se_03
+`The morning's classes end without incident.@
+`Fourth period was an elective, so the classroom's almost empty.@
+`The girls still here chose Modern Society and Economics.@ You'd think it was required at Asagami, where practically every girl is the only daughter of someone who runs a major company.@
+`Still, including me, there are only about ten of us.@
+`The other fifteen take cooking or music.
+\
+ld c,"tachi/hane_t01",lshutter,400
+`"Oh, Akiha! You're okay, right?@ You're not hurt?"@
+`...@Hanepin has returned from cooking class.@
+`She keeps opening and closing her hands.
+\
+`"What do you mean, am I okay?@ You saw me a few minutes ago. Why wouldn't I be?"@
+ld c,"tachi/hane_t03",crossfade,400
+`"Well, a lot of people got hurt in cooking class. A pot went bang!@ Everybody jumped, and they hit their knees and fell over and cut their fingers and everything."
+\
+`"Well, what do you expect?@ A roomful of girls who've never picked up a knife and suddenly they're all playing at cooking. ...Wait, Hanei.@ They cut their fingers with a knife?"@
+`"Yes. There was quite a lot of blood.@ Shijo is probably in the infirmary by now."@
+`"What? Shijo was the one who cut herself?"@
+`"Yes.@ It looked painful."@
+`Hanepin's face falls.
+\
+ld c,"tachi/hane_t01",crossfade,400
+`"I'm going to the infirmary."@
+cl a,lshutter,800
+`Before I can ask what put that in her head, Hanepin's out of the classroom.@
+`"[line=3]I see.@ Shijo hurt herself."@
+`I murmur the words and glance down at my own hands.@
+`Five bandages are wrapped around my fingers.@
+`I don't suppose it means anything. But since I came back to the dormitory, I've barely gone a day without a new cut or bruise.
+\
+playstop
+bg #000000,crossfade,1500
+!w2000
+bg "bg/bg_76",lcartain,800
+`When the afternoon's classes end, I decide to return to the dormitory first.@
+`I have a few things to look into at school. Before that, I need another look at the mailbox.
+\
+bg #000000,crossfade,800
+bg "bg/bg_70",lcartain,800
+`The dormitory lies about ten minutes on foot from the school building.@
+`The dorm has its high wall, but there's a passage straight to it from the school. Maybe it's more accurate to say it's part of the school in the first place.@
+`Once you're enrolled at Asagami Girls' Academy, you spend six years of your youth shut away in here.@
+`...Some of us are exceptions. I go home on weekends. Soka goes out whenever she feels like it. Seo looks like a model student, but she's forever spending the night somewhere she shouldn't.
+\
+bg #000000,crossfade,800
+bg "bg/bg_73a",crossfade,1500
+`"[line=8]It's gone."@
+`The mailbox isn't in the back garden.@
+`The old wooden letterbox was definitely here before winter break. Now there isn't a trace of it.
+\
+`"...Any sign it was removed...?"@
+`I search the grass. But I've only been here once, and where exactly was it?@
+`...The longer I look, the less sure I am there was ever a box here at all.@
+`"[line=3]Of course there was.@ It was ancient. Somebody must have gotten rid of it."@
+`I settle for that and head back to school.
+\
+bg #000000,crossfade,1500
+play "*14"
+bg "bg/bg_78",lcartain,800
+`The student council room is empty.@
+`Break's only just ended. I doubt the officers will be here before next week.
+\
+`"...No, of course not.@ I could use Takagase right about now, but I suppose everybody's still on vacation in their head."@
+`Takagase's a first-year like me, and our secretary. She's never met a rumor she didn't like. If it's happening at Asagami, she'll have heard about it.@
+`If she were here, it'd be over in a minute. As it is... Well.@ Those glasses like the bottoms of milk bottles and that voice that goes off like a machine gun.@ The sensible thing is to ask her, but I'd rather find out without running into her.
+\
+`[line=4]Just then[line=3]@
+`the doorknob turns with a click.
+\
+ld c,"tachi/seo_t05",lshutter,800
+`"H-Huh? Senior Tohno...?!"@
+`The younger girl jumps as soon as she comes through the door.@
+`"Look at you, Seo. Already in the council room, this early in the year.@ Happy New Year, by the way."@
+ld c,"tachi/seo_t01",crossfade,400
+`"Y-Yes!@ Happy New Year, Senior Tohno!"@
+`The younger girl gives me a vigorous bow.
+\
+`This is Akira Seo.@
+`She is a second-year in the middle division and serves as treasurer on the student council.@
+`She gets flustered sometimes, but she's faster on the uptake than just about anyone. Her instincts are excellent. She isn't the one I'd put in charge of a group, but as a second-in-command I don't think we have anyone better.@
+`She keeps everyone in good spirits, too. Meetings go better just because she's there.
+\
+`[line=3]Not that any of that is why I like her.@
+`There's a rumor that Akiha Tohno dotes on this particular girl. I won't deny it.@
+`There's something of a little animal about Seo. You want to tease her, or get her to eat out of your hand. That's what I like so much.
+\
+`"...Um, Senior Tohno?@ What brings you here today?@ I-I didn't think the student council had resumed its activities yet."@
+`"Me?@ I'm only here to look into something. ...@Actually, this is good timing.@ The middle school takes this kind of story much more seriously than we do."
+\
+ld c,"tachi/seo_t05",crossfade,400
+`"Urk... W-What kind of story, Senior Tohno?"@
+`"No need to back away.@ It's nothing to do with you, Seo. Relax."@
+`"Y-Yes! I'll try!"@
+`Seo straightens up like she's at attention.@
+`The more I tell her to relax, the stiffer she gets. I'd better leave it alone.
+\
+`"It's nothing serious.@ Seo, how much do you know about our Seven Mysteries?"@
+`"Huh...? The Seven Mysteries?"@
+`"You know,@ the Hanging Bell, the Moving Garden, all those stories.@ Nothing that elaborate. I want to know about the mailbox in the back garden."
+\
+ld c,"tachi/seo_t01",crossfade,400
+`"Oh! You mean the Violet Letterbox?"@
+`Maybe she can tell it's nothing serious after all. Her face lights right up.@
+`...Honestly.@ The way this girl shows everything on her face, like an animal. Gets me every time.@
+`When somebody's that innocent, I want to tease them till they come apart. Takes some self-control, I can tell you.
+\
+`"Yes, the Letterbox.@ Do you know much about that story?"@
+ld c,"tachi/seo_t05",crossfade,400
+`"Hmm. I'm not sure.@ I know it was originally a suggestion box installed by the academy, but I don't know how it became one of the Seven Mysteries."@
+`"The school put it there? That's a surprise.@ Fancy you knowing a thing like that, Seo."
+\
+ld c,"tachi/seo_t06",crossfade,400
+`"Oh[line=3]heh. It's a little embarrassing. I heard it while I was sorting things in the storeroom. Punishment for breaking a school rule.@
+`You know how early lights-out is?@ I'd never have finished my manuscript. I was working on it in the bathroom when a teacher caught me."@
+`Seo gives me a funny little smile, half pleased, half embarrassed.@ ...Oh, no. You have no right to be that cute.
+\
+`"[line=3]I see.@ I'm not going to ask about your work. So you got punished.@ Were you sorting the mail?"@
+ld c,"tachi/seo_t01",crossfade,400
+`"Exactly!@ The teacher sorting it with me told me about the mailbox.@ Students used to put requests to the school in it.@ No names, obviously.@ You don't sign a survey, right?"
+\
+`"Right.@ Nobody needs to address a survey, either. Just write what you want to say.@ But why the violet envelopes?"@
+`"They did have a reason.@ Nowadays we fill out questionnaires in class. Back then, whenever students saw something the school ought to change, they could tell them.@ That's what the mailbox was for. They used violet envelopes so you could tell them from ordinary mail."
+\
+`"...I see.@ If the envelope was violet, it went straight to the teachers' office."@
+`...Hm. That makes sense.@ I still can't see how it became one of the Seven Mysteries, but at least I know where to go.
+\
+`"They'll have kept all those letters, then.@ In the library?"@
+`"Oh, yes!@ In the librarian's office in the second library. Um... down near the bottom of the shelves on the east side, I think."@
+`"You don't forget a thing, do you?@ That helps. Thanks, Seo."@
+cl a,crossfade,400
+\
+bg #000000,crossfade,1500
+`I thank Seo and leave the student council room.@
+`I go straight to the teachers' office and brandish my student council authority until they give me the library key.@
+`[line=3]Evening is drawing near.@
+`Less than an hour to curfew.@ Not much time to look, but it ought to be enough.
+\
+playstop
+bg "bg/bg_79a",lcartain,800
+play "*4"
+`There is no one in the second library.@
+`It started out as a school storeroom and more or less grew into a library. Not the sort of place students like much, which might explain why it does so little business.@
+`"Wait. You don't say a library ‘does business,’ do you?"@
+`I cross the library, talking nonsense to myself.@
+`The librarian's office Seo mentioned is at the back.
+\
+bg #000000,crossfade,1500
+`So much for the east side. It's the only side with shelves.@
+`The place is so narrow you couldn't have shelves on more than one wall.@ There's just enough room for one person to walk past them. Long and thin, and even then I'm not sure my bed would fit.
+\
+`"[line=4]Found them."@
+`I open a lower cabinet. Violet everywhere.@
+`Violet envelopes with nothing on them. No addressee, no sender. Three hundred at least, by the look of it.
+\
+`"...I see.@ With this many, perhaps..."@
+`Maybe a curse could settle here. Or some lingering feeling.@
+`Say these are all just ordinary wishes sent here for no good reason. So many of them, put away together, and nobody ever even looked. Something of that disappointment might stay behind.@
+`Disappointment is still a feeling. It can linger.@
+`The slightest friction can set a thought like that alight. It can smolder for years and years before anyone sees a flame.@
+`However[line=4]
+\
+`"...But there isn't anything here to strike a spark.@ Something that only looks like a spell won't do a thing, will it?"@
+`Still, I look through the letters in case some chance arrangement could have made a curse.
+\
+`An hour or so later, I've got nothing. A clean sheet.@
+`"[line=5]Hah."@
+`...A sigh escapes me.@
+`There isn't any mystery to solve at all.@ No need to test the Seven Mysteries. I should've started by finding out who sent the letters back to Tsukasa Shijo and Akiha Tohno.
+\
+`"...Honestly.@ What am I doing?"@
+`I'd told myself it was impossible. Had some part of me wanted it to be true?@
+`Had I really thought it could grant my wish? That it could bring them home[line=3]?@
+`"[line=7]Fool."@
+`I push the cabinet closed and rise.
+\
+`Only then do I notice the paper pasted to its door.@
+`"...For imminent incineration...?"@
+`Just what it says. Soon these nameless envelopes are going in the incinerator with the rest of the trash.
+\
+bg "bg/bg_79b",crossfade,1500
+`Outside, the sky's gone deep red.@
+`"I have to hurry."@
+`I'm going to miss curfew.@
+`Running in the library would be unseemly, though. I walk out at exactly the pace I usually do.@
+br
+`[line=4]And then[line=3]
+\
+playstop
+bg #ffffff,crossfade,%smooth
+wait 100
+bg "bg/bg_79b",crossfade,%smooth
+wave se_19
+quakey 3,600
+`"[line=5]Well, that was a surprise."@
+`It's not every day a book falls right in front of you. No, a whole bookcase.@
+`If I'd given in and run, I'd be under it now.@
+`"Hmm... Does that count as good luck?"@
+`No. The bloody thing fell in the first place.@
+`These last few days I've slipped on stairs, found cuts on my fingers I couldn't account for, and generally had the feeling my luck had run out[line=3]
+\
+bg #000000,crossfade,1500
+!w2000
+bg "bg/bg_72c",crossfade,800
+play "*14"
+`Night comes after dinner.@
+`Time for the tea and pastries we'd acquired by unofficial means.
+\
+bg "event/yume_e15c",tshutter,800
+`"Hanei,@ how serious was Shijo's injury?"@
+`"Mmm, it looked like it hurt.@ Right about the middle of her middle finger. A great big cut, maybe ten centimeters."@
+`Perhaps her odd job is still unfinished. Hanepin is absorbed in piecework again tonight.@
+`"...Could you be more precise?@ Was the cut lengthwise or crosswise, for example?"
+\
+`"Tohno.@ Either way, if you cut ten centimeters off a finger, you don't have a finger anymore."@
+`"..............."@
+`Soka makes an excellent point.@
+`If Hanepin's right, Tsukasa Shijo is going around with four fingers by now.
+\
+`"[line=3]Hanei.@ I'm being serious."@
+`"So am I!@ I just caught a glimpse, but that's how much it looked like it hurt!"@
+`"Hanei's ten times as sensitive as the rest of us, so call it one centimeter.@ ...Still, that's a nasty cut.@ A little much to write off as a cooking accident."@
+`"I bet it really hurt.@ Shijo was shaking while they patched her up.@ Like, what do I do, what do I do?"
+\
+`"[line=14]"@
+`"[line=14]"@
+`My eyes meet Soka's.@
+`Hanepin doesn't know what Shijo came to see us about. Soka and I do.
+\
+bg "event/yume_e15d",crossfade,800
+`She cut her finger in cooking class. That's all.@
+`Still, the timing's bad. I wouldn't seriously put it down to one of the Seven Mysteries. To Shijo, though, it must be an awfully unsettling coincidence[line=3]
+\
+`"She'll be fine.@ It's not your job to worry yourself sick over it."@
+`"...I know.@ I was just thinking the timing was bad."@
+`"Hmm. You don't seem very cheerful, Akiha.@ Oh, I know!@ It's about your brother!"@
+`"[line=6]!"@
+`...That was close.@ I almost spat out my tea.
+\
+`"...Hanei.@ How do you come up with things that have no basis in fact whatsoever?"@
+`"Huh?@ But you transferred schools so you could see your brother, didn't you?@ Then you came right back, so I thought maybe the two of you had a fight."
+\
+`"...Hold it.@ Who told you that, Hanei?"@
+`"Mmm[line=4]that one over there."@
+`Hanepin points sharply at Soka.@
+`"...Well, I think it's about time I went to sleep."@
+`Soka starts inching toward her bed.
+\
+`"[line=3]Not so fast, you gossip."@
+`I seize her by the collar and drag her back.@
+`Soka's one of the five smallest girls in our year and light as a feather.@ If it's just a question of strength, she's this easy to hold on to.
+\
+`"Well, well.@ So you're the one who's been telling people Akiha Tohno's obsessed with her brother. All sorts of stories, whether they're true or not.@ I never would've guessed, Soka. Betrayed by one of my own, is that it?"@
+bg "event/yume_e15a",crossfade,800
+`"Hee hee hee! Et tu, Brute!"@
+`"You, be quiet!"@
+`I throw a slipper at my idiot audience.@
+`"Ow!"@
+`Down goes the audience.@ Good. A direct hit.
+\
+`"So how are you going to make this right, Soka?@ Ever since I came back, people who've never met my brother have been guessing what goes on between us. Do you have the slightest idea how furious that makes me?"@
+`Still gripping Soka's arm, I draw my face close to hers.@
+`She must've realized I was serious. For once, she looks nervous.
+\
+`"N-No, you've got it wrong, Tohno!@ Hanei was lonely. I told her to make her feel better.@ I didn't go blabbing to the whole school for a laugh!"@
+`"You knew perfectly well that telling Hanei was the same as announcing it to the entire academy!"@
+`"Urk[line=4]sorry.@ I thought you weren't coming back. It just slipped out."@
+`"It slipped out, did it? Out of this mouth right here?"
+\
+`"Ow, ow, ow...!@ What are you doing? It was an accident! Since when do you settle those with violence?@ Where's the perfectly reasonable Tohno I know?@ Over there?@ Out in those woods you keep staring at?@ This is why people say your brother dumped you. Honestly, have some dignity...!"@
+`"[line=3]Heh. Hehehehe... Soka.@ You've got quite a bit of nerve, even now...!"
+\
+`Both of us pour more strength into the other's arm.@
+`Aikido or whatever it is she does. That slippery footwork and those kicks of hers. Once I've got hold of her, she's still just a very small girl.@
+`Ordinarily she slips away from me with maddening ease. This time, victory is mine[line=3]
+\
+`"Wow.@ Akiha's going to rape Soka."@
+`"[line=9]"@
+`All the strength goes out of me.@
+`Soka uses the opening to slip free and dive into bed.
+\
+`"You idiot, cool off!@ All right, I shouldn't have told Hanei about your brother. That part's my fault.@ But the older girls only get away with saying whatever they want because you won't stop moping!"@
+`Red to the tips of her ears, Soka snaps the curtain shut.
+\
+`"Mmm, I vote with Soka.@ It's lonely when you're this down, Akiha."@
+`Leaving her work and its attendant mess exactly where they are, Hanepin retreats into her own bed.
+\
+`"................"@
+`Just like that, the mood's gone. I don't feel like sitting here drinking tea on my own.@
+`"...All right, all right. I'll go to bed too. Happy?"@
+`I turn out the light and crawl into the uncomfortable bed, not at all convinced.
+\
+playstop
+bg #000000,crossfade,1500
+!w1000
+bg "bg/bg_72d",crossfade,800
+play "*10"
+`And so another night when I can't sleep.@
+`To pass the time, I go over the day and come back to the library.@
+`The envelopes that had nothing hidden in them.@
+`The falling bookcase.@
+`All the little injuries I've been picking up lately.
+\
+`"...I thought they were getting more elaborate. What happened today wasn't a joke."@
+`Does she understand what she is doing?@
+`No. If she understood, she would have stopped.@
+`The accident must've given her another push.@
+`I'd thought I'd let her go on till the deadline if all I got were a few scratches. I may not be able to do that now.
+\
+`"[line=8]Hah."@
+`What an idiot.@
+`Why am I indulging this so-called curse?@
+`Because I want to believe in it too.@
+`I'm down enough to leave what I want most in somebody else's hands.@
+`Soka was right.@
+`I tried it on a whim. Something came of it, and I couldn't help wanting to see where it went.
+\
+`That's a kind of friction too, I suppose.@
+`One coincidence rolls into another. Look down from far enough above, and the path they've left might be a magic circle.@
+`Then which one of us was it who had such bad timing...?
+\
+playstop
+bg #000000,crossfade,1500
+!w1000
+bg "word/kanwa_06",crossfade,800
+!w2000
+bg #000000,crossfade,800
+bg "bg/bg_72a",lcartain,800
+play "*13"
+`We finish breakfast in the dining hall a little after seven.@
+`Young ladies of good family do not wolf down breakfast and race off to school. Our rules don't even allow for the possibility.
+\
+ld c,"tachi/souka_t01",crossfade,400
+`"Tohno.@ Did you notice Shijo was absent?"@
+`Soka spoils a perfectly quiet morning by whispering it to me.@
+`"...I noticed.@ So it wasn't just me."@
+`"Yeah.@ What now?@ I could go and look in on her.@ You'd probably wind up making things complicated."@
+`"How thoughtful. But she asked me to deal with it, didn't she?@ If you got involved, then we'd really go in the wrong direction."@
+cl a,crossfade,400
+`I give her a little wave and leave ahead of her.
+\
+bg #000000,lcartain,800
+bg "bg/bg_71a",lcartain,800
+`Tsukasa Shijo's is a two-person room.@
+`...Now that I think of it, this entire affair began with a complaint from her roommate.
+\
+`"Shijo? It's Tohno."@
+`I knock upon the door.@
+`...No answer. Just a rustling sound from inside.@
+`"Shijo.@ Can we talk?"@
+`I knock again.@
+`The rustling gets more frantic.
+\
+`"Shijo, I don't have all morning.@ There's something I need to clear up, so if you'll excuse me..."@
+`I reach for the doorknob.@
+`At that instant[line=4]
+wave se_37
+`an ugly crash comes from within, as though a chair had been hurled against the wall.
+\
+`"[line=3]Shut up! Tohno, don't come in...!"@
+`Tsukasa Shijo, yelling at the top of her lungs.@
+`Girls start looking out of their rooms to see what's going on.@
+`"[line=5]Oh, wonderful."@
+`If I force my way in now, who knows what stories they'll tell?@
+`I only came to ask why she'd missed breakfast. I'd better leave it for now.
+\
+`"...Um, Tohno?"@
+`One of the girls watching from a distance speaks up.@
+`"Good morning.@ Forgive me for disturbing everyone at this hour."@
+`I give her what I'd call my very best smile.@
+`I've never seen her before. Maybe the smile helped, because she visibly relaxes.
+\
+`"It's about Tsukasa. Could you let it go?@ She's been even more of a wreck since she got hurt last night."@
+`"Yes, I understand.@ The dorm head told me Shijo had been unwell. ...@Is the injury she suffered last night any better?"
+\
+`"...See, she won't even show it to us.@ Ando's her roommate, and she kicked her out too. She's been in there alone since last night.@
+`...I mean, a burn like that. I suppose you wouldn't want anyone seeing it."@
+`"[line=3]Of course.@ Nobody wants to show off a burn mark.@ In her place I'd stay out of sight until it had healed altogether."
+\
+`"Huh...? Well, if you say so. ...@You're not angry, Tohno?"@
+`"You said she's in a state.@ Of course I feel for her. Why would I be angry?@ Please try to be kind to her. It's best not to upset her now."@
+`I'd be grateful if they'd leave her alone for two days, at least.
+\
+`"...Wow.@ You've really mellowed since you came back, Tohno.@ You're like a different person."@
+`"Am I?@ I have not changed at all."@
+`Still tilting her head doubtfully, the student turns toward her room.@
+`"Oh, one thing I forgot to ask."@
+`"Hm? What is it, Tohno?"@
+`"Where did Shijo get hurt? Her face?@ Or her hair?"@
+`"Huh[line=4]?"@
+`She blinks. ‘It was her arm, though.’
+\
+playstop
+bg #000000,crossfade,1500
+!w1000
+bg "bg/bg_77",tcartain,800
+wave se_03
+`Between classes I find out what happened last night.@
+`While the three of us were fooling around in our room, Tsukasa Shijo was apparently talking with friends in the common room.@
+`She lost a bet and went to make tea. Something happened in there, and she burned one arm.
+\
+`No one else was in the cooking room, so apparently no one knows how she came to be burned.@
+`Could've been the gas stove. Could've been a fall against the heater. Nobody knows.@
+`Apparently the burn wasn't too bad. Not bad enough for a trip to the hospital.
+\
+`"Well, obviously.@ How could anyone possibly injure herself that badly in the common room? Honestly."@
+`I've had about enough. I actually scratch my head while saying it, as rudely as you please.
+\
+bg #000000,crossfade,1500
+bg "bg/bg_78",tcartain,800
+play "*4"
+`I make my way to the student council room.@
+ld c,"tachi/seo_t01",crossfade,400
+`"Good afternoon, Senior Tohno!"@
+`"[line=14]"@
+`...I'm here on my own business today, but there's Seo waiting for me like a puppy wagging its tail.
+\
+`"Good afternoon, Seo.@ Are you organizing records again today?"@
+ld c,"tachi/seo_t02",crossfade,400
+`"Yes!@ Oh, and I found out a bit more about what you asked yesterday!"@
+`"What I asked about...?@ Ah, the Violet Letterbox."@
+`"Yes. I hoped it might help.@ I-I only found out a little, though."@
+cl a,crossfade,400
+\
+`"I see[line=3]thank you for going to all that trouble, Seo.@ I didn't mean to make you worry about me."@
+ld c,"tachi/seo_t06",crossfade,400
+`"Oh, no, not at all.@ I ran into a teacher afterward and just asked. I almost feel bad getting thanked for it."@
+`"[line=8]"@
+`Oh, that smile. So unguarded it makes me want to do something about it.
+\
+`Seo will be in high school when I'm a third-year, too late for me to stay on the student council.@ ...I might want to lay the groundwork for a move to the dorm council by then.
+\
+`"What did you discover, Seo?"@
+ld c,"tachi/seo_t05",crossfade,400
+`"Oh, right.@ Remember how the Violet Letterbox used to collect the school's surveys?@ They don't do that anymore, so I thought something must've made them stop."@
+`"Right.@ Tradition comes first here. They're not likely to drop one for no reason."@
+`Good question.@ A little more composure and a little more presence, Seo, and I'd have nothing to complain about.
+\
+`"They stopped about ten years ago.@ Someone returned one of the letters, apparently as a prank. ...It was an accusation.@ A student had broken a school rule, and someone was trying to report her. So it wasn't much of a prank. They think the girl sent it back to scare whoever wrote it."@
+`Seo looks up at me to see how I'm taking it.@
+`...She knows I dislike stories of that sort.
+\
+`"Go on. It's fine."@
+`"Y-Yes.@ Well, because the letter came back, the school never got the request.@ So the wish didn't come true. But exactly seven days later..."@
+`"[line=3]What?@ Did she die?"@
+`"...Yes.@ She left the dormitory that weekend and died in a traffic accident."
+\
+`"I see.@ A terrible accident, obviously. Nothing to do with the letter. Right, Seo?"@
+`"Right, but there had been a fight over the survey. ...@That's why the school stopped collecting them, apparently.@ Only the letters kept coming, and after a while..."
+\
+`"It became one of the Seven Mysteries.@ Don't tell me they tacked on some charming little story about how you die if your letter comes back and your wish doesn't come true."@
+cl a,crossfade,400
+`Seo nods apologetically.@
+`"[line=5]Hah."@
+`I cannot help sighing.
+\
+`Of course there had to be a story behind it, for it to get counted as one of the Seven Mysteries.@
+`But make a story out of nothing but the accident, and you get a nasty little system like this. Then some poor person gets caught in it by sheer coincidence.
+\
+`"Oh, hell. I had it backward.@ It doesn't take something away if the wish comes true. It takes something if the wish doesn't.@ That's a curse, plain and simple."@
+`And that precious thing you lose? Your life, if you're the one who made the wish.
+\
+playstop
+bg #000000,crossfade,1500
+!w1000
+play "*14"
+bg "event/yume_e15c",lshutter,800
+`"You know, I think curses are real."@
+`I say it out of nowhere as I put a bandage on my scraped elbow.
+\
+`"Are we still talking about the Seven Mysteries?@ I thought we'd settled that as superstition."@
+`"Not just the Seven Mysteries.@ I think you can curse somebody if the right cycle is in place. It could happen by accident, or you could set it up yourself.@
+`Suppose A hates B. A arranges a situation in which B will one day die, exactly as A wishes.@ That, I think, is the essence of a curse."
+\
+`"...What does that mean?@ A hates B, so A hires a killer.@ On the appointed day, the killer seals B in concrete and drops them into the sea?"
+\
+bg "event/yume_e15d",crossfade,800
+`"No, no.@ That's more like sending out a familiar.@ You find somebody to do the job and tell them what to do. You never raise a hand yourself.@
+`I'm talking about the situation.@ A wants B dead, and B doesn't even know A exists. They're in it together. Both run the same risk.@
+`For example, let us say that this room contains a great many land mines."
+\
+`"Well, that got nasty all of a sudden."@
+`"It is easy to understand, is it not?@
+`...The mines don't affect our ordinary lives at all.@ Carry on as usual and nothing goes off.@ But do something you normally wouldn't, like Hanei borrowing my comb or you taking my towel, and that's a point.@
+`The same goes for me. I'd never do it, obviously, but if I snuck one of Hanei's precious cookies, I'd get a point too."
+\
+`"...Right.@ Get enough points and a mine goes off. Something like that?"@
+`"That's the short version.@ Things that aren't supposed to happen do happen, and the coincidences start piling up, right?@
+`A curse is when you set the stage so that pressing the same switch, by coincidence, over and over, eventually changes the situation."
+\
+bg "event/yume_e15e",crossfade,800
+`To give you another example: Hanei goes to my dresser for my comb. She weighs a good five kilos more than I do, so the floor under the dresser takes a little more weight.@ Ten trips later, lo and behold, the floor gives out. The room comes down, and poor Hanei Misawa goes off to her reward."
+\
+`"That's a beautiful load of bull.@ If that could bring this room down we'd be dead twenty times over."
+\
+`"Exactly.@ The curse is making the room work like that.@ And whoever set it up is in it too,@ because they have to be there making sure the conditions still hold.@
+`Once you're in it, the curse can sink its teeth into you too.@ Curse another, dig two graves. I take that to mean there's no telling which way it'll go in the end. Against A or against B."@
+`Listen to me, spinning my little theories.
+\
+`"...Right.@ You're saying the ghost story's a curse like that.@ But what kind are we dealing with here?@
+`Going by what you said, you can set the whole thing up yourself or it can happen on its own. Right?"@
+`"You're sharp, Soka. ...@I'd say the Violet Letterbox happened on its own.@ There aren't many switches, though. Most of the time it shouldn't come together at all."
+\
+`I place a bandage over my other elbow.@
+`I took quite a spill on the way back to the dorm. This is what I have to show for it.
+\
+bg "event/yume_e15a",crossfade,1500
+`"Ah, there you go again!@ Akiha, how come it's gotten so dangerous to be you lately?"@
+`Hanepin must've tuned out the whole complicated part. The instant we stop, in she comes.
+\
+`"Ouch.@ You keep getting hurt, Akiha.@ You say you haven't been fighting. What's going on with you?"@
+`Hanepin peers at me, consumed with interest.@
+`And so[line=3]
+`"Oh, this?@ Probably a curse, don't you think?"@
+`I answer at once.
+\
+`"[line=7]What?"@
+`In perfect harmony.@
+`I continue while spraying disinfectant over my scraped arms.@
+`"See, I sent a letter too.@ It came back five days ago. Same day as Shijo's."
+\
+`"[line=7]?"@
+`Hanepin tilts her head, unable to follow.@
+`"Wahahahahaha! That's too perfect!"@
+`Soka, as expected, almost laughs herself sick.
+\
+`"...Soka.@ I knew you'd laugh, but I'm starting to take this personally."@
+`"Oh, no, no, no! You've only got two days to live too!"@
+`Soka laughs harder still.@
+`...Honestly.@ If this is the best friend I've got, maybe I really am cursed.
+\
+`"...Oh, I haven't laughed that much all year.@
+`Seriously, though.@ You really believe you're cursed? You keep turning up with more cuts and bruises."@
+`"No.@ That sort of revenge isn't for me. Leaving the whole thing up to chance."@
+`I've known how most of this works for a while.@
+`I knew as soon as I saw her. Not a curse, just a case of possession.
+\
+`...The only thing I do not understand is how the letter returned.@
+`Without that, I would never have indulged this affair so seriously.@
+`Still.@ It wasn't so bad, letting myself be a girl with a foolish little dream for a little while. Hanging on to a wish and leaving it up to somebody else. Nothing like me, of course.
+\
+playstop
+`"But I'm tired of it now.@ I'm going to put an end to it."@
+bg #000000,tshutter,400
+bg "bg/bg_71b",tshutter,400
+`I put those thoughts aside and get up.@
+`Everything afterward proceeds quickly.@
+`I go straight to Tsukasa Shijo's room, turn the knob, lock and all, and let myself in.
+\
+bg #000000,crossfade,1500
+!w1000
+bg "bg/ima_22",crossfade,1500
+play "*2"
+`"[line=8]Hah."@
+`I look up at the night sky. Sighing is turning into a habit. Good grief.@
+`Unfortunately, Tsukasa Shijo was not in her room.@
+`Neither was Ando. But I'd made such a speech before leaving my room that I couldn't very well go slinking back.@
+`So here I am in the wind on the dormitory roof.
+\
+`[line=4]The winter wind is cold.@
+`So cold that ‘cold’ is a laughable way to put it.@
+`It could start snowing any minute. I won't be able to stay out here much longer.
+\
+`"...The common room would be no better."@
+`Whenever I enter the common room, the middle-school girls gather around me out of innocent affection.@
+`The high-school girls are another story. You'd think I'd have them punished if they didn't say hello. Out come all their little courtesies, and they're scared to death the whole time. I can't stand it.@
+`Why do girls my own age have to treat me like the boss of some gang?
+\
+`"[line=3]Now, what am I to do?"@
+`I wrap my arms around myself and walk across the roof, shivering.@
+`...Can I see the courtyard from here?@
+`The mailbox in the back garden is gone, but maybe the other ones are still th[line=3]
+\
+playstop
+wave se_13
+quakex 3,300
+bg #000000,notrans,0
+`"[line=8]What?"@
+`I reach out. There's nothing to grab.@
+`I fall.@
+`Out of nowhere, a push from behind. And like an idiot I'm falling four stories from the dormitory roof.
+\
+wave se_19
+bg #ffffff,crossfade,800
+bg #000000,crossfade,400
+!w5000
+bg "bg/bg_75",crossfade,1500
+play "*12"
+br
+br
+br
+br
+br
+br
+br
+`"[line=9]Well, that was a surprise."
+\
+ld l,"tachi/souka_t05",lshutter,400
+`"I'm the one who's surprised.@ A fall off the roof, and all you've got are some scratches.@ What are you made of? Are you really human?"@
+ld r,"tachi/hane_t01",lshutter,400
+`"Ahaha! Akiha, you're too healthy for your own good!"@
+cl a,crossfade,400
+`My two familiar roommates stand before me.@
+`I'm in the infirmary, in bed. I don't seem to be hurt badly anywhere.
+\
+`"[line=3]Soka, what time is it?"@
+`My thoughts remain clouded, whether from the impact or the lingering effects of unconsciousness, as I question my friend.@
+ld l,"tachi/souka_t05",crossfade,400
+`"Almost ten at night.@ Just before lights-out."@
+`"...Oh.@ So it's been less than an hour since I fell."@
+`"Right.@ It was bad enough getting called down by the teacher.@ Then I got here and thought, that's the one who fell? Where's the part where she's injured?"
+\
+ld r,"tachi/hane_t02",crossfade,400
+`"Mm-hm.@ The teacher said some trees and bushes broke your fall, but it's still weird.@ Are your clothes extra tough too, Akiha?"@
+`...Hanepin, as ever, tilts her head over something entirely irrelevant.
+\
+cl a,crossfade,400
+ld c,"tachi/souka_t02",crossfade,400
+`"So.@ How'd you fall off the roof?"@
+`Soka pushes Hanepin aside and questions me in earnest.@
+`"Oh, you know. It just happened."@
+`"......................"@
+`Soka isn't buying it.@
+ld c,"tachi/souka_t05",crossfade,400
+`"[line=3]Hmph.@ That curse of yours?"@
+`Soka gives me a cold look.@
+`She's probably worked out why I fell.@ She's still wrong.
+\
+`"Impossible.@ I told you a curse could never flourish in a place this wholesome."@
+ld c,"tachi/souka_t02",crossfade,400
+`"Depends on the person, Tohno.@ Someone who doesn't know the first thing about curses can still cast one.@ The rest of us aren't all made of whatever you're made of."@
+`"...I see.@ I do not consider myself especially sturdy."
+\
+`"Never mind that. Listen.@
+`To people like us, a curse is just another way of making a wish.@ People who want something that badly back themselves into a corner. ...@They put themselves in a stupid position where if it doesn't happen, they're done for.@
+`You see?@ Except for the real ones, a curse isn't something you put on another person. You put it on yourself."
+\
+cl a,crossfade,400
+`"[line=11]"@
+`Curse another, dig two graves.@
+`According to Soka, a curse is a suggestion you plant so deep in your own mind you'll do whatever it takes to get what you want.@
+br
+`But Soka[line=3]@
+`that's the nasty kind we call possession.
+\
+`"Still.@ I think you're right about what happened here."@
+`I sigh and turn my gaze to the window.@
+`Nobody's in the courtyard where I must've landed.@
+`Darkness is thin on a winter night.@
+`Winter freezes the particles of night that would otherwise swallow you. The thoughts they carry freeze with them.@
+`Summer's the time for curses that eat away at you.
+\
+`It is January now.@
+`Curses, ghost stories, all that. They're long out of season[line=3]
+\
+playstop
+bg #000000,crossfade,1500
+bg "bg/bg_73b",lcartain,800
+waveloop se_25
+`Soka looks as if she still wants to say something. Hanepin keeps insisting she's sleeping here with me tonight. I send them both back to our room. Then, at midnight...@
+`Once everyone is asleep, I go to the back garden.
+\
+`At this hour, in this place, no one will interfere.@
+`I've set the stage for her. She shouldn't be long[line=3]!w1000
+`"Is that... her?"@
+`Leaves crunch behind me.@
+`She's doing her best to tread softly. So much for that. A child playing hide-and-seek would sound the same.
+\
+`"Good evening.@ The nights are terribly cold now, Shijo."@
+`I turn slowly, taking care not to alarm her.@
+ld c,"tachi/shijyo_t02",lshutter,800
+`"[line=8]Urk."@
+`...That didn't go as planned.@
+`I can try to make this as peaceful as I like. It won't do any good if she's already backed herself into that corner.
+\
+`"I understand how you feel, but that's not a good idea.@ You know you'll only hurt yourself with a knife like that, don't you?"@
+`Even so, I address her calmly.@
+`They say if you talk to somebody reasonably, like one person to another, you can bring them back to their senses at a time like this. But[line=3]
+\
+`"[line=3]It's wrong.@ You fell off the roof. How are you still alive?@ You aren't normal, Tohno."@
+`Her fingers are shaking around the knife. Her lips shake just as badly.@
+`"You have to disappear, Tohno. Please.@ You've switched schools before. You could do it again, couldn't you? I've only got two days left.@ If you don't go soon, something terrible's going to happen."
+\
+`"Is it?@ Nothing's different for me.@ The Seven Mysteries are superstition. Somebody sent your letter back as a prank.@
+`Your wish will not make me disappear, nor will you disappear because it failed to come true."@
+`"I-I know that. I know...!@ I just hate it. It makes me sick, all of it...!"
+\
+`"[line=2]What makes you sick? The injuries?@ First your finger, then your arm, I hear.@ You're having as much bad luck as I am.@ ...@No, that's not quite right. Somebody did mine on purpose. Yours were chance.@ Yes, I suppose that would make you sick."@
+`Hurting yourself, whether you mean to or not. I suppose it would make anyone sick.
+\
+`"At this rate maybe it'll be your leg tomorrow.@ The day after, your face?@ That's the seventh day. Whatever happens then might be bad enough to kill you."@
+`"N-No! That isn't true!@ This is only superstition. I won't be hurt anymore after today...!"
+\
+`"Unless I disappear first?@ Like a magic act. One instant I'm on the roof, the next I'm gone.@ The trick is easy. I just drop to the ground."@
+`"[line=11]"@
+`In a rush[line=3]@
+`all color drains from her already pale face as she staggers backward.
+\
+`[line=4]Very well.@
+`It's cold, and I've had enough of standing here.@
+`I thought I'd settle it quietly. Hard to say which of us is the victim, after all. But no. Forget that.@
+`She's past talking sense anyway.
+\
+`"I... I only[line=3]"@
+`"Idiot.@ If you could make your wish come true yourself, why send a letter in the first place?"@
+`"N-No, that's not what happened...!@ It was an accident, I swear. I heard you'd come to see me, and when I wasn't there you went up to the roof. So I went after you, and there you were[line=3]"
+\
+`"Looking down into the courtyard, not paying attention?"@
+`"[line=3]It was only a thought. Why did I...?@ I just wondered, if I pushed you now, would you fall and die? And then I just[line=3]"@
+`"You pushed me and I fell. ...That's frightening, actually.@ If you don't mean to kill someone, there's no killing intent for them to feel."@
+`Had Tsukasa Shijo possessed a clear intent to kill, even I might have noticed.@
+`I can't sense the instant someone gets the urge to do something awful and their hand moves before they've thought about it.
+\
+`...Though there is someone who's hopelessly oblivious most of the time and sharp as a devil when it matters. Maybe he could've stopped Shijo before she made that mistake.
+\
+`"[line=3]Call it what you like, you tried to kill me.@ I was willing to put up with the box cutter in my desk, the shove on the stairs, little things like that, until this was over. Not anymore.@
+`Isn't that why you came here, too?"@
+`"[line=14]"@
+`I gaze at the violently trembling Tsukasa Shijo.@
+`...Whatever else it was, the moment she pushed me off the roof, her possession became real.
+\
+`If I'd died, she'd be a murderer. It's not much better for her that I'm alive.@
+`All I have to do is tell people Tsukasa Shijo pushed me off the roof. She's finished either way.@
+`She started it herself. Now all she can do is see it through.@
+`And to begin with, that means shutting me up.
+\
+`"[line=4]All right. Go ahead.@
+`I've said what I had to say. You can start whenever you like."@
+`"Ah[line=3]ah, ah............"@
+`The hand holding the knife continues to tremble.@
+`...Pathetic.@ We'll be here all night at this rate.
+\
+`"...@All right, then.@ Just so you know, I won't go easy on you.@ You nearly killed me, so I'll kill you until you beg me to stop."@
+`I smile.@
+`My very best smile, just for her.
+\
+`"Ah[line=3]Aaaaaaaaah...!"@
+bg "bg/ima_14",crossfade,400
+`Just as I was before[line=3]@
+`something I can't see pushes her from behind. She comes at me.@
+`...Not that it makes a difference.
+\
+bg #ffffff,crossfade,%smooth
+wave se_13
+wait 100
+bg "bg/bg_73b",crossfade,%smooth
+`I evade the wildly slashing knife with a single movement of my head.@
+`Then, without mercy, I drive my instep into the base of her skull.
+\
+`[line=4]Straight from Soka. The killer roundhouse to the head.@
+br
+`It takes her right out in one go.@
+`...Come to think of it, I might've come a little too close to killing her.
+\
+`"Ah............"@
+`Tsukasa Shijo crumples to the ground.@
+`A lock of hair, cut by the knife, drifts down.@
+`I must've cut it too close. The knife took a chunk out of the hair on my right side.@
+`"[line=3]Hah.@ So in the end..."@
+`Wish or no wish, it had taken what they call a woman's life after all[line=4].
+\
+bg #000000,crossfade,1500
+!w1000
+bg "word/kanwa_07",crossfade,800
+!w2000
+bg #000000,crossfade,1500
+bg "bg/bg_71a",crossfade,800
+play "*14"
+`The next morning is Saturday.@
+`With no classes, the dormitory is quieter than usual.@
+`Some girls go out first thing. Some have clubs. Some don't get out of bed till noon.@
+`Between them, there aren't a third as many girls about as usual.
+\
+`I woke up in the infirmary and got permission to go out first thing. Then I had the family hairdresser tidy up what was left and came back.
+\
+bg #000000,lcartain,1500
+bg "bg/bg_72a",lcartain,800
+`"I'm back... Well, this is a first.@ You're both up."@
+`Apparently, they were waiting for me.@
+`I'd had to throw them out of the infirmary last night, and still they'd waited for me.@ ...Ah, friendship. Isn't it wonderful?
+\
+`"[line=14]"@
+`"[line=14]"@
+`They stare at me in stunned silence.@
+`No, wait. Hanepin looks the way she always does. Soka's the one who's gone rigid.@
+`"What is it?@ Is there something on my face?"@
+br
+`"[line=3]Hair.@ What did you do to your hair?"@
+br
+`Soka's voice is dry.
+\
+`"Oh, this?@ I lost a bit, so I put it up.@ I thought about chopping it all off, but that would be making rather a lot of it.@ It's not as if cutting my hair would change anything."@
+`"No, I suppose not. But this is certainly quite a..."@
+`‘That mean look suits you.’ Soka's mouth twitches as she says it.
+\
+ld c,"tachi/hane_t01",crossfade,400
+`"Wow.@ You look even more stubborn than before, Akiha."@
+`For some reason, Hanepin claps in delight.@
+`"[line=9]"@
+`How rude. Both of them.@
+`And to think I'd gone back and forth between a ponytail and a braid before I settled on this.
+\
+`"Is that so?@ Well, never mind. It's only till it grows out.@ It'll be back to normal in spring. I can put up with it till then."@
+`With a huff, I turn away from them.@
+`"That's true.@ Well, I'm going out for a bit."@
+`Hanepin hurries from the room.
+\
+cl a,lshutter,800
+`"...?@ What was that?"@
+ld c,"tachi/souka_t04",crossfade,400
+`"One of the older girls called for her.@ She put her foot down and wouldn't go till you came back.@ You've made quite a pet of her, Tohno."@
+`"...Hah.@ I don't recall leaving food out for her."@
+`I sigh as I say it, but I can feel myself smiling.
+\
+cl a,crossfade,400
+bg #000000,crossfade,800
+!w1000
+bg "bg/bg_72a",crossfade,400
+`Naturally we end up talking about the Seven Mysteries.@
+`I tell Soka what happened last night. For now, at least, I tell her it's over.
+\
+ld c,"tachi/souka_t06",crossfade,400
+`"Right.@ That's why Shijo's asleep in the infirmary. ...@Well, probably did her some good.@ The more it hurts, the less guilty she'll have to feel."@
+`Soka takes it all in stride.@
+`Honestly, it's impressive how little ever seems to ruffle her.
+\
+`"...You know what?@ I still can't make sense of it.@ One letter comes back to you, and you let yourself get possessed by a curse that isn't even real?"@
+ld c,"tachi/souka_t05",crossfade,400
+`"Me neither. Bad luck, though.@ If she'd wished anyone else would disappear, I doubt she'd have worked herself up like that."@
+`"...Hm.@ What exactly do you mean by that?"
+\
+ld c,"tachi/souka_t04",crossfade,400
+`"Who knows?@ Maybe she thought you'd find out by accident and it'd be ten years ago all over again.@ You don't go easy on people who cross you.@ I don't think it was the curse that scared Shijo. I think it was you."@
+`"[line=3]Tch. Then one blow was not enough.@ I should have followed it with one of your ax kicks and finished her."
+\
+ld c,"tachi/souka_t06",crossfade,400
+`"Hey. Don't talk like that. She's got whiplash.@ A month, they say.@ Any more and you'd really have had ten years ago all over again."
+\
+cl a,crossfade,400
+`Soka pauses to drink the tea she has just brewed.@
+`Soka can't stand black tea or coffee. The oddball insists on the teacup and pot she brought from home.@ ...I'll bet a certain somebody would get along with her. All those Japanese tastes.
+\
+`"We're not quite done, though.@ The letter.@ This all started when a letter with no sender's name on it somehow got back to the person who wrote it."@
+`"True.@ That part's a little hard to put down to chance."@
+`Soka nods, noisily sipping her tea.
+\
+ld c,"tachi/hane_t01",lshutter,800
+`"Uuuugh, I'm finally done with that job."@
+br
+`Hanepin returns with exhaustion written across her face.
+\
+`"Welcome back.@ Finally let you off the hook, did they?"@
+`Hanepin nods and collapses upon the carpet.@
+cl a,crossfade,400
+`"Flop. I'm done for."@
+`Anyone who can say that much must have a little energy left.
+\
+ld c,"tachi/souka_t04",crossfade,400
+`"Good work.@ Glad you got through the job, starting on it the minute you got back."@
+`"Yes. Thanks, Soka.@ I want tea too."@
+`"There you go again. Leave my tea alone if you can't even drink it.@ ...What kept you so busy, anyway?@ The festival's over. What else is there to drag you in for?"@
+cl a,crossfade,400
+`"Well, listen to this."@
+`Hanepin pours Soka's tea into her own cup and begins her story.
+\
+ld c,"tachi/hane_t01",crossfade,400
+`"You know how they're doing over the dorm?@ Well, they decided it'd be a good time to get rid of the mailboxes.@ From now on we've got to give our letters to the people at the front desk."@
+`"[line=11]"@
+`Wait, Hanepin.@ No one told me this.
+\
+`"I guess it was all decided at the last minute. There were letters left in the boxes from before winter break.@ One of the older girls asked me to sort them. All by myself."@
+br
+cl a,crossfade,400
+`[line=4]Oh.@ She did look as if she was sorting things at night, now that she mentions it.
+\
+ld r,"tachi/souka_t02",crossfade,400
+`"That's the first I've heard of it.@ So if they're doing away with the system, all the dormitory mailboxes are gone?"@
+ld l,"tachi/hane_t04",crossfade,400
+`"Yep.@ And the teachers will check every letter from now on, one by one. Family, friends, everybody.@ They'll check the name and address, and contact the person to make sure.@ That's what you call invasion of privacy, right?"@
+`Pleased with the phrase "invasion of privacy," Hanepin raises one finger proudly.
+\
+`"So that's what you've been sorting. ...@Hold it.@ What happened to the letters with no name or address?"@
+`"They were supposed to go in the trash.@ But that seemed so mean. I made sure everyone got theirs back."@
+`Our roommate sounds prouder still.
+\
+br
+br
+br
+br
+br
+br
+br
+`"[line=4]Ah."
+\
+`"I worked really hard, you know.@ Gave up my whole winter break and stayed in the dorm for it."@
+`‘Aren't I good?’@ She sticks out her chest, pleased as anything.@
+ld r,"tachi/souka_t05",crossfade,400
+`"...Wait.@ How do you know who sent a letter with no name or address?@ There were violet envelopes in there. Nothing written on them at all!"
+\
+br
+br
+br
+br
+br
+br
+br
+`"[line=6]Oh."
+\
+ld l,"tachi/hane_t02",crossfade,400
+`"I looked inside, of course.@ I think I knew Shijo by her handwriting.@ Yours was blank, Akiha, but I remembered you doing something with a violet envelope, so I gave it back.@ It was on your desk, right?"
+\
+br
+br
+br
+br
+br
+br
+br
+`"[line=6]This was all your fault?!"
+\
+wave se_23
+bg #ffffff,crossfade,%smooth
+wait 100
+bg "bg/bg_72a",crossfade,%smooth
+quakex 3,250
+`I crack Hanepin over the head with the toe of my slipper.@
+`"That's awful!@ Akiha, you brute!"@
+`Hanepin bursts into tears.@
+`...What an idiot. I'm the one who ought to cry.
+\
+ld r,"tachi/souka_t05",crossfade,400
+`"Oh, she did say she had something to tell you, first thing when she got back.@ So that's what she'd forgotten."@
+ld l,"tachi/hane_t02",crossfade,400
+`"No, silly,@ that was something else.@ I was here over New Year's when a nun came by and asked if I knew Akiha Tohno.@ I said you were my roommate, so she gave me a letter to give you."
+\
+br
+`[line=4]Silence falls once more.
+\
+`"...Hanei."@
+ld l,"tachi/hane_t01",crossfade,400
+`"Oh, I remember now!@ Here, Akiha. This is for you."@
+`Hanepin rummages through the disaster on her desk and digs up a letter.
+\
+br
+`[line=4]The letter is, well[line=3]@
+br
+`from precisely the person I expected.
+\
+bg "bg/bg_95",crossfade,800
+`...It's brief. Barely two lines.@
+`One sentence says that his treatment is complete.!w1000Then something ridiculous about going back to her own country for a year or so, and leaving him in my hands till then.
+\
+`"[line=13]"@
+`My mind goes so blank I couldn't tell you what I thought.@
+`If a feeling takes shape at all, it's this.@
+br
+`"Why'd it have to be her who helped me?"@
+br
+`That's all I can think about. That woman who calls herself my brother's upperclassman.
+\
+bg "bg/bg_72a",crossfade,800
+`"Tohno...?"@
+`Soka's voice brings me back to myself.@
+`I thrust the letter into my pocket and rise.@
+`"[line=4]I'm going home.@ I might not come back. You'll have to take care of things here."@
+`"What?@ Hold on. Going home as in going home for good? Not just a visit...?"@
+`Ignoring Soka's alarm, I begin gathering my belongings.
+\
+`[line=4]And then[line=3]@
+`In the mirror, there's Akiha Tohno, with her not-quite-long-enough hair pinned up.
+\
+`"[line=11]"@
+`My mind goes blank again.@
+`...Or maybe I've just come to my senses, like myself again.@
+`First thought: I can't let him see me with my hair like this.@
+`Second thought: that idiot's going to turn up like nothing happened, after making me wait all this time. And I'm going to be furious with him. Or something like that.
+\
+`"[line=8]Hm."@
+`...Yes. Now I truly am growing angry.@
+`After all that worry he's home already?@
+`And that's how he tells me? With a letter like this? Leaving it to that woman, of all people. The blockhead...!
+\
+ld c,"tachi/souka_t02",crossfade,400
+`"[line=11]"@
+`"...Tohno, who cares how you look?@ A little imperfection does someone like you good.@ ...Sure, we'll miss you. But if that's the most important thing to you[line=3]"
+\
+`"[line=8]I won't."@
+`"Right, don't let it stop you, just go[line=3]wait, what?"@
+`"I won't go home.@ I don't like the idea of dropping everything and running.@ He's kept me waiting long enough. Now it's his turn.@
+`Every once in a while[line=3]my brother ought to worry about me and come to see me for a change. Otherwise it's hardly fair."
+\
+ld c,"tachi/souka_t03",crossfade,400
+`"[line=14]"@
+`Soka's mouth starts to curl into a smile.@
+`She gives one small laugh, then[line=3]
+`"Oh, you're something else, Tohno!"@
+`She clutches her stomach and erupts into laughter, exactly as she did last night.
+\
+cl a,crossfade,400
+ld c,"tachi/hane_t01",crossfade,400
+`"Oh, dear.@ I think Soka broke.@ She hardly ever laughs, and now she's done it two days in a row."@
+`"[line=3]Good for her.@ It'd be bad for her balance if she never laughed."@
+`"You're laughing too, Akiha. Yep, that's you all right.@ Akiha from before you changed schools."@
+`Hanepin grins with delight.
+\
+`"Am I?@ Then look at us. All three laughing our heads off.@ Ha ha, what would people think if they saw us?"@
+`"They wouldn't think anything.@ It's normal. It's a day off, and we're all here drinking tea.@ You and Soka and me. We're all the same."@
+`Hanepin smiles with unfeigned happiness.@
+`That's normal too.@ She's always smiling that happily.@
+cl a,crossfade,400
+\
+bg #000000,crossfade,800
+bg "bg/ima_04",crossfade,800
+`"[line=3]Heh.@ Hee hee... Ahahahahaha."@
+`She's so matter-of-fact about it, I can't help laughing out loud.@
+`It feels better than I'd expected. All the things I was thinking a minute ago suddenly don't seem to matter.@
+`Me, waiting.@
+`The roommates I'd left, who were still themselves when I came back.@
+`Being so afraid of getting used to waiting that I went and tried to give some foolish wish a shape. Like a girl in love.@
+`And that warmth in my chest I'd held on to through all those sleepless nights.
+\
+`Mine is a greedy wish.
+`I wanted him to come home. But that would never be enough for me.@
+`It was never a wish the Seven Mysteries could grant. And I think what I was wishing for was something else all along.@
+`...Put it bluntly and there's nothing very romantic or girlish about it.@
+`Wanting him for myself. Isn't that less a wish than an ambition?
+\
+br
+br
+br
+br
+br
+br
+`[line=4]Anyway. Spring.@
+`After winter deepens, after it snows, after the last of the frost is gone.
+\
+br
+br
+br
+br
+`When my hair's grown back, and I can't stand to wait any longer, I'll go back to the mansion.@
+`By then he'll have had his share of impatience,!w1000 I'm sure, and he'll be watching for me at the gate, thinking any minute now[line=4]
+\
+bg #000000,crossfade,1500
+playstop
+!w3000

@@ -1,0 +1,72 @@
+monocro off
+wavestop
+bg #000000,crossfade,1500
+br
+br
+br
+br
+`I wake, a little dizzy.@
+`Same as always. I take a deep breath and see a jet-black crow outside the window.@
+`I shake it off and start for school. A hearse goes by on my usual road.
+\
+bg "bg/ima_05",crossfade,1500
+play "*13"
+`[line=4]The sky was so bright I could hardly see.@
+br
+`Sun fierce enough to burn the skin.@
+`Dry wind against a body already damp with sweat.@
+`White heat rising from the asphalt,!w900
+`the shadows of trees in full leaf, stuck fast to the road.@
+`All of it telling me summer was nearly here.
+\
+`The signs of summer give me a lazy nudge in the back.@
+`I remember last year's heat and I've had enough already. At the same time, I keep thinking maybe something fun will happen. Same as every year.@
+br
+`I wipe my forehead and look up.@
+`The sun is blazing overhead.
+\
+`School's almost out. I ought to think of some things to do this summer.@
+`The days and months go by in no time. There's only one of this summer, so if I want to enjoy it I'd better get ready now.
+\
+br
+br
+br
+br
+br
+`[line=5]Now.@
+br
+`This year's suffocating summer is just about here[line=4]
+\
+bg #ffffff,crossfade,1500
+playstop
+bg "bg/bg_23a",crossfade,400
+`"And with that stirring thought, Shiki Tohno had made exactly zero plans for summer. Period."@
+play "*14"
+`I stretch my back and groan, muttering nonsense.@
+`It's too early for the summer slump, but lately my head and my body both seem to have given up trying.
+\
+`"Summer vacation... Looks like another hot one."@
+`I stifle a yawn as I walk my usual route to school.@
+`All I can think is how nice the futon would feel if I put it out in the sun today.@
+`...Look at me. Biggest event in a student's life coming up and this is all I've got.@ Days of studying for finals have wrung the fun right out of me.@
+`"[line=3]Well, today is the last of it!"@
+`Last day of finals. Only two subjects left.@
+`Get over this one last wave and tomorrow I can put my futon out without a care in the world.
+\
+bg #000000,lcartain,800
+!w300
+bg "bg/bg_24a",lcartain,800
+`I reach the usual intersection.@
+`Brakes shriek. I look up and see a dump truck sliding down the road.@
+`"[line=12]"@
+`There's no one in front of it.@
+`There's no light or anything. The driver's got the brakes on as hard as they'll go, trying to slow down.@
+`"[line=11]"@
+`Before I can think, what's going on, something in my body says, look out.
+\
+playstop
+`My legs move.@
+`Same as always, I'm about to jump straight in front of the thing without thinking, when[line=3]@
+`"Morning, Shiki[line=4]!"@
+`Instead, I get a greeting way too cheerful for the occasion.
+\

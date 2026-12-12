@@ -1,0 +1,73 @@
+monocro off
+wavestop
+bg "bg/bg_18a",notrans,0
+play "*14"
+`Hmmmmmm.@
+`Right. I'd been told I needed to average at least seventy on finals or my whole winter break would go to makeup classes.@
+`"—Ciel, the truth is..."@
+ld c,"tachi/cel_t01a",crossfade,400
+`"Yes. You've come to study for your exams, just like yesterday."@
+`"Ugh... Well, yes.@ You're the only one I can count on. Take pity on the poor guy a year below you and give him his vacation back."@
+`I bowed my head. Have mercy.
+\
+ld c,"tachi/cel_t04",crossfade,400
+`"Oh, don't worry about that. It's good review for me too.@ One day of sitting down and studying properly isn't so bad."@
+`Ciel smiled and told me not to worry.@ Oh, she was so much more dependable than certain antisocial vampire princesses and girls at fancy schools who learned who knew what.
+\
+ld c,"tachi/cel_t01a",crossfade,400
+`"Shall we begin?@ It's only just ten, so we can call everything before lunch round one."@
+`"Oh, I like the sound of that.@ If it's a contest, I can really focus."@
+ld c,"tachi/cel_t04",crossfade,400
+`"Hee hee. I thought you'd say that. I got us last year's second-term finals.@ Let's see what we can do with the textbooks open."@
+`Ciel produced a stack of exam papers from her bag.@
+`...Trust our shadow student council president. There was no telling what she could get her hands on, or where.
+\
+`"Ten subjects. Let's see how far we get in two hours.@ Then we'll add up the grades and whoever scores lower gets to make lunch."@
+cl a,crossfade,400
+`Ciel busily began setting everything up.@
+`...This was going somewhere I hadn't expected. But I got to study with Ciel, so who was I to complain?
+\
+bg #000000,tshutter,1500
+playstop
+!w1000
+bg "bg/bg_18a",tshutter,1500
+play "*4"
+ld c,"tachi/cel_t01a",crossfade,400
+`"Hm, hm.@ If this were boxing, I'd call it a third-round knockout."@
+`"Ugh... If I can't get a decision, at least call it three knockdowns."@
+ld c,"tachi/cel_t12",crossfade,400
+`"Oh, fine by me.@ Either way, you're making lunch, Tohno."@
+`"..........................."@
+cl a,crossfade,400
+`[line=8]That was underhanded.@
+`Come to think of it, I was never going to win that, was I?
+\
+`"...Fine!@ I'll make such a good lunch you'll go, 'Ohhh, why didn't I lose?' Just you wait!"@
+ld c,"tachi/cel_t12",crossfade,400
+`"Hmm. You're right.@ I do have regrets.@ With a score like that, it's hardly fair if you only make lunch. You ought to make dinner too.@ But you only know how to cook noodles, Tohno. Twice in one day and I'll have no strength left."@
+`"Kh...!@ You're a demon! A demon, Ciel!"@
+ld c,"tachi/cel_t04",crossfade,400
+`"Oh no, it's just the result of the match.@ I'll regret it, but for some of your cooking, Tohno, I can go one day without curry rice."
+\
+`...Ugh. She'd trapped me.@ Ciel must have proposed the contest intending from the start to make me cook dinner too.@
+`"...All right, I understand!@ I'll take care of dinner and even a late-night snack, so you're helping me study all day!"@
+`"Oh, now you're talking, Tohno!@ At this rate you'll get your whole break back. We should go somewhere for a day!"@
+`...Ciel was strangely energetic.@
+`A whole day studying sounded pretty grim once I thought about it. But she was giving up her day for me. I couldn't very well complain.
+\
+`"Sounds good.@ If I get out of those classes, you can talk Akiha into it.@ I'll be hiding at Arihiko's that day."@
+ld c,"tachi/cel_t08",crossfade,400
+`"Oh... Right. We had a bigger problem than the exams, didn't we?"@
+bg #000000,lcartain,1500
+`Leaving Ciel sighing in the room, I moved to the kitchen.@
+`...A weird way to spend a day off, but I might have fun anyway.@
+`I might not return until morning, but Akiha could hardly object if we had been studying.
+\
+`—Now then.@
+`Ramen for lunch, pasta for dinner, udon before bed. I'd just settled it in my head when something else occurred to me.@
+`"Ah, I'm too soft.@ Or just too sweet on her."@
+`...Yeah. Way too soft.@
+`After everything, I was still thinking I could make the udon curry-flavored. Just to say thanks[line=4]
+\
+playstop
+!w2000

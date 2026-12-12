@@ -1,0 +1,165 @@
+bg "bg/ima_31a",notrans,0
+bg "bg/ima_31b",crossfade,1500
+waveloop se_25
+!w3000
+bg "bg/ima_31c",crossfade,1500
+br
+br
+br
+`Night fell.@
+`The day's stifling heat was scarcely a memory now. Dusk had passed, lonely somehow, and there was just enough warmth left in town to bring out a light sweat.@
+`A dry breeze cooled the sweat on my skin.@
+`After sundown, summer began to lose its colors. In the night you could hear autumn's quiet footsteps approaching.
+\
+wavestop
+bg #000000,crossfade,1500
+`I invited Hisui to the festival.@
+`Tonight was the fireworks display, with festivals all over town.@ I picked the shrine on the outskirts. It was the closest we could get to the fireworks.@
+`The shrine overlooked the town from a hill. With fields on every side, it wouldn't be as crowded as the festivals in town.@
+`I thought Hisui might actually enjoy herself there without having to worry about the crowds.
+\
+bg "bg/bg_106",crossfade,1500
+play "*8"
+`We walked along a path between the rice fields.@
+`We could hear the festival music in the distance.@ Not ahead of us. Behind us.@
+`In the summer breeze, with the insects calling, we walked away from a festival that had barely begun.
+\
+ld c,"tachi/his_nt03",tshutter,800
+`"Master Shiki,@ you still have time to go back, if you would like.@ I can manage the walk to the mansion by myself."@
+`"It's fine. If you're going home, so am I.@ I said we'd go together, and I had plenty of fun while we were there."@
+`"...I'm sorry.@ It's my fault the festival was spoiled."@
+cl c,crossfade,400
+`Hisui followed behind me, looking downcast.
+\
+`The festival was on the shrine grounds.@
+`We'd been there about half an hour, swept along in the crowd, when Hisui went pale.@
+`She wasn't used to crowds, and it must have caught up with her. She said she was going home and asked me to stay and enjoy the festival on my own.@
+`...I wasn't about to let her do that. It wouldn't have been any fun on my own, either.@
+`Which was how we both ended up heading home before the first firework went up.
+\
+ld c,"tachi/his_nt03",crossfade,800
+`............@
+`Hisui walked on, her face downcast. She must still have felt she'd let me down.@
+`"Hisui, are you still worrying about it?"@
+`"...Yes.@ You were kind enough to ask me, Master Shiki, and all I've done is cause you trouble.@ ...I should have stayed at the mansion and waited for you to come home."@
+`"You didn't cause me any trouble.@ In fact, this year's festival was the most fun I've ever had.@ ...Though if you didn't enjoy yourself, I suppose I'm the one who should apologize."@
+cl c,crossfade,400
+`[line=7]@
+`Hisui put a hand to her mouth.
+\
+`"Sorry, Hisui. I've wanted to go to a festival with you ever since I was a kid, and I pushed it.@ If anyone's been a nuisance, it's me."@
+`"No, no, that isn't— That isn't true at all."@
+`"Okay.@ So did you have fun?"@
+`I drew level with Hisui and looked into her face.@
+`............@
+`For a moment Hisui held back whatever she had been about to say. Then—!w1000
+ld c,"tachi/his_nt04b",crossfade,400
+`"—Yes.@ I enjoyed myself as well, Master Shiki."@
+`She said it with a gentle smile.
+\
+cl c,crossfade,1500
+br
+`[line=4]And so the two of us walked on between the fields.@
+br
+`The farther we got from the shrine, the quieter the path grew. Soon there was nothing but insects in the dark.@
+`Dirt underfoot instead of pavement. Just the two of us walking.
+\
+`"...@You know, a walk like this..."@
+`"...has a charm all its own," I murmured as I stretched.@
+`My stretching must have struck her as funny. Hisui gave a little laugh.@
+ld c,"tachi/his_nt04",crossfade,400
+`"Yes.@ I like this too."@
+`...Her hair swayed in the breeze.@
+`A smile that might vanish any second and stay with me forever.@
+`I'd seen that smile. I didn't need anything else.
+\
+cl c,crossfade,400
+`"Hisui,@ how about fireworks when we get home?@ We could pick up some sparklers on the way."@
+`"...All right.@ But nothing too out of the ordinary, please.@ It would be dreadful if the woods around the mansion caught fire."@
+`"Ha, don't worry, don't worry. I won't buy anything flashy."@
+`We continued down the road, laughing together.@
+br
+playstop
+`[line=3]If only this path could go on forever.@
+br
+`I looked up at the sky and spent a moment on that idle thought.
+\
+ld c,"tachi/his_nt03",crossfade,400
+`"Master Shiki...?@ Is something wrong? You stopped so suddenly."@
+`"Oh—no, I just don't want this to end quite yet.@ The path ends up ahead, right?@ Then we're back in town like any other night.@ ...It's a festival, after all. I just wanted a little more of this."@
+`............@
+`"No, I didn't mean it that way.@ There's fun to be had back at the mansion, too. It's not that I don't want to go back.@
+`It's just, well[line=3]that's another summer over."@
+`"...Yes.@ Summer will be over soon."
+\
+`We stood there between the fields, caught for a moment in that quiet sadness.@
+waveloop se_40
+bg #ffffff,crossfade,400
+bg "bg/bg_106",crossfade,400
+`And then—@
+`Up went the parting salute to that sweltering summer.@
+br
+`"[line=4]Ah."@
+`"Hisui, look! The sky!"@
+`We looked up together at a sky full of stars, the fields all around us like a sea.
+\
+bg #ffffff,crossfade,400
+bg "bg/bg_108",crossfade,400
+`[line=7]@
+`A sharp intake of breath.@
+`...They were going up almost beside us. Nothing like watching them from town.@
+br
+`A profusion of colors.@
+`The blasts that shook our eardrums.@
+`Flowers of fire opening in the dark, bursting, dying away.@
+`More shooting stars than anyone could count.@
+`One instant inside a red Milky Way.
+\
+`"—It's... beautiful."@
+`I answered Hisui with only a nod.@
+`The fire that colored the sky would last only this one night.@
+`And yet the moment was too beautiful ever to forget.@
+`I'd looked up at that false eternity every year.
+\
+`"...Master Shiki, I..."@
+`"Yeah. Let's make this our festival.@ We can stay right here till the fireworks are over."@
+`[line=7]@
+`"Yes," Hisui answered.@
+`We didn't even sit down. We stood in the road together and watched those lights flicker.
+\
+`[line=5]Surely this too would last only a moment.@
+br
+`Like those stars that flare, vanish, and flare again.@
+`Just as the two of us could not remain this way forever, this sight too would someday end.@
+`A false eternity. All it meant was that I wouldn't forget, that I couldn't forget.
+\
+`But that was all right.@
+`Maybe if you piled up enough ordinary days, enough moments that shone like this, even something false could turn real someday.@
+`...No, no. What does any of that matter?@
+`I was happy now, here like this. I could leave the hard questions for later.
+\
+wavestop
+play "*9"
+`"—Yes.@ It really is beautiful."@
+`I murmured it without really thinking and drew Hisui's shoulder close against mine.@
+`............@
+`Hisui said nothing. She just put her hand over mine.@
+`I answered with my fingers, and kept looking up at the stars with her till the end.
+\
+bg #000000,crossfade,1500
+`Fireworks rise.@
+`The hot summer ends.@
+`But when the seasons come round, sometimes you get to meet again.@
+`So maybe there's nothing to regret about saying goodbye after all.
+\
+br
+br
+br
+br
+br
+`[line=4]And so the long, long summer ended.@
+br
+`Well, then. If we meet again,@
+br
+`next summer, too, with you.
+\

@@ -1,0 +1,164 @@
+playstop
+monocro off
+wavestop
+bg #000000,crossfade,1500
+!w1000
+bg "bg/ima_22",crossfade,1500
+`...Which is how I ended up helping out at the movie theater and planetarium.@
+`Helping out, in this case, means a lot of sitting around.@
+`Mostly I change the reels and tell people when it's time to clear the seats.@
+`The girls do the narration for the planetarium after the film. I just sit here staring at the screen.
+\
+play "*15"
+bg #000000,crossfade,800
+br
+br
+br
+br
+br
+br
+br
+`[line=4]You would betray us...!?
+\
+bg "bg/ima_22",crossfade,800
+`Oh.@ End of the feature. Here comes the trailer.@
+`A man who looks as grand as a lord is up on the screen. He's writhing, riddled with bullets.
+\
+bg #000000,crossfade,800
+br
+br
+br
+br
+br
+br
+`[line=4]What nonsense.@
+`[center]There was never any trust between us.
+\
+wave se_39
+!w500
+wave se_39
+bg "bg/ima_22",crossfade,800
+`Ka-boom. Ka-boom.@
+`The shotgun roars.@ There goes his lordship's face.@ And out of him come birds, birds, birds.@
+`...Aren't bats supposed to come flying out when that happens?
+\
+bg #000000,crossfade,800
+br
+br
+br
+br
+br
+br
+br
+`[line=3]Well?@ Why do you want revenge, vampire?
+\
+bg "bg/ima_22",crossfade,800
+`The scene changes completely.@
+`We're in a room at a seedy inn. A young man who looks crooked through and through asks the question.@
+`After a brief pause, the man he addressed replies, "Who knows?"
+\
+bg #000000,crossfade,800
+br
+br
+br
+br
+br
+br
+br
+`[line=3]I don't know.@ I'm not supposed to think about that.
+\
+bg "bg/ima_22",crossfade,800
+`The door slams shut.@
+`The crooked young man gives a bored look, then flings his knife straight at the camera.@
+`Whish. Thunk.@
+`A black curtain drops over the picture. Up comes a title: 2Day.
+\
+bg #000000,crossfade,800
+br
+br
+br
+br
+br
+br
+`[line=3]It's like a copier.@ The original's the only one that comes out right.@ Even they're no exception.
+\
+bg "bg/ima_22",crossfade,800
+`The youngest Ancestor—something resembling a padlock—is speaking.@
+`No one stands opposite it.@
+`We're watching a padlock talk. Why would there be anybody listening?
+\
+bg #000000,crossfade,800
+br
+br
+br
+br
+br
+br
+`[line=3]Every other True Ancestor is a dud.@ There can only be one genuine article, right?@ It called itself the Ultimate One, after all.
+\
+br
+br
+br
+br
+br
+br
+br
+`[line=3]It appears we have fallen neatly into the trap.
+\
+bg "bg/ima_22",crossfade,800
+`A man in a priest's vestments murmurs.@
+`Before him stands a woman in a cassock like his.
+\
+bg #000000,crossfade,800
+br
+br
+br
+br
+br
+br
+`[line=3]There are six Ancestors, counting myself.@ The conditions couldn't be better.@ With this[line=4]the Authority of the Six Kings will activate.
+\
+bg "bg/ima_22",crossfade,800
+`Black wind howls and the picture changes again.@
+`Some little words I can barely read float up. Then BAM!@ Up comes the title in all its glory.
+\
+bg #000000,crossfade,800
+br
+br
+br
+br
+br
+`The screwball supernatural saga is back, now with even more nonsense!@
+`Ready for this?@ Twenty hours per heroine, and an estimated hundred hours of play in all!@
+`Now get out there and collect every last Mini Medal!
+\
+!w1000
+br
+br
+br
+br
+br
+br
+br
+`[center]TSUKIHIME 2!w1000 / THE!w1000 DARK!w1000 SIX
+\
+br
+br
+br
+br
+br
+br
+br
+`[center]NO PLANS TO MAKE IT. NONE WHATSOEVER!
+\
+playstop
+bg "bg/ima_22",crossfade,1500
+`Da-da-da-DAAA! The music hits its big finish and the picture stops.@
+`The first afternoon screening ends, and the audience files out to make way for the next crowd.@
+`"............Haaah."@
+`Two screenings to go.@ Boring, no question. But there are worse ways to pass the time till the afterparty.
+\
+bg #000000,crossfade,1500
+`...Still. If you keep pulling stunts like this, don't come crying to me...
+\
+!w3000

@@ -1,0 +1,236 @@
+bg "bg/ima_31a",notrans,0
+!w2500
+waveloop se_25
+!w2000
+bg "bg/ima_31b",crossfade,1500
+br
+br
+br
+br
+`I could hear the insects.@
+`The day's heat had been blinding. It eased a little once the sun went down.@
+`Was summer nearly over, then?@
+`A cool, gentle breeze had sprung up around dusk. There was something festive in it, and something lonely.
+\
+wavestop
+play "*8"
+bg "bg/bg_48b",crossfade,800
+`[line=3]"Let's go to the festival." I was the one who said it.@
+br
+`Late August. Tonight was the fireworks display.@
+`The shrine out at the edge of town was holding a festival for the fireworks.@ If you lived here, the whole thing was practically a rite of summer.@
+`...Except, I suppose, if you were a Tohno.@
+`Pride in the family name, maybe. The Tohnos didn't go to town festivals.@
+`Ever since we were little, all Akiha and I did was watch the fireworks from far away.
+\
+`Or at least that was how it was until I was eight.@
+`Shiki Tohno went to live with the Arimas. For me, the festival at the shrine became the way summer ended.@
+`Akiha was left at the mansion to watch the distant fireworks on her own.@
+`Perhaps that was why.@
+`That must be why I wanted to take her to the shrine. She'd lived here all this time and never been to the festival.
+\
+`"[line=6]Even so..."@
+`She was late.@
+`It had been a whole hour since she'd asked me to wait outside.@
+`I did not mind waiting, but if we did not leave soon, we would miss the fireworks.@
+`"..."@
+`I paced round and round the garden.@
+`I'd begun to wonder if she was ever coming when[line=3]
+br
+`"Sorry to keep you waiting, Brother."@
+br
+`Akiha's voice came from behind me.
+\
+`"Hey, don't just say "sorry to keep you waiting."@ You knew when it started. If you needed time to get ready, you should've started earlier and[line=5]"@
+ld c,"tachi/aki_nt05",lshutter,800
+`...Started. Earlier. Getting ready. Yes.@
+`"Yes?@ What is it, Brother?@ You look like you've seen a ghost in broad daylight."@
+`"Ah[line=7]no. You said sorry. It's fine."@
+`My heart gave a thump. I looked away as if that could hide it.
+\
+`"Anyway, Akiha[line=3]what did you do with your hair?"@
+`"My hair?@ I did it differently to go with the yukata, that's all. Is something wrong with it?"@
+`Akiha smiled as she asked.@
+`"You i[line=4]"@
+`Idiot, of course not...!@ I had to bite back the urge to shout it.@
+`I mean, if it didn't suit her, I wouldn't have asked.@
+`It was just, well.@ I suppose she looked so pretty I hardly knew her, and it slipped out[line=3]
+\
+ld c,"tachi/aki_nt06",crossfade,400
+`"Brother?@ You've been acting strangely for a while now.@ ...I don't even want to ask this, but you're not going to cancel on me now, are you?"@
+`And just like that, the pretty smile was gone and the usual prickly Akiha was back.@
+`"Oh, no. It's nothing.@ I had a moment of weakness, that's all."@
+`Thanks to that, I got the words out in one piece.
+\
+`"Hm.@ A moment of weakness for what, exactly, Brother?"@
+`"Ha ha. Isn't it obvious?"@
+cl c,crossfade,400
+`I pointed toward the distant sky.@
+`The sun, halfway below the horizon.@
+br
+`In short—@
+`What I meant was, this time of year you could blame most lapses on that goddamn hot sun.
+\
+bg #000000,lcartain,800
+!w1000
+bg "bg/bg_103",crossfade,1500
+`The stairs up to the shrine.@
+`People bound for the festival climbed all around us.@
+br
+`Clack, clack. Clack, clack.@
+br
+`Akiha's light footsteps.@
+`Festival music drifted down from the shrine, still some distance above.@
+`The dry breeze cooled our perspiring bodies a little.
+\
+ld c,"tachi/aki_nt05",crossfade,400
+`"Huh. I never knew this was here.@ I'd always wondered what that hill was doing there."@
+cl c,crossfade,400
+`Akiha climbed with apparent composure.@
+`It was just like her to carry herself so confidently somewhere she'd never been. But wasn't she taking longer strides than usual?@
+`I was starting to get out of breath just keeping up.
+\
+`"Hold on.@ Slow down, Akiha."@
+`I called to her farther up the stairs.@
+`Akiha spun around.
+ld c,"tachi/aki_nt06",crossfade,400
+`"Honestly, Brother, you're hopeless.@ This is what happens when you never exercise.@ Aren't you embarrassed to be out of breath after so few steps?"@
+`She had the nerve to say it while puffing harder than I was.
+\
+`"...Okay, fine. But we don't have to rush, Akiha.@ We're close enough to see the fireworks already, and the festival isn't going anywhere.@ Though I get why you'd want to get there a whole second sooner."@
+`Such a kid. I tried to tell her that with a look.@
+`"Wh— I-I'm not that excited about the festival or anything[line=3]"@
+`"Really?@ Then let's stop here.@ If all we want is the fireworks, this will be more comfortable anyway."
+\
+`"Absolutely not!@ You're coming to the festival with me, Brother!"@
+`Akiha practically sprang to attention.@
+`"Ah—"@
+`And immediately wished she hadn't said it.
+\
+`"See?@ You don't have to be so stubborn about it.@ It's a festival. We'll have more fun if we take our time.@ I'm not going to vanish on you if we slow down."@
+ld c,"tachi/aki_nt06b",crossfade,400
+`"...Hmph.@ You don't have to tell me that."@
+cl c,crossfade,400
+`But she came quietly back down to my side as she said it.@
+br
+`We went up together the rest of the way, our wooden sandals going clack, clack.
+\
+bg #000000,tcartain,1500
+!w1000
+bg "bg/bg_104",crossfade,800
+br
+`The shrine grounds were another world.@
+br
+`Stalls of every size, each lit up in its own way.@
+`A crowd nearly spilling off the path, and the old familiar festival music.@
+`Lanterns hung here and there, glowing softly. It was night on the shrine grounds, and somehow it wasn't night at all.
+\
+`"..."@
+`No sooner had Akiha reached the top than she seemed to catch her breath.@
+`But I did not think the crowds and lights had simply overwhelmed her.@
+`We weren't kids anymore. We went to school.@ By now we knew there were plenty of ways to have a good time.@
+`A festival like this wasn't going to make either of us stare like a kid again.@
+`No, Akiha had caught her breath because[line=3]because something she'd dreamed about as a child had come true. That must have been it.
+\
+`"..."@
+`It was the same for me.@
+`A wish from eight years ago.@
+`Akiha, Hisui, and Kohaku.@
+`I'd wanted all of us to play together at the shrine on the hill. The wish had come true, but much too late, and not the way I'd imagined.
+\
+ld c,"tachi/aki_nt05",crossfade,400
+`"Well then, Brother."@
+`She let out a breath as if she were just waking up.
+`"Shall we go have some fun?@ Let's see... How about that stall first?"@
+`Akiha was every bit her poised self again.@
+`"Of course.@ We're visiting every stall before the fireworks start."@
+`I took her hand and ran.@
+br
+`[line=5]The place was bursting with life.@
+`And there, we had as much fun as we knew how.
+\
+bg #000000,lcartain,800
+playstop
+!w1000
+bg "bg/bg_105",crossfade,800
+waveloop se_40
+`Fireworks rise.@
+`Crack, crack. The sky lit up in the dark.@
+`All that splendor meant the festival was nearly over.@
+`Flowers for an instant. They blaze so beautifully, and that's precisely why their lives are short.@
+`[line=4]Summer ends.@
+`It had been so hot for so long. Then the heat went out of it without a trace, and the next season came.@
+`The memory of a summer, like heat haze.@
+`The fireworks going up were just as fleeting.
+\
+`We watched the illusion together.@
+br
+`"[line=4]It's a little frightening, isn't it?"@
+`Akiha said it suddenly, under her breath.
+\
+`"What is?"@
+`Flowers of fire bloomed in succession.@
+`Maybe they were nearly done. Great blooms kept scattering in the smoke-white sky.@
+`"Because I'm too happy.@ I've had so much fun today that I don't want it to be tomorrow yet.@
+`I had such a good time.@ Tomorrow probably won't be as good.@ If I could, I'd stay right here in today."
+\
+`"That's what frightens me," Akiha murmured.@
+br
+`Happiness now.@
+`[center]And the fear that it might end.@
+br
+`Knowing that the best time of your life can't last, exactly because it's the best.@
+`That fear—!w600
+`"You're such an idiot, Akiha."@
+`I had once felt it too.
+\
+`"Oh.@ I'm an idiot, am I?"@
+`"That's right.@ Good times don't end.@ One goes by, and another comes right along.@
+`...Even if it's a day like any other."@
+`Even when this festival ended and summer announced its passing.@
+`"If the person you want beside you is there, you can go on having a good time as long as you like."@
+`That was right.@
+`You were the one who taught me that in the dream, of all people.
+\
+`"See?@ If you want to go on having a good time, you don't have to stay in today. You have to[line=3]"@
+`"[line=4]Stay right where I am, and never let go of my own happiness. That's what you mean, isn't it?@ ...Oh.@ Well, when you put it like that."@
+`"I really am an idiot," she said.@
+`A little exasperated with herself, Akiha looked up at the smoke-white sky.
+\
+bg "bg/bg_107",crossfade,800
+`Before I knew it, we were at the festival's last moments.@
+`Fireworks went up, one grand burst after another.@
+`Violent flowers, man-made, as if they could blow this whole day away. This whole summer.
+\
+`"You know, I rather like the showy ones, Brother."@
+`"Figured you would.@ Deep down, you love a good show."@
+`"Yes, very much.@ Then next year we should run the town's fireworks display ourselves."@
+`Just like that, my little sister said something outrageous.
+\
+`"Hold on.@ Isn't that a little extreme?"@
+`"Well, that settles it. We'll be a little busy, then.@ Let's see. Does anyone in the group make fireworks...?"@
+`Akiha was already muttering to herself, lost in her dubious schemes.
+\
+`...Oh, boy.@ At this rate next year's going to be a handful, too.@
+`But they'll be good days all the same.@
+`Akiha said it was fun with me there. I felt the same way. If she was with me, that was enough.@
+`So summer could end, and this festival, which would never come quite like this again, could end with it. I had nothing to be sorry about.
+\
+play "*9"
+bg "bg/bg_105",crossfade,800
+br
+`[line=5]And now, at last, the final firework.@
+br
+`I gazed up at it with envy.@
+`Up it goes. And it's forgotten almost at once. That's a flower's fate.@
+`But if it can shine like that and then go out, maybe that's a happy moment in its own right.
+\
+br
+br
+br
+br
+br
+`So, until some other time.@
+`Even when the festival's over, let's say goodbye while it's still a happy memory[line=4]
+\
+wavestop

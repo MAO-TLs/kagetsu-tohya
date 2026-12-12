@@ -1,0 +1,138 @@
+playstop
+monocro off
+wavestop
+bg #000000,lcartain,1500
+!w1000
+bg "bg/bg_31c",lcartain,1500
+`[line=4]I reached the back alley.@
+br
+`"[line=8]"@
+`I have a bouquet in my hands.@
+`Maybe they're for the people who died here.@
+`But I don't even know their faces. I have no memories of them. What good are flowers from me?@
+`Why did I bring them? Who are they for?@
+`I still don't know what any of it means, or even what I feel. I lay the flowers down quietly.
+\
+`A footstep clicks behind me.@
+`"Pathetic."@
+`He spat the word with utter contempt.
+\
+`"...You."@
+`I turn around.@
+play "*5"
+ld c,"tachi/nanaya_t01",crossfade,1500
+`"Sentimental of you. And I should know."@
+`Had he been here the whole time? The killer wavers like a mirage.@
+`"What good will laying flowers do?@ If you mean to banish the shadow that's still in you, do it on the 'outside.'"@
+`"Do it outside, huh?@ That means—"
+\
+`"Oh? It seems you are awake now.@
+`Then you know there's no point mourning the dead here.@ This is where the living dream.@ Your dreams and the dreams of the people you know give this world its shape.@
+`You see it through your own eyes. But the people you know are vessels here, and their actual dreams seep in from the 'outside' and mingle with what's already there.@ Even you are no more than the dream others know of you.@
+`That puts this place as close to reality as it can get. ...No.@ With this much of it held in common, why even distinguish it from the outside?"
+\
+`There is not a trace of killing intent in him.@
+`Maybe he cannot exist here. His shape keeps wavering.@
+`He's only—only a projection of me, telling me things I already knew and forgot.
+\
+`"...That white vampire.@ Just as you bring her into your world, she brings you into her dreams.@
+`When the boundaries between people who know each other get muddled, their dreams reach into each other and straighten out the contradictions.@
+`Every so often, someone like you who makes use of very little of the outside makes a place like this.@ ...@A golden ratio, if you like. What one person can take in can't be too wide or too narrow.@ A world about this wide is just right for making a Second Reality."
+\
+`"....................."@
+`I see.@ If he's right, then of course—
+\
+`"Yes. The dead do not exist in this world.@
+`Dreams are the shared unconscious of the living.@ That's why nobody who's already died can take part here.@
+`Not even someone you remembered with all your strength, someone you wanted back.@
+`You could give them a bit part. Passerby A, say. The dead still can't set foot in this theater.@ You've got a part, but nobody to play it."
+\
+`So that's why I brought flowers—if only to leave something for the dead.@
+`Here, I cannot remember.@
+`One promise and one classmate, both already lost.
+\
+`"I see.@ But that leaves one contradiction."@
+`"Oh?"@
+`"Then what are you?@ You've got a lot to say for somebody who should've died a long time ago."@
+`"I didn't come from the outside.@ Under one condition, even the dead can take shape here."@
+`A shadow that did not come from the outside.@
+`Something that arose in here, with nothing real on the outside.@
+`In other words[line=4]
+\
+`"A bad dream, then."@
+`"Every actor who comes here carries one.@ Me, the crimson moon that white vampire sees, the man the priest used to be. They're all projections of the self.@ But they're only shadows. All they can do is follow the ones who cast them."
+\
+`"[line=4]But I am different.@ I cannot say whether you are special, but if you yield, you and I will trade places.@
+`I started out as another self, made out of your fear. But if I get my chance, I'm taking it.@ I'll kill you so thoroughly there's nothing left of you, and I'll[line=4]"
+\
+playstop
+bg #ffffff,notrans,0
+!w1000
+bg "bg/bg_31c",crossfade,1500
+play "*4"
+`I reached the back alley.@
+`At night this place is gloomy. By day it's almost pleasant.@
+`"[line=4]Wait. Something's weird."@
+`Wasn't I talking to someone just now?@
+`"Hey, is someone—"@
+`I turn to see if anyone's there. What I see makes me start.
+\
+ld c,"tachi/ren_t01",crossfade,400
+`"..........................."@
+`"Oh. You're—"@
+wave se_01
+`A spike of pain shoots through my temple.
+\
+bg #ffffff,crossfade,400
+bg "event/ren_e01",crossfade,400
+bg "bg/bg_31c",crossfade,400
+ld c,"tachi/ren_t01",crossfade,400
+`"You're the girl from before, right?@ ...Sorry. I remember when I see you. It's just that I've been forgetting things lately."@
+`"..........................."@
+`The girl is as silent as ever.@
+`She only gazes at me with those wide eyes.
+\
+cl a,crossfade,400
+`"Oh, right.@ Say, was someone else here until a minute ago?@ ...Um, probably a guy about my age."@
+ld c,"tachi/ren_t02a",crossfade,400
+ld c,"tachi/ren_t02b",crossfade,400
+`The girl shakes her head.@
+cl a,crossfade,400
+`"Oh. You didn't see anyone.@ ...Yeah, I guess I must have imagined it.@ Sorry for asking such a weird question."@
+ld c,"tachi/ren_t11",crossfade,400
+`...Huh.@
+`Did I say something wrong? All at once she looks miserable.
+\
+`"..........................."@
+`She stares down at the ground.@
+`...I don't know why, but it hurts to see her look so sad.@
+`"Hm?@ You seem down. Did something happen?"@
+ld c,"tachi/ren_t05",crossfade,400
+`"..........................."@
+cl a,crossfade,400
+`She looks up and gives my clothes a tug.
+\
+`"H-Hey, you're stretching my shirt!"@
+ld c,"tachi/ren_t04a",crossfade,400
+`"...What? Are you saying I shouldn't stay here?"@
+ld c,"tachi/ren_t04b",crossfade,400
+`"Okay, okay, I get it! You can stop pulling now!"@
+cl a,lshutter,400
+`The girl slowly lets go.
+\
+`"I'm heading out, then. What about you?@ Did you get lost again?"@
+ld c,"tachi/ren_t15",crossfade,400
+`"[line=10]"@
+cl a,lshutter,400
+`"Ah—wait!"@
+`She doesn't stop. She runs off toward the main street.@
+`"...There she goes.@ She really is like a cat."@
+`Still muttering, I head for the main street myself.@
+`"Oh."@
+`Right.@ There's something I'm supposed to do every time I see her.@
+`"[line=4]Damn it. I missed my chance to ask her name again."@
+`...@At this rate, getting to talk to her will be a dream inside a dream.
+\
+bg #000000,crossfade,1500
+playstop
+!w1000

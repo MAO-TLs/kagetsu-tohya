@@ -1,0 +1,16 @@
+monocro off
+wavestop
+bg "bg/bg_14a",notrans,0
+play "*4"
+`For a second I did think about having a look around while she was out. A terrible idea, obviously.@
+`It had been a year, and she'd put a few things in the apartment that used to be empty.@ Wanting to know what she liked now was pure intellectual curiosity. Obviously.
+\
+`"[line=4]What am I, an idiot?@ I could look around just as easily when Arcueid is here."@
+`Rummaging around while somebody's out is rude. And this was Arcueid's place.@ It wouldn't surprise me if there was something in here that could kill me on the spot.@
+`"Home, home.@ I'll ask Kohaku to make me some taiyaki."@
+`Think of something sweet. Cut the other sweet temptation off at the root.@
+`Oh. Now I genuinely wanted taiyaki...
+\
+bg #000000,lcartain,1500
+playstop
+!w2000

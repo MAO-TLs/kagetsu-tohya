@@ -1,0 +1,12 @@
+monocro off
+wavestop
+bg "bg/ima_05",notrans,0
+play "*14"
+`"...I guess I'll head home for now."@
+`Kohaku was probably making lunch. On a day off, at least, all four of us ought to sit down together.@
+`"Well, I suppose that cleared my head."@
+`Right. I took a deep breath and headed back to the mansion.
+\
+bg #000000,lcartain,1500
+playstop
+!w1000

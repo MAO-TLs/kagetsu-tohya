@@ -1,0 +1,19 @@
+bg "bg/bg_06a",crossfade,800
+play "*14"
+wave se_03
+ld c,"tachi/osiete",tshutter,800
+wait 1500
+cl c,tshutter,800
+ld r,"tachi/tiel_t04",lshutter,800
+`"Hello, everyone.@ It's third period, and our special lessons have finally brought us near the heart of the story.@
+`You haven't got much farther to go now.@
+`One last push. Come on, you can do it!"@
+ld l,"tachi/neko_t01a",crossfade,400
+`"Mm-hm. Bet you're thinking, how on earth did I get this far?@ Doesn't asking for help make your heart go thump?"
+\
+cl l,crossfade,400
+`"[line=2]I suppose. With you around, my heart doesn't go thump—my brain goes bang.@
+`...Anyway, enough of that. Let's get right into it.@ We're at the climax. No time to leave anybody hanging.
+\
+`Now then, today's lesson is[line=3]"
+\

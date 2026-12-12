@@ -1,0 +1,59 @@
+monocro off
+wavestop
+bg #000000,lcartain,1500
+play "*14"
+bg "bg/bg_24a",lcartain,1500
+`I made my way to the intersection.@
+`Not many cars for just after noon. Not a person in sight.@
+`"Now, what am I supposed to do...?"@
+`I stood there by myself, looking at nothing in particular. I had nowhere I meant to go.
+\
+`I watched the road without really paying attention. A dump truck was coming toward me. It looked familiar.@
+`"Oh. Bet he's about to hit the brakes."@
+`And just as I said that, like it was none of my business,@
+bg "bg/bg_24b",crossfade,400
+bg "bg/bg_24a",crossfade,400
+`the truck went past me. Brakes screamed, and it skidded down the road.
+\
+play "*5"
+bg "bg/bg_24b",crossfade,400
+bg "bg/bg_24a",crossfade,400
+`"[line=4]Huh?"@
+`Something about that just now.@
+bg "bg/bg_24b",crossfade,400
+bg "bg/bg_24a",crossfade,400
+`"[line=4]Wait a minute."@
+`It had happened before. Of course it had.
+\
+bg #9c0120,crossfade,1500
+`[line=4]Before I could even think to ask what it was,@
+br
+!w700
+`[line=4]my body had known: danger. That was it.@
+br
+!w700
+`[line=4]Yes.@
+br
+!w700
+`[line=4]That was it.@
+br
+!w700
+`[line=4]The one and only thing I had forgotten in this world.
+\
+bg #000000,crossfade,1500
+playstop
+!w1000
+bg "bg/bg_24b",crossfade,1500
+play "*14"
+`I made my way to the intersection.@
+`Not many cars for this time in the evening. Not a person in sight.@
+`"Now, what am I supposed to do...?"@
+`I stood there by myself, looking at nothing in particular. I had nowhere I meant to go.
+\
+`I watched the road without really paying attention. A dump truck was coming toward me. It looked familiar.@
+`"[line=4]Well, it's nearly dinnertime. I should head back to the mansion."@
+`Decision made—and just then, the dump truck rumbled past.
+\
+bg #000000,lcartain,1500
+!w1000
+playstop

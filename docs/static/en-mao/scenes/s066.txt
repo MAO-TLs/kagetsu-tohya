@@ -1,0 +1,67 @@
+playstop
+monocro off
+wavestop
+bg "bg/bg_34b",crossfade,1500
+play "*12"
+`Tea after dinner.@
+`For once, everyone was tired. Nobody felt much like playing anything or talking.
+\
+ld c,"tachi/his_t23",crossfade,400
+`"...@Master Shiki, is something the matter?"@
+`"Huh...?@ No, nothing's wrong.@ I was just staring into space."@
+`"...If you're sure.@ You seemed a little out of sorts compared with yesterday."@
+cl a,crossfade,400
+`Hisui had noticed even as she was pouring the tea.@
+`...If you asked me, the rest of them looked a lot more worn out than I did.
+\
+`"What about you, Hisui?@ You seemed to lose all your energy once it got dark."@
+ld l,"tachi/his_t07",crossfade,400
+`"[line=8]"@
+`As though I had struck a nerve, Hisui's eyes widened and she fell silent.@
+ld r,"tachi/aki_t01b",crossfade,400
+`"...Oh? You too, Hisui?@ Kohaku said she wasn't feeling well. Did you two catch a cold?"@
+`"No, I feel quite well.@ I've just been having bad dreams since yesterday, and it's been hard to get to sleep."@
+`"...Bad dreams?@ Wait, Hisui, what do you mean?"@
+`"Hm?@ Just what I said. I had a bad dream.@ I've been a little out of sorts, that's all."
+\
+ld r,"tachi/aki_t16b",crossfade,400
+`"...Hm.@ So it isn't just Kohaku.@ Though I can't say I've been much better myself."@
+`Akiha heaved a leaden sigh.@
+`"Akiha.@ Are you saying you've been having nightmares?"@
+`Something about the words bad dream made me ask.@
+ld r,"tachi/aki_t01b",crossfade,400
+`"Hm? ...@Yes, I dreamed about something from a long time ago.@ The last thing in the world I'd want to see. I felt awful when I woke up... Wait. That's strange.@ How did I forget something that awful?"@
+`Akiha tilted her head in puzzlement.
+\
+ld l,"tachi/his_t05",crossfade,400
+`"........................"@
+`Judging by her face, Hisui was just as puzzled as Akiha. Something about it didn't sit right with her either.@
+`"...I see.@ The one nightmare you least wanted to have."@
+`In other words, the image she feared above all others.@
+`"........................"
+\
+cl a,crossfade,400
+`A nightmare.@
+`The last person you'd ever want to meet.@
+`Guilt returning to accuse you. Locked away in the unconscious, yet it casts a stronger image than anything else.
+\
+ld c,"tachi/aki_t17b",crossfade,400
+`"...Brother?@ What's wrong? Your face just got awfully grim."@
+`Akiha peered anxiously into my face.@
+`I said it was nothing and got up from the sofa.@
+cl a,crossfade,400
+`"[line=3]I see.@ I wasn't the only one."@
+`It slipped out as I left the sitting room.
+\
+bg #000000,lcartain,1500
+!w1000
+br
+br
+br
+br
+`[line=4]Of course, it goes without saying.@
+br
+`I'd come straight to the heart of it without even meaning to speak. And so, as I was then, I couldn't have known what I'd meant or why I'd said it.
+\
+playstop
+!w1000

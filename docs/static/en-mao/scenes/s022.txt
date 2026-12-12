@@ -1,0 +1,35 @@
+playstop
+monocro off
+wavestop
+bg "bg/bg_06a",crossfade,1500
+`Homeroom began.@
+`Our homeroom teacher, Mr. Kunifuji, stood at the lectern.@ After taking attendance, he went through the day's announcements.@
+`Nothing much out of the ordinary.@
+`And so another peaceful day began as usual.
+\
+bg #000000,tshutter,1500
+!w1000
+wave se_03
+play "*14"
+bg "bg/bg_06a",tshutter,1500
+`Lunch break.@
+`The classroom came to life all at once. Most of the class headed for the cafeteria.@
+ld c,"tachi/ari_t02",crossfade,400
+`"Tohno, what are you doing for lunch today?"@
+`When had he gotten here? Arihiko was right in front of me, hungry.@
+`"What should I do?@ What about you?"@
+`"Me?@ I'm getting bread.@ If you're going to the cafeteria, this is where I leave you."@
+`"Funny.@ I suddenly want to go to the cafeteria more than anything..."
+\
+cl a,crossfade,400
+`Unfortunately, cafeteria food was expensive.@ If I wanted to make good use of the five hundred yen I received for lunch, I could buy bread and eat in the courtyard—or have Ciel take pity on me and share her lunch in the tea room[line=4]
+\
+ld c,"tachi/ari_t01",crossfade,400
+`"Aha. You're being cheap, Tohno. Figures.@ A guy who saved a hundred thousand yen in grade school knows how to hang on to his money."@
+cl a,crossfade,400
+playstop
+`"............Hmm."@
+`That annoyed me.@ Ciel and the courtyard were both fine, but today I felt like eating katsudon in the cafeteria.@
+`Damn it. In that case[line=5]
+\
+playstop

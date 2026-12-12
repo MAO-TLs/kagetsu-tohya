@@ -1,6 +1,6 @@
 {
 	"name": "tsukiweb-kt",
-	"version": "0.1.0",
+	"version": "0.0.1",
 	"private": true,
 	"type": "module",
 	"engines": {
@@ -11,10 +11,15 @@
 		"proxy": "vite --mode proxy",
 		"common:check": "tsc -p tsukiweb-common/tsconfig.json",
 		"common:update": "git submodule update --remote --merge tsukiweb-common && npm install",
-		"build": "tsc -p tsukiweb-common/tsconfig.json && tsc && vite build"
+		"test:mao-source": "node tools/mao-source/test-materializer.mjs && node ../../runs/critical_presentation_v1/tools/test-validator.mjs && node tools/mao-source/test-release-candidate.mjs",
+		"test:runtime-cues": "node tools/mao-source/verify-runtime-cues.mjs",
+		"test:runtime": "node --test tests/*.test.mjs tests/*.test.ts",
+		"finalize:release": "node tools/mao-source/finalize-release.mjs",
+		"build": "tsc -p tsukiweb-common/tsconfig.json && tsc && vite build",
+		"build:release": "node tools/mao-source/assert-release-ready.mjs --installed && tsc -p tsukiweb-common/tsconfig.json && tsc && vite build --mode release"
 	},
 	"dependencies": {
-		"@tanstack/react-virtual": "^3.14.28",
+		"@tanstack/react-virtual": "^3.14.26",
 		"@tsukiweb/common": "file:tsukiweb-common",
 		"classnames": "^2.5.1",
 		"motion": "^14.14.0",
@@ -24,14 +29,15 @@
 		"react-icons": "^5.7.0",
 		"react-toastify": "^11.2.0",
 		"sass": "^1.108.2",
-		"wouter": "^3.13.0"
+		"wouter": "^3.13.0",
+		"yet-another-react-lightbox": "^3.33.0"
 	},
 	"devDependencies": {
-		"@types/node": "^26.6.11",
-		"@types/react": "^19.3.3",
+		"@types/node": "^26.6.6",
+		"@types/react": "^19.3.0",
 		"@types/react-dom": "^19.3.0",
 		"@vitejs/plugin-react": "^6.3.0",
 		"typescript": "^7.0.2",
-		"vite": "^8.4.0"
+		"vite": "^8.3.8"
 	}
 }

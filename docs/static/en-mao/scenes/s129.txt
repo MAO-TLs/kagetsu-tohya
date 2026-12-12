@@ -1,0 +1,66 @@
+monocro off
+wavestop
+bg "bg/bg_69",notrans,0
+play "*10"
+`".........Huh?"@
+`I rummaged in my pocket and pulled out what looked like the right key.@
+ld c,"tachi/koha_t09b",crossfade,400
+`"That's a key."@
+`"Yeah. It's a key."@
+cl a,crossfade,400
+`Two, in fact.@ When had I gotten them? Whatever the answer, both looked like they belonged to this safe.
+\
+`"...Well, now what?@ I can actually open the thing, Kohaku."@
+`Now that I could open it, the scared little law-abiding citizen in me wondered what on earth was inside.@
+ld c,"tachi/koha_t15",crossfade,400
+`"That's amazing, Shiki! You're great!@ You're perfect!@ Now come on, let's crack it open!"@
+`None of those thoughts seemed to cross Kohaku's mind. She was having a fine time.
+\
+`"..................."@
+ld c,"tachi/koha_t08",crossfade,400
+`"Shiki?@ What's the matter? You've gone all quiet."@
+`"What[line=2]?@ Oh, no... I was just wondering whether we should really open it.@ It's been locked for eight years, right?@ Maybe that means it was never meant to be opened."@
+ld c,"tachi/koha_t12",crossfade,400
+`"Oh, it's all right.@ You see, I think I know what's in it."
+\
+`"You do?@ Then you saw what was put in here eight years ago?"@
+`"No, I didn't see it go in. ...@There's something I've been looking for for a long time, Shiki.@ I couldn't find it anywhere in the mansion.@ If it's here at all, it's in this safe."@
+`"And you're sure it wasn't... well, thrown away?"@
+`"Yes.@ Lord Makihisa didn't want anyone to see it, but he was a kind man.@ He wouldn't have thrown it away."
+\
+`"[line=4]Okay. I'll open it.@ But if there's nothing in here, I don't want you getting too disappointed.@ There could be another safe somewhere.@ This place is huge, and about as suspicious as a house can get."@
+ld c,"tachi/koha_t05b",crossfade,400
+`"Oh, I know. Hee hee.@ You really are kind, Shiki."@
+`"Ugh[line=3]N-never mind that. I'm opening it.@ Let's see, this one here, and this one..."
+\
+cl a,crossfade,400
+`I inserted a key into each of the two keyholes.@
+`Clunk. Click.@ C-creak.@
+`The old lock sounded like a clockwork contraption. It gave way without a fight.
+\
+`"....................."@
+`"....................."@
+`"....................."@
+`"....................."@
+`For a while, neither of us spoke.@
+`"...After you, Kohaku."@
+ld c,"tachi/koha_t14",crossfade,400
+`"Oh, no. You found the keys, Shiki, so you should be the one to open it."@
+`Kohaku's face looked a little stiff. She must have been nervous.
+\
+`I'd said what I'd said to make her feel better. But if Kohaku said this was the only place it could be, it was.@
+`And if it wasn't in here, then the thing she'd been looking for all those years wasn't in the mansion anymore.@
+`"[line=3]All right.@ Then, if you'll excuse me."@
+ld c,"tachi/koha_t13",crossfade,400
+`"....................."@
+`Kohaku nodded without a word.@
+cl a,crossfade,400
+`I opened the plain iron door.
+\
+playstop
+`...At first glance, there was nothing inside the safe.@
+`I could see right to the back. It was as bare as if nobody had ever used it.@
+`But when I looked more closely, I saw that one thing had been left inside.@
+`"[line=8]Just one photograph?"@
+`A safe with nothing in it but one photograph. I was curious enough to pick it up and take a good long look.
+\

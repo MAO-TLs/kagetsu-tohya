@@ -1,0 +1,30 @@
+playstop
+monocro off
+wavestop
+bg "bg/bg_33a",notrans,0
+`[line=3]Right. I'll go to school on my own.@
+br
+`"...Wait. Akiha goes to Asagami Girls'. We can't exactly go to school together."@
+`Akiha takes the car to a girls' school over in the next prefecture.@
+`Mine is coed and a half hour away on foot.
+\
+bg #000000,lcartain,1500
+bg "bg/bg_25a",lcartain,1500
+wave se_20
+`Down the hill, through the neighborhood, out onto the avenue.@
+`The avenue to the station is a crush at this hour.@ Rush hour's the same wherever you go.@
+`Everybody's in a hurry, almost running.@
+`One person doesn't fit.@
+`Me, standing there in my school uniform, staring at the avenue.
+\
+`"[line=4]She's not here."@
+`I thought I would see her if I came here.@
+`But there is no sign of that girl.@
+`No. Maybe I won't find that black coat anywhere[line=4]not anywhere in this world.@
+`"[line=8]"@
+`I can't stand here doing this.@
+`I have to get there and settle this with him. Now[line=4]
+\
+bg #000000,crossfade,1500
+wavestop
+!w1000

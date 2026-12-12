@@ -1,0 +1,25 @@
+monocro off
+wavestop
+bg "bg/bg_06a",notrans,0
+play "*14"
+`...The theater may be the safest choice.@
+`The boys are against the café, the girls are against costume rental. I might as well split the difference and go with the theater.
+\
+`"I've decided.@ Let's do the theater."@
+`I raise my hand and say it out loud.@
+`"Ah, so that's what you went with after all."@
+`"Yeah, I suppose nobody can complain about the theater."@
+`I hear the same sort of thing from both sides of the room.@
+`"It only needs a skeleton crew, too. If we want to enjoy the festival ourselves, the theater's probably best."@
+`"Oh! Then why don't we hand out the cakes and juice we made for the café?@ If we're alternating between the movie and the planetarium, people will love that."@
+`"Wow. Look at us splashing out!"@
+`Whatever their reasons, the class is starting to get excited.@
+`As for the film itself, somebody volunteered a movie for us to show.
+\
+`"Now that you've picked something, would the festival reps get it filed at headquarters?@ We open in one hour. Start setting up now or you won't be ready."@
+`Mr. Kunifuji, who's been watching us this whole time, claps twice.@
+`That seems to flip a switch. We'd been standing around without a care in the world. Now we're scrambling to redo the whole classroom.
+\
+bg #000000,crossfade,1500
+playstop
+!w1000

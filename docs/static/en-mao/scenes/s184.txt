@@ -1,0 +1,31 @@
+monocro off
+wavestop
+bg #000000,lcartain,1500
+play "*5"
+bg "bg/bg_28a",lcartain,1500
+`[line=4]I leaned back on the bench and stayed in the sun.
+\
+`At midday on a holiday, the park bustled with people.@
+`Families, lovers, children at play.@
+`A scene as peaceful and contented as any scene could be.@
+`The blue sky looked as pretty as something somebody had made. The sunlight was perfect, as if it had been set out for us.@
+`"[line=4]"@
+`I couldn't think of a thing to complain about.@
+`Of course I couldn't. This whole scene was laid out so there'd be nothing to complain about.@
+`"...?@ What am I thinking?"@
+`I cocked my head at the sudden fit of sentiment.@
+`...But now that I'd said it, the feeling that something was wrong lingered on my lips.
+\
+`"..."@
+`Wrong.@ Yes, something was wrong.@
+`I could not remember yesterday.@
+`This happy scene felt like something I'd seen in a dream. Déjà vu.@
+`When had I started doing this? How long was I meant to continue?@
+`Nothing hurt. One pleasant thing after another. So what did it matter?@
+`But if a paradise was this good, how lonely would it be to reach the door out?
+\
+`"Man, I'm all over the place lately."@
+`Probably because my memory was so patchy.@ Nothing good came of sitting on a bench thinking too long.@
+`Well, then. Where should I go?
+\
+playstop

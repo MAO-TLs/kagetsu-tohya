@@ -1,0 +1,120 @@
+playstop
+monocro off
+wavestop
+bg "bg/bg_34b",crossfade,1500
+play "*14"
+`And so, tea as usual.@
+`Tonight, we were playing Sevens with a deck Kohaku had brought out.@
+`In Sevens, the four sevens are laid out by suit, and the players take turns extending each sequence upward or downward from seven.@
+`Akiha had the seven of hearts, so she went first. We were in no great hurry after that.
+\
+ld c,"tachi/aki_t01b",crossfade,400
+`"Come to think of it, Brother, what were you doing yesterday?"@
+cl a,crossfade,400
+`Akiha asked without warning as she played the queen of spades.@
+`"Yesterday?@ Oh—well, I..."@
+`I tapped the queen of clubs into place.@
+ld c,"tachi/koha_t03b",crossfade,400
+`"Shiki? Yesterday...@ Let's see. You played a game with me in my room, didn't you?"@
+cl a,crossfade,400
+`Kohaku slapped down the three of clubs, which didn't do much of anything.@
+ld c,"tachi/his_t01",crossfade,400
+`"Is that so?@ Then you must have gone to my sister's room after filleting the fish with me in the kitchen."@
+cl a,crossfade,400
+`Hisui went the other way and put down the king of clubs.
+\
+ld c,"tachi/aki_t01b",crossfade,400
+`"Wait a minute.@ Brother was with me. Are you saying he went to your room after that, Kohaku?"@
+cl a,crossfade,400
+`Four of spades this time.@ Akiha was sticking to spades no matter what.
+\
+`"[line=3]Well, I[line=3]"@
+`I couldn't exactly say I'd forgotten. Pass.@ My first, for the record.
+\
+ld c,"tachi/koha_t02b",crossfade,400
+`"Oh, how would he have had time for that?@ Are you sure you're remembering it right, Lady Akiha?"@
+cl a,crossfade,400
+`Kohaku casually passed as well.@ Her first too.
+\
+ld c,"tachi/his_t01",crossfade,400
+`"...No, I think Lady Akiha is right.@ I thought Master Shiki went to her room after he spoke with me, too."@
+cl a,crossfade,400
+`Ace of clubs from Hisui.@ Huh. That was nearly all the clubs accounted for.
+\
+ld c,"tachi/aki_t21b",crossfade,400
+`"...I see.@ Either way, you seem to have had a very full day, Brother."@
+cl a,crossfade,400
+`Akiha said, "Pass," sounding irritated.@ Her third, for the record.
+\
+`"...I don't think I did.@ I spent the whole morning sleeping in, didn't I?"@
+`...Damn it. I had to pass too.@ My second.
+\
+ld c,"tachi/koha_t05b",crossfade,400
+`"Oh, that's right.@ You were playing with the black cat in the courtyard, Shiki."@
+cl a,crossfade,400
+`Kohaku passed too.@ ...Her second, same as me. But I was passing to stay out of trouble. She was passing to corner her prey.
+\
+ld c,"tachi/his_t01",crossfade,400
+`"...I see.@ I did not see you, so I assumed you had gone out."@
+cl a,crossfade,400
+`Hisui put down the two of clubs.@ ...Were she and Kohaku working together? They'd played practically every club between them.
+\
+ld l,"tachi/aki_t02b",crossfade,400
+`"[line=3]Wait, Hisui.@ Surely you have something besides clubs to play. A diamond, perhaps?@ We haven't had a single one."@
+ld r,"tachi/his_t01b",crossfade,400
+`"...My apologies, Lady Akiha.@ My sister instructed me to block the diamonds."@
+ld l,"tachi/aki_t10b",crossfade,400
+`"Kohaku!@ You said we'd make it a quick game tonight! And here you are signaling Hisui!@ Do you have to scheme this hard over an after-dinner card game!?"@
+`Oh.@ She'd gone all Lady Akiha on us. She must really be furious.
+\
+cl r,crossfade,400
+ld r,"tachi/koha_t05b",crossfade,400
+`"Oh, Lady Akiha, I wasn't signaling.@ Hisui looked so disappointed when she saw her hand. I just gave her a few pointers on how to win."@
+`"When you give instructions with your eyes and your fingers without saying a word, that's not advice!"@
+`"Yeah, that's cheating. You were passing signals.@ Not that I didn't spot it right away."@
+ld l,"tachi/aki_t15b",crossfade,400
+`"[line=3]What?"@
+`"You only missed it because you never look beyond your own cards.@ They were working together to corner both of us. They were so obvious about it, I couldn't help playing along."
+\
+ld l,"tachi/aki_t10b",crossfade,400
+`"...Oh, I see.@ And now you'll leave me in the lurch at the last second and save yourself, won't you, Brother!"@
+`"Yep.@ I'm the one blocking diamonds with the eight."@
+`"[line=6]!"
+\
+playstop
+cl a,crossfade,400
+wave se_19
+quakey 6,500
+!w1000
+play "*14"
+ld l,"tachi/koha_t04b",crossfade,400
+`"Aaaah[line=4]!@ What are you doing, Lady Akiha!?@ You can't go flipping tables! Somebody could get hurt!"@
+ld r,"tachi/his_t17",crossfade,400
+`"Yes.@ And we were so close to finishing the clubs. Now they're everywhere."@
+`"You're unbelievable.@ Promise me you'll never board a luxury liner.@ If you lost badly enough in the casino, you'd probably blow up the whole ship."@
+`The three of us fixed Akiha with accusing stares.
+\
+cl a,crossfade,400
+`She'd have been cute if she could just look a little sorry. Instead she gave a disgruntled sniff and said,
+ld c,"tachi/aki_t06b",crossfade,400
+`"[line=3]That was an accident.@ My skirt caught when I tried to stand."@
+`She actually said that.@
+`"Ahahahaha!@ Give me a break! Is your skirt made of solid steel!?"@
+ld c,"tachi/aki_t03b",crossfade,400
+`"Of course it is!@ The head of the Tohno family always outfits herself with the most powerful gear!"@
+`Doubling down, Akiha gave an outrageous answer.@
+br
+cl a,crossfade,400
+`For the record—
+`what she should've said was, "The head of the family always wears the finest things."
+\
+`"[line=3]Fine, fine.@ I get it.@ Then tonight's game doesn't count.@ Honestly, if we'd been playing mahjong, someone could've gotten hurt."@
+ld c,"tachi/aki_t05b",crossfade,400
+`"Hmph!@ I'd never fall for one of Kohaku's tricks at mahjong.@ I'd win by a mile and take you all for everything you've got. You included, Brother!"@
+cl a,crossfade,400
+`Akiha turned away sharply and sat back down.@
+`Kohaku and Hisui made quick work of picking up the cards. They looked like they'd done this before.
+\
+bg #000000,crossfade,1500
+playstop
+!w1000

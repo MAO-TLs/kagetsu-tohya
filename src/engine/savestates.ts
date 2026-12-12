@@ -73,7 +73,7 @@ class SavesManager extends SavesManagerBase<SaveState> {
   }
 }
 
-export const savesManager = new SavesManager("savestates")
+export const savesManager = new SavesManager("kt_savestates")
 
 //#endregion ###################################################################
 //#region                          SAVE & LOAD

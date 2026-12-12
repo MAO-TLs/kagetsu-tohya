@@ -1,0 +1,219 @@
+monocro off
+wavestop
+bg "bg/bg_34a",notrans,0
+play "*13"
+`"Hisui said she was putting the guest rooms in order by herself..."@
+`Cleaning the mansion was Hisui's responsibility.@
+`Give Kohaku the cleaning and a vase would break, a painting would get scratched, or a carpet would catch fire. So it had to be Hisui.@
+`Kohaku was the Tohno household poltergeist, you might say. Hisui was the one running around cleaning up after her.@
+`Even without Kohaku around, though, Hisui was a pro.@ Give her a storeroom full of junk and she could really show you what she could do. Or so I'd heard...
+\
+`"She's not all that strong, though. What if something's too heavy for her...?"@
+`Right. There might be something I could help with.@
+`The guest room she mentioned was beside the game room, wasn't it?[line=4]
+\
+bg #000000,lcartain,1500
+!w1000
+wave se_04
+bg "bg/bg_69",crossfade,1500
+`I knocked lightly and stepped inside.@
+`...Something must have been caught behind it, because the door opened only halfway.@
+`"Wow. This is..."@
+`I swallowed the word "awful" and surveyed the room.@
+`Who knew how long it had been left like this? The guest room was a complete wreck.@
+`There was so much junk I couldn't see where to put my feet. The walls and the tables didn't look like anybody had touched them in ages.@
+`You could hardly call it a guest room anymore.
+\
+`"...Hisui? Are you here?"@
+`I called toward the back of the room.@
+`"Master Shiki?@ I'm sorry, I'll be right there...!"@
+`Hisui answered from the adjoining room.@
+`Clunk, bang. Hisui came out of the next room, bumping into what sounded like a table and a bookshelf along the way.
+\
+ld c,"tachi/his_t01",lshutter,400
+`"[line=4]I'm sorry to keep you waiting.@ Did you need something, Master Shiki?"@
+`Hisui took a quiet breath.@ A little sweat on her forehead gave away how hard she'd been working.@ But she bowed like always, never letting on that she was tired. I felt a little grateful and a little guilty.@
+`"Master Shiki?"@
+`"Oh, right.@ ...I had some time, so I came to help.@ I know you might not want me to, Hisui, but I'm not good for much besides lifting heavy things.@ Where else am I going to be any use?"
+\
+ld c,"tachi/his_t04",crossfade,400
+`"Not at all.@ Whatever you set your mind to, I'm sure you'd do it well, Master Shiki.@
+ld c,"tachi/his_t05",crossfade,400
+`...It's just, this sort of work is the only thing I'm good at. Please, won't you let me take care of it?"@
+`...Ugh. She had turned me down after all.@
+`Hisui took her duties seriously and couldn't stand a speck of dirt. She was a perfectionist, really, about as thorough as they come.@
+`Once you gave her something to do, of course she'd do it herself. In her book letting me help was probably against the rules.
+\
+`"[line=4]Right.@ I'm going to have to say it straight, aren't I?"@
+ld c,"tachi/his_t23",crossfade,400
+`"Master Shiki?@ What do you[line=4]"@
+`"Having time was just my excuse. I came to help because I wanted to spend time with you. I like doing things like this with you, Hisui.@ And if I can make things a little easier on you, that makes me happy.@ ...Isn't that enough of a reason?"@
+ld c,"tachi/his_t02",crossfade,400
+`"[line=8]"@
+`Hisui went so red you could almost hear the puff.@
+`...I was just as embarrassed. I doubt I was any less red.
+\
+cl a,crossfade,400
+`"So, um... Can I help, Hisui?"@
+`"..................."@
+`Hisui did not answer.@
+`The same quiet as always. She moved so little she might have been standing still. Then[line=3]@
+ld c,"tachi/his_t03",crossfade,400
+`"...Yes.@ In that case, I'll tell you what needs doing, Master Shiki. And I'd be grateful for your help."@
+`Her voice was so small I could barely hear it. But she sounded happy.
+\
+bg #000000,tshutter,800
+!w1000
+bg "bg/bg_69",tshutter,800
+`[line=4]So, tidying up it was.@
+`It seemed they'd used the room for storage until the new storeroom was finished. Then they'd shut the door on it and left it just like this.@
+`"...Father could be surprisingly careless."@
+`I put a gadget I couldn't even begin to identify into a cardboard box.@ ...Thick books, paintings piled like paperwork, things that looked like trash and had to be worth a fortune. This was going to take more nerve than muscle.
+\
+ld c,"tachi/his_t19",crossfade,400
+`"Lord Makihisa liked collecting things. Once he'd gotten hold of something, though, he never seemed particularly attached to it.@
+`I'm sure he had his reasons. The lady of the house seems to have agreed with you, Master Shiki."@
+`Hisui answered while sorting books beside me.@
+`"I see.@ From the sound of that, you agree with us too."@
+`I kept half an eye on Hisui, groped across the table for the next antique, and put it away.
+\
+ld c,"tachi/his_t01",crossfade,400
+`"Ah[line=4]no. A servant doesn't pass judgment on the head of the house.@ That was merely what the lady of the house thought."@
+`"Sure, we'll leave it at that. I'd better watch myself too.@ I ought to keep things tidy around you, at least, or you're going to get sick of me."@
+br
+`On to the next antique.@ ...This one was rather heavy.@
+ld c,"tachi/his_t17",crossfade,400
+br
+`"Master Shiki.@ How many times must I tell you that would never happen?"
+\
+`"You could say it a hundred times.@ You're the one who takes care of me, Hisui. You're allowed to tell me what you think. 'Get up earlier!'@ 'Come home when you said you'd be home!' Anything like that."@
+br
+`And on to the next...@ Wait, where was it...?
+br
+`"...I couldn't say that.@ My duty is to serve you, Master Shiki. I take my schedule from yours, not the other way around."
+\
+cl a,crossfade,400
+`"[line=4]There it is again.@ Once you say that, I've got no comeback wha[line=4]"@
+br
+`Oh. I found something.@
+`...No, something was off.@ Too soft for an antique. Too flat, for that matter[line=4]
+\
+bg #000000,tshutter,800
+playstop
+bg "event/yume_e07b",bshutter,800
+waveloop se_11
+`"[line=11]"@
+`Time stopped.
+\
+`"Ah[line=8]"@
+`I couldn't get my voice to work.@ I had to say something. Anything. Only what[line=4]
+`"Um, this is[line=8]"@
+`Tick-tock, tick-tock.@
+`The second hand was so loud I could've sworn it was drowning me out.@
+`Thump-thump-thump-thump.@
+`My heart seemed to be trying to outdo it. Now I could barely get a word out at all.
+\
+bg "event/yume_e07a",crossfade,800
+`A small movement.@
+`I was a nervous wreck. Hisui just lowered her eyes, calm as ever.@
+`Silently, she looked down at her chest.@
+`And there was my hand. There wasn't a single excuse for where I'd put it.
+\
+`"[line=12]"@
+`My hand.@ Right. I had to pull it away.@
+`"Ah[line=8]What?"@
+`Oh, no. My hand wouldn't move...!@
+`All I had to do was pull away, say I was sorry, and she'd know what happened. So why couldn't I move a muscle...!?@
+`"Hisui, this is[line=4]"@
+`An accident? Who'd believe that?@ My hand was still on her chest.
+\
+`"[line=11]"@
+`Hisui stared silently at my hand.@
+`...Wait.@ I was the one panicking. Hisui seemed just like herself.@
+`...Of course. Hisui was sensible. She knew it was an accident. She had to...!@
+`"R-right, Hisui, it was an accident. I didn't do it on purpose, I swear...!"@
+`I launched into a desperate explanation.
+\
+bg "event/yume_e07c",crossfade,1500
+`"[line=11]"@
+`Oh.@
+`This was bad.@
+`Hisui had not remained calm at all.@
+`She was in worse shape than I was. My mind could still come up with excuses. Hers had gone completely blank.
+\
+`"[line=11]"@
+`I knew why she looked like that, and I was sorry. But that face wasn't fair.@
+`How was I supposed to look at her and not feel like it really was all my fault? I didn't know what to do with myself[line=4]
+`"[line=10]"@
+`"[line=10]"@
+`...Time passed with neither of us able to move.@
+`If I so much as moved, she looked like she'd cry. There was no way I was moving.@
+`Someone, please save us from this hell...!
+\
+bg #000000,crossfade,1500
+!w1000
+wavestop
+!w1000
+br
+br
+br
+br
+br
+br
+`"Aaaaaah!@ Shiki's getting handsy with Hisuiiiii!"
+\
+play "*3"
+bg "bg/bg_69",lcartain,400
+`And then—@
+`My rescuer had to go and shout at the top of her lungs, making things worse all over the mansion.@
+`...Excuse me. She let her voice carry.
+\
+`"Kohaku! What exactly do you mean by that[line=4]!?"@
+quakey 4,375
+`Akiha charged into the guest room with a thunder of footsteps and a cloud of dust.@
+`...Hisui was frozen in front of me, Kohaku was biting her handkerchief and going, "How awful, how awful," and Akiha looked ready to give a demon mask a fright.@
+`".............I'm dead."@
+`Oh yes. I was dead.@
+`I mumbled it, and for the first time really appreciated an easy thing to overlook: people tend to die without much warning.
+\
+bg #000000,tshutter,1500
+playstop
+!w1000
+bg "bg/bg_69",tshutter,1500
+play "*4"
+`"...Brother.@ I don't like that light. Change it, please.@ Where's the spare, Hisui?"@
+`"[line=8]"@
+`Hisui answered at Akiha's side without raising her head.@
+`"She says it's in the attic in the east wing.@ Hm?@ Oh, is that so?@ What Brother just put away was trash, and he should take it to the incinerator?"@
+`"[line=8]"@
+`Hisui muttered under her breath.
+\
+`"There you have it.@ Start with the trash, please.@ And take those black and white books to Father's study.@ There's a gap on the third shelf of the bookcase by the window. That's where they go, apparently."@
+`"[line=8]"@
+`"You want to replace the carpet as well?@ Yes, it certainly is unsightly.@ In that case, we shall have to carry all the furniture outside first, Brother."
+\
+`".............Wait a minute."@
+`I cut in before she could give me anything else to do.@
+`"Are you a demon?@ At this rate, I could drop dead from overwork."@
+`In fact, she was trying to kill me, wasn't she?@
+ld c,"tachi/aki_t18b",crossfade,400
+`"...Well.@ You've still got the energy to talk back, Brother.@ You've got some nerve after what you did to Hisui."@
+`"Ugh... I told you, I'm sorry..."@
+`I thought it was pretty unfair that neither Akiha nor Kohaku was willing to let it go.
+\
+ld c,"tachi/aki_t03b",crossfade,400
+`"Of course you are.@ But you're the one who said you'd take over Hisui's work because sorry wasn't enough, Brother.@ So stop grumbling and get on with it."@
+cl a,crossfade,400
+`...Tch.@ If I hadn't said something like that, I might not be alive right now.@
+`Anyway, Hisui knew it was an accident. I didn't see why Akiha and Kohaku got to sit in judgment when it didn't even happen to them.
+\
+ld c,"tachi/aki_t07b",notrans,0
+`"You there, no slacking!@ Take that trash out at once!"@
+`"[line=4]Fine! I understand!"@
+cl a,crossfade,400
+`With a heave, I lifted a cardboard box filled with junk.@
+`...Ugh. This was shaping up to be the longest morning of my life...
+\
+bg #000000,crossfade,1500
+playstop
+!w1000

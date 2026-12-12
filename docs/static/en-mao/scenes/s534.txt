@@ -1,0 +1,179 @@
+bg #000000,crossfade,1500
+bg "word/hana_01",crossfade,800
+!w3000
+bg #000000,crossfade,1500
+br
+br
+br
+br
+br
+br
+`Waking was a struggle.@
+`My consciousness came crawling out of sleep as if through mud.
+\
+play "*13"
+bg #ffffff,crossfade,800
+bg "bg/bg_40a",crossfade,1500
+`Bright sunlight pried my eyelids open.@
+`A fresh breeze stirred my hair.@
+`Birdsong drifted through the window, and the air was neither hot nor cold.@
+`It was a flawless beginning to a beautiful day.@
+br
+`[line=4]Morning had come again.@
+br
+`Somehow I tamped down the panic rising in me and pretended it wasn't there.@
+`And at the bottom of my heart, the sediment of decay lay a little thicker.
+\
+wave se_04
+`"Excuse me, Master Shiki."@
+ld c,"tachi/his_t01",lshutter,800
+`"Morning, Hisui.@ Breakfast again?"@
+`"Yes. Breakfast is ready.@ We can begin whenever you join us."@
+`"I see.@ Go on ahead; I'll be right there.@ It's another beautiful day, so let's have breakfast together, all three of us."@
+ld c,"tachi/his_t02",crossfade,400
+`"...Yes.@ We shall be waiting, Master Shiki."@
+cl c,lshutter,800
+`Hisui quietly withdrew.@
+`The same exchange every morning. I'd lost count at dozens, maybe hundreds of times.@
+`Nothing was amiss in the Tohno household today. Another peaceful day was about to begin.
+\
+bg #000000,crossfade,800
+!w3000
+bg "bg/bg_34a",lcartain,800
+ld l,"tachi/koha_t01a",crossfade,400
+`"Would you like some tea, Shiki?"@
+`"Yes, please.@ Aren't you having any, Hisui?"@
+ld r,"tachi/his_t19",crossfade,400
+`"...Then I believe I shall.@ Sister, I would like—"@
+`"Apple tea, right?@ You always have it in the morning, Hisui."@
+`"You do?@ I think I'll have black tea this morning too."@
+`"Certainly.@ That makes all three of us again today."@
+`Kohaku smiled with genuine delight.@
+`Hisui looked pleased as well, her expression gentle.
+\
+cl a,crossfade,800
+`The two sisters were remarkably close.@
+`Whenever they saw each other, they'd chat and laugh, and lately they'd been helping each other more and more.@
+`It hadn't been so easy to see how close they were before.@
+`Hisui and Kohaku had always cared about each other. If anything, they cared too much to work together.@
+`That had changed little by little since all this began. Now they could spend their mornings together, as close as sisters could be.
+\
+`"............"@
+ld l,"tachi/koha_t02",crossfade,400
+`"Shiki?@ What is it? You suddenly look so gloomy.@ Is something troubling you?"@
+`"What—? No, nothing.@ I was only thinking how much things can change."@
+`"How much things can change...?@ What do you mean?"@
+`"I told you, it's nothing.@ Just thinking out loud. Don't mind me."@
+ld l,"tachi/koha_t05",crossfade,400
+`"Hee-hee. You're a funny one, Shiki.@ You haven't a thing to worry about, and look at you."
+\
+ld r,"tachi/his_t04",crossfade,400
+`"............"@
+cl a,crossfade,400
+`Whether or not she knew what I was thinking, Kohaku wore her usual smile.@
+`...But Hisui fell silent, looking apologetic. Maybe she knew how I felt.
+\
+ld l,"tachi/koha_t03",crossfade,400
+`"So, what are your plans today, Shiki?@ School's still out. You can take it easy.@ Oh, though if you felt like helping me tidy up the back garden, I wouldn't say no."@
+ld r,"tachi/his_t17",crossfade,400
+`"...Sister, perhaps you could ask a little less of Master Shiki.@ He may want some time to himself."@
+ld l,"tachi/koha_t18",crossfade,400
+`"Oh, you're right. I'm sorry.@ I was so happy to have another morning like this, I got a little carried away."@
+`Kohaku smiled to hide her embarrassment.
+\
+`"...Hisui's right. I think I'll take the morning to myself.@ Go on back to work, both of you. I'll come find you if I need anything.@ But take it easy, all right? Don't wear yourselves out."@
+`"Yes. Thank you, Shiki."@
+`"...As you wish.@ Please call if you need anything."@
+cl a,lshutter,800
+`The two of them returned to their rooms.@
+`"[line=4]"@
+`I heaved myself to my feet and decided to go outside.
+\
+playstop
+bg #000000,lcartain,800
+bg "bg/bg_48a",lcartain,800
+`[line=4]The mansion stood just as it always had.@
+br
+`The forest behind it was surely unchanged as well.@
+`It was quiet here. Peaceful.@
+`There was no sound but birdsong and the rustling trees.@
+`Not a car passed on the road beyond the iron fence. There were no other houses nearby, not a soul about.
+\
+`"[line=4]"@
+`Yes. Not a soul.@
+`Not another human being anywhere.@
+`Only three people drew breath here. Hisui, Kohaku, and me.@
+`"[line=4]That's a lie."@
+`It had to be. Such a thing was impossible.@
+`That kind of absurdity belonged only in dreams.@
+`The proof was waiting just outside the gate[line=2]
+\
+bg #000000,lcartain,800
+play "*5"
+`[line=4]There was truly nothing beyond it.@
+br
+`"[line=4]It's... a lie."@
+`My voice was barely there. I turned back toward the mansion.
+\
+bg "bg/bg_48a",crossfade,800
+bg #000000,lcartain,800
+bg "bg/bg_42a",lcartain,800
+`"...How long has it been like this?"@
+`I could no longer remember even that.@
+`I couldn't even remember who there had been besides me, Hisui, and Kohaku.@
+`"[line=4]"@
+`With nothing at all to do, I let my leaden body sink into a chair.
+\
+`...The world was completely sealed.@
+`Only the mansion existed. There was no such thing as outside.@
+`Hisui and Kohaku found nothing strange in that. They lived as they always had and devoted themselves to caring for me.@
+`...Food and electricity continued to arrive as before. We wanted for nothing.@
+`There was no school to attend and no future to fear.@
+`Because this was a dream that gave me just what I wanted: me and the two of them, nobody else.
+\
+`"[line=4]Hmph.@ Just as I wanted it, huh?"@
+`When had it stopped feeling like what I wanted?@
+`...At first, it truly had been my selfish dream.@
+`Me, Hisui, and Kohaku.@
+`I'd only thought it would be nice to spend a week or so with them, doing nothing much.@
+`Then it came true. I'd been so happy to have this dream, and now that felt like a lifetime ago.
+\
+`...But I never woke up.@
+`Life with only the three of us continued without end. The usual morning gave way to the usual afternoon and the usual night, then to the usual morning again.@
+`Every day was different.@
+`It wasn't the same day over and over. But the whole world was still the three of us in this one house.@
+`As my anxiety grew, I searched desperately for a way to wake from the dream.@
+`But no matter what I did, the shape of a day never changed.@
+`Hisui and Kohaku did everything they could for me, but that was never going to take the fear away.
+\
+`I had dreamed selfishly of living with the two of them. Once it came true, all that remained was boredom.@
+`Perhaps because this truly was a dream.@
+`The three of us would remain inside it forever.@
+`We would never age. We would never die.@
+`I went on sinking into boredom, holding on to the hope that someday I'd wake, though I didn't believe it for a second.
+\
+`"[line=4]"@
+`I was sick of it.@
+`Every desire was fulfilled, and I was sick of it.@
+`When everything was possible, nothing made any difference.@
+`I had slept with Hisui. I had slept with Kohaku.@
+`I had raped Hisui. I had raped Kohaku.@
+`I had grown bored even with that. Long ago, desperate for some change, I had even humiliated them both.@
+`The result never changed.@
+`And each morning the two of them were there to look after me, as if by doing so they could help.@
+br
+`At times, the weight of it was unbearable.
+\
+`"...In the end, no matter what I do..."@
+`They would never hate me, and I would never be satisfied.@
+`Only boredom moved my body now.@
+`One day the decay settling in my body might rise high enough to take me over.@
+`Or perhaps—@
+`Had I become a creature of this broken world long ago?
+\
+`"[line=4]Hah."@
+`I was a fish swimming in a murky tank.@
+`Whether I drowned here doing nothing or drowned while defiling them made no difference.@
+`If so[line=4]
+\
+playstop

@@ -1,0 +1,50 @@
+monocro off
+wavestop
+bg "bg/bg_15a",notrans,0
+play "*13"
+`...If I had a question for Arcueid, it was usually about something I couldn't explain.@
+`They said the random killings had started up again. I had plenty to ask her about.
+\
+`"Arcueid, you know about the attacks happening around town, right?@ What do you make of them?"@
+ld c,"tachi/ark_t11",crossfade,400
+`"What do I make of them? I don't know anything about that.@ I haven't watched the news or read a newspaper lately."@
+`"What[line=4]"@
+`That was right.@
+`Roa and Nrvnqsr were gone. She didn't keep up with things the way she used to.
+\
+bg #000000,crossfade,400
+playstop
+br
+br
+br
+br
+br
+br
+`...Wait.@ Where had I heard about the attacks, anyway...?
+\
+bg "bg/bg_15a",crossfade,400
+play "*13"
+`"C-come on!@ You're a True Ancestor who hunts vampires!@ You could pay a little more attention. It could be one of Roa's people!"@
+ld c,"tachi/ark_t16",crossfade,400
+`"And you could stop blaming us every time somebody turns up dead in some horrible way.@ Any Dead Apostle still around would've been taken care of by Ciel the minute they showed themselves."@
+`"[line=4]Ngh.@ You may be right."@
+`Fair enough.@ I couldn't blame everything that happened on vampires.
+\
+cl a,crossfade,400
+`"Sorry. I wasn't thinking. ...@Something's been off with me lately.@ Everything's a little blurry, or maybe I just can't think straight."@
+`I let out a heavy sigh.@
+ld c,"tachi/ark_t14",crossfade,400
+`"...Well, as long as you understand. ...Does your head hurt that badly, Shiki?"@
+`"Oh[line=3]no, it doesn't hurt.@ No headaches, no dizzy spells. I'm in perfect health.@ I almost wish I could stay this way."
+\
+ld c,"tachi/ark_t08",crossfade,400
+`"Really?@ Then there isn't any problem at all. You're healthy, Shiki!"@
+`Arcueid spoke with a delighted smile.@
+`With her smiling at me like that, it did seem like nothing was wrong. I felt something in me let go.
+\
+bg #000000,crossfade,1500
+`I stayed with Arcueid until it was time to head back to the mansion.@
+`I said, "See you tomorrow," and left her apartment building behind.
+\
+playstop
+!w2000

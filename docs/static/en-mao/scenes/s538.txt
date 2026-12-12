@@ -1,0 +1,225 @@
+bg "bg/ima_31a",notrans,0
+bg "bg/ima_31b",crossfade,1500
+waveloop se_25
+!w4000
+bg "bg/ima_31c",crossfade,1500
+br
+br
+br
+br
+`I could hear the insects.@
+`The day's heat had been blinding. It eased a little once night came.@
+`Was summer nearly over, then?@
+`A cool, gentle breeze had sprung up around dusk. There was something festive in it, and something lonely.
+\
+bg #000000,crossfade,800
+wavestop
+br
+`[line=4]"Let's go to the festival." I was the one who said it.@
+br
+`Late August. Tonight was the fireworks display.@
+`The shrine out at the edge of town was holding a festival for the fireworks.@
+`It wasn't such a surprise that I'd suggested going.@
+`If you lived in this town, that was how you saw summer out: the festival at the shrine.
+\
+!w2000
+play "*8"
+bg "bg/bg_48b",crossfade,800
+`"Come on, Arcueid!@ If we don't leave soon, the fireworks will start without us!"@
+`"Coming!"@
+`Arcueid called back brightly from inside the mansion.@
+`When I'd asked her to go, she'd tilted her head and asked me what a festival was.@
+`Once I explained, she had come straight to the mansion and rushed off to see Kohaku.
+\
+`"Honestly.@ How many times have you said that now?"@
+`I folded my arms and sighed.@
+`Arcueid had been in Kohaku's room for half an hour.@
+`The festival was about to start, and she was still nowhere in sight.
+\
+`"[line=4]Sorry to keep you waiting!"@
+`The front door opened.@
+`"Don't you "sorry to keep you waiting" me!@ What were you do... ing[line=3]"@
+ld c,"tachi/ark_nt03",lshutter,800
+`"Ta-da!@ Kohaku lent me a kimono!"@
+`"..."@
+`The complaint died in my throat.@
+`Arcueid was in a white kimono, twirling this way and that, pleased as could be.
+\
+`"Hee hee, now I'm getting embarrassed.@ Well, Shiki?@ Do I look funny?"@
+`"Ah[line=4]no, I don't... know."@
+`...Funny, in a way, I suppose.@
+`Arcueid and a kimono didn't exactly go together.@
+`And yet, why did I find her so beautiful I couldn't look away?
+\
+`"It sort of suits you.@ ...How does it feel to you?@ Harder to move in than your usual clothes, right?"@
+`"Yeah, a little, if I'm honest.@ But it's fun!@ I get to feel like a whole different person, and I'm dressed just like you."@
+`Arcueid lifted her sleeves and twirled again.@
+`As the white fabric swung around her, I could almost take it for a dress.
+\
+`"Come on. Let's go!@ The festival's about to start, isn't it?"@
+cl c,lshutter,800
+`After making me wait all that time, Arcueid took off ahead of me.@
+`"Hey, wait up, Arcueid...!@ Honestly, you're such a kid...!"@
+`I hurried after the white kimono.@
+`...Well.@
+`The Arcueid I like best is the one who gets excited like a kid, though.
+\
+`[line=4]Honestly. What am I going to do with her?@
+`Not quite how I pictured it. Anyway, I'd better catch her, get ahead of her, and hurry to the last festival of the year[line=3]
+\
+bg #000000,crossfade,1500
+bg "bg/bg_103",tcartain,800
+`And so, after sundown, we found ourselves on the road to the shrine.@
+`A long flight of steps led up to the hilltop shrine. All around us, people were headed for the festival.@
+ld c,"tachi/ark_nt01",crossfade,400
+`"Hey, this looks fun.@ All these people and it doesn't bother me one bit. Everybody seems to be having a good time.@ Hard to believe we're in a human town."@
+`We walked to the festival music drifting down from the shrine grounds.@
+`Arcueid was so delighted there was a spring in every step.
+\
+`"A festival really is a festival, huh?@ Feels like everything here is dancing together. I like it."@
+`Mmm. Arcueid stretched her back like a cat.@
+`"Huh?@ It's not like there's a Bon dance up there. ...Well, a festival's a festival, Bon dance or no Bon dance."@
+`"A Bon dance?"@
+`She tipped her head as if to ask,@ what's that?
+\
+`"That's when everybody gets in a circle and dances.@ ...@Come to think of it, I guess there was some sort of ritual behind it once.@ You wouldn't know it now, though."@
+`Arcueid considered that with a thoughtful hum.@
+`I thought she was about to say more, but[line=3]
+ld c,"tachi/ark_nt03",crossfade,400
+`"Never mind. Come on, let's go!@ Sounds like the festival's already started!"@
+`She raced energetically up the stairs.
+\
+bg #000000,tcartain,800
+!w1000
+bg "bg/bg_104",crossfade,800
+`Every kind of stall lined the shrine grounds.@
+`Cotton candy, goldfish scooping, stalls with the latest masks, shooting galleries. Even a drum game that looked like it had come straight out of an arcade. It was enough to make your head spin.
+\
+`Naturally, the grounds were jammed. I'd have to watch that we didn't get separated.@
+`And yet—
+ld c,"tachi/ark_nt02",tshutter,800
+`"Shiki, Shiki! What's that?"@
+cl c,tshutter,800
+`Arcueid stopped at every single stall.
+\
+`"Oh, that's a balloon with water in it.@ You bounce it on the rubber string. Whap, whap.@ Nothing that exciting. Come on, next stall."@
+ld c,"tachi/ark_nt02",crossfade,400
+`"Aww,@ but it looks fun!@ Buy me one, buy me one!"@
+`"You keep saying that.@ At this rate you'll have done every stall at the festival."@
+ld c,"tachi/ark_nt03",crossfade,400
+`"Of course!@ There are about forty stalls, right?@ So only thirty to go!"
+\
+`"What do you mean, "only thirty"?@ ...Damn it, you're out to empty my wallet."@
+cl c,crossfade,400
+`Even as I complained—
+`"One of those, please.@ Not that one—the white one.@ Yes, the one that looks like a cat."@
+`Shiki Tohno drew his coin purse from inside his kimono.@
+`...Man, I really am a pushover.
+\
+bg #000000,tshutter,800
+!w1000
+bg "bg/bg_104",bshutter,800
+`Arcueid continued laying waste to the festival stalls.@
+`Whap-whap-whap-whap!@ Arcueid kept that balloon going at top speed while she took on cotton candy, fried noodles, goldfish scooping, the lot.@
+`I watched over her, joining in now and then.@
+`[line=3]How long had we been going like that?@
+`Boom. I looked up, and a great flower had opened in the sky.
+\
+bg #000000,tshutter,1500
+waveloop se_32
+bg "bg/bg_107",bshutter,800
+`"[line=6]Fireworks."@
+`Sparks of every color climbed one after another.@
+`"Arcueid, the fireworks are—"@
+`I looked beside me and fell silent.@
+`[line=10]@
+`Arcueid gazed wordlessly, like a child, at the fireworks painting the night sky.
+\
+`Bang. Bang.@
+`The crack of powder scorching the sky.@
+`Red, blue—man-made stars that glittered for an instant like a river of rain.@
+br
+`[line=4]A flower too beautiful, a flower nature could never have made.
+\
+`Arcueid only watched.@
+`Light after light went up and died away.@
+`I did not know what she saw in them.@
+`Wordless, she kept looking up at that burning sky, as if she missed some far-off home.
+\
+wavestop
+playstop
+bg #000000,crossfade,1500
+!w2000
+bg "bg/bg_105",crossfade,800
+waveloop se_25
+`The fireworks ended, and the festival went cold fast.@
+`The festival was over.@
+`Nothing was left of that crowd. The stalls that had made all the noise were closing up, one by one.@
+`...The fireworks over, the festival over, the night wearing on.@
+`Soon the splendid summer night would vanish without a trace.
+\
+ld c,"tachi/ark_nt01",crossfade,400
+`"That was fun, Shiki."@
+`We stood behind the shrine, overlooking the town.@
+`It was just the two of us here now. That's where she said it.@
+`"[line=3]Was it?@ ...Yeah. I'm glad you had fun."@
+`I said it slowly, letting it sink in.@
+`Perhaps because I could not forget her face beneath the fireworks.@
+`I couldn't say why, but I was happy she'd had a good day.
+\
+`"What's wrong, Shiki?@ You've gone kind of quiet."@
+`"I'm tired.@ You dragged me through that entire crowd.@ After tonight, we'll be on every stallholder's watch list."@
+`Especially Arcueid, who'd beaten every game going with that uncanny touch of hers.
+\
+`"After tonight? I thought this was the last festival."@
+`"Yeah, last one this year.@ They'll put it on again next year, won't they?@ As long as summer comes around, there'll be a festival."@
+`"Oh, of course!@ Then I'll come with you next time too."@
+cl c,crossfade,400
+`"Yes!" she cheered.@
+`The sight brought a smile to my own face.
+\
+`Yes. The festival was over.@
+`The hot summer, the days we'd had such fun: come tomorrow, they'd all be over.@
+`The days since I met Arcueid—fighting beside her, spending time with her—would someday end as well.@
+`I knew it.@
+`And the end probably wasn't far off.@
+`Still, if the days went on and I could go on walking beside her, what was the point of being sorry they would end?
+\
+ld c,"tachi/ark_nt01",crossfade,400
+`"What should we do tomorrow, Shiki?@ School is still out. Let's go somewhere again."@
+`"Yeah. The beach...?@ No, bad idea. How about the mountains?@ Not many days left. Better hurry or it'll all be over."@
+`"...?"@
+`Arcueid cocked her head at the word end.@
+`"I only meant..."@
+cl c,crossfade,400
+`I looked down at the town and took a deep breath.@
+`...The night breeze had a slight chill as it swept over my sweaty skin.
+\
+`The festival was over.@
+`But there's no time to be sorry it's over.@
+`The days will go on, after all,
+br
+`"[line=7]I was just thinking, summer's almost over."@
+br
+`The seasons would come around again.@
+`The time Arcueid and I shared was nowhere near its end.
+\
+wavestop
+`So I think today, for all that happened, was just an ordinary day.@
+`One bright memory I'll be able to say thank you for when the end comes.@
+`Saying goodbye is just one of those things that happens. Part of an ordinary day.@
+`Come tomorrow, this ending will just be another bright memory.@
+play "*9"
+`"Come on, Arcueid. Let's go home."@
+`I stood.@ Arcueid trotted after me.@
+`Together we left the hill overlooking the town and returned to its familiar streets.
+\
+br
+br
+br
+br
+`[line=7]The hot summer ends.@
+br
+`So, until we meet again.@
+`May we have more good days together, and when they end, may we remember this summer once more[line=4]
+\

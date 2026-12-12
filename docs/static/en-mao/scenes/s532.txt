@@ -1,0 +1,1447 @@
+bg "bg/ima_06",crossfade,1500
+play "*4"
+`The sky looked awful that day.@
+`Might rain on the way home, I figured. No big deal. Then it started spitting, and by the time I left it was coming down in buckets.@
+`I was scrambling to get home. Even the filthy little river I always passed had swollen and gone wild.@
+`It's practically a typhoon, I thought, running across the bridge.@ That's when I saw something coming down the river.@
+`Looked like a particularly fine piece of junk. The collector in me couldn't help it. I swam out into that swollen ditch of a river and brought it back.
+\
+bg #000000,tshutter,1500
+`I'd found it. That made it mine, no question.@
+`Feeling a bit like Momotaro, I went home, washed my piece of junk nice and clean, and took it to my room.@
+`Then I washed off in the bath, still soaked through, and went straight to bed.
+\
+`Probably didn't help that the thing weighed a ton.@
+`I felt like I'd just worked three straight days on a construction crew. I was out in no time.@
+br
+`And for some damn reason I dreamed about the old days. Not like me at all.
+\
+!w1000
+bg #ffffff,crossfade,1500
+bg "bg/bg_06a",crossfade,1500
+`"You're about the only guy I can see turning into a rival."@
+`I was giving a kid my age the evil eye. Neither of us was even ten.@
+`Never mind why two grade-schoolers are in this classroom.@ I barely remember my old school, so I guess the dream's making do with this one.
+\
+`"[line=9]"@
+`The guy sat there like I was nothing in particular.@
+`He wasn't ignoring me, exactly. He just looked at me picking a fight like I was part of the scenery.@
+`"....................."@
+`That pissed me off, so I ate his pudding.@
+`School lunch, if I remember right.@ And the one day a month we got pudding, too.@
+`"Heh."@
+`I gave him a triumphant grin.@
+`"[line=9]"@
+`Still not a word. He just started eating his lunch like nothing had happened.
+\
+`"Why, you[line=3]!"@
+`That did it.@
+`After that it turned into a wrestling match.@
+`Of course the teacher broke it up and chewed us both out. Me, I was just pleased I'd been right.@
+`The kid looked quiet, but once we got going he fought like hell. I'd known he was my kind of guy.
+\
+`Four in the gut, a few in the face. The little bastard got me in the back and the side, too, and even went for a leg lock at the end. Never made a sound the whole time.@
+`Yep. Just as messed up as I'd figured.@
+`That brat with the too-grown-up face who wouldn't say a word? Shiki Tohno.@
+`Me, I'm Arihiko Inui.@
+`And that's how I met the guy I'd be stuck with for a stupidly long time.
+\
+bg #ffffff,crossfade,1500
+!w1000
+`...Wait, what?@
+`Wait, I'm the main character this time?@
+br
+`"That's right! You're the star of this one, Arihiko."@
+br
+`Oh, is that right? Lucky me.@
+`[line=3]Like I'm buying that!@ What was that voice, anyway? Can't even tell if it was cheerful or creepy!@
+br
+`"Hee hee. Read on and find out. Let's see...@ That'll be one year off your life, please[line=2]"@
+br
+`...Aw, hell.@
+`I can feel one hell of a headache coming on[line=4]
+\
+playstop
+bg #000000,crossfade,1500
+wave se_33
+bg "word/sos_01",lshutter,400
+!w3000
+wave se_39
+bg #000000,crossfade,1500
+bg "bg/ima_09",crossfade,1500
+play "*2"
+`We beat the hell out of each other down by the river, the sunset bright enough to hurt your eyes.@
+`It wasn't that we hated each other. We probably had too much to be mad at ourselves about. So we found somebody like us and hit him, and hit him, till we felt better.@
+`He was the same. We didn't hold back a damn thing. We kept at it till we'd both had enough.@
+`Not much of a punch line. Neither of us could move an inch by the end. Double knockout.
+\
+`We lay in the grass complaining to each other. Think I lost a tooth. Think I'm gonna puke. Stuff like that.@
+`Of course, we'd gotten all the fighting we wanted, but that didn't mean we'd run out of things to be mad at ourselves about.@
+br
+`Still, I felt better for it.@
+br
+`I got that I'd never stop having problems with myself. Just knowing there was another idiot like me was enough.@
+`And seeing somebody that coolheaded act like such a kid for once? That made me happy as hell.
+\
+`I don't remember much of what we talked about then.@
+`Probably nothing much. The kind of dumb stuff kids talk about.@ Good for a laugh then and there, no reason to remember it later.@
+`But—@
+`that last thing we talked about has stuck with me. Probably always will.
+\
+`I don't know how we got onto it, but we started talking about what we'd do when we died.@
+`What would you think right at the end,@ when you knew, okay, this is it? Not exactly kid stuff.
+\
+`"That much I know.@ When I'm dying, I've gotta apologize.@ Lower my head and be a good boy for once. Everybody, I'm sorry for everything."@
+`He nodded. Yeah.@
+`He looked out at the riverbank like he knew just what I meant.
+`"I think I'd thank them.@ Everybody, thank you for everything."@
+`And the bastard looked like he couldn't be happier when he said it.
+\
+`That's when it really hit me.@
+br
+`I'd thought he was like me. Turns out he was a monumental idiot.@
+`There wasn't much difference between us.@ A little thing, like a clock being an hour off.@ Who bothers about a difference like that?@
+`And still it hit me, hard.@
+`I could live my whole life and never be a match for a guy who could say thank you with his last breath.
+\
+`There I was, all pleased that the rival I couldn't stand had turned into a friend, and right away I found out he was still my rival.@
+`Talk about betrayal. Of course I was sore about it.@
+`And yet I was laughing.@
+`The guy was practically made of everything there was to hold against the world. The unfairness, the violence that made no damn sense. Hearing him say that made me happier than I could stand.@
+br
+`So I laughed.@
+`With the riverbank glittering in the sunset, I held my battered gut and laughed till it hurt. Yeah, that's what I did[line=3]
+\
+playstop
+bg #000000,crossfade,1500
+bg "word/sos_02",lshutter,800
+!w3000
+bg "bg/bg_84",lcartain,1500
+play "*14"
+`So here's this house. Single-family place.@
+`It's tucked away in a residential neighborhood.@ A good twenty-minute walk to the station, and that's for some no-name private line.@ Not a convenience store in sight. You couldn't ask for a worse location.@
+`Still, you get used to anywhere, I guess. I've been here nearly eight years and can't think of a thing to complain about. People are a stubborn bunch.@
+`There's just the one character for Inui on the nameplate.@
+`You read it Inui.@ Not a name you see every day. Ours is the only one you'll find around here.
+\
+`"Aaaand we're home."@
+`I'd blown off school before noon, and with nothing else to do, I came home.@
+`Me, I do live here. Technically.@
+`Last name Inui, first name Arihiko.@ Apparently the thinking went, there's a boy, so Arihiko.@ My sister got Ichiko, first child. Figure that one out for yourself.@
+`Were our parents simple or just outrageous? Fine line. Either way, they checked out years ago in an accident. Now it's just me and my sister in the Inui house.
+\
+`That's been about eight years now. So Arihiko Inui spent the years you're supposed to learn how to be a person without any parents around.@
+`My sister was supposed to fill in for them, but the idiot was even worse at taking care of herself than I was.@
+`Maybe our parents dying gave her ideas. My sister managed to outdo me: she decided she'd only do what she felt like doing. I took that as my cue to do whatever I wanted, too. And look at me now. A fine upstanding delinquent.
+\
+`So today, same as always, I did enough to get my credits and got the hell out of school.@
+`Only thing I regretted was not talking that first-year girl into coming out with me.@
+br
+`"[line=3]Not good. I've been off my game lately."@
+br
+`That jerk had never had anything going on with girls, and all of a sudden things are getting interesting for him. Meanwhile I can't pick up anybody.@
+`...Times like this, best thing to do is get some shuteye before going into town. Back to base for now.
+\
+playstop
+bg #000000,lcartain,800
+`[line=4]Now, then.@
+`One thing up front: Arihiko Inui has no feel for the supernatural. Zero.@
+`I've lived this long without so much as a bout of sleep paralysis. I think that's proof enough.
+\
+bg "bg/bg_85",lcartain,1500
+play "*14"
+`"Ngh[line=3]"@
+`My right hand hurt as I held the kitchen knife.@
+`It was the cut across my palm from the piece of junk I'd picked up in the rain.@
+`Bled like crazy, but it wasn't deep. I've got a bandage over the cut now. Good enough.@
+`I tore the note from the corkboard—SISTER HOME—NO NOISE—and started cooking.
+\
+`"...Dammit, Ichiko. If you're home, the least you could do is make some food."@
+`Like me, my sister spends most of the year away from the house.@
+`For once she was home. Trouble is, when she comes home she mostly stays shut in her room.@
+`Waiting for a sister who can't take care of herself to feed me wasn't going to get me lunch. Quicker to make it myself.@
+`I can make fried rice, fried rice with kimchi in it, and vegetable stir-fry. That's where I fry whatever happens to be lying around. That's about it.
+\
+`"...Wait. What happened here?"@
+`I opened the fridge. Something looked different from yesterday.@
+`Less than half the mountain of vegetables I'd bought was left. ...@Well, it wasn't like her, but maybe my sister had cooked something.
+\
+`"If you're gonna cook, at least leave some for me."@
+`Not like two servings take any more work than one, I muttered, frying up some vegetables and shoveling them down.@
+`"Right. That's lunch."@
+`That hit the spot. I headed for my room.
+\
+playstop
+bg #000000,lcartain,800
+!w1000
+`[line=4]Rustle.@
+`Rustle, rustle, rustle.
+\
+`"[line=7]Huh?"@
+`I was upstairs, right outside my room, when I heard it.@
+br
+!w1000
+`Rustle, rustle.@ Clatter, clatter.@ Munch, munch.@ Gulp.@
+br
+`"...Well, now."@
+`Didn't even have time to be surprised. I was ready for trouble.@
+`Something was rummaging around in my room. No mistaking it.
+\
+`Some guys would've chickened out. Arihiko Inui didn't have the kind of upbringing that teaches you to back off from trouble.@
+`"...Heh. You've got some nerve coming into my room to steal from me..."@
+`I grinned and slid the door open, just like that.
+\
+bg "event/yume_e13",lcartain,400
+!w1000
+`[line=7]There's something weird in here.
+\
+`"Eep?"@
+bg #000000,rcartain,400
+`"[line=5]"@
+`I shut the door.@
+`"Wha... wha-wha... what[line=4]"@
+`Wh-what the hell did I just see[line=3]?!@
+`"H-h-h-hold on a second!?"@
+`M-my eyes were playing tricks on me. Right?@
+`Felt like I'd just seen something I shouldn't have.
+\
+`"Wait. Wait, wait, wait, wait, wait, wait...!@ Figure it out.@ I'm tired.@ I couldn't be more tired.@ Two all-nighters in a row and counting, a new record.@ Not enough calcium. Lousy luck with girls.@ ...Okay. Anybody that tired could see things once in a while...!"@
+`Okay. Let's go with that!@
+`That settles it. If it was a hallucination, I didn't see a damn thing.@
+`See? Even the noise in my room has stopped, so that proves[line=4]
+\
+`...@
+`......@
+`.........Rustle. Rustle.@
+`Rustle, rustle.@ Rummage.@ Munch, munch, munch.
+\
+bg "event/yume_e13",lcartain,400
+play "*3"
+`"And why the hell are you starting up again[line=4]?!"@
+`"Eek?!@ Y-yes? How can I help you...?"@
+`The mystery creature looked up, startled.@
+`Here she was breaking into somebody's room, and she was sitting there all proper on her knees. The calmer she looked, the less sense any of it made.@
+`"Wh-what do you mean, how can you help? You're in my[line=3]"@
+`"Yes. I'm in here."@
+`She tipped her head with a little pigeon coo.@
+`...Oh.@
+`All that composure was starting to piss me off.
+\
+`"Don't give me "I'm in here"!@ You're a thief! How can you just sit there so goddamn ca[line=4]"@
+`I reached to grab her by the scruff. My hand went right through and landed on the tatami.@
+`"[line=9]lm?"@
+`I swear I could hear the blood leaving my face.@
+`My arm had gone clear through that thing.
+\
+`"A g[line=3]"@
+`I couldn't get the rest of ghost out. I kept waving my arms through her like she might turn out to be a hologram.@
+`There she was, eating somebody else's carrot. My carrot, no question. I'd bought it myself. And she went,
+`"Oh! I wondered who that was.@ It's you. Um, hello, Master!"@
+`She said it with a smile. I thought I might pass out.
+\
+bg #000000,tshutter,1500
+playstop
+!w1000
+bg "bg/bg_83a",tshutter,1500
+play "*14"
+`Long story short.@
+`Some mystery creature had showed up in my room, and there was no explaining it without getting into the occult.@
+`Ghost, spirit of somebody still alive, I didn't know.@ She kept saying, "I'm a spirit," so I figured she was some kind of spirit.@
+`Look closer and there's a tail, and there's no way those are human hands and feet. So maybe an animal spirit.@ Don't ask me why she looks like a person, let alone a woman. I haven't got a clue.
+\
+`So there I was, Arihiko Inui, staring blankly while this occult whatsit went on and on about her life. I still didn't know what she was. All I had to go on was[line=3]
+br
+`"[line=3]She's a talking horse."@
+br
+`if she was the ghost of an animal, she had to be a horse.
+\
+ld c,"tachi/seven_t01",crossfade,400
+`"Oh, no, Master.@ I'm not a horse."@
+`"[line=8]"@
+`She had some nerve arguing with me.@
+`I picked up the alarm clock and tossed it at the horse's face.@
+cl a,lshutter,400
+`It went straight through and hit the wall.@
+ld c,"tachi/seven_t04",lshutter,400
+`"Oooh, watch out."@
+`The talking horse didn't sound the least bit worried.@
+`[line=3]Hell. She really was the real thing.
+\
+`"Hey."@
+ld c,"tachi/seven_t01",crossfade,400
+`"Yes? What is it, Master?"@
+`"The hell do you mean, "What is it, Master?"@ I don't know why you walked into my house, but if you're a ghost, act like one!@ A human catches you, you disappear.@ You don't sit around telling him every stupid little thing that ever happened to you!"@
+`I stamped the floor to make myself look fierce.@
+`I mean, she was a ghost.@ I could see that. It didn't mean I could deal with it. I figured I'd get mad instead, even if I knew I was laying it on thick.
+\
+ld c,"tachi/seven_t04",crossfade,400
+`"Oh!@ Um, would you be asking me to tell you the whole thing again? Because that's, well, kind of a pain..."@
+`The horse came out with that bit of idiocy in the tiniest voice.@
+`"Of course not, you idiot!@ ...I get it. You're a ghost, you got separated from your old master, you woke up in my room, you got hungry, and you raided my kitchen.@ Right? Why the hell did that take you ten or twenty minutes?"@
+ld c,"tachi/seven_t02",crossfade,400
+`"Urk... Only you didn't look terribly bright, Master. I thought I'd better explain it nice and slow, so I did my best."
+\
+`"I d-don't look BRIGHT?! You're a horse!@ What the hell kind of thing is that to say to somebody?!"@
+`I'd forgotten I couldn't touch her. I dug both fists in at the horse's temples.@ You know, the old double-knuckle grind.@
+`"Eek!@ Ow, ow, Master! That hurts!"@
+`"[line=3]Hm?"@
+`Well, how about that?@ I could touch her with my left hand.@
+`Left hand. That was the one I'd sliced open pulling that junk out of the river.
+\
+`I snatched it away.@
+ld c,"tachi/seven_t04",crossfade,400
+`"Ow!@ Oooh, I didn't like that.@ I don't like you now, either. Please don't do it again."@
+`The horse rubbed the right side of her head where I'd given her the knuckle treatment.@
+`"........."@
+`...This was hopeless.@
+`The damn horse was so calm, here I was looking like the idiot for yelling at her.
+\
+`"[line=4]Hey."@
+ld c,"tachi/seven_t01",crossfade,400
+`"Gosh, Master, that's all you've said this whole time.@ Hey.@ Hey.@ Hey, hey, hey.@ ...Oh, that's quite catchy!@ Hey, pull yourself together, Master!@ See? I tried it out on you."@
+`Pat, pat went the horse, getting carried away and swatting my head with those hoof hands.@
+bg "bg/ima_24c",notrans,0
+quakey 2,250
+`2
+bg #000000,crossfade,400
+bg "bg/bg_83a",crossfade,400
+`"Guh[line=4]!"@
+`...Honestly, it hurt too much to be funny.@
+`How bad? Little twinkly stars in my eyes. That bad.
+\
+`"Y-you[line=3]"@
+`It took everything I had not to tell her how much that hurt.@
+`If she found out one little swat nearly had me out cold, who knew what she'd try next?@ ...Not that she was quick enough to think of it, but better safe than sorry.
+\
+`"...Hey, horse."@
+ld c,"tachi/seven_t01",crossfade,400
+`"Yes? What is it, Master?"@
+`"...That.@ I've got plenty to say, but first off, stop doing that."@
+`"Hmm?@ Doing what?"@
+`"Calling me Master.@ I don't remember signing up to own a talking horse.@ And I'm not weird enough to hang around with some spooky thing like you...!"@
+cl a,crossfade,400
+`I put my foot down with another good stomp.
+\
+`Perhaps cowed by my intensity, the horse drew back slightly before saying,
+ld c,"tachi/seven_t03",crossfade,400
+`"Wait, Master, you're not my master?!"@
+`She looked me straight in the face, genuinely floored.
+\
+`"B-but that won't do!@ Not remembering is against the contract, isn't it?@ If Master isn't my master, then that makes Master... um..."@
+`The horse began thinking in a panic.@
+`Looked just like me a minute ago. I ought to have been enjoying it. Couldn't quite manage it.
+\
+`"I said I'm not your master.@ You're just a pain in the ass to me, so as far as you're concerned, I'm just some guy off the street."@
+`"Whaaaaaaaaaat!?"@
+`The horse became more confused by the second.@
+`Apparently, she needed me to be the one playing Master.@
+`Not my problem.@
+`If she wanted to panic, she could take it somewhere I couldn't see.
+\
+`"[line=3]All right, enough.@ I'm not your master.@ We don't know each other from Adam. Now get lost."@
+`I waved my hand to shoo her away.@
+ld c,"tachi/seven_t01",crossfade,400
+`"Oh, I see.@ That sounds good to me."@
+`Just like that,@ the horse was fine again.@
+`"Of course. If you're not my master, then you're not my master. I get it.@ We'll make a little exception. From now on, Arihiko's just Arihiko. I can agree to that!"@
+`"Wh[line=3]wait, wait, wait, wait, wait!@ What do you mean you agree? Who said you get to decide?@ Damn it, I don't wanna know, but tell me exactly what you're agreeing to!"
+\
+`"What am I agreeing to?@ Oh, just to go on existing with you as my host, Arihiko.@ It's awfully cramped in here, but if you keep it clean, I can put up with it."@
+`The horse looked around, then leaned in and whispered,@ "That's a special favor, you know.""@
+`"You[line=7]"@
+`"Oh, no need to thank me.@ I'm your guardian spirit now! I'll stick right by you, as close as I can, and I won't go anywhere."@
+`"Y-you're pushing your luck now...!@ Who the hell said you could live in my room?!"@
+ld c,"tachi/seven_t04",crossfade,400
+`"Eek...!"
+\
+cl a,crossfade,400
+`I growled and roared at the horse.@
+`Trembling all over, she scuttled into the corner of the room.@
+`[line=3]Oh.@ She's scared of everything, isn't she?@
+`One more shove and I'd have her out of there.@
+`"Hey."@
+ld c,"tachi/seven_t02",crossfade,400
+`"Y-yes, Arihiko. You're scary."@
+`"That's right, I'm scary.@ I'm scarier when I'm mad.@ So get out.@ Right now. If I never see you again, I'll let you off for the carrot."
+\
+ld c,"tachi/seven_t03",crossfade,400
+`"Oh? ...@Um, are you saying you'd like to break the contract?"@
+`"Sure.@ I don't know what that means, but yeah, let's break the contract.@ Now get on with[line=3]"@
+ld c,"tachi/seven_t04",crossfade,400
+`"...Oh, dear.@ How many does that make, now? People who've died in unfortunate accidents, I mean.@ It's not my fault, but it's not much fun, either, you know?"@
+`She actually@ looked at me like she wanted me to agree.@
+`A bad feeling ran cold down my back.@
+`...She'd been so, well, like that, I'd forgotten she was a ghost.
+\
+`"[line=3]Hold it.@ You're saying if I kick you out, then I'm, what...@ cursed?"@
+ld c,"tachi/seven_t01",crossfade,400
+`"...Cursed?"@
+`The self-proclaimed spirit tilted her head in puzzlement, then—@
+!w1000
+ld c,"tachi/seven_t07",crossfade,400
+`"..................Heh."@
+`and took her sweet time looking away.
+\
+`"Hey!@ What was that little laugh?! What the hell was that supposed to mean?!"@
+`"Hee-hee... Impaled in three days... Tee-hee."@
+`"Y-y-y-you're trying to scare me, aren't you?!@ You are! Damn it, I'm not scared!"@
+`I seized the horse with my left hand and shook her head back and forth.@
+`The horse just kept giving me that strained little smile, like she was a different person.@
+cl a,crossfade,400
+`...And that's where I caved.@
+`I'd been talking tough, but this occult stuff is exactly where I fall apart. No way I was pushing it any further.@
+`I cursed my luck. Then I started thinking, seriously thinking, where I could run off to tomorrow.
+\
+bg #000000,tshutter,1500
+!w1000
+bg "bg/bg_83a",tshutter,1500
+`In the end, I let the nuisance stay.@
+`Not for long, obviously.@ I'd get her talking when she wasn't expecting it, find a weak spot, do what had to be done, and put her out with the nonburnable trash.@
+`...For the moment, every time I told her to leave she played dumb and went right on staying. I didn't have a move.@
+`So I hadn't given in. It was a strategic ceasefire.
+\
+`[line=3]Now, then.@
+`Right. As the guy whose house this was, I needed to know a few things up front.
+\
+`"[line=4]Hey, horse."@
+ld c,"tachi/seven_t04",crossfade,400
+`"Arihiko, I'm not a horse, so I don't think that's the right thing to call me.@ ...Um, my proper name would be nice, if you don't mind."@
+`"Yeah, that's why I'm asking.@ What's your name?@ You know mine somehow, but I don't know any ghosts.@ How the hell should I know yours?"@
+ld c,"tachi/seven_t01",crossfade,400
+`"Oh. Now that you mention it..."@
+cl a,crossfade,400
+`The horse smiled that vacant smile again and told me her name was Seven.
+\
+`".........Seven, huh?"@
+`Huh.@ She didn't look Japanese, and I guess she really wasn't.@
+`...She wasn't even human, come to think of it.@
+ld c,"tachi/seven_t05",crossfade,400
+`"...Um, Arihiko...?@ Don't you like my name?"@
+`The horse... Seven peered into my face, worried. ...@Hmph. The trouble with calming down was that I could get a good look at her now.@
+`"[line=3]Nope. Not much of a name."@
+`"................"@
+`Her shoulders slumped.@
+`Funny hands and feet or not, with a look like that she wasn't somebody you could really call a horse.
+\
+`[line=4]Tch.@
+br
+`Oh, hell. She was too human-looking. That was all.@
+`That's why I didn't like Seven.@
+`It was too cool a name for a ghost that dumb and that cheerful.@
+`She needed something dorkier, clumsier, and rounder to say.
+\
+`"Is Seven your real name?"@
+`"Um, nobody's ever called me anything else. So probably?"@
+`"What kind of answer is that?@ You don't even know your own name?"@
+`"Um... I can't remember."@
+`...That wasn't great.@
+`Sure, a ghost might not have a name. But if she couldn't remember hers, that didn't get us anywhere.@
+`Then again, Seven didn't feel right coming out of my mouth.
+\
+`So if it didn't feel right[line=3]
+`"Nanako."@
+`"[line=5]Pardon?"@
+`"I said Nanako.@ That's what I'm calling you, so remember it."@
+`And that's how she got Nanako for a name, for the time being.
+\
+cl a,crossfade,400
+`"[line=9]"@
+`The horse... Nanako just stood there, stunned.@
+`"What? If you don't like it, say so now.@ We can still change it."@
+`Knowing her, she'd say, "Oh, but that's a dreadful name," or something[line=3]
+ld c,"tachi/seven_t06",crossfade,400
+`"Hee hee. Oh, now I'm all embarrassed!"@
+`"[line=10]"@
+`Nanako looked happy.@
+`...All right, I'll admit it. That smile was pretty cute.@
+`Pointy ears, hands and feet without anything like fingers, and she was still pretty good-looking.
+\
+`...Actually.@
+`...Look, I'm a perfectly healthy young guy. An outfit like that is gonna get my attention.
+\
+playstop
+`"[line=5]Okay. Let's try something."@
+`I got up off the tatami.@
+ld c,"tachi/seven_t03",crossfade,400
+`"Huh...?@ A-Arihiko, you're not thinking what I think you are, are you?"@
+`"Nothing much.@ Just checking how close to human you are, that's all."@
+`I started toward Nanako like it was nothing.@
+`"Eek[line=3]!@ A-Arihiko, that look on your face! You're serious, aren't you?!"@
+cl a,crossfade,400
+`Nanako backed into the corner. I kept coming.
+\
+`"You know I'm a spirit, right, Arihiko?@ Um, maybe you shouldn't be thinking things like that..."@
+`"Don't worry about it. It's all experience."@
+`Although bestiality would admittedly be a first for me, I added.@
+`"[line=5]! Eek!@ Arihiko, you really are as broad-minded as Master!"@
+`Nanako waved her arms like she could shoo me off.@
+`I'd meant it as a joke. Guess she didn't get it. ...@Now this was getting interesting.
+\
+`"Wait, when you say Master, you mean you belong to somebody?@ ...So you do have a real owner besides me."@
+`"Waaaaah! I don't know anybody like that devil!"@
+`Oh.@ Now she was kicking and waving both arms.@
+`She's really got a problem with whoever this Master is, huh?@ Find them, and maybe I can get rid of her.@
+`"[line=3]Anyway, back to it."@
+`I caught her by the arm with my left hand.
+\
+`Soft.@
+`...Wow. She really was good-looking.@ What the hell did she eat to have skin like that?@
+`Hm. I meant to kid around and scare her a little. Better not let myself get carried away.@
+`And what if somebody walked in on this? That'd give them a hell of a wrong idea.@
+`A woman in an outfit like that in my room, me leaning over her while she tried to get away. It'd look like I was trying to force myself on her[line=4]
+\
+play "*3"
+ld c,"tachi/ichi_t01",notrans,0
+`"Hey, Arihiko.@ You're making too much noise."@
+`And then—@
+`Bang!@ My sister slid the door wide open.@
+`"[line=11]"@
+`"[line=11]"@
+`My sister and I stared at each other.@
+`Maybe she'd picked up on the tension. In any case,
+`"Oh, you're Ichiko!@ Sorry to barge in."@
+`Nanako said it in that breezy voice of hers.
+\
+`"[line=3]Ichiko.@ This is not what it looks like."@
+`Better get that out up front.@
+ld c,"tachi/ichi_t02",crossfade,400
+`".........You've found yourself another weird hobby."@
+`Whoa. What's with that voice? Why'd she sound like she'd just given up on me?@
+`"...Well, damn.@ To think I've got a mutant in my own family."@
+cl a,lshutter,400
+`My sister shut the door and went downstairs.@
+`Then I heard the receiver come off the hook. Not a second's hesitation.
+\
+`"Hello, police?@ Could you come over for a minute?"@
+`"Hey! You'd turn in your own brother, you rotten sister?!"@
+bg #000000,lcartain,400
+`I tore out into the hall.@
+br
+`"Help me! He's going to violate me!"@
+br
+`Nanako was egging my sister on. Sounded downright cheerful about it, too.@
+`"You really have some goddamn nerve, you know that?!"@
+`I yelled it while prying the receiver out of my sister's hand, just as she was about to give them our address.
+\
+`[line=3]Sigh.@
+`Felt like I'd set one foot in the muck and gone straight in up to my neck[line=3]
+\
+playstop
+!w2000
+bg "word/sos_03",lshutter,800
+!w3000
+bg "bg/ima_17",crossfade,1500
+play "*12"
+`Something bad enough happens to you when you're a kid, and it can bend you all out of shape.@
+`If your personality has a skeleton, something like that bends every bone in it.@
+`No decent bonesetter around, you grow up crooked. You wind up like me.@
+`Then again, I didn't turn out crooked in a way that did anybody much harm or good. So maybe I'm not the guy to make a speech about it.
+\
+bg #000000,crossfade,1500
+bg "bg/bg_06a",crossfade,1500
+`I knew the first time I laid eyes on him.@
+`That kid was broken.@
+`A little bastard like me. Nothing left that scared him.
+\
+`After the accident that killed my parents, I couldn't quite fit into an ordinary, peaceful day anymore.@
+`I'd sit in a classroom with nothing in the world to worry about, and I still couldn't enjoy it.@
+`I'd picture the whole classroom on a suspension bridge, with some freak typhoon coming along to drop us straight into the valley. Then I'd think, well, things like that happen.
+\
+`It's embarrassing now, but I guess I thought I was pretty grown-up.@
+`Something awful had happened to me, so I figured I knew what death was.@
+`It comes without warning.@
+`No rules, no order to it. It gets handed out about as unfairly as anything can.@
+`Good people, bad people—it makes no difference.@
+`Somebody has a bit of bad luck, like tripping over a stone. They get stuck with death.
+\
+`I'd thought I understood that kind of unfairness since I was a kid.@
+`No, I think I did know it, up to a point.@
+`That's how I could tell he was like me.@
+`There he was among all those innocent kids, so messed up I remember thinking, hey, shouldn't somebody have him shut up in a hospital?
+\
+bg #000000,crossfade,1500
+playstop
+bg "bg/ima_06",crossfade,1500
+play "*4"
+`What was that accident again?@
+`Some grade-school field trip. Something like that, anyway.@
+`We went up into the mountains, it started raining, then it started pouring, and the whole class ducked into some cabin.@
+`At first, everyone thought it was ordinary rain.@
+`Only it kept getting worse. Then, for a punch line, the slope behind the cabin gave way and the mud came down on us.@
+`...Well, the cabin held, and it wasn't much of a landslide, as landslides go.@
+`I mean, a few trees through the roof, the door stuck shut with mud. Nothing worse than that.
+\
+`Didn't stop us in that cabin from being scared out of our minds.@
+`He and I were the only ones not crying. I acted like I was fine, just to see which of us would crack first.@
+`...Right. That was what it came down to.@
+`I was used to the idea of dying for no good reason, through no fault of my own. That didn't mean I'd accepted it.@
+`Knowing how it worked wasn't the same as having an answer.@
+`So all I could do was stay quiet. As quiet as I could possibly be, waiting for the end.
+\
+`I think he felt the same way.@
+`Only he kept looking out the window.@
+`He'd been keeping an eye on things out there before the slide even started. I remember him asking our teacher to close the shutters.@
+`Then the muddy water hit like it meant to roll the cabin over. I kept my eyes open. I wanted to see what the end looked like.
+\
+`At first I was pretty calm, I think.@
+`I realized the whole cabin was sliding and it didn't surprise me. Walls and windows started groaning and cracking, and I still didn't panic.@
+`The other kids were screaming so loud I actually crawled off where nobody else was.@
+br
+`Bad idea.@
+`Wham. The ceiling broke open.@
+`A broken tree sticking straight into the floor.@
+`It had come down right in front of my nose, and my mind went white.@
+`I'd always figured I was ready for exactly this. Now I couldn't think. Couldn't move.
+\
+`That was when—@
+br
+`"Come back to the others with me.@ I don't think it's safe here."@
+br
+`He popped his head out from behind the tree that had just come down.
+\
+`"You[line=5]"@
+`Was I going to ask him if he wasn't scared?@
+`If he'd come from behind the tree, he'd been near it when it fell, too.@
+`Death right there in front of him. One step different and he'd have been dead. And there he was, calm as anything.@
+`"We're not hurt.@ Lucky us, huh?@ We'd better go somewhere safer."@
+`Come on, he said, and started walking toward the center of the cabin.
+\
+`"[line=8]"@
+`That's when I got a little of it.@
+`I'd accepted the lousy fact that anybody could die anytime.@ Until my turn came, I figured I'd do whatever I damn well pleased.@
+`Only with this guy, it was a little different.@
+`He'd made peace with a death that didn't make sense. And then he'd just go right on walking, like there was no need to hurry.
+\
+`"...What an idiot."@
+`No, something was seriously off about him.@
+`Of course I'd thought he was broken.@
+`He could make up his mind he was about to die. Next second he'd be moving like nothing had happened.@
+`What sane person acts like that?
+\
+bg #000000,crossfade,1500
+playstop
+!w1000
+bg #ffffff,crossfade,1500
+play "*14"
+`"Arihikooo, it's morning!"@
+`That voice had no business sounding that relaxed.@
+`"Come on, time to get up or you'll be late!"@
+`Pat, pat. Something hard against my cheeks.@
+`"Oh dear. Ichiko asked me to keep an eye on you, so I suppose I'll have to be a little cruel now."@
+`The pat, pat against my face was turning into an ominous thunk, thunk.@
+`"Well, here I gooo."@
+`I could feel her winding up for one hell of a swing.
+\
+wave se_19
+bg "bg/bg_83a",notrans,0
+quakey 4,375
+`"[line=8]!"@
+`I shot awake like I'd just been having a nightmare.@
+`Nanako's forehoof was buried in the pillow where my head had rested a moment ago.@
+`"Wh-what the hell are you doing[line=4]!?"@
+ld c,"tachi/seven_t01",crossfade,400
+`"Good morning, Arihiko!"@
+`She sounded awfully cheerful for someone who'd just done that.@
+`...Takes the wind right out of you, that. Or something.@ Hell, trying to have a normal conversation with her makes my head hurt.
+\
+`"...Don't you "good morning" me.@ How many times do I have to tell you to stay out of my life?"@
+ld c,"tachi/seven_t05",crossfade,400
+`"Yes, I know.@ That's why I'm trying to get your attention as indirectly as I can."@
+`"........."@
+`"And you really ought to get to school, don't you think?@ You are a student, Arihiko."
+\
+cl a,crossfade,400
+`"[line=5]"@
+`I looked at the clock.@
+`A little past ten. ...@Bit late to do a damn thing properly about school now.@
+`...Then again, if it got me away from her, school didn't sound half bad.
+\
+`"........"@
+`I crawled reluctantly from my bedding and changed into my school uniform.@
+ld c,"tachi/seven_t01",crossfade,400
+`"Oh, are you off to work?@ I'm so glad you're becoming a decent human being, Arihiko. Little by little!"@
+`The ghost who'd gone and attached herself to me was apparently going to make a respectable citizen out of me next.@
+`...Can't somebody tell me how to make this thing pass on already?
+\
+`"...I'm going to school. Behave yourself.@ I'll get you carrots on the way back, so stay out of the damn fridge."@
+ld c,"tachi/seven_t06",crossfade,400
+`"Of course!@ You can leave everything here to me.@ Have a lovely day, Arihiko!"@
+`"[line=7]"@
+`The ghost in my room sent me off with a smile I didn't trust an inch.
+\
+bg #000000,lcartain,800
+bg "bg/bg_84",lcartain,800
+`"[line=3]Now, then."@
+`I stepped outside and looked up.@
+`Clear sky. Not a cloud in it.@
+`Couldn't waste a day like this on school.@ Nanako had been getting to me lately, anyway. I'd go into town and have a little fun.
+\
+bg #000000,lcartain,1500
+bg "bg/bg_25a",lcartain,1500
+`"Oh, man. Freedom! I missed this."@
+`I balled both hands into fists. Ready to go.@
+`I'd spent days trying to work out how to get rid of that ghost. Hadn't even taken time to have a little fun.@
+`There wasn't any getting rid of her, apparently. From now on I'd just have to pretend she didn't exist and go have fun anyway.
+\
+`"[line=3]Haaah.@ Doesn't anybody know how to get rid of her...?"@
+`Tohno seemed like the sort who would know about occult matters, but—
+`"For some people it's there, for some people it isn't. Can't we leave it at that?"
+`Blithe as ever. No help at all.@
+`I'd had to watch her myself. Two things were all I found out.
+\
+`One, she could only stay in my room. Or anyway, in our house.@
+`I didn't know why, but she seemed to be stuck inside the Inui place.@
+`So she had nowhere else to go and made herself right at home in my room.
+\
+`Two, she was a rotten nuisance of a ghost.@
+`""I'll fade away at this rate.@ Please give me something nourishing.""
+`That's what she said as she ate her way through everything in the house. Mostly vegetables, by the bucket.@
+`"What I really need is human spiritual energy," she'd said, sidling up. No way was I letting a ghost suck the life out of me.@
+`So I'd been buying Nanako food out of my own pocket ever since.@ Ichiko's all, she's yours, you look after her. Won't lift a finger.
+\
+`...So it wasn't just getting on my nerves. It was costing me, too.@
+`Another week of this and I'd need a part-time job.@ Then school would be even more of a pain, and I might actually get held back.@
+`"This is ridiculous.@ Why the hell am I the one worrying about this?"@
+`The whole situation was beyond absurd.@
+`Worst of all, I was getting used to the damn ghost. How thick-skinned could I get?
+\
+`"...Man.@ Why'd I have to go and give her a name?"@
+`I regretted it a little.@
+`Maybe it was just me, but she'd got a lot more attached after I named her.@
+`Not like me in the first place.@
+`I mean, I'd leave a kid to starve right in front of me if they had nothing to do with me. What'd I go and do something to make her happy for?@
+`I regretted it. I really, honestly did.
+\
+`"I mean, I only named you that to get a rise out of you."@
+`So that had backfired too.@
+`I should've known better. Sarcasm's wasted on her.@
+`"Damn it. You're no Nanako, you dumbass."@
+playstop
+ld c,"tachi/seven_t01",notrans,0
+play "*6"
+`"Yes? What is it, Arihiko?"@
+`"No, see, that was sarca[line=7]WHAAAAAAAAAT?!"@
+bg #000000,lcartain,400
+bg "bg/bg_25a",lcartain,400
+ld c,"tachi/seven_t03",crossfade,400
+`"Whaaaaaat... was that, Arihiko?"@
+cl a,lshutter,400
+`I practically@ threw myself backward.@
+`People all around were staring. What the hell's wrong with that guy?@
+`I had bigger things to worry about.
+\
+`"Wha... wha... wha[line=7]"@
+`I pointed a trembling finger at Nanako.@
+`Nanako was right there. Nobody else seemed to see a thing.@
+`Not one of them had noticed anything weird show up in the middle of town.@
+ld c,"tachi/seven_t04",crossfade,400
+`"Oh, Arihiko, you're embarrassing me.@ You are my temporary master, you know. It's a little much when you do something that funny..."@
+`"Nnnnnnnnnngh...!"@
+cl a,crossfade,400
+`I seized Nanako's arm in my left hand.@
+`"Ow.@ Arihiko, it hurts!"@
+`I ignored her and took off into an alley.
+\
+bg #000000,lcartain,800
+playstop
+!w1000
+`"Divine punishment!"@
+wave se_23
+bg #ffffff,notrans,0
+bg "bg/bg_31a",crossfade,1500
+`"Ouch!"@
+`The moment we entered the alley, I struck Nanako on the head with my right hand.
+\
+play "*14"
+ld c,"tachi/seven_t02",crossfade,400
+`"Owww! What'd you do that for?@ Arihiko, could you not go straight to hitting me every time?"@
+`"I'm the one who ought to be telling YOU to stop!@ You're a ghost. You don't come strolling out in broad daylight in front of a whole crowd and get to complain!@ Don't you know there's something weird about you?"@
+ld c,"tachi/seven_t03",crossfade,400
+`"Huh?@ I'm not weird at all."@
+`"[line=5]!"@
+`I could practically see the question mark over the ghost's head.@
+`...@I'm getting real tired of this.
+\
+`"...I get it.@ I get it now.@ You came to mess with me, didn't you?@ All that about haunting the house and finding yourself in my room, that's crap. You're just here to drive me out of my mind."@
+`Bet Tohno took up some weird magic with paper charms and sent her after me.@
+ld c,"tachi/seven_t05",crossfade,400
+`"Oh, I have better things to do.@ You'd be a terrible master, Arihiko. The absolute worst.@ Normally I wouldn't guard you if you asked me to."@
+`"[line=7]"@
+`Wh-why does she always have to go and say one thing too many?
+\
+`"Oh, is that right?@ Then get lost already.@ I'm not crazy enough to want the likes of you guarding me."@
+`"I can't.@ You're my master, Arihiko, even if it's only temporary. I have a job to do now.@
+`And besides, I can't leave your room, so how could I just disappear off somewhere else?"@
+`"[line=3]That."@
+`"Pardon?"@
+`"Yeah, that.@ You're not supposed to be able to leave my house.@ What the hell are you doing out here in town?"
+\
+ld c,"tachi/seven_t06",crossfade,400
+`"I can exist near you, Arihiko. And guess what?@ Our blood bond gets stronger every day!"@
+`"Hooray!" Nanako gave a ridiculous little cheer.@
+`"Blood bond? What the hell is that?"@
+ld c,"tachi/seven_t01",crossfade,400
+`"Hmm, to put it simply, it's like dividing up spiritual capacity.@ Basically, you can finally hit me with both hands, Arihiko."@
+`"Both hands...? I can touch you with both hands?"@
+`Then it hit me.@
+`I'd grabbed her with my left hand and whacked her with my right.
+\
+`"U-ughhhhhhh...!"@
+`I felt sick all of a sudden and let go.@
+`"Oh. That hurt my feelings."@
+`Nanako watched me panic, calm as anything.@
+`"Wh-wh-what the hell are you?!@ You mean you're gonna have a real body one of these days?!"@
+`"Yes. Just for you, Arihiko."@
+`"[line=2]D-don't be ridiculous, you idiot!@ I knew there was something off about you. What the hell are you?"@
+ld c,"tachi/seven_t07",crossfade,400
+`"Hee hee. Maybe I'm a vengeful spirit, and I've come to haunt you, Arihiko."@
+`The rotten ghost snickered and gave me a dark look out of the corner of her eye.@
+`Every hair on my back stood on end.
+\
+`"Oh, but I'm not powerful enough to threaten your life, Arihiko.@ My old master still has me bound with a sigil, so I don't need any spiritual energy from you.@
+`So if you value your life, please buy me lots of nice carrots."@
+`Nanako wore a dark little smile.@
+`"[line=8]"@
+`But wait.@
+`I'd been getting the feeling for a while now. She...
+\
+`"Nanako.@ You know what you are, don't you?"@
+ld c,"tachi/seven_t05",crossfade,400
+`There. She dropped the act.@
+`"Thought so.@ Maybe you really did come to in my room, but you know perfectly well what you are. ...@You're not some vengeful spirit haunting me.@ Come on, out with it."@
+`"I'm sorry, but that's a secret.@ You're not my official master, Arihiko, so I can't tell you."
+\
+`"Is that right? Good.@ Then get the hell out of my house.@ If you're not an evil spirit, I don't have to worry about a curse.@ Besides, there's somebody else you call Master, isn't there?"@
+ld c,"tachi/seven_t04",crossfade,400
+`"Eep!?@ H-how did you know that, Arihiko...?"@
+`"......................"@
+`Well, no.@ I'd just guessed. I didn't think she'd make it that easy.
+\
+`"That's settled, then.@ You've got an owner, go back to them.@ Tell me where and I'll even lug that heavy-ass lump over myself."@
+`"A-Arihiko, you noticed it!?"@
+`"Of course I noticed.@ You think a ghost just shows up for no reason? What else could've brought you here?"@
+`"Urk... I see. I gave you too little credit in the IQ department, Arihiko..."@
+cl a,crossfade,400
+`Nanako sighed and let her shoulders slump like she'd given up.@
+`...So she'd really thought she could scare her way into staying in my room.
+\
+`"Right.@ Where's this master of yours?@ Wouldn't you be more comfortable with somebody like that than with an ordinary guy like me?"@
+`I gave her hand a sharp tug.@
+`[line=4]And then.@
+ld c,"tachi/seven_t02",crossfade,400
+`"Waaaaah, noooo!@ I don't want to go back to that horrible person!"@
+`She began throwing a tantrum like a child.
+\
+`"Please, Arihiko, let me stay with youuu!@ If I go back to Master, who knows what she'll do to me next? She might modify me again!"@
+`Nanako flailed wildly.@
+`Her tail was going a mile a minute. Looked like she was really upset.@
+`...Still.@
+`Hang on. Modify? I couldn't let that one go by.
+\
+`"Wait.@ What do you mean, modify you?"@
+ld c,"tachi/seven_t05",crossfade,400
+`"My new master is a terrible person. A blood-starved wolf!@ She forces me to gouge out flesh and bathe in blood against my will. Then she says, Let us make you look more impressive, and does this to me!"@
+`Nanako pointed sharply at her forehead—@or made the closest approximation she could.@
+`There was an indentation there, like a tattoo. I'd been wondering about it for a while.
+\
+`"Huh.@ You don't mean that's[line=3]"@
+`"Yes...!@ The brand on my forehead was Master's idea! She said, "This will give you a more industrial look." Even took a soldering iron to me!@ Who does that to a holy book with a respectable history?@ I've had lots of masters, but none so bloodthirsty, so overdue for divine punishment, or so picky about food.@ Please let me hide in your room, Arihiko!"@
+cl a,crossfade,400
+`Nanako practically fell apart sobbing.@
+`She pounded the ground, pat-pat. Must've been pretty upset.@ Nice sound, though. Horse hooves and all.
+\
+`"I see.@ That's rough."@
+ld c,"tachi/seven_t06",crossfade,400
+`"See? Yay!@ You're so kind, Arihiko.@ I won't have to spend every day wondering when she'll modify me next!"@
+`"Yeah.@ So where does she live?"@
+ld c,"tachi/seven_t03",crossfade,400
+`"[line=3]Hmm?@ Oh, but what good would it do you to know that, Arihiko?"@
+`"How am I gonna@ ship you without an address?"@
+`"........."@
+`"........."@
+`We stared at each other for a while.@
+ld c,"tachi/seven_t02",crossfade,400
+`Oh. She started crying.
+\
+ld c,"tachi/seven_t07",crossfade,400
+`"...I see how it is.@ To you I'm just a profoundly mysterious being of the highest order, Arihiko.@ I was naive to expect virtue from people these days.@ Fine, then. Throw me back in that filthy river for all I care.@ ...I thought you were so kind when you pulled me out. I really did. I did."@
+`Nanako kept muttering to herself and sulking.@
+`Apparently once she got upset past a certain point, she could keep right on sinking forever.
+\
+`"God, you're gloomy.@ You're a ghost. Quit holding a grudge about it."@
+`"Exactly. Holding a grudge is what ghosts do."@
+`"Fair@ point."@
+cl a,crossfade,400
+`With that, I turned my back.@
+`"Well, I guess we're stuck, then.@ Don't know for how long. We'll see which of us can stand it longer."@
+`"Hm?"@
+`"I'm gonna walk a little longer. You stay and watch the house.@ We're never home, anyway. Might as well have a watchdog."
+\
+bg #000000,lcartain,1500
+`See you, I said, and left the alley.@
+`Behind me came a shout of "Yay!"@
+`"[line=7]Sigh."@
+`There went another sigh.@
+`...Still, it probably wouldn't be for long.@
+`From what she'd said, this master was probably looking for her. I could hand her back when the time came.@
+`And who knew what she'd do if I dumped her now? Get mad and come storming in after me, probably. That was scary enough.@
+`And besides...@
+`if I pick something up, I take some responsibility for it. That's my policy.
+\
+playstop
+!w3000
+bg "word/sos_04",lshutter,800
+!w3000
+wave se_03
+!w2000
+bg "bg/bg_50",tshutter,1500
+`"Huh.@ So you did come today, Arihiko."@
+`"Yeah, I'm here.@ Class is a drag, so I've been shooting the breeze in the cafeteria all morning."@
+`"...That's all you ever do lately.@ I heard you played basketball in the gym all day yesterday.@ You don't go to class, but you keep coming to school. I smell a secret."@
+`"Quit sniffing around.@ I just don't wanna be home, that's all. I'll be in class this afternoon.@ I need the credits."@
+`"Okay.@ Mind if I sit here, then?"
+\
+!w1000
+`"[line=3]Hey, Tohno.@ Are you scared of ghosts?"@
+`"...That came out of nowhere.@ Is this a serious question?"@
+`"Hmm. Serious enough."@
+`"Okay.@ But which do you mean?@ Are you scared that ghosts can show up, or are you scared of having one show up for you?@ Those aren't quite the same thing."@
+`"Huh?@ What's the difference?"@
+`"I mean,@ is it that dead people might get back up and turn into ghosts? Or is it that you might have to see someone who's died?"@
+`"[line=11]Oh. I get it.@ Sometimes you're so sharp it scares me."
+\
+`"What's that supposed to mean?@ We were talking about ghosts. How'd we get onto me?"@
+`"That question just cleared up something I'd never figured out.@ ...Right. Of course it's scary.@ Last thing I want is to see somebody after they're dead."@
+`"...Hmm.@ So that's why you dislike ghosts?"@
+`"Let's say it is.@ What about you, then?@ Does the idea of the dead getting back up scare you?"@
+`"I think so.@ I'm a little more used to zombies now, but creepy's creepy.@ There are some people I'd like to see if I could, so I guess I'm the first kind."
+\
+`"Anybody who's actually dead?"@
+`"Usually when a living person's grudge turns up like that, you'd call it a living spirit, not a ghost.@ ...Hold on. Since when do you believe in ghosts, Arihiko?@ I thought you didn't buy any of that stuff."@
+`"Well, a few things happened. I decided I'd believe in them a little.@ ...But I'm done with that now."@
+`"Done with what? Ghosts?"@
+`"Yeah.@ If ghosts were real, I figured maybe I could see somebody I'd wanted to see again.@ Then I realized that was the part I'd been scared of all along."@
+`"Meaning what, exactly?"@
+`"Means I'm better off ignoring ghosts, same as I've always done."
+\
+bg #000000,crossfade,1500
+!w1000
+bg "word/sos_05",lshutter,800
+!w3000
+bg #000000,crossfade,800
+bg "bg/bg_02c",crossfade,1500
+play "*2"
+`Fifth or sixth grade, one of the two.@
+`In grade school we had this thing called exercise break.@
+`Between second and third period, they sent the whole school out to run around to music for twenty minutes. Great fun, like some war dance in an old Western.@
+`So we went outside to run around like usual. All of a sudden the kid in front of me went down.@
+`What a klutz. Trip on a rock or something? I went over to laugh at him.@
+`[line=3]Then every hair on my body stood on end.@
+`He'd fallen with nothing there to trip on, and it looked like he could die any second.
+\
+bg #000000,crossfade,1500
+`They carried him to the hospital.@
+`The next day, he returned to school as though nothing had happened.@
+`Turned out it happened a lot, once you knew to look.@
+`I kept after a teacher about it. "You're close to Tohno, Inui," the teacher said, and told me what none of the other kids knew.@
+`He had some illness nobody understood. Sometimes his arms wouldn't move. Sometimes his heart stopped.
+\
+`I don't know how much of it I got, at that age.@
+`One thing I did get: he could die any time.@
+`Maybe I'd thought, say he was halfway across a really high suspension bridge and his legs quit on him. That'd kill him.
+\
+bg "bg/ima_09",crossfade,1500
+`And that made up my mind. I had to fight him. For real, all the way.@
+`I knew he stopped by the river on his way home. Easy enough.@
+`I lay in wait by the river and got the first punch in.@
+`He took it and went down.@
+`He looked like he couldn't make sense of what I'd just done. Then this wild grin came over him and he came back swinging.
+\
+`After that, the fight was nothing but the two of us trading punches.@
+`When we were done being idiots, he said, "You always do whatever you want, don't you?"@
+`I gave him a proud little nod. "You bet."@
+`Nobody knows when they're gonna die. Might as well have fun while you can, right?@
+`I said it like I was trying to get somebody to believe it. Him, me, I don't know.
+\
+`He looked blank for a second. Then he laughed, just happy.@
+`His face was all bruises from the fight, and still, it was good to see him looking like that.@
+`He meant that smile, that's all.@
+`And then something dropped into place. Oh.@
+br
+`I decided then I'd be friends with the guy for the rest of my life.@
+br
+`Dumb thing to go remembering. We were kids.
+\
+bg #000000,crossfade,1500
+playstop
+!w1000
+bg "bg/bg_85",lcartain,1500
+play "*14"
+`It was a day off. I came down to the kitchen with a head full of fog.@
+`Tohno was supposed to come over that morning for video games.@ Turns out the housekeeper at his new place is a demon with a controller. He wanted me to help him beat her, just once.
+\
+`"What's that guy even up to?"@
+`Anyway, I was hungry. I opened the fridge to see what I could make.@
+`"Guh[line=5]!"@
+`My mind went white on the spot.@
+`Wide awake now, too.@
+`The fridge was empty. That's why.@
+`"That miserable bastard...!"@
+bg #000000,lcartain,400
+`Bang. I kicked the fridge shut and ran out of the kitchen.
+\
+bg "bg/bg_83a",lcartain,400
+`"Nanako! You raided the fridge again, didn't you?!"@
+wave se_23
+quakey 4,375
+`I delivered a blow to the useless nag sleeping in the closet.@
+`"Eep?!@ What calamity has struck?!"@
+`Clutching the spot I'd struck, Nanako raised her head.@
+`...She thinks she's turning me into a decent human being, but left to herself she sleeps the whole morning away.@ Which one of us needs straightening out?
+\
+`"Come on, quit sleeping!@ I told you somebody was coming over. Go hide in Ichiko's room or something!"@
+`"Yes...?@ Oh, Arihiko.@ My, you're hard at work bright and early."@
+`Still half asleep, by the look of it. She bowed right down and tried to go back to sleep.@
+`"You freeloading, good-for-nothing airhead!@ Get out here already!"@
+quakey 4,375
+`I dragged Nanako from the closet by one ear.
+\
+ld c,"tachi/seven_t02",crossfade,400
+`"Ow ow ow!@ Arihiko, not my ears! Please, my ears!@ Any longer and I'll be Dumbo!"@
+`"Sounds great.@ You never stop eating. Least you could do is fly, get me a little something for my money."@
+ld c,"tachi/seven_t04",crossfade,400
+`"You mean up in the air?@ I can do that."@
+`"I know.@ You're light as air, and so's whatever's in your head."@
+`"Oh dear, more abuse.@ That's two hundred and eighty-two times you've hurt me now, Arihiko."
+\
+`"...Is that right?@ Nothing but useless crap sticks in your head, huh? Look, you're blue. Can't you pull out a handy gadget or two once in a while?@ What kind of ghost does nothing but make trouble for its owner?"@
+ld c,"tachi/seven_t03",crossfade,400
+`"Pardon?@ Blue?@ A handy gadget?"@
+`Guess Nanako didn't know the famous world-conquering machine.@ Whatever.
+\
+`"Forget it.@ Just get to Ichiko's room.@ He'll be here any minute."@
+ld c,"tachi/seven_t01",crossfade,400
+`"Yes, Ichiko's room.@ It smells terribly of cigarettes in there, so I'll have my meal in the kitchen.@ I'll disappear if your guest comes in. Nothing to worry about!"@
+`"...@You act like you're listening, but you have no intention of doing a damn thing I say, do you?"@
+`"What...?@ No, not at all.@ It's just that when we weigh your instructions against keeping me operational, there is a question of priorities."
+\
+`"[line=4]Oh? Then let's hear a little more about those priorities[line=3]"@
+wave se_22
+`At that moment, the doorbell rang.@
+`"And there he is...!@ Oh, forget it. Get out of here already.@ Don't you dare let him see you!"@
+ld c,"tachi/seven_t07",crossfade,400
+`"...I understand.@ I'm just the woman you keep in the shadows, Arihiko. It's my fate to be at the mercy of your selfish whims forever................hee hee."@
+`"[line=3]@Want me to set you out with the junk right now?"
+\
+ld c,"tachi/seven_t04",crossfade,400
+`"Oh, that's childish.@ You won't get anywhere with girls like that, Arihiko."@
+`"[line=8]!"@
+cl a,lshutter,400
+`"Eek!"@
+`No more arguments. Into the closet she went, and I sealed it with the dresser.
+\
+quakey 2,250
+`"[line=5]! [line=8]!"@
+`The doors rattled violently.@
+`For a ghost, Nanako took being shut in pretty badly.@
+wave se_22
+`The bell rang a second time.@
+`"Yeah, hold on[line=3]!"@
+`It'd be dark by the time I was done dealing with her.@ Fine, it was a bit much, but she could stay put for now.
+\
+bg #000000,tshutter,1500
+!w1000
+bg "bg/bg_83a",tshutter,1500
+`Tohno left a little after noon.@
+`"I can win now!"@ he said, all fired up. By tomorrow he'd probably be back crying that the rematch was a bust.
+\
+`"[line=3]Now, then."@
+`I moved the dresser aside and opened the closet.@
+ld c,"tachi/seven_t02",crossfade,400
+`Out came Nanako, all teary-eyed.@
+cl a,crossfade,400
+`I got ready for the usual complaints. Only something was off this time.@
+`"What's up?@ Mouse get at your ears in there?"@
+`".................."@
+`No response.@
+`Nanako gave me a timid look and said,
+playstop
+ld c,"tachi/seven_t05",crossfade,400
+`"He reminds me of my master."@
+`Well, that came out of nowhere.
+\
+play "*2"
+`"That guy? Reminds you of Master?@ What, your real owner's my age?"@
+`"No, they don't look alike at all.@ Besides, all my masters have been women.@ You're the first man, Arihiko."@
+`"Only a temporary one, of course," she added.
+\
+`"It's more how he feels to be around.@ He's frightening."@
+`"...@Well, sure, he can be scary.@ But what's alike about them?"@
+`"The way they're like dead people."@
+`The ghost said it right out. Almost under her breath.
+\
+`"[line=8]"@
+`Like dead people. Well, that was a leap.@
+`Maybe she had a point, though. I was nodding to myself when I noticed she was still staring at me.@
+`"What?@ You've got that look like you want to say something."@
+`"...Well.@ I knew you and Ichiko both took things in stride, but I didn't think it went this far.@ You have good instincts, Arihiko.@ Aren't you afraid of him?"@
+`"What's that mean?@ If I've got good instincts, I ought to be scared of him?"
+\
+`"Yes.@ I don't think he's a bad person. But he isn't someone who should be here.@ People like him aren't supposed to mix with others. They can hurt ordinary people just by being close to them.@ ...With instincts like yours, Arihiko, I'd think you could feel the danger of being around him."@
+`"Danger.@ Like getting dragged into something nasty, you mean?"@
+`".................."@
+`Nanako did not answer.
+\
+cl a,crossfade,400
+`I had some idea what she meant.@
+`I don't know about now, but when we were kids, there really was something dangerous about Tohno.@ He never did anything wrong. Still, everybody sitting around him wanted to move.@
+`Maybe the tension around him scared them in a way only kids can feel.@
+`If you'd asked the kid next to him, they might've said they couldn't breathe easy with him sitting there.@
+`You stopped getting that feeling from him as he got older. But as a kid he gave you the sense that something could go wrong, and you couldn't have said why.
+\
+`In grade school, just having him in the room made everybody tense.@
+`Not scared of him. Scared for themselves.@
+`Maybe it was because Tohno always seemed half a step from dying. Looking at him made death feel close.@
+`Kids hardly think about life and death at all. Tohno made death feel real to them. Of course he scared them.@
+`...Though probably only me and that girl, Yumizuka, ever saw him that clearly.
+\
+`"Too much for the average person, huh?@ Yeah, getting yourself killed feels awfully easy when he's around."
+\
+ld c,"tachi/seven_t06",crossfade,400
+`"...Yes.@ And the only people someone like that draws in are the people who notice it.@
+`Stay with him and you might die just like that, Arihiko.@ Say you come home drunk. There's an open manhole. In you go, and that's it."@
+cl a,crossfade,400
+`"...You've got a hell of an imagination.@ I mean, no way something that ridiculous would happen. Except it could.@
+`But that kind of accident could happen anywhere.@ I don't care.@ You're alive, and when you die, you die."
+\
+`"...You're not afraid of dying, Arihiko.@ Why is that?"@
+`For once, Nanako asked me a serious question.@
+`Hell, it might've been the first time she'd ever been serious.@
+`"Not afraid of dying?@ Guess it's 'cause I got about as scared as you can get when I was a kid.@ And no, it wasn't ghosts or anything like that."@
+ld c,"tachi/seven_t03",crossfade,400
+`"What?!@ You can get so scared that dying stops being scary?"
+\
+`Still visibly astonished, Nanako began thinking it over.@
+`Clap. Her head came up. She'd got an idea, by the look of it.@
+ld c,"tachi/seven_t04",crossfade,400
+`"Oh, I know! You were kidnapped as a child!@ The kidnapper was as disturbed as Master, and threatened poor little Arihiko every which way. It was practically the Inquisition!"@
+`"Missed, but not by much."@
+ld c,"tachi/seven_t02",crossfade,400
+`"Waaah, you poor thing!@ You were so scared it twisted you all out of shape, and that's how you became the horrible villain you are today!"@
+`Nanako began wailing.@
+`Just so we're clear, she wasn't crying for me.
+\
+ld c,"tachi/seven_t05",crossfade,400
+`"But that doesn't explain why dying wouldn't scare you anymore.@ Was it that the kidnapper couldn't get the ransom, so they tried to kill you?"@
+`"Missed again, but not by much.@ Pretty close in a way."@
+`"Ooh, it's hard keeping track of all these misses that aren't by much.@ Couldn't you tell me straight? Simple, the way you like it, Arihiko."@
+`"[line=8]"@
+`Simple, the way I like it. Huh.@
+`One of these days I was going to have it out with her. Still, she wasn't wrong about simple.
+\
+playstop
+`"Okay, straight answer. Nobody kidnapped me.@ I just got caught in an accident."@
+`"Just an accident?"@
+`"Yeah.@ We used to live in an apartment building. Something happened and the whole place came down.@ All the ceilings dropped at once. I nearly got flattened, but some of the rubble fell together in a triangle. I was lucky enough to be in the gap."@
+cl a,crossfade,400
+play "*10"
+`This was before we moved here.@
+`My sister was at school, luckily. At home there was me, my parents, and Grandma.
+\
+`"Boom.@ Ground shook, then the ceiling and everything else came down. Before I could work out what was happening, I was buried.@
+`Like I said, I got wedged in a gap in the rubble, so I lived. But that gap was bad.@ Everything kept creaking like it was gonna come down any second.@
+`Like a table propped up on matchsticks. Even as a kid I knew it couldn't last a minute.@ Pitch-dark, too. Air came through a crack, so I could breathe, but I didn't want to spend another second there."
+\
+ld c,"tachi/seven_t04",crossfade,400
+`"Oh, that's scary.@ How long did you last, Arihiko?"@
+`"I couldn't tell you myself. They said three days.@ The rescue crew got me out. Nobody else on the third floor made it."@
+`"Th-three days...!@ How'd you hold out that long, Arihiko?@ Didn't you call out or move at all?"@
+`"Idiot. I wouldn't be here if I had.@ Three days without moving a muscle, just looking straight ahead."@
+`"Oh, Arihiko, I'm impressed.@ A heart of steel?"
+\
+`"Nah. It wasn't that I was good at holding out.@
+`...It's hard to say if I got lucky or not.@ But when I think back, there's Grandma, lying right there in front of me."
+\
+bg #000000,crossfade,1500
+`Yeah. There she was.@
+`Facedown, like me. Only the top half of her was showing.@
+`Only where the lower half of her should've been, there was a steel beam.
+\
+`"I didn't know what was going on.@ Soon as Grandma saw me in front of her, she reached out, like it hurt just to move.@
+`Then she coughed blood from her mouth.@ Other things came out with it.@
+`She kept wheezing. How the hell was she still alive?@
+`And just like that, I got it.@ If that little miracle of a gap in the rubble gave way, I'd be just like her."
+\
+`"Soon as I thought it, I wanted to scream.@ I wanted out.@ But there's Grandma right in front of me, red from the mouth down, reaching out like she's saying, help me, it hurts.@ Maybe she'd lost her voice. She just wheezed and stared at me with those bloodshot eyes.@
+`...That wasn't the Grandma I knew.@ It was a thing that hurt and didn't want to die, a thing that wanted help and hated that I was the only one who was all right.@
+`Scared me so bad all I could do was stare.
+\
+`Course I couldn't make a sound.@ If Grandma knew I was alive, she'd take me with her, wouldn't she?@ So I didn't make a sound. Didn't move.@
+`She looked at me like every bit of her was saying, help me, why won't you help me? And I just stared back and wished, please, please die. Even a second sooner.@ I was scared of dying, and I was scared of that thing in front of me."
+\
+`"I was getting so I didn't even know who that thing in front of me was. Then came that wet little sound.@
+`Grandma coughed.@ I thought, oh, no.@ Shake the rubble and it creaks.@ If it creaks, it comes down.@
+`And then Grandma lifted her face to look at me, eyes still bloodshot. She said, "I'm sorry," and bit her tongue."@
+`[line=4]Right then the tears came, though I couldn't say why.@
+`There I was crying and not knowing why, and Grandma wasn't wheezing anymore. And I got it.
+\
+`Grandma was Grandma.@
+`She hadn't reached out for me to save her.@
+`Grandma had only wanted to save me.@
+`When she knew she couldn't, and that I'd die too if she moved, she'd stopped doing anything at all.@
+`[line=3]Grandma knew exactly what I'd been thinking.@
+`That was why she said it.@
+`"I'm sorry."@
+`I'm sorry you had to think those things.@
+`I'm sorry I scared you.@
+`I'm sorry I couldn't save you. That's what she was saying.
+\
+`Even barely able to breathe, she must've known the coughing might bring it all down on me. So she said sorry one last time, and bit her tongue.
+\
+`Course, I didn't have the room in my head for any of that back then.@
+`I just lay there like a statue, not knowing why I was crying, staring at Grandma's body till they got me out.@
+br
+`I've never been that scared since.@
+`And I learned dying doesn't have to be as ugly as people think.@
+`Everybody dies someday.@
+`I'm gonna have to die someday, too.@
+`That's the whole story, really.@
+`Just a little detour about how I learned what to do when my turn comes.
+\
+playstop
+bg "bg/bg_83a",crossfade,1500
+play "*14"
+`"So there you go.@ I had somebody die right in front of my nose. Guess it made me a little harder to shock than most people.@
+`And, well[line=3]I've decided what to do when I die. Makes it easier to be ready for it, I guess."@
+ld c,"tachi/seven_t05",crossfade,400
+`"Oh.@ So you've decided what to do when you die, Arihiko?"@
+`"Yeah.@ I've caused a lot of trouble. Least I can do at the end is bow my head.@ Leave something you can't let go of, and you'll come back as a ghost."@
+ld c,"tachi/seven_t01",crossfade,400
+`"Hmm, I see.@ I'm already dead, so I don't have anything like that."
+\
+`"Oh, right, you're a ghost. ...@Wait. You don't have anything you can't let go of?"@
+`"No.@ I didn't have anything like that when I died.@ I'm not a bad person like you, Arihiko."@
+`Just like that. Rotten ghost.@
+`"You've got some nerve.@ Anyway, if you died with no regrets and no grudges, what are you still doing here as a ghost?"@
+`"Like I said, I'm not a ghost. I'm a spirit.@ I'm not hanging around in the world of the living because I have a grudge."@
+`"That again.@ What's a spirit, then?"
+\
+`"Hm, so that's where you're going.@ ...Well, it's usually a secret, but now I've heard about your embarrassing past, I'll tell you a little about how I work."@
+cl a,crossfade,400
+`The creepy little laugh was back. Heh, heh, heh.@
+`...I had a feeling she was about to get into the occult stuff.
+\
+ld c,"tachi/seven_t01",crossfade,400
+`"I became a catalyst about a thousand years ago.@ There are nature spirits and animal spirits. Then there are guardian spirits, which people make by deliberately altering the other kinds. That's what I am.@
+`Well, you take a nature spirit or an animal spirit and stick it to a human soul. That puts it on the humans' side.@ Nature spirits and guardian spirits have ranks, too. A few guardian spirits are even remarkable enough to reach the rank of a holy spirit."@
+`"...Knew it.@ You lost me the second you started.@ Stop, stop. I don't wanna hear it."
+\
+ld c,"tachi/seven_t07",crossfade,400
+`"No.@ Stop me halfway and I'll curse you."@
+`"Pff[line=4]!@ D-d-don't say stuff like that!"@
+`"Or I'll kick you.@ Like this."@
+bg "bg/ima_24c",notrans,0
+bg #ffffff,crossfade,1500
+wave se_19
+bg "bg/bg_83a",notrans,0
+quakey 4,375
+`"Tawaba!"@
+`"Oh?@ You can't just stand in my line of fire, Arihiko. You'll get hit."@
+`"[line=4]"@
+`...Already had.@
+`Every shot, too.@ Hit me so hard my head was spinning.
+\
+bg #000000,crossfade,1500
+!w1000
+`"Right, let's carry on.@
+`I used to be human, just like you, Arihiko.@
+`I was born in a village with a beautiful forest and lake. People said I was the prettiest girl in the village. Too bad my family was poor.@ You can't have everything, can you?"@
+`...Little brat.@ The second I couldn't get up, she went right back to her story.
+\
+`"Around then, the unicorn that was supposed to live in the forest died.@ It was an animal spirit with the miraculous power to cleanse a human soul.@ Its horn was meant to pass into the cycle as a nature spirit. But some people from a church got it into their heads to make it one of their holy books.@
+`Only a nature spirit is on nature's side. It won't take ours. So they found a soul that already thought the way people do.@ A human soul, I mean. They made a sacrifice of that person and attached the soul to the nature spirit."
+\
+`"The nature spirit is the stronger one, so it swallows up the human soul, and the soul disappears. But the nature spirit comes away knowing what the person knew, and over time it starts thinking more the way people do.@
+`You see where this is going, right?@
+`The person you call Nanako, Arihiko? I was the girl they offered up.@ The nature spirit was a unicorn, which is why I'm half human and half beast."@
+`"[line=4]"@
+`Oh. My head was finally clearing.
+\
+bg "bg/bg_83a",crossfade,1500
+ld c,"tachi/seven_t01",crossfade,400
+`"See?@ That's why I can still be here without having anything to hold me here.@ ...Well, it took a few hundred years to have thoughts of my own, and a few hundred more to take shape.@ So it's taken me about a thousand years to turn up like this."@
+`Nanako gave me a bashful little giggle.@
+`I looked at her, and[line=3]
+`"What are you lying for?"@
+`Not the sort of thing I normally would've called her on.
+\
+ld c,"tachi/seven_t03",crossfade,400
+`"What?@ I haven't lied about anything."@
+`"Sure you did.@ You were a human sacrifice, right?@ A sacrifice.@ Doesn't that mean they killed you because it was convenient for them?"@
+ld c,"tachi/seven_t01",crossfade,400
+`"You've got it wrong.@ I knew what I was doing. I offered myself.@ There didn't seem much point to going on as I was, and I thought this might be more fun."
+\
+ld c,"tachi/seven_t06",crossfade,400
+`"And you should've seen my funeral!@ I'd already died, of course. I was the unicorn's spirit by then. But what a funeral it was!@
+`Such a clear day, and white flowers the whole way from the edge of the village to the tower.@ Everybody came to my funeral, even people I'd never talked to. There were bishops there to see me off.@
+`It really was beautiful. For the first time I thought, I'm glad I lived. I was so happy."
+\
+`So there wasn't anything she couldn't let go of, she said.@
+`Well, if she said so, I supposed that was that.
+\
+ld c,"tachi/seven_t05",crossfade,400
+`"Oh[line=3]but there was something a little sad afterward.@
+`It was my mother. My father had been driven out, and that year we had no money to live on.@ Mother hardened her heart and gave me into the bishop's keeping. They paid her a lot of money.@
+`But here's the strange thing.@
+`After the funeral Mother wasted away even more. She could've bought anything she wanted. Instead, she shut herself in the house and just kept saying, "I'm sorry.""
+\
+`"I stood there next to her saying it over and over. "Thank you. I had fun." But she couldn't hear me.@
+`And, well...@
+`She'd got enough money to live a long time, but she just got thinner and thinner. And then she died.@
+`I was so sad about that.@
+`So sad I shut myself away. The unicorn swallowed me up not long after that, and after that I only did what the people using me told me to do.@
+`...Well, until that devil of a master turned up, and now look at me."@
+cl a,crossfade,400
+`Heh, heh, heh. That gloomy little laugh of hers, at her own expense as usual.
+\
+`"[line=4]"@
+`Well, what do you know. She'd had a few things happen to her, too.@
+`Couldn't tell you how we got onto all this, but it wasn't a waste of time.@
+`Maybe it's the way I am. I've always had a soft spot for people like that.@
+`She's a hopelessly cheerful idiot. The kind who can die and still say thank you.@
+`Somebody that easy to fool needs somebody like me around. Somebody who could fool her, but won't. Keeps things in balance.
+\
+`"Say, Nanako.@ For all that getup, you're not much for hacking and slashing, are you?"@
+ld c,"tachi/seven_t04",crossfade,400
+`"No, I'm not!@ I used to be a holy book, all sacred and spotless!@ Six months and look what she's done to me.@ Honestly, the master I got stuck with!@ I'd never taken physical form before, you know.@ But she's gone so far overboard I had to show up in person and lodge a complaint."@
+`"...Huh.@ You really hate her that much?@ Enough to kill her, say?"@
+`"Wha[line=5]n-no, of course not!@ Besides, she wouldn't die if I killed her!"
+\
+`"Is that right?@ I figured that'd be the quickest way to cut ties."@
+`"Oh... Cut ties? I couldn't..."@
+`"Don't you, though?@ You're always going on about what a devil your master is."@
+ld c,"tachi/seven_t05",crossfade,400
+`"W-well, yes, but... I don't like cutting people or hitting them or seeing blood.@
+`But what can she do? She's up against it herself, too.@ So, um, if she'd just be a little more careful with me, I might not mind putting up with it."@
+`"Well,@ look at you sticking up for her.@ After all that running away."
+\
+`"...I know, but how do I put it? I can't just leave her alone.@ She looks like she's having such a hard time on her own, I've got to look after her. And whatever else she is, she's something special if she could bring me out like this.@ ...She was the first person to speak to me, too."@
+`Nanako went on grumbling under her breath.@
+`"[line=4]"@
+`Well, now I felt like an idiot.@
+`She'd found her own balance a long time ago. Didn't need me worrying about her.
+\
+`"Hey."@
+ld c,"tachi/seven_t03",crossfade,400
+`"Y-Yes!@ What is it, Arihiko?"@
+`"Sounds like you like her, doesn't it?@ That's why you'd go to all the trouble of running away to make a point."@
+ld c,"tachi/seven_t02",crossfade,400
+`"Urk... th-that's not it at all...! I hate her!@ This time I'm getting away for good, and I'll go back to being a proper holy book...!"@
+`She was still shaking as she argued.@
+`...Right.@ I had a feeling this would be over sooner than I'd thought.
+\
+bg #000000,crossfade,1500
+playstop
+!w1000
+bg "word/sos_06",lshutter,800
+!w3000
+bg #000000,crossfade,800
+`And the end came as quick as a package sent express.
+\
+bg "bg/bg_85",crossfade,1500
+play "*14"
+wave se_22
+`"Hm?"@
+`The doorbell rang.@
+`Six in the morning.@ I'd have ignored it if I hadn't just got home myself.@
+`"Who the hell could that be?"
+\
+bg #000000,lcartain,800
+bg "bg/bg_84",lcartain,800
+`"Coming. Who is it?"@
+`I opened the front door.@
+`And there—@
+ld c,"tachi/ciel_nt03",crossfade,400
+`somebody I could've sworn I'd seen somewhere before.
+\
+`"Is this the Inui household?"@
+`"Uh, yeah. What's this about?"@
+`"Excuse me. I believe something called a [line=4] has been left in your keeping."@
+`"A [line=4]?"@
+`...I hadn't caught the word.@
+`Didn't catch it, but I had a pretty good idea what she meant.@
+`"........."@
+`Which made her Nanako's master.
+\
+`"Is something the matter?"@
+`"Oh, no, nothing.@ Hang on a sec. I'll bring her right down.@ If she won't come, I'll put a rope round her neck and drag her."@
+`"...You're very kind.@ Please do."@
+`"Right. I'll be right back, then."@
+`I shut the front door and ran up to my room.
+\
+bg #000000,lcartain,800
+bg "bg/bg_83a",lcartain,800
+`And then,
+`"Come on, you dumb horse. Somebody's here to pick you up!"@
+`I yanked the closet open.@
+br
+`...And there she was.@
+`One ghost, shaking from head to toe in the closet.@
+`"What, ready to go already?"@
+`"Ah, ah-ah-ah-ah.@ Th-that pitch-black aura really was Master...!"@
+`Nanako shook like a leaf.@
+`Ignoring her, I pulled that piece of junk out from the very back of the closet.
+\
+ld c,"tachi/seven_t04",crossfade,400
+`"Oh!@ Wh-what are you doing, Arihiko?@ You'll hurt yourself if you take that out!"@
+`I kept dragging it out, never mind the fuss she was making.@
+`This was what started it all.@
+`A lump of iron coming down that filthy little river in the middle of the downpour.@
+`A vicious-looking weapon with a barrel, a trigger, a bayonet, and God knows what else.@
+`Nanako's real body, in other words.
+\
+`"Huh, there's blood on it.@ Must be from when I cut myself picking it up."@
+`Rub, rub. I wiped the blood off.@
+`"Aaaaaaaaaah!"@
+`Nanako shrieked.@
+!w1000
+cl a,crossfade,1500
+`...Only I couldn't see her anymore. Couldn't hear her, either.@
+`That was it, then. The blood was what tied us together.
+\
+`"[line=4]Well, somebody lost it.@ If there's an owner, you give it back. That's how it works."@
+`I'd thought I'd found it. Really, I'd just been looking after it.@
+`Call it a rental.@
+`And while I had it, well, I wasn't bored.
+\
+bg #000000,crossfade,1500
+!w1000
+bg "bg/bg_84",crossfade,1500
+ld c,"tachi/ciel_nt03",crossfade,400
+`"Thank you for your help.@ Now, as for this matter[line=3]"@
+`"Huh?@ Come on, "this matter"? I found a model gun, that's all.@ You've got a good sense of humor, miss."@
+`"[line=4]"@
+`Whoever she was, whoever she reminded me of, she swallowed what she'd been about to say, gave me a little bow, and left.
+\
+cl a,lshutter,400
+`...The black suit got farther and farther away.@
+`A gun in her hand, much too ugly and ungainly for her.@
+`Whoever was wearing that suit, there she went muttering to the gun like she was talking to herself.@
+`And then—@
+ld c,"tachi/seven_t05",crossfade,1500
+cl a,crossfade,1500
+`for a second there I could've sworn that thing bowed to me.
+\
+`"[line=4]Hopeless, isn't she?@ Think she'll be all right like that?"@
+`At this rate she'd run off again and make trouble for somebody else. Not my problem anymore, though.@
+`"[line=6]Ah, man."@
+`I scratched my head hard and put a hand to the front door.@
+`"Guess horse meat's off the menu for a while."@
+`Soon as I'd said it, I couldn't believe what an idiot I sounded like.@
+br
+`I mean, think about it.@
+`How often does anybody eat horse meat anyway?
+\
+bg #000000,crossfade,1500
+playstop
+!w2000

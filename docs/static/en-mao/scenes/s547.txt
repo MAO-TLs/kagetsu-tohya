@@ -1,0 +1,42 @@
+bg "bg/bg_06b",crossfade,800
+play "*7"
+wave se_03
+ld c,"tachi/osiete",tshutter,800
+!w1500
+cl c,tshutter,800
+ld r,"tachi/tiel_t04",lshutter,800
+`"Congratulations on making it through."@
+`Well, that was either very long or very short. Either way, you've made it to the end of Twilight Glass Moon.@
+`Good, good. That's a weight off my shoulders.
+\
+`"Hmm?@ You've cleared the game, but you still have gaps in the Gallery and the Ten Nights?"@
+`Well, that's no good.@
+`You fill in the Gallery and unlock the Ten Nights by doing a lot of things you don't need to do in Twilight Glass Moon.@
+`So if you've finished but there are still everyday scenes you've never seen, go check them out!
+\
+`Some scenes won't come up again once you've reached a certain point in the game.@
+`Nothing that unlocks the Ten Nights is in those scenes, though. Don't worry.
+\
+`The Gallery's a little trickier.@
+`"The most notable of those permanently missable scenes are, quite simply, the 'Erotic Dreams.'"@
+`Miss those and you'll have a big gap in your Gallery.@ I'm afraid you'll have to start over if you want to see them.@
+`"If you do start over, just open your Kagetsu Tohya folder and delete save file 21."
+\
+`To all of you starting over to see every last thing, good night.
+\
+!w2000
+br
+br
+br
+br
+br
+br
+br
+`[line=4]I hope you have good dreams.
+\
+playstop
+bg #000000,crossfade,1500
+!w1000
+`"Mmmnyanyanyaa."@
+`Hey, you. Want the scoop on the Ten Nights, meow?
+\

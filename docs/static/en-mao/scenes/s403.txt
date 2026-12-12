@@ -1,0 +1,186 @@
+monocro off
+wavestop
+bg #000000,crossfade,1500
+br
+br
+br
+br
+br
+br
+`[line=8]Quietly.@
+`[center]Slowly, she opened her eyes.
+\
+bg #ffffff,crossfade,1500
+br
+br
+br
+br
+br
+br
+`A field of rusted gold, as far as she could see.@!w2000
+\
+br
+br
+br
+br
+br
+br
+`That was the first world she saw.@!w2000
+\
+play "*10"
+bg "bg/ima_26",crossfade,1500
+br
+br
+br
+br
+br
+br
+`The days went round and round, always the same.@
+`Nothing changed. Nothing happened.
+\
+br
+br
+br
+`She watched the days go by, her mind still a blank page.@
+`Perhaps it helped that she wasn't human. She was a creature that didn't have to make sense of what it felt.@
+`She didn't even feel a need to go on living there. The days didn't hurt.
+\
+br
+br
+br
+br
+br
+`No.@
+`She didn't know what it was to take pleasure in anything. Pain meant nothing to her either.
+\
+bg "event/ren_e05",crossfade,1500
+br
+br
+br
+br
+`[line=4]The next thing she saw was his back.@
+br
+`Of the three pictures that stayed in her memory, that was the second.@
+`Not that she'd forgotten everything else.@
+`There'd only ever been those three things to see.
+\
+br
+br
+br
+`When she first became aware of herself, she was already there.@
+`She didn't know the first thing about the world. How could she know anything about herself?@
+`But at the sight of his back, something in her knew: this was the man who had made her.@
+br
+`[line=4]After that, she spent her days looking at the magus's back.
+\
+bg "bg/ima_26",crossfade,1500
+br
+br
+br
+`Always, that rusted gold before her eyes.@
+`The magus lived alone upon a very, very high hill.@
+`At its foot lay a single village.@
+`He'd lived on that hill alone for years and years, more years than she could take in.@
+`Alone when the village elders were children. Alone when their parents were children, too.
+\
+br
+br
+br
+br
+`A magus lives upon the hill.@
+`That was all the villagers knew.@
+`No one went to see for themselves. Why would they?@
+`The villagers had no need of the magus,!w1000
+`and the magus had no need of them.
+\
+bg #000000,crossfade,1500
+br
+br
+br
+br
+br
+`The magus went on with his research, and nothing else.@
+`The house was like a ruin. There was no one there.@
+`When he wasn't working, all he did was go out to the courtyard at dusk and look into the distance.
+\
+bg "event/ren_e05",crossfade,1500
+br
+br
+br
+`The magus created her.@
+`She was needed, certainly,!w1000
+`and certainly it was out of need that she'd been made.@
+`Yet the magus never looked at her.@
+`And she never looked at the magus.@
+br
+`[line=3]Perhaps they simply didn't need each other.
+\
+bg #000000,crossfade,1500
+br
+br
+br
+`They'd spent years and years together,!w1000
+`but never once had a conversation.@
+`The magus was close-mouthed enough to count the times he spoke in his life on his fingers.@
+`If she'd had a mind properly her own,!w1000
+`she might have thought him!w1000
+`no different from a dead man.
+\
+br
+br
+br
+br
+br
+`She did not know the magus's voice.@
+`Save for once.@
+`The one sentence that told her what she was.
+\
+br
+br
+br
+br
+`And so she knew nothing.@
+`Not words. Not feelings. Not what the mind she'd been given was for.@
+br
+`She knew none of it. She just went on looking at his back.
+\
+bg "bg/ima_26",crossfade,1500
+br
+br
+br
+br
+br
+br
+`[line=8]That's all this story is.
+\
+br
+br
+br
+br
+`A turning windmill.@
+`An old man who was always there at dusk.@
+`He spoke to her only once,!w1000
+`and touched her only once,!w1000
+`and none of it was anything to her. A little story about a little creature.
+\
+br
+br
+br
+br
+br
+br
+`[line=8]That's all this story is.
+\
+bg #000000,crossfade,1500
+br
+br
+br
+br
+br
+br
+`...The story of when that was all she had. And she was happy.
+\
+!w1000
+bg #ffffff,crossfade,1500
+playstop
+!w1000

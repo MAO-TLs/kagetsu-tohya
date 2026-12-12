@@ -1,0 +1,42 @@
+@use "./tsukihime-layout";
+@import "./mao-publication-template.css";
+
+.kt-release-page, .kt-editorial-page {
+	--mao-template-ink: #2c1b17;
+	--mao-template-ink-soft: #695449;
+	--mao-template-paper: #fcf8f3;
+	--mao-template-ice-deep: #ffd49a;
+	--mao-template-ice-ink: #86431d;
+	--mao-template-navy: #4d2013;
+	--mao-template-line: rgba(70,36,18,.16);
+	color-scheme: only light;
+}
+.kt-release-page .tsuki-release-hero {
+	background: #542512;
+	&::after { background: linear-gradient(90deg,rgba(43,16,11,.94),rgba(62,25,13,.81) 38%,rgba(66,27,13,.20) 72%,rgba(44,18,10,.15)), linear-gradient(180deg,rgba(51,18,10,.74),transparent 20%); }
+}
+.kt-release-page .tsuki-release-hero h1 {line-height:.87}
+.kt-release-page .tsuki-release-backdrop {transform:none}
+.kt-release-page .tsuki-release-compatibility {color:#f0d7c1}
+.kt-release-page .tsuki-release-card-grid {grid-template-columns: repeat(2,minmax(0,1fr))}
+.kt-release-page .tsuki-release-card:hover {background:#fff7eb}
+.kt-release-page .tsuki-credits-section dl {align-self:start}
+.mao-site-footer {background:#32180e}
+.mao-site-nav-links a, .mao-site-wordmark {font-weight:700}
+.mao-site-nav-links a[aria-current="page"] {text-decoration-color:#ffce94}
+.kt-release-page a:focus-visible, .kt-editorial-page a:focus-visible {outline:3px solid #e08a44;outline-offset:3px}
+.mao-public-page {position:fixed;inset:0;z-index:20;overflow:auto;background:var(--mao-template-paper);color:var(--mao-template-ink);font:16px/1.5 var(--mao-template-sans);user-select:text;-webkit-user-select:text}
+.kt-editorial-header {background:#502515;color:#fff}
+.kt-editorial-intro {padding-block:58px 72px}
+.kt-editorial-intro .mao-site-eyebrow {color:#ffd49a}
+.kt-editorial-intro h1, .kt-status-card h2 {margin:0;font:400 clamp(44px,6vw,76px)/1.03 var(--mao-template-serif);letter-spacing:-.04em}
+.kt-editorial-intro > p:last-child {max-width:760px;margin:22px 0 0;font:20px/1.6 var(--mao-template-serif);color:#f1d6c4}
+.kt-editorial-main {padding-block:48px 80px}
+.kt-status-card {background:white;padding:32px}
+.mao-route-loading,.mao-public-crash {position:fixed;inset:0;z-index:50;display:grid;place-content:center;background:#32180e;color:#fff7e3}
+@media(max-width:640px){
+	.kt-release-page .tsuki-release-card-grid {grid-template-columns:1fr}
+	.kt-release-page .tsuki-release-backdrop {object-position:62% center}
+	.kt-release-page .tsuki-release-hero-grid {min-height:525px}
+	.kt-editorial-intro {padding-block:38px}
+}

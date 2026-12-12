@@ -1,0 +1,96 @@
+playstop
+monocro off
+wavestop
+bg "bg/bg_10a",crossfade,1500
+play "*14"
+`I walked through the bustling corridor.@
+`Lunch break was almost over.@
+`They were probably from different classes, standing around to talk until the last second before fifth period.@
+`Their laughter never stopped. Just walking through it all was enough to make me relax.@
+`Bright sunlight and a peaceful view.@
+`All I'd have to do was look around and there'd be someone I knew, someone I could laugh with.
+\
+`Everyday life kept turning, almost unchanged.@
+`Half of it fun, a little of it sad, the rest the usual boredom.@
+`The cycle spun and spun, so perfectly it seemed not to know how to stop.@
+playstop
+br
+`And yet, now and then, something felt just a little wrong.
+\
+bg #000000,crossfade,800
+play "*5"
+bg "event/ren_e01",crossfade,400
+bg #000000,crossfade,400
+`It was—@
+bg "bg/ima_23",crossfade,400
+bg #000000,crossfade,400
+br
+`the dream I saw every night, and forgot.@
+bg "event/yume_e06a",crossfade,400
+bg #000000,crossfade,400
+br
+`A dream too terrible to forget.
+\
+bg "bg/bg_10a",crossfade,800
+`"[line=3]Hah.@ Why am I worrying over something so stupid?"@
+`I'd let some little dream I couldn't even remember scare me into spoiling days this good. What was wrong with me?@
+`Yesterday had been fun, and today was unquestionably another happy day.@ There was no need to force it into becoming a sad one.
+\
+bg #000000,crossfade,800
+br
+br
+br
+br
+br
+br
+`[line=3]Then again.@!w1000
+`[center]I can barely remem!w1000
+`[right]ber yesterday at all.
+\
+bg "event/ren_e05",crossfade,400
+bg "bg/bg_10a",crossfade,1500
+`"[line=4]!"@
+`I got dizzy and leaned against the wall.@
+`My face bumped gently against the glass. There was the view outside.@
+`Beyond the school, everything was as it had always been.@
+`So was my reflection in the glass.@
+`Not a thing had changed. All I could do was look at the scene. I couldn't melt into it[line=3]
+\
+playstop
+bg #000000,crossfade,1500
+wave se_31
+`Gong... gong...@
+`Was it ringing in my ears?@
+`A bell was tolling far away.@
+br
+`[line=4]Ah, I knew that sound.@ It was a funeral bell.
+\
+`Gong... gong...@
+`The hollow gong of something collapsing.@
+`Each time the bell rang, somewhere in the world collapsed with that same hollow gong.@
+br
+wave se_31
+`Gong... gong...@
+`It was giving way somewhere else. Some little place I couldn't see from here.
+\
+`Everything ends. The world does, too.@
+`No single day could last forever.@
+`By the time you noticed, everything would fall away in an instant.@
+`And then you'd be on a train that couldn't go back. You'd reach the end of the line at last, and then you'd be sorry.@
+`How ridiculous.@
+`The real last stop is one station earlier. Once you're past that, there's nothing you can do.@
+`So as long as I sit here like this, the train just keeps hurtling toward the end of the line.@
+`One day, one station.
+\
+!w1000
+br
+br
+br
+br
+br
+br
+`Now then, ladies and gentlemen—behold.@
+`Will I manage to step off one station before the end...?
+\
+playstop
+!w1000

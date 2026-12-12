@@ -1,0 +1,25 @@
+monocro off
+wavestop
+bg "bg/bg_34a",notrans,0
+play "*13"
+`...The annex.@
+`The weather was good. Sitting in the sun on the veranda didn't sound half bad.
+\
+bg #000000,lcartain,1500
+!w2000
+bg "bg/bg_44a",lcartain,1500
+`I reached the annex.@
+`The place was getting old, but Akiha seemed to have decided to fix it up a bit at a time instead of letting it go.@
+`If Akiha married and started a family, the household would probably take on more servants. Perhaps then the annex would become lively again, as it had been long ago.
+\
+playstop
+bg "bg/bg_44b",crossfade,400
+bg "bg/bg_44a",crossfade,400
+`"[line=4]Wait."@
+`An odd picture flashed through my mind.@
+`As if I'd been looking up at the annex from down at ground level.@
+`An illusion that I had become smaller—or that the world had grown larger.@
+`"Mmmmm...?"@
+`Puzzled, I tilted my head.@
+`Come to think of it[line=4]
+\

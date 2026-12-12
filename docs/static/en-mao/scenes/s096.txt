@@ -1,0 +1,149 @@
+monocro off
+wavestop
+bg #000000,crossfade,1500
+!w2000
+bg "bg/bg_42a",lcartain,800
+waveloop se_02
+`Run.@
+`I gripped the knife and ran for the woods where he was waiting, fighting to keep my breathing under control.
+\
+bg #000000,crossfade,800
+!w1000
+bg "bg/bg_54c",crossfade,400
+`The landscape changed, and instinct told me there would be no turning back.@
+`Death wavered in the air ahead.@
+`A monster no one had ever overcome,!w1000
+`a demon nothing had ever left a mark on.
+\
+`Not once.@
+`One I hadn't even dared imagine defeating:
+`The scarlet ogre-god.
+\
+wave se_01
+`"[line=8]!"@
+`My heart was working a size too big for my body.@
+`The brain governed reason. The heart was merely an organ obeying its commands.@
+wave se_01
+`"[line=8]Hah."@
+`Which textbook had come up with that nonsense?@
+`Reason, in the brain.@ But the oldest feelings must be the heart's to command.@
+`I was using every scrap of reason I had to keep from shaking. My body went right on convulsing as it pleased.
+\
+wave se_01
+`"Hah[line=8]ah, ah."@
+`My heart drove reason out and scattered fear and doubt everywhere.@
+`Darkness shot through my veins like a jet blast.@
+`It coursed through the tubing that ran down to every fingertip. Shiki Tohno's body convulsed.
+\
+`I held it down by force of reason and ran as hard as I could.@
+`The body can't think.@ Of course it has no argument against an ancient fear.@
+`Life senses its death coming and tells us to run. That's instinct, the best thing the body has going for it.@
+`I had to pin that down with reason and run anyway.@
+`No wonder my heart and breath had gone wild.
+\
+`So when I say my breathing was going mad, that's what I mean.@
+`This was my own inner world, and the thing I was challenging was what I myself called "death." Of course that was wrong.@
+`The body knew it was wrong. It fought the mistake by going mad.@
+br
+`Shiki Tohno's body tore on, holding a contradiction that could come apart any second.
+\
+bg #000000,crossfade,800
+`[line=4]At the last moment, I made my final decision.@
+br
+`I still couldn't see how to beat him, or even how to get close to a win.@
+`Even so, there was one thing I could prepare.
+\
+`[line=4]Three times.@
+br
+`I'd have to move with every nerve sharpened and no thought for keeping myself intact. Move knowing my limbs would break.@
+`Like moving hard enough to tear my Achilles tendons each time.@
+`Maybe I could survive his attacks, if I was willing to move like an idiot and let my own body fall apart in exchange.
+\
+`[line=4]I could do that three times.@
+br
+`Maybe I couldn't imagine a fourth. But three was all Shiki Tohno's body could take anyway.
+\
+`Three chances.@
+br
+`I didn't know when I'd get an opening to slip past that hand by a hair and strike his point of death.@
+`Those three instants. That was all I had.@
+`There would be no fourth.@
+`If I was going to beat him, I'd have to bet it all on one instant in those three exchanges[line=4]
+\
+bg "bg/bg_80",crossfade,800
+`Then I stepped into the dark bounded field.@
+br
+`[line=4]The black forest.@
+br
+`The garden of a bloodline that had once lived here—and died out here.@
+ld c,"tachi/kouma_t01",crossfade,1500
+`There was a one-eyed ogre—
+bg "event/ren_e10",crossfade,1500
+`and the tiny corpse of a black cat.
+\
+`"[line=4]Ah."@
+`I'm the worst.@
+`I didn't mean it. It just looked so much like[line=3]
+\
+`trash somebody had thrown away. That's what went through my head.
+\
+!w1000
+wavestop
+bg "bg/bg_80",crossfade,1500
+play "*11"
+`"[line=8]"@
+`My breathing stopped.@
+`The body that had been going mad a moment ago stopped too. Not even my fingertips answered me.@
+`Paralysis, perhaps.@
+`My body and my mind must both have gone numb. That was how I went blank. White.
+\
+ld c,"tachi/kouma_t01",crossfade,800
+`"[line=8]"@
+`The corpse lay at his feet.@
+`He wouldn't have shown it any mercy.@
+`I could stay calm because I'd already understood.@
+`I—@
+`Shiki Tohno—had known for a long time. If I wanted the dream to end, that would be the end of her too[line=4]
+br
+`"[line=8]I'll kill you."@
+br
+`It rose from my heart, against all reason. Every curse I had for the enemy in front of me.
+\
+cl a,crossfade,400
+`He vanished from sight.@
+`I was blank. White.@ Whatever history I had with him, whatever I wanted to avenge, all of that had burned away.@
+`No signal. No curtain.@
+`I couldn't think of a better way to start killing each other.
+\
+bg #000000,tcartain,400
+`Air shrieked. It happened.@
+`"[line=8]"@
+`No time to see it. By the time I knew, it was already there, right in front of me[line=4]!
+\
+wave se_13
+bg "bg/ima_24d",notrans,0
+`The blast of air stabbed through every one of my senses.@
+`No feint, no trick. He sent that killing hand straight at my face as if it were the most natural thing in the world[line=3]
+\
+bg #ffffff,crossfade,%smooth
+wait 100
+bg "bg/ima_24d",crossfade,%smooth
+wait 100
+bg #ffffff,crossfade,%smooth
+wait 100
+bg #000000,crossfade,%smooth
+`"Tsaahhh.........!!!"@
+br
+`I put every bit of strength I had into my left leg and let it fling me sideways.@
+`Snap. Snap. Muscles parted like severed wires.@
+`That bought me a fraction of a second. The wind of death tore past my face.@
+`All he'd done was stick his arm out, and it hit the air like a runaway train.
+\
+`"Hah, ah[line=8]!"@
+`But I'd dodged.@
+`He could have a runaway locomotive for an arm. It didn't matter if he couldn't hit me.@
+`His right arm remained extended.@
+`I was staggering on a busted left leg.@
+br
+`The first[line=4]!
+\

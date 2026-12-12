@@ -1,0 +1,107 @@
+monocro off
+wavestop
+bg "bg/ima_08",notrans,0
+play "*14"
+`"Yeah.@ Let's treat ourselves to premium kalbi at Dai Teito for once."@
+`The craving came on all at once.@ Or rather, some animal part of me was pounding away, yelling that any meat would do.@
+`Try looking after your health and eating nothing but bland food for long enough. Sooner or later, this is what happens.@
+`"—It's settled.@ Tonight, I feast."@
+`A rare steak practically dripping blood.@ Now that sounded good.
+\
+bg #000000,lcartain,1500
+!w1000
+play "*5"
+bg "bg/bg_91b",lcartain,1500
+bg "bg/bg_91a",crossfade,1500
+`"[line=8]"@
+`The neighboring town had no color.@
+`...I'd made a mistake.@ Apparently nobody had colored this part in yet.@
+wave se_01
+`"...!"@
+`The headache I had forgotten came roaring back.@
+`"...Right. Now I remember."@
+`It was always like this.@
+`I'd forget right up to the end. Then, just as I was about to die, everything came into focus. Every damn time.@
+`I was getting sick of my own stupidity.
+\
+`"[line=4]He's here."@
+`No. It was here. That's what I should've said.@
+`"Not that I can escape now anyway."@
+`I said it, gave in, and took my glasses off. Right on cue.
+\
+bg #ffffff,notrans,0
+monocro #ff0000
+bg "bg/bg_91a",crossfade,400
+play "*15"
+ld c,"tachi/kouma_t01",crossfade,1500
+`"[line=9]"@
+`Death incarnate appeared before me.@
+`No. To say it appeared was wrong too.@
+`He'd probably been standing here from the beginning.
+\
+bg "bg/ima_23",crossfade,1500
+waveloop se_02
+`"Kh—"@
+`My heart instantly began to pound.@
+`...I knew this.@ I'd been through it often enough to know it. And still my heart went mad.@
+br
+`—Run. Run. Run. Run.@
+br
+`The pride of Shiki Tohno, fighting desperately to hold his ground, and—
+\
+`—Run. Run. Run. Run. Run. Run. Run. Run. Run...!@
+br
+`my body, which put staying alive above everything, struck sparks off each other.
+\
+ld c,"tachi/kouma_t01",crossfade,1500
+`"[line=9]"@
+`"Hah... ha, haah... ah..."@
+`Clutching my chest, I glared back at him.@
+`My heart had gone mad. Little pops, one after another, as if it were bursting.
+\
+cl a,crossfade,800
+`It was as if someone had dropped my heart into a blender,@
+`added sugar and lemon, and flipped the switch.@
+`My heart would come out perfectly liquefied and go rushing the wrong way through every blood vessel I had.
+\
+`"Hah—haah... ah............!"@
+`The pressure made it hard to breathe. I felt as if blood could shoot from every pore.@
+ld c,"tachi/kouma_t03",crossfade,800
+`"[line=10]"@
+`Without a word, the man raised one arm.@
+`...I knew that arm.@ The Grim Reaper's scythe.@ No skill involved. Just stick it out at the other guy.@ About as primitive as it gets. Nothing he'd trained to do, no trick to it.@
+br
+`[line=3]But who would've guessed?@
+`If there was such a thing as a perfect killing blow, that arm was it.
+\
+`"[line=8]You..."@
+`...I drove away the image of my skull shattering into pieces and somehow forced the word out.@
+`"[line=9]"@
+`He didn't answer.@ Of course he didn't.@ He'd always been stubborn as a rock.@ If he opened his mouth, I'd probably die of shock.
+\
+`"[line=8]Disappear, Kishima...!"@
+bg #000000,lcartain,400
+`I ran, as though saying it could make it true.@
+`There was only one enemy.@
+`Crimson Vermilion—the most powerful image of death Shiki Tohno carried within him.
+\
+!w1000
+bg "bg/ima_13b",notrans,0
+wavestop
+bg #000000,crossfade,1500
+monocro off
+!w1000
+`And so it ended.@
+`I hadn't stood a chance against him here to begin with.@
+`This was the edge of the world.@
+`This was where the sickness had started, the sickness that was killing the world. I couldn't fight death here.
+\
+br
+`[line=4]And so, if...@
+br
+`If there was a way to beat that death, it could only be there.@
+`Long, long ago.@
+`Deep in that dark forest where I'd laid eyes on him once. Just once[line=4]
+\
+playstop
+!w3000

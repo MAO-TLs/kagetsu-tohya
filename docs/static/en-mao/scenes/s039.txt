@@ -1,0 +1,18 @@
+monocro off
+wavestop
+bg "bg/bg_10a",notrans,0
+play "*14"
+`"Tohno.@ Class has already begun."@
+`[line=4]The voice came without warning.@
+`Mr. Kunifuji had stuck his head out of a classroom nearby.@
+`"[line=3]Oh, sorry.@ I spaced out."@
+`"I see.@ Then hurry back to your classroom."@
+`He ducked back inside and shut the door.@
+`...Oh. So it was nothing after all.@
+`I'd just missed the bell. Everybody else had gone back to class.
+\
+`"[line=4]"@
+`The lesson had already begun.@
+`I needed to go straight to my classroom. And yet, somehow[line=3]
+\
+playstop

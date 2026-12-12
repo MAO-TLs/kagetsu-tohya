@@ -1,0 +1,106 @@
+monocro off
+wavestop
+bg "bg/bg_12a",lcartain,1500
+`But I came anyway.@
+`Downpour or blizzard, I'd decided I was seeing Arcueid this morning. No turning back now!
+\
+bg #000000,lcartain,800
+bg "bg/bg_13a",lcartain,800
+wave se_22
+`Ding-dong. I rang the bell.@
+`...Arcueid never came to the door at this hour, so as usual, I let myself in with the spare key.@
+bg #000000,lcartain,800
+play "*14"
+bg "bg/bg_14a",lcartain,800
+`"Hey! You alive in there?"@
+`I called toward the back room as I closed the door behind me.@
+`"...Mmm. I'm awake..."@
+`She sounded like she'd been asleep until a second ago.@
+`"Good. Then I'm coming in."@
+`I knew my way around, even if it wasn't my place. I went straight to the back room.
+\
+bg #000000,lcartain,800
+bg "bg/bg_15a",lcartain,800
+`"Mmm... Morning."@
+`"—!?"@
+`I gave a@ start and stopped dead.@
+ld c,"tachi/ark_nt06",crossfade,1500
+`"You don't usually come this early, Shiki.@ On days off you always come in the evening."@
+`Arcueid gave a sleepy murmur and stretched, trying to shake herself awake.@
+`"[line=9]"@
+`Uh... It wasn't as if I hadn't seen this before. So why was my heart going like that?
+\
+ld c,"tachi/ark_nt05",crossfade,1500
+`"There. I think I'm properly awake now."@
+`She took one deep breath and blinked herself awake.@
+`"Good morning, Shiki.@ Your face is awfully red. Did you run all the way here?"@
+`She seemed pleased by the thought that I'd run here. What did she make of that, I wondered?@
+`...I had run, actually. I wanted to see her. But, um[line=4]
+\
+`"[line=9]"@
+br
+`Unlike her, I couldn't just think about something else.@
+br
+`"Oh, you've been overdoing it again, haven't you?@ You don't have the stamina for long runs, Shiki. You really shouldn't."@
+`"[line=8]B—"@
+`I meant to tell her I knew that perfectly well and nearly let an entirely different answer slip out.
+\
+`"Hm?@ You're acting strange, Shiki."@
+`That's because of you, I wanted to tell her.@
+`"[line=8]Bare legs."@
+`"Bare legs?@ Is that supposed to mean something?"@
+`Exactly. Bare legs.@
+`Bare legs.@
+`Bare legs.@
+`Barelegsbarelegsbarelegsbarelegsbarelegs!
+\
+`"Shiki?"@
+`"Time out.@ Don't talk to me for a minute."@
+bg #000000,tshutter,400
+`I closed my eyes as though shutting out temptation itself.@
+`...Damn it. I'd seen her like that plenty of times. But I couldn't get it out of my head, and the same two words kept coming back.@
+`One rumpled shirt and nothing else was simply unfair.@
+`Maybe the little it concealed only gave my imagination more room to run wild. Maybe it made every curve look more beautiful than ever.@
+`It was provocative enough to make me want to push her down and let the momentum carry us the rest of the way.@
+`Never underestimate a dress shirt.@ Especially when you can see the morning light through it.
+\
+!w1000
+`"Shiki? It's been a minute."@
+`"Damn it, give me one more!"@
+`Hah!@ I pressed my palms together and focused my mind.@
+`No. No. Bare legs were strictly off-limits!@
+`Anyway, first thing in the morning? Really?@
+`I was a decent, healthy student.@ Give in to youthful impulse now, and the next thing you know it'd be a life of lust.@
+`Right. Because I was young, after all.
+\
+`"[line=6]"@
+`...Uh-oh.@ This argument was supposed to calm me down. I was starting to think it might be doing the opposite.@
+`I pulled myself together and took a deep breath to clear my mind.@
+`—And then.@
+`Something landed with a soft whump.
+\
+`"...Arcueid...?"@
+bg "bg/bg_15a",tshutter,1500
+`I cracked my eyes open. Just as I'd feared, just as I'd expected, there she was on the bed.
+\
+`"...Mmm. I guess I can't do it after all.@ I'm so sleepy... I think I'll just stay here and sleep today..."@
+`She was about one mumble away from talking in her sleep.@
+`"Go to sleep? But you—"@
+`"Hey. Want to sleep with me?@ I'll probably have another bad dream today. Keep me company, Shiki."@
+`"S-Sleep with you? I mean, I don't mind—"@
+`Wait, was this really okay?@
+`If I just went along with this and got into bed, then[line=4]
+\
+`"Wait.@ You said you'll have a bad dream. What kind of dream?"@
+`"Mmm... One where I kill you, Shiki."@
+`Arcueid said it just like that.@
+`"...You're getting a little mean lately.@ You know dreams are supposed to be unconscious wishes, right?"@
+`"That's your kind's explanation.@ I don't normally dream at all. When I do, it isn't like that."@
+`"If they're not like that, then what are they?"@
+`"How should I know?@ ...Oh, honestly, I'm tired, so hurry up and decide!@ Are you sleeping with me or not, Shiki!?"
+\
+playstop
+`Arcueid let out a roar like a fire-breathing movie monster.@
+`...Of course I wanted to lie down with her. It was just that getting into that bed right now seemed like a really bad idea.@
+`Come on, Shiki. Which is it going to be[line=4]!?
+\

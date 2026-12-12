@@ -1,0 +1,188 @@
+monocro off
+wavestop
+bg "bg/bg_40a",notrans,0
+play "*14"
+`"...Mmm. I still feel kind of sluggish..."@
+`I'd slept half the morning away and I still couldn't shake it.@
+`"...Oh. This must be that thing where sleeping too much makes you sleepy."@
+`Sleep three hours more than usual and you'll just keep on sleeping, even when you're not tired anymore.@ Probably the mind and body get so lazy they go, "Ugh, moving sounds like work," and get lazier still.
+\
+`"...Still, oversleeping gives me headaches..."@
+`And if I slept all day, I had a feeling I'd wind up with nightmares.@
+`"Oh, whatever.@ Best to sleep when you feel like sleeping."@
+`I decided not to think that far ahead and threw myself onto the bed without a second thought.
+\
+bg #000000,crossfade,1500
+playstop
+!w2000
+waveloop se_11
+bg "bg/ima_06",crossfade,1500
+`The end of summer.@
+`They were driving home from a family trip when a sudden downpour stranded them deep in the mountains, miles from anyone.
+\
+`Buffeted by wind and rain, they stumbled along the mountain road, desperate for somewhere to spend the night.@
+`A sinister forest. Packs of wild dogs on the prowl. They braved it all until at last they came to a manor house.@
+bg "bg/bg_32d",crossfade,400
+`The storm did not let up.@
+`Thinking themselves saved, they reached for the door.@
+br
+`Little did they know what horrors lay on the other side[line=4]
+\
+bg #ffffff,crossfade,1500
+wavestop
+bg "bg/bg_48d",notrans,0
+wave se_31
+bg "bg/ima_27a",crossfade,1500
+!w1000
+bg #000000,crossfade,1500
+play "*15"
+bg "bg/bg_33d",crossfade,1500
+`An immaculate interior.@
+`Rooms that looked lived in as recently as yesterday.@
+`They thanked their good fortune.@
+`But.@
+`The house they had stumbled upon was under a curse. They had entered a realm of DEATH!
+\
+bg #000000,rcartain,800
+bg "bg/bg_34b",lcartain,800
+ld c,"tachi/kuga_t01",crossfade,400
+`"Welcome. I am the master of this house."@
+ld c,"tachi/koha_t11",crossfade,400
+`"...Wow. We've really come to the wrong house, haven't we...?"@
+ld c,"tachi/kuga_t03",notrans,0
+`"What did you say!? Let me grope your tits, you little braaaaaat!"@
+ld c,"tachi/koha_t19",crossfade,400
+`"[line=12]"
+\
+br
+br
+br
+br
+br
+br
+br
+textcolor #ff0000
+`[center]A ridiculous NIGHTMARE strikes without warning!
+\
+textcolor #ffffff
+bg #000000,tcartain,400
+bg "bg/bg_36b",rcartain,400
+ld c,"tachi/aki_t15a",crossfade,400
+`"N-no... There are two of you, Brother...!?"@
+cl a,crossfade,400
+`"Huh?@ Why are you suddenly spouting nonsense, Aki[line=4]"@
+playstop
+wave se_16
+play "*15"
+ld l,"tachi/fake_t02",crossfade,400
+`"Heh heh. Akira, you're so cute."@
+waveloop se_11
+`"Wh-who the hell are you!?@ ...I mean, sure, Akira is the perfect little sister, but—"@
+ld r,"tachi/aki_t10",crossfade,400
+`"Even their lines are the same!?@ How am I supposed to know which one's real!?"@
+cl a,crossfade,400
+ld l,"tachi/his_t09",crossfade,400
+`"Lady Akiha.@ Why go to the trouble? Let's dispose of them both."@
+ld r,"tachi/koha_t15",crossfade,400
+`"Eee! Hisui, that was so cool!"
+\
+br
+br
+br
+br
+br
+br
+br
+textcolor #ff0000
+`[center]THRILL!
+\
+textcolor #ffffff
+bg #000000,tcartain,400
+bg "bg/bg_42c",rcartain,400
+`"Good! We can get outside from here!"@
+`"We did it, Shiki!"@
+`"My apologies to Lady Akiha, but I suggest we get out of here as quickly as we can."@
+`"Right. This whole mess was Akiha's fault, so she brought it on herself.@ Wait—are you two all right?"@
+ld l,"tachi/his_t01c",crossfade,800
+ld r,"tachi/koha_t01c",crossfade,800
+`"Yes.@ We do not have so much as a scratch."@
+`"Aaaaaah! You're bleeding! Both of you are bleeding!"
+\
+br
+br
+br
+br
+br
+br
+br
+textcolor #ff0000
+`[center]BLOOD!
+\
+textcolor #ffffff
+bg #000000,tcartain,400
+bg "bg/bg_47",rcartain,400
+`"Hah, hah[line=4]Damn it. So I'm the only one who made it out after all...!"@
+ld c,"tachi/kemo_t01",notrans,0
+`"dog"@
+ld c,"tachi/kemo_t03",notrans,0
+`"tiger"@
+ld c,"tachi/kemo_t05",notrans,0
+`"deer"@
+ld c,"tachi/kemo_t04",notrans,0
+`"jaguar"@
+`"Eeeek! Since when am I this popular with animals!?"
+\
+br
+br
+br
+br
+br
+br
+br
+textcolor #ff0000
+`[center]ZOO!@ ZOO!@ ZOO!
+\
+textcolor #ffffff
+wavestop
+bg "bg/ima_13",crossfade,400
+bg #000000,crossfade,800
+bg "bg/bg_48d",crossfade,1500
+bg "bg/ima_27a",crossfade,1500
+`One bloodcurdling disaster after another!@
+`Can the family trapped inside the cursed mansion survive to see the sunrise!?@
+`What will become of their companions, going to pieces so beautifully, one after another!?@
+`What ghastly past is hidden within these walls? And what is that demon said to be sealed beneath them...!?
+\
+br
+br
+br
+`A script of, well, some length!
+`Just a few event illustrations!
+`A premise we really, really wish we'd left as a joke!@
+`A bold experiment in how low a dōjin game can go: NO UNDER! (Note: It doesn't get any lower.)@
+`Coming this fall: a whole new genre, the so-bad-it-gives-you-chills occult adventure!
+\
+bg #000000,crossfade,1500
+!w1000
+br
+br
+br
+br
+br
+br
+`[line=4]Ah.@
+`[center]Tonight, the opening hook is... beautiful. It really is[line=4]
+\
+playstop
+!w2000
+play "*13"
+bg "bg/bg_40b",crossfade,1500
+`"...................Huh?"@
+`I looked around the room. ...@Okay.@ At least my room had been kind enough to remain the way it always was.@
+`"A dream[line=4]"@
+`...I'd had my share of nightmares, but that one went so far past the rest it wasn't even close.@
+`Please, please don't let any of that come true[line=4]
+\
+bg #000000,crossfade,1500
+playstop
+!w3000

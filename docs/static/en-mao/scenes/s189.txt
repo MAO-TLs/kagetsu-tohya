@@ -1,0 +1,18 @@
+monocro off
+wavestop
+bg #000000,lcartain,1500
+wave se_20
+bg "bg/bg_25a",lcartain,1500
+play "*4"
+`"[line=4]She's not here."@
+`I thought I would see her if I came here.@
+`But the girl was nowhere to be seen.@
+`No. By now, maybe there wasn't anywhere in this world I'd find that black coat[line=4]@
+`"[line=8]"@
+`I had no time for this.@
+`I had to get to that place and settle it with him, as soon as I could[line=8]
+\
+bg #000000,crossfade,1500
+playstop
+wavestop
+!w2000

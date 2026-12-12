@@ -1,0 +1,89 @@
+playstop
+monocro off
+wavestop
+bg "bg/bg_40b",notrans,0
+`"...Mm."@
+`I dropped onto the edge of the bed.@
+`Maybe it was finally being back in my own room, but the tiredness hit me all at once.@
+`"That's strange. I feel better than I have in ages."@
+`My joints felt tired. Or maybe my whole body was just half a beat slow.@
+`"Still, at least it isn't anemia."@
+`That did not make me any less tired.@
+`A few hours till dinner. I'd rest here.
+\
+bg #000000,crossfade,1500
+!w2000
+`Knock, knock.@
+br
+`Knock, knock.@
+br
+`Knock, knock.@
+br
+`...A calm, measured knock.
+\
+`"Shiki? Are you asleep?"@
+`Then a woman's voice, just familiar enough to place.@
+`"Too bad. I thought I'd get to see you. It's been a while."
+\
+`...As if I could ever forget that voice.@
+`We'd said hello to each other, and that was about it.@ I hadn't been much of a kid even when I was one, and she was one of the few older women I'd looked up to.@
+`More than anything, I had loved the sound of her name: Tokie.@
+`I tried to remember how she had become so special to me, only to realize that I had forgotten that too[line=3]
+\
+play "*12"
+bg "bg/bg_40b",crossfade,1500
+`"[line=3]Tokie!?"@
+`I sprang upright in bed.@
+`"W-wait just a second!@ I'll open it!"@
+`I hurried to unlock the door.@
+`Another light knock, and the door opened.
+\
+ld c,"tachi/toki_t01",lshutter,800
+`"Hello, Shiki.@ Mind if I come in for a minute?"@
+`"Come in.@ There's not much to see, though. Don't get your hopes up."@
+`"Hm?@ I think it's a lovely room.@ Cleaner than our clinic, at least."@
+`Tokie took a look around, then made herself comfortable on the bed.
+\
+`"So what brings you here today?@ If you're visiting, does that mean Dr. Jinan came too?"@
+`"No, Father isn't here.@ I'm only standing in for him today. I came to give Akiha her regular examination."@
+`"...I see. Dr.@ Jinan is getting on in years. Has he finally retired?"@
+`"Heh. It would be nice if that were true.@ Father is as indestructible as ever, unfortunately."@
+`...@So the doctor hadn't changed a bit.@ It'd be nice if he slowed down and acted his age, but that wasn't likely.
+\
+`"Can't@ be easy having a father with that much energy."@
+`"I do. So much that I wish someone would take over for me.@ Kohaku would be perfect, but she's a girl, so I can't very well take her as my husband."@
+`Tokie heaved an apparently heartfelt sigh.@
+`Apparently Dr. Jinan beat up every man she went out with. No wonder she was still single.
+\
+`"There just aren't many men as patient as you, Shiki.@ Or perhaps you're the strange one.@ You and Father get along, and he seems rather fond of you."@
+`"...Oh.@ He sets a bone or sticks me with a needle every time he sees me. So that's how he shows he cares."@
+`"Oh, my. Father does all that too? Lucky you.@ Why don't you simply become my husband, Shiki?"@
+cl a,crossfade,400
+`"Ghk[line=4]!"@
+`I looked away, coughing fit to choke.
+\
+`"T-Tokie, please don't make jokes like that.@ Especially when we have no idea who might be listening."@
+`"Really?@ No one seems likely to interrupt us here. I was thinking we might do it one more time."@
+`"[line=10]"@
+`I could feel my face growing redder by the second.@
+`Tokie rose from the bed, laughing softly.
+\
+ld c,"tachi/toki_t01",crossfade,400
+`"Mm. It seems I'm the intruder now.@ I only came to see you, so I'll be going."@
+`"Oh—I'll walk you out."@
+`"No need. Kohaku's waiting in the foyer.@ Oh, and Dad says to come see him soon.@ Don't get careless just because you feel all right. That's how you end up on the floor."@
+cl c,lshutter,800
+`"See you." She gave a little wave and left.
+\
+`Wow. That had been a surprise.@
+`Had Tokie come home? I thought she was at college in the city.@
+`It had been a full two years since we last met, when she left for college.@
+`She still did everything at her own pace, with that oddly graceful way of moving.@
+`She had her head on straight, and yet she could be so self-indulgent. Give her the slightest nudge in the right mood and she'd roll all the way downhill. That hadn't changed either.
+\
+`"[line=9]"@
+`Dr. Jinan wanted me to come in for an examination. I should visit the Jinan Clinic soon[line=3]
+\
+bg #000000,crossfade,1500
+playstop
+!w1000

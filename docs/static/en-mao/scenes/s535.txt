@@ -1,0 +1,1203 @@
+bg #000000,crossfade,400
+br
+br
+br
+br
+br
+br
+br
+`...A dream.
+\
+br
+br
+br
+br
+br
+br
+br
+`...Something that works out awfully well.
+\
+bg "word/ssa_01",crossfade,1500
+!w2000
+bg #ffffff,crossfade,1500
+bg "bg/bg_40a",crossfade,1500
+play "*13"
+`Morning... The start of a new day.@
+`Mornings can be rough if you haven't slept enough, or it's cold out. Not this one.@ Sunlight came through the window without a shadow in it, and the room was just the right temperature.@
+`Best of all, I'd woken up on my own. Nobody had to do a thing.@
+`At the Arimas', the alarm clock screamed me awake every morning. Since I moved back here, it's been Hisui waking me up. No offense to Hisui, of course.
+\
+`But today...@
+`The clock had barely passed six.@ Get up at this hour and even Akiha ought to be in a good mood.@
+`Akiha in a bad mood isn't what you'd call friendly. Much as I hate to say it, she's in my top five people to stay away from.@
+`In a good mood, though? No trouble at all.@ Polite, thoughtful. A model little sister.@
+`(Still...)
+\
+`Somehow I just wanted to have the morning to myself.@
+`Hisui would be in soon enough. I'd get about a second to see the look on her face when she found me awake. Till then, I could just lie there and do nothing.@
+`(Ah... What a perfect morning...)I'd barely had a minute to myself since I came back to the mansion. I wanted to make this nice quiet morning last.@
+`But then...
+\
+playstop
+quakey 4,375
+`CRAAAAASH!!
+\
+bg #000000,crossfade,1500
+`And just like that, my lovely morning was smashed to pieces...
+\
+bg "bg/bg_34a",lcartain,1500
+play "*14"
+`"What was that...?"@
+ld c,"tachi/aki_t01b",lshutter,400
+`"Brother?!"@
+`So much for my moment of bliss. I was a little put out, but, well. It wasn't the first time.@
+`I don't like to admit it, but lately I've even wondered if all this commotion suits me.@ I really, really don't like to admit it.
+\
+`I dragged myself out of my room. (I changed first, obviously.@ Last time I went out in pajamas, Akiha went red in the face. And the hair.) I found her in the sitting room, still standing instead of taking the sofa, and called to her.@
+`Usually she'd greet me with all the grace of a young lady of the house—which, to be fair, she is. Today I couldn't read the look on her face at all.
+\
+ld c,"tachi/aki_t07b",crossfade,400
+`"Brother!@ What on earth did you do?!"@
+`"What's wrong?"@
+`"Don't play innocent!@ You... What have you done to Hisui?!"
+\
+cl a,crossfade,400
+playstop
+`"What have I done to her..!w1000.?!w1000 Done her?"@
+ld c,"tachi/aki_t27",notrans,0
+`"Little-Sister Punch!"@
+wave se_13
+quakex 4,375
+`"Bwahwaah!"@
+cl a,crossfade,400
+`A straight right, beautiful work from the hips. It hit me clean on the nose at an alarming speed.
+\
+`"...By nose is bleedig..."@
+play "*14"
+ld c,"tachi/aki_t06b",crossfade,400
+`"That's what you get for making a vulgar joke!"@
+`Maybe young ladies like Akiha don't get exposed to those jokes often enough to build up an immunity.@ Her face had gone bright red. It was terrifying. Also kind of cute.
+\
+`"Just tell me what happened..."@
+ld c,"tachi/aki_t21b",crossfade,400
+`"That's what I'm asking you!@ What could you possibly have done to make Hisui act like that?!"@
+`"You keep saying Hisui this, Hisui that. What's wrong with her?"@
+`"What's wrong?@ What's wrong is—oh, it'll be quicker to show you.@ Stay there!"
+\
+cl a,lshutter,400
+`What was going on?@ I didn't even know where to start. Apparently Akiha was in no state to hear what I thought, either.@
+`I watched Akiha head into the kitchen, then looked around the sitting room for clues.
+\
+bg #000000,tshutter,1500
+!w1000
+bg "bg/bg_34a",tshutter,1500
+`Oh. How had I missed this? The place was a wreck.@
+`The sofa had caved in.@ Something had scooped out the insides and,@ looking at the stuff all over the floor beside it, hadn't bothered to hide the evidence.@ On the table,@ what I took to be our teacups were in pieces.@ The expensive-looking painting on the wall said MUSTACHE.@ The window said SHIKI LOVE, in blood... or paint the color of blood.
+\
+playstop
+`"...Well... I have to give Akiha points for originality with the redecorating..."@
+ld c,"tachi/aki_t27",notrans,0
+`"Little-Sister Kick!"@
+wave se_13
+quakey 4,375
+`"Guh!"@
+cl a,crossfade,400
+`Again, wonderful angle. Her toes went straight into my ribs.
+\
+`"Attacking from behind... You coward..."@
+play "*14"
+ld c,"tachi/aki_t07b",crossfade,400
+`"Quiet!@ In case you've gotten entirely the wrong idea, let me be clear. I did not do that to the sitting room!"@
+`"I know.@ It was a joke. An American joke..."
+\
+ld c,"tachi/aki_t18b",crossfade,400
+`"...Brother.@ For a second I was actually tempted to use Plundering on that sunny disposition of yours..."@
+`"Great.@ Then you might mellow out a little. ♪"@
+ld c,"tachi/aki_t31",crossfade,400
+br
+`Fwoosh!@
+br
+`"Waaaaah!@ It was a joke!@ Don't turn your hair red for real!"@
+cl a,crossfade,400
+`Apparently we were past the point where jokes helped.@
+`Next subject, if I valued my life.
+\
+wavestop
+`"So?@ What did you want to show me?"@
+`"...This."@
+`She didn't look satisfied, but she knew which problem came first. Still scowling, she dragged it over to me.
+\
+cl a,crossfade,400
+quakey 2,250
+`Thud.
+br
+!w1000
+`"K-Kohaaaaaaaaaaku?!"
+\
+play "*10"
+`I knew that apron.@ Kohaku for sure. No, right now she was Nanaya.@ And why, you might ask, did that come out as a question?@
+`"This is awful..."@
+`"It certainly is..."
+\
+`Nanaya looked like a boxer who'd taken one Bullet after another, been stopped cold by a Heartbreak Shot, caught a Gazelle Punch into a Dempsey Roll, and finally met the mat courtesy of a Chopping Right.
+\
+playstop
+`"...Akiha...!w1000 You didn't have to go this far..."@
+ld c,"tachi/aki_t27",notrans,0
+`"Little-Sister Eye Gouge!"@
+wave se_13
+quakex 4,375
+`"Gyaaaaaaaaaah!"@
+cl a,crossfade,400
+ld c,"tachi/aki_t03b",crossfade,400
+`"I would never do this!@ Hisui did it... Are you listening to me,@ Brother?!"@
+`Apparently a sister can't be expected to feel for her brother when he's just taken two fingers to the eyes. Not my sister, anyway.@
+`"What do you mean, Hisui did it?"@
+`"I'm telling you, Hisui did this to Ko... to Nanaya."@
+`"Hisui did...?"
+\
+bg #000000,crossfade,400
+waveloop se_02
+`I pictured it.!w1000 Hisui gets hold of Nanaya, knocks her around a good while, then buries a Corkscrew Punch in her left chest. She weaves in a figure eight, raining blows from both sides!@ And to finish, a right from above!!
+\
+wavestop
+bg "bg/bg_34a",crossfade,400
+`"...M-Miracle!"@
+ld c,"tachi/aki_t03b",crossfade,400
+`"What is that supposed to mean?!"@
+`"It just... came to me..."@
+`"Hah..."
+\
+play "*14"
+`"...@So Hisui really did this to Nanaya?"@
+`"There is no mistake.@ Today, Hisui is... somehow not herself."@
+`By most people's standards Hisui's always been a bit strange. Somehow I didn't think I ought to point that out.
+\
+`"All right.@ Hisui did it. ...@So why'd you bring her in here to show me?"@
+ld c,"tachi/aki_t18b",crossfade,400
+`"So you can understand exactly how baaadly you've sinned, Brother."@
+`"My crime...? I haven't done anything."@
+ld c,"tachi/aki_t07b",crossfade,400
+`"You still deny it?!"@
+`"But I really didn't do anything!"
+\
+cl a,crossfade,400
+`"Shiki..."@
+playstop
+`"See? Hisui, back me up here!"@
+ld c,"tachi/aki_t15b",crossfade,400
+`"...H-Hisui..."@
+`"...Shiki..."@
+`"Oh..."@
+`Akiha's face twitched. It took me that long to realize Hisui was in the room.@
+cl a,crossfade,400
+`"Hisui..."@
+`The look on Akiha's face made me nervous, so I took a good long look at Hisui.
+\
+play "*16"
+ld c,"tachi/his_t01",crossfade,400
+`Same slightly dowdy maid's uniform.@ Same face you couldn't read, same rather stern look in her eyes.@ Nothing out of place.@
+`No matter how I looked at her, it was just Hisui.
+\
+cl a,crossfade,400
+`"...@Akiha, what exactly is supposed to be strange about her?"@
+`If anything, you're the one who— I bit that off just in time.@
+ld c,"tachi/aki_t10b",crossfade,400
+`"Don't let the outside fool you.@ The horrible part hasn't even started yet..."@
+`"Horror...?"@
+`"...Shiki..."@
+cl a,crossfade,400
+`"Huh?"@
+`Just ‘Shiki’?!@ Before I could even react to that, Hisui moved.
+\
+playstop
+`She put her arms around me and rubbed her face against my chest like a kitten. Her cheeks went pink. She murmured:@
+ld c,"tachi/his_t03",crossfade,400
+`"Getchu♪ ♥"@
+`"S-So moe!"@
+cl a,crossfade,400
+waveloop se_02
+`I mean it. Moe overload.@ That soft cheek against my chest, warm through my shirt. She looked shy and so ridiculously happy at the same time that it went straight through my head. Now that's moe!!
+\
+`"Hisuiiii!"@
+wavestop
+ld c,"tachi/aki_t27",notrans,0
+`"Little-Sister Knee Buckle!"@
+wave se_13
+quakey 4,375
+`"Migyaaaaah!"@
+cl a,crossfade,400
+ld c,"tachi/aki_t10b",crossfade,400
+`"Brother!@ What in the world are you doing? Have you no shame?!"@
+`"...Little sister... One word of advice from your big brother.@ When you buckle someone's knee, you strike parallel to the joint. Never, ever drive into it perpendicularly..."@
+ld c,"tachi/aki_t08b",crossfade,400
+`"It will be fine.@ Knees are not that fragile."@
+`She didn't have a scrap of evidence for that.@
+`That kind of confidence is what makes Akiha, Akiha. This once, I could've done without it.
+\
+cl a,crossfade,400
+play "*16"
+ld l,"tachi/his_t01",crossfade,400
+`"Akiha... Keep your hands off my Shiki."@
+ld r,"tachi/aki_t15b",crossfade,400
+`"............"@
+`"............"@
+ld r,"tachi/aki_t10b",crossfade,400
+`"Your... Shiki, did you say?"@
+`"Mine."@
+`"Is that so...?"@
+`"S-Stop it,@ Akiha!"@
+`"Brother is—"@
+`"Shiki is—"
+\
+cl a,crossfade,400
+playstop
+ld l,"tachi/his_t18",notrans,0
+ld r,"tachi/aki_t29",notrans,0
+`"Stay out of@ this!"
+quakex 4,375
+br
+!w1000
+`"...Yes, ma'am."@
+cl a,crossfade,400
+play "*16"
+`One look at their faces and I gave up on trying to stop either of them.@
+`Don't tell me I should've stood my ground.@ Akiha was at full power, red all over, and Hisui didn't even need to say a word. Those two looks together could've bent space.@ Somebody who wasn't used to it could lose their mind on the spot.
+\
+ld l,"tachi/his_t01",crossfade,400
+`"...You meddling little sister-in-law. You're really starting to piss me off."@
+`Wow. Wonderful choice of words, Hisui.@ Maybe work on not saying it with a perfectly straight face, though...@
+ld r,"tachi/aki_t29",crossfade,400
+`"Hisui... So both sisters intend to defy me..."@
+`You really can't get good help, can you, Akiha?@ Want me to call a temp agency?
+\
+ld l,"tachi/his_t18",crossfade,400
+`"...Nobody asked you, washboard."@
+ld r,"tachi/aki_t28",crossfade,400
+`"Hee hee hee... It looks like this silly maid could use a lesson. ♪"@
+cl a,crossfade,400
+`Mmm, things were getting nicely out of hand... ♪No, seriously. If I didn't stop them soon, somebody was going to bleed.@
+`At times like this...
+\
+playstop
+`"...Help me, Mommy!"
+\
+`"Somebody called, so here I am! Ta-da-da-daaa!"@
+quakey 4,375
+br
+`Craaaash!
+\
+bg #000000,lcartain,400
+play "*3"
+ld c,"tachi/cel_t01a",lscroll,400
+`"Your lovely, cute girl in glasses! (Choices available!)@ Pure heart, pretty face!@ The wise and beautiful big sister!@ Even her airheaded moments are adorable!@ For curry and for Tohno... she'll put her life on the line!!"@
+`"Ciel!"@
+`She couldn't have picked a better moment. I actually cheered.@
+br
+cl a,crossfade,400
+`The other two, however...
+\
+playstop
+bg "bg/bg_34a",lcartain,400
+ld l,"tachi/his_t01",crossfade,400
+`"...Putting your life on the line for curry. What a cheap date..."@
+ld r,"tachi/aki_t18b",crossfade,400
+`"Never mind that. You'll be paying for the window you just broke, won't you?"@
+cl a,crossfade,400
+br
+`A nice warm welcome, as you can see...
+\
+ld c,"tachi/cel_t09",crossfade,400
+play "*14"
+`"...Th-That's cruel..."@
+`"There, there, Ciel.@ The important thing is that your timing was perfect!"@
+cl a,crossfade,400
+ld l,"tachi/cel_t04",crossfade,400
+`"Oh, it's nothing.@ Heave-ho and off I go, if it's for you, Tohno!"@
+ld r,"tachi/his_t08",crossfade,400
+`"...Tch. Now the old hag has to stick her nose in too..."@
+ld l,"tachi/cel_t12",crossfade,400
+`"...Did you say something,@ Hisui?"@
+`"........."@
+`"........."
+\
+ld r,"tachi/his_t01",crossfade,400
+`"I said,@ ‘Tch.@ Now the old hag has to stick her nose in too!’"@
+`"What?!@ You said it again?!"@
+`A normal person says ‘Nothing’ and pretends you misheard.@
+ld l,"tachi/cel_t06a",crossfade,400
+`"...What exactly do you mean by 'old hag'?"@
+ld r,"tachi/his_t01b",crossfade,400
+`"I meant what I said.@ In a world full of freaky vampires you can get away with it, but you keep calling yourself Shiki's upperclassman when you're over twenty."
+\
+cl a,crossfade,400
+playstop
+`Crack.
+!w1000
+br
+`The air... froze.@
+br
+`Oh, God, Buddha, anybody!@ Please!@ Somebody shut Hisui's mouth!@
+`Before the house turns into a war zone...
+\
+play "*16"
+ld l,"tachi/cel_t06a",crossfade,400
+`"Hisui... Some things you do not say. You just said one of them."@
+ld r,"tachi/his_t18",crossfade,400
+`"A four-eyed old lady shaving years off her age for the fans. That's what you are."@
+`"I'll kill you..."@
+`"Ciel, you can't lose it too!"
+\
+ld l,"tachi/cel_t07a",crossfade,400
+`"Oh! Right.@ I was supposed to be explaining what's happening to Hisui..."@
+ld r,"tachi/his_t01b",crossfade,400
+`"Only an old lady likes explaining things that much..."@
+cl a,crossfade,400
+playstop
+br
+`"Hisui... Be quiet for a moment."@
+wave se_13
+quakey 4,375
+br
+`Thonk.
+br
+ld l,"tachi/his_t21b",crossfade,400
+`"You set me up... Char!"@
+ld r,"tachi/aki_t01b",crossfade,400
+`"I'm not Char, and I haven't set you up.@ Now go to sleep."@
+`"Zzz..."
+\
+cl l,crossfade,1500
+`"Nicely done, Akiha.♪"@
+ld r,"tachi/aki_t16b",crossfade,400
+`"I have a feeling we could've saved ourselves some trouble by doing that first..."@
+`You're not supposed to say that part.
+\
+play "*14"
+ld r,"tachi/aki_t03b",crossfade,400
+`"So?@ Why did Hisui become like that?"@
+ld l,"tachi/cel_t07a",crossfade,400
+`"I'd guess it's a kind of inversion impulse.@ Probably."@
+`"An inversion impulse...? Like SHIKI's?"@
+`"Yes.@ Most likely."@
+`"But@ Hisui has no Tohno blood!"@
+`"The Tohnos don't have a monopoly on inversion impulses.@ It can happen to anyone with enough heretical blood.@ The Tohno bloodline just happens to be especially prone to it."@
+`"It is true that Hisui's family also carries heretical blood..."
+\
+`"Then... could Hisui begin craving blood too?"@
+ld l,"tachi/cel_t04",crossfade,400
+`"That's what happens with filthy freaks that can't get by without drinking other people's bodily fluids.@ That's not the sort of blood that runs in Hisui's family, is it?"@
+ld r,"tachi/aki_t18b",crossfade,400
+`"...There was something in there I feel I ought to object to. But as for the actual question, yes."
+\
+ld l,"tachi/cel_t01a",crossfade,400
+`"Then she shouldn't start drinking blood.@ Ordinary people don't get the vile idea that they want a drink of somebody else's blood.@ ...Ordinary people."@
+ld r,"tachi/aki_t10b",crossfade,400
+`"...Why are you looking at me, Ciel?@ You dog of the Church."@
+`"A-Ah..."
+\
+ld l,"tachi/cel_t08",crossfade,400
+`"I belong to the Church. That doesn't mean I sit up and beg.@ Being told otherwise by a cousin of the mosquito, of all things, is insulting."@
+`"Yapping like that, without the slightest idea how much trouble you're in. What else am I supposed to call you?"@
+ld l,"tachi/cel_t06a",crossfade,400
+`"...I think you and I should have a nice, long chat, little sister."@
+ld r,"tachi/aki_t28",crossfade,400
+`"Yes.@ Once will do.@ I'll make sure you can't call me little sister a second time..."
+\
+cl a,crossfade,400
+`Sparks crackled between them.@ A bespectacled tanuki and a red fox, face to face... No, a cobra and a mongoose.@
+`I'd been so worried about Hisui I'd forgotten how badly these two get along.@ Head of the Tohnos, the cream of heretical society, on one side.@ A Burial Agency hunter who goes after heretics on the other.@ If the dictionary needed a picture for ‘on the brink of violence,’ there it was.
+\
+`"W-Wait!@ We need to deal with Hisui first!"@
+ld l,"tachi/cel_t09",crossfade,400
+`"If that is what Tohno wants..."@
+ld r,"tachi/aki_t13b",crossfade,400
+`"If that is what Brother wants..."@
+`"Thank you.@ So@ how do we change Hisui back?"@
+ld l,"tachi/cel_t07a",crossfade,400
+`"Let's see.@ Why would it happen all of a sudden...? This hasn't happened before, has it?"@
+`I nodded.@
+`If it had, I'd have burned out long ago.
+\
+`"Then we need to find out what brought on the inversion. Why now?"@
+`"The cause...?"@
+`"Yes.@ Settling an inversion impulse down is easy. But unless you find the cause and ‘treat’ it at the root, it just keeps happening.@ Like some freak of a bloodsucker who kept going back for more of her attendant's blood."@
+ld r,"tachi/aki_t15b",crossfade,400
+`"What?!@ I couldn't help it!@ That was Kohaku's trap—"@
+ld l,"tachi/cel_t04",crossfade,400
+`"Nobody said I was talking about you, Akiha."@
+ld r,"tachi/aki_t10b",crossfade,400
+`"Urk..."
+\
+`Ciel really was picking fights today.@
+`Maybe she was still upset that Hisui had called her an old hag.@
+ld l,"tachi/cel_t06a",crossfade,400
+`"...Tohno.@ You're not having any funny thoughts, are you?"@
+`"Not a single one!"@
+ld l,"tachi/cel_t04",crossfade,400
+`"Good.@ For a moment, I was worried you had developed a death wish.♪"@
+`If it went on like this forever, I might start to see the appeal.
+\
+ld l,"tachi/cel_t07a",crossfade,400
+`"Now, back to the matter at hand.@ Do you have any idea what might have caused Hisui's inversion?"@
+ld r,"tachi/aki_t03b",crossfade,400
+`"We don't have to guess. I know exactly what caused it!"@
+`"And that would be?"@
+ld r,"tachi/aki_t07b",crossfade,400
+`"My brother!@ He must have done something awful to Hisui!"@
+`"Akiha. What kind of person do you think I am...?"@
+ld r,"tachi/aki_t03b",crossfade,400
+`"I'm only telling you what I see!"
+\
+`"Oh?@ Are you that much of a creep in private, Tohno?"@
+`"No!@ Akiha has it all wrong!"@
+`"But Hisui hardly ever leaves his side.@ If something happened to her, he must have something to do with it!"@
+ld l,"tachi/cel_t09",crossfade,400
+`"I see.@ That is perfectly sound reasoning."@
+`"Not you too, Ciel! Don't look at me like I belong in the compost!"
+\
+cl a,crossfade,400
+`This was bad. I'd go down in history as ‘Shiki the Maid Murderer,’ the freak who broke his own maid.@
+`Akiha had already decided I was guilty. Ciel was busy telling herself she'd seen a surprising new side of me.@ How was I supposed to get a word in?
+\
+playstop
+`"Nobody called, but here I am! Ta-da-da-daaa!"@
+quakey 4,375
+br
+`Craaaash!@
+br
+`"Huh?"@
+`"What now?!"@
+`"...Oh, no."
+\
+bg #000000,lcartain,400
+play "*3"
+ld c,"tachi/ark_t01a",lscroll,400
+`"The unbeatable vampire!@ A gorgeous, fair-skinned blonde!@ Those flat-chested idiots can have all the fans they want. They've got nothing on me!@
+`With a killer smile, I'm taking aim... right at Shiki's heart! ♪♪"@
+`A mystery woman through the window.@ She struck a pose so good I could practically hear the sound effect. Ba-bang!@
+cl a,crossfade,400
+`However...
+\
+playstop
+bg "bg/bg_34a",lcartain,400
+`"........."@
+`"........."@
+`"........."@
+ld c,"tachi/ark_t11",crossfade,400
+`"...Why'd it get so quiet?"@
+`The woman tilted her head in puzzlement, and—
+\
+cl a,crossfade,400
+`"...Actually,!w1000 who are@ you?"
+br
+`Akiha and I spoke in perfect unison.
+\
+ld c,"tachi/ark_t30",crossfade,400
+`"Oh nooooo!@ I don't have a role in the Tohno-family route!"@
+quakey 4,375
+cl a,crossfade,400
+play "*14"
+ld l,"tachi/cel_t10a",crossfade,400
+`"Enough nonsense!@ You are@ trespassing!"@
+ld r,"tachi/aki_t18b",crossfade,400
+`"In that case, aren't you trespassing too, Ciel?"@
+ld l,"tachi/cel_t04",crossfade,400
+`"I'm sure you're imagining things. ♪ Besides, you know me. That is a complete stranger."@
+cl r,crossfade,400
+ld r,"tachi/ark_t16",crossfade,400
+`"Ciel!@ A complete stranger?@ How could you say that, with us being as close as we are?"@
+`"...Ciel, do you know this woman?"
+\
+ld l,"tachi/cel_t12",crossfade,400
+`"No. Never seen her before!"@
+ld r,"tachi/ark_t31a",crossfade,400
+ld r,"tachi/ark_t31b",crossfade,400
+`"Hey! Don't lie!"@
+`"She seems to know you."@
+ld l,"tachi/cel_t04",crossfade,400
+`"W-Well... That's, um... I've got it! She must be Tama.@ I used to have a cat called Tama!"
+\
+cl a,crossfade,400
+playstop
+ld c,"tachi/ark_t30",crossfade,400
+`Tama...
+br
+!w1500
+`A cat...
+br
+!w1500
+`White...
+\
+cl a,crossfade,400
+`"...@Of course!"
+br
+play "*14"
+ld l,"tachi/ark_t31a",crossfade,400
+ld l,"tachi/ark_t31b",crossfade,400
+`"Hey!@ Don't go believing her, nya!"@
+`"Well, if it's Tama the cat, you can hardly call that trespassing."@
+ld r,"tachi/aki_t18b",crossfade,400
+`"What an unlovable cat."@
+ld l,"tachi/ark_t31a",crossfade,400
+ld l,"tachi/ark_t31b",crossfade,400
+`"Quit calling me a cat, nyaaa!@
+`And don't call your little sister unlovable!"@
+`"Quiet!@ Ciel, as her owner,@ it's your responsibility to put that rude cat outside. Now."@
+cl r,crossfade,400
+ld r,"tachi/cel_t08",crossfade,400
+`"Of course. Come on, Tama.@ Time for your soul to pass on."@
+ld l,"tachi/ark_t31a",crossfade,400
+ld l,"tachi/ark_t31b",crossfade,400
+`"Don't kill me off without asking, nyaaa!"
+\
+cl a,crossfade,400
+playstop
+ld c,"tachi/kemo_t05",notrans,0
+`"Deer!"@
+wave se_10
+bg #ffffff,crossfade,1500
+`"Unyaaaaaah!"
+\
+bg "bg/bg_34a",crossfade,1500
+ld c,"tachi/cel_t02",crossfade,400
+`"Mission accomplished.♪"@
+`"Ciel... A wild animal just came out of nowhere..."@
+ld c,"tachi/cel_t12",crossfade,400
+`"Whereof one cannot speak, thereof one must be silent."@
+`It sounded very wise. Didn't it just mean she didn't know either?
+\
+play "*14"
+ld c,"tachi/cel_t10a",crossfade,400
+`"Anyway.@ Tohno, since you caused Hisui's inversion,@ what did you do?"@
+`"I told you, it wasn't me.@ And even if it was, I can't think what I could've—"@
+ld c,"tachi/cel_t09",crossfade,400
+`"...You mean you've done so many things you wouldn't know which one it was?"@
+`"That's not what I said!"@
+cl a,crossfade,400
+ld c,"tachi/aki_t21b",crossfade,400
+`"Brother... You're looking awfully suspicious."@
+`Does Akiha actually hate me?@
+`I was beginning to worry in earnest.
+\
+cl a,crossfade,400
+ld l,"tachi/cel_t08",crossfade,400
+`"Hmm. I don't think Tohno would go this far to keep a lie going..."@
+`"Yes!@ I knew I could count on you, Ciel!"@
+ld r,"tachi/aki_t18b",crossfade,400
+`"...Putting on the sweet girl act, are we?"@
+`"If it wasn't Tohno, then...@ Akiha, can you think of anything?"@
+`"I would never do anything to Hisui."@
+`"But a jealous woman can be terrifying..."@
+`"...What are you implying?"
+\
+ld l,"tachi/cel_t11",crossfade,400
+`"A jealous little sister picks on the bride who stole her dear big brother..."@
+`"What a third-rate novel."@
+`"Third-rate cast, too. ♪"@
+ld r,"tachi/aki_t28",crossfade,400
+`"...I will kill you."@
+ld l,"tachi/cel_t04",crossfade,400
+`"Go on, try it. ♪"@
+cl a,crossfade,400
+`And there they were, spoiling for a fight all over again...@
+`This conversation was going nowhere.
+\
+`"Anyway!@ If it wasn't Akiha either, that leaves one person!"@
+ld r,"tachi/aki_t01b",crossfade,400
+`"...Nanaya?"@
+`"She and Hisui are always alone together while Akiha and I are at school. It would hardly be surprising if she knew something!"@
+`"...I see."@
+ld l,"tachi/cel_t05",crossfade,400
+`"That was perceptive, Tohno!"@
+`Not that I was sharp. They'd both been so busy suspecting me from the start they hadn't thought to look anywhere else.
+\
+`"But... how will we wake Nanaya?"@
+`"...Good question.@ She's in such a spectacular state I don't think she's getting up on her own."@
+`"...Shall I try bringing her around?"@
+`"You know how to do that, Ciel?"@
+`"Yes.@ Someone taught me a way a long time ago."@
+`"Great!@ Please try it!"@
+ld l,"tachi/cel_t04",crossfade,400
+`"Gladly.♪"@
+cl a,crossfade,400
+`Ciel could do just about anything, couldn't she?@
+`All those years of experience, I guess?
+\
+bg #000000,tshutter,400
+!w1000
+bg "bg/bg_34a",tshutter,400
+ld c,"tachi/cel_t07a",crossfade,400
+`"...Let's see... Around here, perhaps?"@
+`Wait. Did that sound like a question?@
+`Ciel looked dead serious as she felt around Nanaya's stomach. Which made the question mark that much more worrying.@
+ld c,"tachi/cel_t05",crossfade,400
+`"Here I go."@
+cl a,crossfade,400
+`She must've found the spot. She laid Nanaya flat on the floor, then[line=3]
+\
+playstop
+`"Hmph!"@
+br
+wave se_13
+quakey 4,375
+`THUD!!@
+br
+`"What the@ heeeeeell?!"
+`Ciel's fist went right into the pit of Nanaya's stomach.@
+`"Wh-Wh-What are you doooooing?!"@
+ld c,"tachi/cel_t08",crossfade,400
+`"What do you mean, what? That's how I was taught to bring somebody around."@
+`"No!@ Whoever taught you had it wrong!"
+\
+`"B-But look!@ Nanaya@ seems to have regained consciousness..."@
+`"...Looks to me like she's just twitching."@
+ld c,"tachi/cel_t04",crossfade,400
+`"Ahahahaha..."@
+`Don't laugh it off.
+\
+cl a,crossfade,400
+`"...Mmm..."@
+br
+ld c,"tachi/cel_t11",crossfade,400
+`"Oh!@ I think she's awake!@ I did it!@ It's never worked before!!"@
+`"I feel like I just heard something I really ought to ask about..."@
+`"No, you didn't!"@
+`Ciel put her whole heart into denying it. Didn't make it one bit more convincing.
+\
+cl a,crossfade,400
+`"...Ugh..."@
+`"Nanaya!@ Are you all right?"@
+play "*10"
+ld c,"tachi/koha_t17",crossfade,400
+`"Ugh... Shiki...?"@
+`Thank goodness. That hit had sounded a little too good, but she did seem to be in one piece.@
+`"Nanaya... Are you all right?"@
+`"I..."@
+`"What happened to you?"@
+`"I... Hisui..."@
+`"So it was Hisui after all..."
+\
+playstop
+ld c,"tachi/koha_t15",crossfade,400
+`"Yes.@ I saw her in the sitting room after I got up. She came at me out of nowhere, throwing Bullet after Bullet. Then a Heartbreak Shot stopped me cold. I couldn't do a thing about the legendary Dempsey Roll, and she finished with a Chopping Right!@ ...M-Miracle..."@
+`Well. She looked it.
+\
+cl a,crossfade,400
+play "*14"
+ld l,"tachi/aki_t01b",crossfade,400
+`"Nanaya, any idea what set Hisui off?"@
+ld r,"tachi/koha_t16",crossfade,400
+`"What made her...?"@
+`"Yes.@ I think all the stress she's been keeping bottled up finally came out at once. An inversion impulse, most likely."@
+`"...Oh, I see. Hisui finally snapped, then."@
+`"Yes.@ And with somebody like Hisui, when she snaps..."@
+ld r,"tachi/koha_t13",crossfade,400
+`"Of course.@ It's the people you can never read who really scare you when they snap."
+\
+ld l,"tachi/aki_t13b",crossfade,400
+`"...Is it just me, or does that sound especially ominous coming from you, Nanaya?"@
+`Ciel and I nodded before we could stop ourselves. Akiha sounded a little strained.@
+`Nanaya just tilted her head.@
+ld r,"tachi/koha_t14",crossfade,400
+`"What do you mean?"@
+ld l,"tachi/aki_t16b",crossfade,400
+`"Nothing. Just thinking out loud..."
+\
+`"Anyway, we're trying to find out what brought this on. Can you think of anything?"@
+ld r,"tachi/koha_t13",crossfade,400
+`"Anything...?"@
+`"Was she worried about something? Did anything seem to be bothering her?"@
+`"Was she worried?@ Yes,@ I think she was.@ I asked her what was wrong,@ and she said it was nothing."@
+`"When was this?!"@
+ld r,"tachi/koha_t17",crossfade,400
+`"Umm... She was herself when she came to my room last night. Then she left looking like she had something serious on her mind..."
+\
+cl a,crossfade,400
+`Well, well. Looks like Nanaya did it.@
+`That cleared me, anyway.@
+ld c,"tachi/koha_t10",crossfade,400
+`"N-No! It wasn't me!"@
+`"What was Hisui doing while she was in your room?"@
+`"Um... If I remember correctly, she was reading a comic."@
+`"Hisui was...?"@
+cl a,crossfade,400
+`"A COMIC?!"@
+`Hisui never used to read comics. It surprised me, but not half as much as it surprised somebody else.
+\
+`"Wh-What's wrong,@ Akiha...?"@
+ld c,"tachi/aki_t15b",crossfade,400
+`"Comics... manga... MANGA...@ Decadent, vicious, without a shred of ethics. A source of evil, churning out ignorant, depraved freaks and fueling juvenile crime.@ Manga is a plot by the ●● to ruin our children!"@
+`That was such an impressive display of prejudice I couldn't help admiring it.@
+`Living here after I left must have done something terrible to her. But even so...
+\
+`"Akiha... For starters, you can't say ●●."@
+`There's no making that funny...@
+`Seriously, how does she even know slang that went out of use that long ago?
+\
+ld c,"tachi/aki_t06b",crossfade,400
+`"The point is,@ Hisui snapped because she read filthy manga!@ She's one of those teens who ‘snap at seventeen’ now!@
+`Next she'll be getting high and mugging middle-aged men!"@
+cl a,crossfade,400
+ld l,"tachi/cel_t08",crossfade,400
+`"All right,@ let's leave Akiha to whatever's got into her.@ I do think the manga might have had something to do with it.@ What was the story?"@
+ld r,"tachi/koha_t02b",crossfade,400
+`"The story? Well, it wasn't one of those where the middle schoolers go wild and say it's all for survival."@
+`Nanaya had apparently taken a pretty dim view of that one.
+\
+`"It was a shojo manga. A perfectly ordinary romance."@
+`"Then maybe it wasn't the manga.@ You don't snap over an ordinary romance, do you?"@
+ld r,"tachi/koha_t13",crossfade,400
+`"...Oh!@ Come to think of it..."@
+`"Come to think of what?"@
+ld r,"tachi/koha_t17",crossfade,400
+`"After Hisui read it... she looked lonely."@
+`"Lonely?"@
+`"Yes.@ As if she envied them..."@ "Envied them..."
+\
+cl a,crossfade,400
+`Shojo manga...@
+`A perfectly ordinary romance...@
+`A lonely expression?@
+`Envy?@
+`What could it mean?
+\
+ld c,"tachi/cel_t02",crossfade,400
+`"...I understand.♪"@
+`"What?@ What do you understand,@ Ciel?"@
+`"Heh-heh-heh. The mystery has been solved, Watson."@
+`She was smiling so confidently it was starting to get on my nerves. Her glasses flashed.@
+`Whatever she'd figured out, I wished she'd stop calling me by the wrong name.
+\
+cl a,crossfade,400
+ld l,"tachi/cel_t01a",crossfade,400
+`"I know what's been bothering Hisui!"@
+ld r,"tachi/aki_t02b",crossfade,400
+`"Oh?@ Let's hear it."@
+`"Here it is.@ You and Hisui are together, right, Shiki?"@
+`"Y-Yes... I suppose we are."@
+`"And yet... you haven't really done anything couples do, have you?"@
+`"Things couples do...?"
+\
+cl a,crossfade,400
+`Something lovers did...!w1000 Something lovers did...!w1000 The things lovers did together...!w1000 And when it came to doing things...
+\
+playstop
+`"Oh, we've done that.@ Pretty often, actually. ♪"@
+ld c,"tachi/cel_t04",crossfade,400
+`"We can skip anything below the waist, thank you."@
+br
+wave se_13
+quakey 4,375
+`SHNK!@
+br
+`"There's something sticking out of me that looks an awful lot like a sword I've seen before. And it's in there pretty deep."@
+`"...It's fine.@ It's the Tohno model. Compared to the others, it's not very likely to kill you."@
+`She could dress it up however she liked. That still meant I might die.
+\
+ld c,"tachi/cel_t10d",crossfade,400
+`"Anyway!@ I mean things couples do together. Dates, for instance. You haven't done that, have you?"@
+`"Urk... Now that you mention it..."@
+`Hisui doesn't usually go out. It had never really occurred to me to ask her...@
+ld c,"tachi/cel_t09",crossfade,400
+`"I thought so.@ Hisui was lonely.@ She wanted you to act like you were dating.@ Then she read about these characters doing exactly that, and she envied them."
+\
+cl a,crossfade,400
+`"B-But would she@ really invert over something that small?"@
+ld c,"tachi/aki_t27",notrans,0
+`"Little-Sister Iron Claw!"@
+wave se_13
+quakex 4,375
+`"Gaaaaaaaaah!"
+\
+play "*10"
+`"Brother!@ You really don't understand how a girl feels, do you?"@
+wave se_13
+quakex 4,375
+`"Gngyaaaaaah!"@
+`"Hisui spent years and years cut off from the outside world!@ Of course she had ideas about what romance should be like. Of course some of them were fantasies!"@
+wave se_13
+quakex 4,375
+`"Giheeeeeeeh!"@
+`"And without taking a second to think how she felt, you call it ‘something that small’! You ought to be ashamed!"@
+wave se_13
+quakex 4,375
+`"Gyaaaaaaaaaaaaaah!"
+\
+`She's right!@
+`She's right, but first—@
+`Cracking!@ It's cracking!@ My head's going@ to split open and SOMETHING is going to come out!@
+`Could you let go before the next part of the lecture?!
+\
+cl a,crossfade,400
+playstop
+ld l,"tachi/cel_t04",crossfade,400
+`"That's enough, Akiha.@ Tohno is insensitive and dense, and a little creep besides.@ The sweetest face and the worst-behaved boy. But any more of that and you'll kill him."@
+ld r,"tachi/aki_t29",crossfade,400
+`"It wouldn't hurt Brother to die once!"@
+`Kind of a big ask...@
+`Besides, I've already nearly died once. Doesn't that count for anything?
+\
+play "*14"
+ld l,"tachi/cel_t03",crossfade,400
+`"Well, we know what's behind it now.@ All we have to do is get Hisui back to normal."@
+ld r,"tachi/aki_t21c",crossfade,400
+`"And how do we do that?"@
+`Akiha asked this without letting go of (or easing up on) my head.@
+`Looks like I was going to be here for a while.@
+ld l,"tachi/cel_t05",crossfade,400
+`"Easy.@ Give her what she's been wishing for."@
+`"What she's been wishing for?"@
+`"Yes.@ Ask Hisui what she wants to do, then do it with her."@
+`"I see..."
+\
+cl r,crossfade,400
+ld r,"tachi/koha_t14",crossfade,400
+`"But Hisui is... asleep."@
+`Oh. Right. Akiha had knocked her out with one good, merciless blow.@
+ld l,"tachi/cel_t02",crossfade,400
+`"Then we'd better wake her up."@
+`And Ciel made a fist.@
+`"Wait just a minute!"@
+`"What is it?"@
+`"No need for you to lift a finger, Ciel.@ I'll do something.@ ...So, Akiha. Could you let go now?"@
+cl r,crossfade,400
+ld r,"tachi/aki_t04b",crossfade,400
+`"Oh. I hadn't noticed."
+\
+`Akiha said something about my head fitting her hand so well she'd forgotten. At last, she let go.@
+`It only fit that well because she'd changed the shape of my skull. She didn't seem to have noticed that, either.@
+`"But how will you wake her?"@
+`"Well..."@
+`I'd been too busy saving her from Ciel to think about how to wake her up myself...
+\
+cl a,crossfade,400
+ld c,"tachi/koha_t03b",crossfade,400
+`"Um... You could try the smelling salts I made?"@
+`Nanaya pulled a little brown bottle out of her pocket.@ It smelled so alarming I almost asked how on earth she'd made it that suspicious.@
+`She probably meant well. That's what scared me.@
+cl a,crossfade,400
+`"No, thank you."@
+`I said it firmly, then knelt down beside Hisui.@
+`Then I lightly patted her cheeks.
+\
+`"Heeey, Hisui.@ Morning."@
+`"That will never wake her."@
+`She was absolutely right.@
+`But I wasn't about to leave her to Ciel or Nanaya.@
+`"Heeey... Wake up."@
+`"........."@
+`"...I suppose I have no choice."@
+`She wasn't stirring. All right, time for the trick.
+\
+playstop
+`"Oh!!w500 Nanaya's about to dust that expensive-looking vase..."@
+ld c,"tachi/his_t12",notrans,0
+br
+`"Don't touch that, Nanayaaaa!!"@
+br
+quakey 4,375
+`Hisui shot upright. It worked.@
+cl a,crossfade,400
+ld c,"tachi/koha_t17",crossfade,400
+`"Shiki... Hisui... You're both so mean..."@
+cl a,crossfade,400
+`Nanaya sounded ready to cry. The trouble was, she knew as well as we did what would happen to the vase.
+\
+ld c,"tachi/his_t23",crossfade,400
+`"Mmm... Where am I...?"@
+`"Good morning, Hisui..."@
+`Hisui looked around, trying to get her bearings.@
+`Then she spotted Akiha.@
+play "*16"
+ld c,"tachi/his_t09",crossfade,400
+`"...Akihaaaaa!"@
+`Gah!@ I'd forgotten she was still like this.@
+`"I'll kill you!"
+\
+cl a,crossfade,400
+ld c,"tachi/koha_t05b",crossfade,400
+`"Hisui, young ladies don't say things like that."@
+`Nanaya calmly corrected her manners while we waited for the bloodbath.
+\
+cl a,crossfade,400
+ld l,"tachi/his_t08",crossfade,400
+`"Akihaaaaa!"@
+cl r,crossfade,400
+ld r,"tachi/aki_t03b",crossfade,400
+`"Hisui, calm down."@
+`"That's right.@ Hisui, I've got something I want to ask you..."@
+cl a,crossfade,400
+playstop
+ld c,"tachi/his_t17",crossfade,400
+`"...Ask me?"@
+`She finally stopped thrashing. At least she was listening to me.@
+`It felt a little like trying to tame a wild animal...
+\
+`"Yes.@ Isn't there something you want to do, Hisui?"@
+ld c,"tachi/his_t01",crossfade,400
+`"...Something I want to do?"@
+`"Something you've wanted to do for ages but couldn't bring yourself to say.@ So you kept it to yourself..."
+\
+play "*10"
+ld c,"tachi/his_t28",crossfade,400
+`"...Yes.@ I want... I want Shiki to eat something I cooked!@ And I want a date!"@
+`"...Whew."@
+`I'd been expecting something a lot worse, the way she'd been acting...@
+`Hisui wasn't exactly a great cook, but her food wasn't going to kill me. Probably.@
+`And a date? I would've liked to ask her myself.
+\
+playstop
+ld c,"tachi/his_t19b",crossfade,400
+`"...Hee... Hee-hee-hee-hee."@
+`"Huh?@ Hisui...?"@
+`If she laughed like that in public, a cop would stop her and ask what she was up to. And I wouldn't blame him.@
+ld c,"tachi/his_t29",crossfade,400
+`"...There I am, making a splendid dinner. And there's Shiki, kneeling at my feet..."@
+`"Come again?"@
+`Hisui had a funny little smile on her face.@ The look in her eyes would've startled even SHIKI.@
+`And off she went.
+\
+bg #000000,crossfade,1500
+monocro #ff0000
+bg "bg/bg_35",crossfade,1500
+play "*15"
+`"Now, Shiki,@ you'd better be patient.@ It's almost ready."@
+`"Oh, Lady Hisui!@ To think you'd soil those fair hands for a wretch like me..."@
+`"Hee hee.@ It's all right, Shiki.@ You're my sweet little dog.@ Of course I have to feed my pet."@
+`"Ahhh!@ Yes, I'm a dog!@ Your faithful pet, forever!"
+\
+`"Hee hee. My darling puppy. ♪ There, it's ready.@ Eat up."@
+`"Yeees!@ Oh, thank you so much!"@
+`"Oh!@ No, no!"@
+`"What?"@
+`"Dogs don't use their hands to eat."@
+`"Oh..."@
+`"Now. You know what to do, don't you?"@
+`"Y-Yeeees...@ Munch, munch..."@
+`"Oh, Shiki!@ What an adorable pet you are!"
+\
+playstop
+bg #000000,crossfade,1500
+monocro off
+bg "bg/bg_34a",crossfade,1500
+`"........."@
+`"........."@
+`"........."@
+`"........."@
+ld c,"tachi/his_t19b",crossfade,400
+`"Ahhhhhhh...♪"@
+`Hisui was still off in a world of her own...@
+`I was doing everything in my power not to pass out.
+\
+`"Hisui...!w1000 Are we...!w1000 really doing that?"@
+ld c,"tachi/his_t01",crossfade,400
+`"It's inevitable!"@
+`Not even ‘Of course.’ Straight to ‘inevitable.’@
+cl a,crossfade,400
+`"Akihaaaa..."@
+`I was about to cry. I appealed to Akiha.@ A girl with her standards would never let anything like this actually happen.
+\
+ld l,"tachi/aki_t10b",crossfade,400
+`"...Hisui..."@
+ld r,"tachi/his_t01",crossfade,400
+`"...What?"@
+play "*15"
+ld l,"tachi/aki_t28",crossfade,400
+`"...Am I allowed to get it on video?"@
+`"What the heeeeeell?!"@
+`Since when was Akiha that kind of character?!
+\
+cl a,crossfade,400
+`"Nanaya!@ Help!"@
+ld c,"tachi/koha_t05b",crossfade,400
+`"...Slurp.☆"@
+`Oh, come on. You too?!
+\
+cl a,crossfade,400
+`"Tohno..."@
+`"Ah!@ Ciel!"@
+ld c,"tachi/cel_t11",crossfade,400
+`"Tohno is a dog... A dog's a pet... Pets wear collars... And with a collar... Eek. ♪ ♥"@
+`"Not you too,@ Ciel!"
+\
+cl a,crossfade,400
+ld c,"tachi/ark_t08",crossfade,400
+`"I want to watch too!"@
+`"Even Tama wants to watch?!"@
+ld c,"tachi/ark_t31a",crossfade,400
+ld c,"tachi/ark_t31b",crossfade,400
+`"I said I'm not Tama, nyaaaa!"
+\
+cl a,crossfade,400
+`So this is what it means to be doomed.@
+`Four women (+ one animal), all around me. All smiling like that.@
+`Nowhere to go.
+\
+ld c,"tachi/his_t19b",crossfade,400
+`"Guh-heh-heh... Shiki..."@
+`"H-Help me..."@
+`"It's your own fault, Shiki..."@
+cl a,crossfade,400
+ld l,"tachi/aki_t28",crossfade,400
+`"Brother... If you'd only paid a little attention to Hisui..."@
+ld r,"tachi/cel_t11",crossfade,400
+`"You have only yourself to blame, Tohno."@
+cl l,crossfade,400
+ld l,"tachi/koha_t15",crossfade,400
+`"Shiki... Now you get to find out what it felt like for Hisui. ♪"@
+cl r,crossfade,400
+ld r,"tachi/ark_t09",crossfade,400
+`"Shikiii... I don't really get it, but make it fun, okay? ♪"
+\
+cl a,crossfade,400
+!w1000
+`"...Oh!@ Look over there! A UFO!"@
+ld l,"tachi/cel_t04",crossfade,400
+`"...Nobody falls for that."@
+ld r,"tachi/aki_t28",crossfade,400
+`"...Brother.@ I suggest you brace yourself."@
+`"W-Waaaaaaaaah!"
+\
+cl a,crossfade,400
+ld c,"tachi/his_t19b",crossfade,400
+`"Hee hee. ♪ After dinner we go for walkies. That's our little date, my darling pet. ♪"@
+`"Somebody save meeeeeeeeeee—"
+\
+quakey 4,375
+bg #ffffff,crossfade,1500
+playstop
+bg "bg/bg_40a",crossfade,1500
+quakey 4,375
+`"eeeeeeeeeeeeeeee!"
+\
+!w1000
+play "*13"
+`"Ah..."@
+`I opened my eyes. My room. The very one I knew.@
+`"Huh?"@
+`Could it be... had I dreamed all that?@
+`"Master Shiki... You're awake..."@
+`"Oh... Hisui...?"@
+ld c,"tachi/his_t04",crossfade,400
+`"Yes... Good morning."@
+`Hisui.@ Her usual unreadable face, except she looked a little put out.@
+`"...An ‘it was all a dream’ ending, huh?"@
+`Pretty embarrassing, as endings go...
+\
+ld c,"tachi/his_t01",crossfade,400
+`"What was?"@
+`"Oh, nothing.@ Talking to myself..."@
+`Well. Whatever that was, I'd gotten away.@
+`Much more of that and I'd have been off to a whole new world...
+\
+`"...I see.@ Lady Akiha is waiting for you in the sitting room."@
+`"All right..."@
+`Seven thirty, said the clock. I'd better brace myself for the lecture.@
+`"I'll be there@ in a minute."@
+ld c,"tachi/his_t16",crossfade,400
+`"Yes.@ Then, if you will excuse me..."@
+cl a,crossfade,400
+`"Of course... Wait.@ Hisui, what are you holding behind your back?"@
+`I hadn't even noticed. Both hands behind her back.@
+`Almost as if she were hiding something.
+\
+ld c,"tachi/his_t01",crossfade,400
+`"...You're imagining it."@
+`"I'm pretty sure I'm not.@ Are you hiding something?"@
+`"You're imagining it."@
+`"........."@
+ld c,"tachi/his_t17",crossfade,400
+`"You're imagining it."@
+`"...I see..."@
+ld c,"tachi/his_t01b",crossfade,400
+`"That's right."@
+cl a,crossfade,400
+`Suspicious. Awfully suspicious.@
+`She was backing toward the door so I couldn't get a look behind her.
+\
+ld c,"tachi/his_t01",crossfade,400
+`"...Then I shall take my leave."@
+`"...Right..."@
+`The moment she opened the door to go, I pointed past her into the hall.
+\
+playstop
+`"Oh!@ Nanaya's about to dust the most expensive vase in the house!"@
+br
+ld c,"tachi/his_t12",crossfade,400
+`"Nanaya, don't!"@
+br
+quakey 4,375
+cl a,crossfade,400
+`She fell for it, just like in the dream. Was she really that worried?@ She turned toward the hall,@ which meant her back was to me.@
+`And there it was. What Hisui had been hiding.
+\
+!w1000
+`SLEEP BRAINWASHING FOR BEGINNERS: EVEN AN EARTHWORM CAN UNDERSTAND IT
+br
+!w2000
+`"...Urk..."@
+ld c,"tachi/his_t09",crossfade,400
+`"...Master Shiki. You lied to me, didn't you?@ Nanaya isn't out there."@
+`"...Y-Yeah.@ Sorry."@
+`"........."@
+`"........."@
+`"........."@
+`"........."
+\
+ld c,"tachi/his_t01",crossfade,400
+`"...Master Shiki.@ ...Did you see?"@
+`"...I don't think an earthworm could manage it."@
+ld c,"tachi/his_t19b",crossfade,400
+`"...I see... Hee-hee-hee."@
+`Hisui smiled as if to say, now that you've seen it, there's nothing for it.@
+cl a,crossfade,400
+`Why did I feel like a poor little butterfly caught in a web?@
+`How did my life end up like this?@ Had I dreamed up all that peace and quiet at the Arimas'?@
+`I did not know.@ But...
+\
+play "*12"
+`"...Um. How about we go somewhere together next time I have a day off?"@
+ld c,"tachi/his_t02",crossfade,400
+`"...Do you mean it?"@
+`"Yeah... You make the lunch, okay?"@
+ld c,"tachi/his_t03",crossfade,400
+`"...Yes.♪"@
+`Hisui smiled when she said it. She really was beautiful.@
+`If that's the smile I get to see... maybe it isn't so bad being a butterfly in a web. Maybe.
+\
+cl a,crossfade,400
+!w1000
+`"...Hee hee. When you woke up partway through, I thought it hadn't worked. ...I'm glad it did. ♪"@
+`"........."
+\
+bg #000000,crossfade,1500
+playstop
+br
+br
+br
+br
+br
+br
+br
+`A dream... Something that works out awfully well.
+\
+br
+br
+br
+br
+br
+br
+br
+`But—
+\
+br
+br
+br
+br
+br
+br
+br
+`Who it works out well for...!w1000 I couldn't tell you.
+\
+!w2000

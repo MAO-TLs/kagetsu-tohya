@@ -1,0 +1,36 @@
+monocro off
+wavestop
+bg "bg/ima_05",crossfade,1500
+play "*5"
+`It was noon.@
+`Maybe it was the sheer size of the grounds, but whenever I spent a day at the mansion, I forgot we were still in the middle of town.@
+`People going about their business, all that noise.@ Cars roaring like the sea.@ Clock hands hurrying along.@
+`Here, all those ordinary things felt as if they were happening in some distant world.@
+`"Is this what it means to be cut off from the world?"@
+`It was a selfish thing to say. It just came out.
+\
+`An illusion.@
+`An illusion only somebody with more possibilities than they could hold in both hands could afford.
+\
+`...Who had said that?@
+`True solitude, they'd said, was when anyone looking on could see how alone you were, but you yourself didn't know there was such a thing as solitude, much less what it meant.@
+`Knowing no words,!w500Having learned no feelings,!w500Though something lay close enough to reach,!w1000
+`never thinking even to put out a hand,!w500A colorless life.
+\
+br
+br
+br
+br
+br
+`All alone at the center of the world.@
+`Joy, anger, grief, pleasure. All those feelings, with no idea what they were.@
+`Lost little one, lost little one[line=4]how did it go again?
+\
+`"[line=4]What is it?"@
+`The sky was so deep. All at once that struck me as cruel.@
+`The more beautiful the world, the more the things that couldn't understand its beauty faded into colorlessness.@
+`I looked up into all that blue and thought of someone like that. Someone with nothing at all to do with me.
+\
+bg #000000,crossfade,1500
+playstop
+!w2000

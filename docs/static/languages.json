@@ -1,0 +1,9 @@
+{
+  "en-mao": {
+    "locale": "en-US",
+    "display-name": "🇺🇸 English (MAO-TLs)",
+    "authors": "MAO-TLs",
+    "dir": "./en-mao",
+    "last-update": "2026-11-23"
+  }
+}

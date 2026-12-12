@@ -1,0 +1,223 @@
+playstop
+monocro off
+wavestop
+bg #000000,lcartain,1500
+play "*3"
+bg "bg/bg_10a",notrans,0
+`Almost time to meet Akira.@
+`Good thing I managed to get away. Akira's coming to the festival today.@
+`We've only got till noon, but I can at least show her around.
+\
+bg #000000,lcartain,1500
+bg "bg/bg_01a",lcartain,1500
+`The school gates are jammed with visitors.@
+`The festival committee is out there handing out programs and calling to people at the top of their lungs. Now it feels like the festival's really starting.@
+`People keep pouring in, almost all in ordinary clothes. It looks like the entrance to a department store.@
+`In the middle of it all stands a girl on her own, in a sailor uniform I don't recognize.
+\
+`"Good morning, Akira.@ Did I keep you waiting?"@
+ld c,"tachi/seo_t02",crossfade,400
+`"Oh! Good morning, Shiki!@ No, I only just arrived!"@
+`Akira breaks into a grin.@ Maybe it's the festival, but she's got twice her usual energy.
+\
+`"Good.@ Was it hard finding your way here, though?@ There's no bus to the school, and you don't live around here."@
+ld c,"tachi/seo_t01",crossfade,400
+`"Maybe, but I already knew where it was, so I didn't get lost.@ After all, I..."@
+`She looks up at me.@
+`"...Oh, that's right.@ You've been here before. Of course you knew the way."@
+ld c,"tachi/seo_t02",crossfade,400
+`"Right!@ Last time everything caught me by surprise. I've been looking forward to getting a proper look at your school today, Shiki!"
+\
+`She gives me a big, unguarded smile.@
+`With a smile like that, how could I not give her a good tour?@
+`"All right, let's get started.@ Oh—but first, did you eat breakfast?"@
+ld c,"tachi/seo_t06",crossfade,400
+`"Um, I did. But everything smells so good I might just have to be unfaithful to my breakfast."@
+`"I know what you mean.@ Let's get something before we go in.@ The third-years run most of the stalls out here, so the food's bound to be good. Besides, it'd be a shame to waste these."@
+`I fan out the free food vouchers.
+\
+`"They work at nearly every stall, so everything is on me today.@ Why don't we start with the most popular place, the crêpe stand?"@
+ld c,"tachi/seo_t02",crossfade,400
+`"Oh, yes, please!@ Thanks, Shiki!"@
+cl a,crossfade,400
+`Akira looks about ready to cheer.@
+`It's still early and there's no crowd at the stalls yet. We can go from one to the next and see what's good.@
+`...@There's just one thing I'm worried about. With Akira, are ten tickets really going to cut it?
+\
+bg #000000,lcartain,800
+!w2000
+bg "bg/bg_10a",tcartain,800
+ld c,"tachi/seo_t01",crossfade,400
+`"Aaah, I'm stuffed!"@
+`Akira stretches, thoroughly satisfied.@ Every last stall conquered. Full stomach, full heart.@
+`"I'll say. You really put it away.@ The third-years liked you so much they kept giving us extras.@ We didn't even use the tickets."@
+`...I suppose the sight of me with a middle-school girl worked in our favor too.@
+`Everybody seems to take to Akira. The third-years certainly did, boys and girls alike.
+\
+`"They said to come back before you leave.@ Remember the yakisoba stand by the fountain, the one you raved about?"@
+ld c,"tachi/seo_t06",crossfade,400
+ld c,"tachi/seo_t05",crossfade,400
+`"Really!? ...@Oh, but I didn't quite know what to make of the guy there.@ Remember how he kept asking if I was your little sister?"@
+`"Hmm?@ Oh, no wonder.@ Everybody's heard that Tohno Shiki has a little sister. They must've put two and two together and gotten it wrong."@
+`"...@You mean Akiha? But she's in high school.@ They couldn't have thought I was her."
+\
+`...Oh, right.@ Akira does not know that until recently, Tohno Shiki lived with the Arima family.@
+`"No, not Akiha.@ Tohno Shiki has another little sister, officially speaking.@ It's complicated. I'll tell you about it sometime."@
+`"............@All right. I won't ask now."@
+cl a,crossfade,400
+`Akira nods. Her usual pep has gone right out of her voice.
+\
+bg #000000,lcartain,800
+bg "bg/bg_10a",lcartain,800
+`After the third-year rooms, I take her around the second-year classrooms on the third floor.@
+`Akira sticks close, maybe so she won't lose me. Every time I stop talking to her, I can see her tense up.@
+`"Akira, are you uncomfortable in crowds?"@
+ld c,"tachi/seo_t05",crossfade,400
+`"Oh, no, I'm fine... Sorry. I guess I'm not.@ I go to an all-girls school, so it's a little scary with this many guys around."@
+`"Really?@ I've always gone to coed schools, so it doesn't feel that way to me. Is this sort of thing new to you?"
+\
+ld c,"tachi/seo_t01",crossfade,400
+`"New? I suppose it is.@ I still feel a little uneasy, though.@ I'm not scared with you here."@
+`"Well, good. At least I'm doing something right as your chaperone."@
+ld c,"tachi/seo_t05",crossfade,400
+`"Mmm... That's not quite what I meant..."@
+cl a,crossfade,400
+`Akira can't quite bring herself to finish.@
+`...Somehow we've already made it to Class 2-G.@
+`All that remains is to climb the stairs to the first-year section.
+\
+wave se_03
+`"Oh, the bell. Almost noon."@
+`Ding-dong, ding-dong. The familiar school chime.@
+`Lunch soon, it's telling everyone. The food stalls are going to be swamped.@
+`"Aw, is it that late already?"@
+`I have to return to the classroom and help once the afternoon begins.@
+`I'd wanted to show Akira the first-year rooms at least, but...@
+`"What should we do?@ If you aren't hungry yet, we can skip lunch and go see the first-year classrooms."@
+ld c,"tachi/seo_t04",crossfade,400
+`"Th-the first-year classrooms.........!?"@
+`Huh?@ That's practically a scream.
+\
+`"Akira?@ Is there something in the first-year classrooms?"@
+`"What[line=3]? No, no particular reason!@ It's just that there are first-years in the first-year rooms, aren't there? And if I walk through there with you, just the two of us, someone might see us, and then who knows what Akiha would have to say..."@
+`She's so flustered she's not making much sense.
+\
+`"My sister?@ Wait, didn't you tell her you were coming today?"@
+ld c,"tachi/seo_t05",crossfade,400
+`"Ah... no.@ I didn't tell Akiha I was coming.@ And, um, I need you not to tell her either."@
+`...?@ She really doesn't want Akiha to see her.@ I'd heard the two of them were close back at her school. I still don't get it.@
+`"That's fine, but Akiha invited you to the festival, didn't she?@ Why wouldn't you want her to know you're here?"
+\
+ld c,"tachi/seo_t01",crossfade,400
+`"No. Akiha didn't say anything to me."@
+`"She didn't?@ Then who told you about the festival?"@
+ld c,"tachi/seo_t06",crossfade,400
+`"Hee hee. I checked myself.@ I knew it was about time for school festivals, and I wanted to know when yours was."@
+cl a,crossfade,400
+`...Oh.@ Now that she says it, what else would it be?
+\
+`"So that's why Akiha doesn't know.@ ...That leaves me in a bit of a spot.@ I need to head back to my class this afternoon. I thought I'd ask Akiha to show you around after that."@
+ld c,"tachi/seo_t04",crossfade,400
+`"W-wait, wha—Akiha, of all people!?"@
+`Oh dear.@ There she goes again, nearly screaming.
+\
+`"Akira? What's wrong?@ You and Akiha are close, aren't you?@ She wanted to see you too. Why not enjoy the festival together?"@
+`"D-don't scare me like that!@ I-if Akiha finds out someone like me came to see your school, she won't let me off...!"@
+`"Sh-she won't let you off? Akira..."@
+`"It's true...!@ When Akiha says she'll do something, she does it!@ Everybody knows it. If she decides you're the enemy, she won't let up. She'll hit you, and hit you, and hit you till there's nothing left worth caring about!"
+\
+`"...Oh.@ Well, that much I know too."@
+`Oh, do I ever.@
+`"But what's that got to do with this?@ You just came to have a good time. Why would that make her mad?@ If anything, I think she'd be glad you came."@
+`So, yes, I still think leaving Akira with Akiha is the way to go.@
+`I can't exactly leave her on her own in this crowd.
+\
+`"If I'm leaving you with her anyway, we may as well go now.@ The three of us can have lunch together."@
+`"Eeeek! Please don't!@ I'm begging you, anywhere but Akiha!"@
+cl c,crossfade,800
+`She must be awfully afraid of Akiha. She's shaking.@
+ld c,"tachi/aki_nt02",crossfade,800
+cl c,crossfade,800
+`...Wow.@ She's so scared I'm starting to see the ghost of Akiha myself. And Akiha's not even dead.
+\
+`"...Akira.@ Do you really not want to see her that badly?"@
+ld c,"tachi/seo_t05",crossfade,400
+`"Ah... no, it's not that I don't like her.@ I really ought to say hello. I'd love it if she showed me around her new school herself.@ But when you're part of it too, Shiki, that's a different story..."@
+`"...I don't really get it. You don't dislike Akiha.@ No, you look up to her, if anything.@ But you can't see her today of all days. Is that it?"
+\
+ld c,"tachi/seo_t04",crossfade,400
+`"Y-yes!@ That's exactly it! I can't see her today.@ So if you take me to her, Shiki, I really will hold it against you. Even you!"@
+cl a,crossfade,400
+`"...Okay.@ If you feel that strongly, there's nothing I can do."@
+`Yeah.@ Nothing I can do now.
+\
+`"Sorry, Akira.@ This is a little awkward, but—"@
+br
+ld l,"tachi/aki_t04a",crossfade,400
+`"My.@ What an unexpected pair to find together, Seo."@
+br
+`"Akiha has been standing right there for a while."@
+ld r,"tachi/seo_t05",crossfade,400
+`"[line=5]What?"@
+`Just like that,@ Akira stops shaking. She's frozen.
+\
+ld r,"tachi/seo_t04",crossfade,400
+`"A-A-A-Akiha?"@
+`Akira timidly looks back.@
+ld l,"tachi/aki_t08a",crossfade,400
+`"Good day.@ I never dreamed I would see you today of all days.@ Yes, I am truly delighted."@
+`And she smiles as serenely as if she meant it.@
+`...All very nice. So where's this cold sweat coming from...?
+\
+`"[line=3]Akiha."@
+`"Yes, Brother?@ I really must speak to Seo first. I'd rather leave our conversation till afterward, if you don't mind."@
+cl l,crossfade,400
+ld l,"tachi/aki_nt02",crossfade,400
+cl l,crossfade,800
+ld l,"tachi/aki_t08a",crossfade,400
+`"[line=5]!"@
+`A chill races down my spine.@
+`...No mistaking it.@ Akiha's face says one thing and she means the exact opposite.@ I'm used to it, and even I'm shivering. Poor Akira must feel like a frog with a snake staring it down.@
+`...I only hope she has not turned to stone.
+\
+cl a,crossfade,400
+`"Well, uh.@ What are you doing in the second-year hall?@ Weren't you supposed to be helping out in your classroom?"@
+ld c,"tachi/aki_t04a",crossfade,400
+`"Oh, that.@ Well, there was someone who should have come to see me, and I waited and waited, and he never came. So I thought I'd come up to the second-year hall and see what was keeping him."@
+`"[line=4]W-well, that was[line=4]"@
+`Damn it.@ I should've gone to Akiha's classroom before meeting Akira—!
+\
+ld c,"tachi/aki_t08a",crossfade,400
+`"So, if you'll excuse us, I'll be borrowing Seo.@ You can eat lunch by yourself, or help with your class, or do whatever you like, Brother."@
+cl a,crossfade,400
+`Akiha seizes Akira by the scruff of the neck and walks away.@
+ld c,"tachi/seo_t03",crossfade,400
+`"Ah, ah, aaah...!@ I-I'm sorry, Akiha! It was just a moment of weakness...!"@
+cl c,crossfade,400
+`"My.@ You put an awful lot of planning into a moment of weakness, Seo."@
+`Akiha drags Akira along behind her.
+\
+`"I-I didn't keep it from you! There were just all these coincidences, and it just so happened you never heard...!"@
+`"Yes, and I'd love to hear all about those coincidences.@ I honestly didn't know you had this much talent for plotting. It should be a good story, don't you think?@ Not something we should rush through in the hallway. Let's find somewhere we won't be interrupted."@
+`Drag, drag, drag.@
+`Still smiling, Akiha marches Akira away.
+\
+ld c,"tachi/seo_t03",crossfade,400
+`"Waaah! Akiha, you ogre!@ Devil!@ Inhuman brute!"@
+`Perhaps driven mad with fear, Akira thrashes wildly.@
+`"Oh?@ How surprising. You've spent two years at my side and you're only noticing now?"@
+cl a,crossfade,1500
+`Drag, drag, drag, drag.@
+`Maybe Akiha meant that a little too sincerely. Akira goes limp and stops fighting.
+\
+`"..................Oh."@
+`And off they disappear, who knows where.@
+`...Knowing Akiha, she's got an empty classroom or two she can use whenever she likes.@
+`That's my little sister. Everybody's already calling her the next student council president.@
+br
+`"[line=5]Rest in peace."@
+`I put my palms together, pray Akira makes it out alive, and head back to class.
+\
+bg #000000,crossfade,1500
+playstop
+!w3000

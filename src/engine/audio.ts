@@ -1,13 +1,14 @@
 import { assets, audioSePath, audioTrackPath } from "../translation/assets"
 import { settings } from "./settings"
 import { observe } from "@tsukiweb/common/utils/Observer"
-import { GameAudioManager } from "@tsukiweb/common/audio/AudioManager"
 import { asyncDelay } from "@tsukiweb/common/utils/timer"
 import { ScriptPlayer } from "engine/ScriptPlayer"
 import { splitFirst } from "@tsukiweb/common/utils/utils"
 import { createCommands } from "@tsukiweb/common/audio/utils"
-import { displayMode, SCREEN } from "app/utils/display";
+import { displayMode } from "app/utils/display";
 import { waitLanguageLoad } from "translation/lang";
+import { DirectMediaGameAudioManager } from "./DirectMediaGameAudioManager";
+import { syncAudioForScreen } from "./audio-screen";
 
 function getUrl(id: string): string {
   if (id.startsWith('"') && id.endsWith('"'))
@@ -23,50 +24,20 @@ function getUrl(id: string): string {
   return audioSePath(id)
 }
 
-async function createAudioBuffer(url: string) {
-  const result = await fetch(url)
-  if (!result.ok)
-    throw Error(`audio file ${url} not found: ${result.statusText}`)
-  const data = await result.arrayBuffer()
-  return audio.context.decodeAudioData(data)
-}
-
-export const audio = new GameAudioManager(settings, assets, "audio")
-assets.setProvider("audio", (id)=> {
-  const normalizedId = id.startsWith('"') && id.endsWith('"')
-    ? id.substring(1, id.length - 1)
-    : id
-  if (/^(word|bg|tachi|event)\//.test(normalizedId))
-    return undefined
-  const url = getUrl(normalizedId)
-  if (normalizedId.startsWith('*') && audio.streamingEnabled)
-    return { url, value: undefined }
-  return { url, value: createAudioBuffer(url) }
-})
+export const audio = new DirectMediaGameAudioManager(settings, getUrl, assets)
 
 //__________________________________observers___________________________________
 // - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
 
 // update track source
-observe(settings, 'trackSource', ()=> {
-  assets.clear()
-  if (audio.track)
-    audio.playTrack(audio.track, true)
-})
+observe(settings, 'trackSource', audio.clearBuffers.bind(audio, true))
 
-observe(displayMode, 'screen', (screen)=> {
-  const inGame = (screen == SCREEN.WINDOW)
-  audio.inGame = inGame
-  if (!inGame) {
-    audio.playTrack(settings.titleMusic)
-  }
-})
+observe(displayMode, 'screen', (screen)=>
+  syncAudioForScreen(audio, settings.titleMusic, screen))
 
 waitLanguageLoad().then(async ()=> {
   await asyncDelay(100)
-  if (displayMode.screen != SCREEN.WINDOW) {
-    audio.playTrack(settings.titleMusic)
-  }
+  syncAudioForScreen(audio, settings.titleMusic, displayMode.screen)
 });
 
 //___________________________________commands___________________________________

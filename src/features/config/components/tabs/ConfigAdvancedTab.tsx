@@ -87,7 +87,11 @@ const ConfigAdvancedTab = () => {
 		if (confirmed) {
 			savesManager.clear()
 			setTimeout(async ()=> {
-				localStorage.clear()
+				// Other MAO games can share this origin. Never erase their saves.
+				for (const storage of [localStorage, sessionStorage]) {
+					for (const key of Object.keys(storage))
+						if (key.startsWith("kt_")) storage.removeItem(key)
+				}
 				await dialog.alert({
 					text: strings.config["data-erase-confirm"],
 					labelOk: strings.ok,

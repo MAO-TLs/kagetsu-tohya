@@ -1,0 +1,160 @@
+playstop
+monocro off
+wavestop
+bg "bg/ima_09",crossfade,1500
+play "*13"
+`I arrived at Ciel's apartment.@
+`The sky was crimson.@
+`Half the sun was gone below the horizon. The whole town had gone red.@
+`"...Come to think of it, I've never seen an evening like this before."@
+`Whenever the sun went down, I was on that hill.@
+`A sunset a long way off, seen from somewhere high up.@
+`...Maybe that was her picture of the world, not mine.
+\
+`But even that would soon come to an end.@
+`Yesterday was coming back to me, a little at a time. That alone told me the dream couldn't keep repeating much longer.@
+`"[line=4]Now, then."@
+`If I let this chance pass, there might not be another.@
+`While I could still hold her clearly in my mind, I had to talk to somebody who knew her.
+\
+bg #000000,lcartain,1500
+playstop
+bg "bg/bg_18g",crossfade,1500
+play "*12"
+`"Ciel, will you tell me about familiars?"@
+`I asked as soon as I saw her.@
+ld c,"tachi/cel_t01a",crossfade,400
+`"Well, that's an unusual question. Even for you, Tohno."@
+`Ciel just nodded. "Come in, sit down." She offered me a cushion.
+\
+`"If it's familiars you want to know about, you'd better sit down. It'll take a while.@ I only know what I've read, so I don't know how much help I'll be."@
+`"[line=4]"@
+`I obediently sat on the cushion.
+\
+`"What would you like to know about them, Tohno?"@
+`"...I'm not sure.@ 'Familiar' is about all I know. Could you give me the basics?@ Oh, Arcueid has one, right?@ Could you start with her?"@
+ld c,"tachi/cel_t08",crossfade,400
+`"...The black cat?@ She's already something demonic, but she started out as a familiar. She'll do as an example."@
+`Ciel didn't much like that. I could hardly blame her.@ Arcueid alone was a touchy subject, and now I'd brought up her familiar too.
+\
+`"So, Ciel.@ What is a familiar, in the end?"@
+ld c,"tachi/cel_t09",crossfade,400
+`"Hmm. There isn't an exact definition.@ Usually it's something a magus makes to be their hands and feet outside their room.@
+`Magi don't go out if they can help it. They send another version of themselves, somebody with much the same values, to find things out and bring materials back.@
+`That is what people generally call a familiar."
+\
+`"So...somebody to run errands?"@
+ld c,"tachi/cel_t07a",crossfade,400
+`"Basically, yes.@ But the familiar stands for the magus, too. It's not some flunky you throw away.@ There are magi who set things up so they can move into the familiar if they're killed. Insurance, you might say.@ ...Bluntly, it's a spare self that's not quite as good as the original."@
+`"...Um.@ Does that mean Arcueid's familiar is about as absurdly powerful as she is?"
+\
+`"Well, Arcueid and that dream demon aren't like that.@ A magus made her originally. Arcueid's only looking after her for them.@
+`...She has very strong Magic Circuits. If a weak magus tried to make a contract, she'd be strong enough to eat them instead.@ That's why Arcueid's keeping her safe until somebody suitable comes along."
+\
+`"...So once she was somebody's cat, and now she's all alone?"@
+`"Yes. The magus who was her master is dead.@
+`You see, a magus gives a familiar parts of their own body that carry Magic Circuits.@ Mystic Eyes, hair, flesh and blood. A little animal wouldn't have Magic Circuits normally. Give it some of yours and you make it a kind of double.@
+`That animal—a cat, in Arcueid's case—now has Magic Circuits it never had when it was alive.@ It can do the same magecraft as the magus, but it has no energy to set the magecraft off."
+\
+`"A familiar's usually a kind of borrowed life, put together from dead bodies. Keeping it moving is magecraft in itself.@ It draws on its master's life force to move or use magecraft.@ It can't make life on its own, so when the magus dies, sooner or later the familiar dies too."
+\
+cl a,crossfade,400
+`"[line=9]"@
+`...Let me see if I had it right.@
+`A familiar could move because its magus shared some of their own life with it. ...@One life making up for what another one lacked. That sounded like me and Akiha.@
+`It could do the same things as its magus. Fine. That could wait.
+\
+`What bothered me was what Ciel had said about Arcueid.@
+`She said Arcueid was not its master.@
+`Then no one was supplying that familiar with life[line=4]
+\
+`"That doesn't make sense.@ If you're right, how's Arcueid's familiar still alive?"@
+ld c,"tachi/cel_t07a",crossfade,400
+`"Well, the cat's a dream demon.@ She can take essence from people to make up for what she doesn't get from a master. That's how a stray familiar like her can survive at all."@
+`"[line=8]"@
+`A dream demon.@ Right. I'd been a victim of that once. If victim was the word for someone who'd enjoyed it.
+\
+`"...Oh.@ Then she's not going to die."@
+`"No.@ If things go on this way, Arcueid's dream demon will stop existing.@
+`Arcueid doesn't need a familiar.@ Unless Arcueid orders her to, the dream demon won't go looking for human essence.@ She already has a body, and has grown into a kind of demon; as her keeper, Arcueid can't form a physical bond with her either.@
+`That leaves her with no more life force coming in. It won't be long before she disappears."
+\
+playstop
+`"Wh[line=3]but she can get it herself, can't she? That...essence?"@
+`"...That's what's strange. She never uses her powers on her own.@ Her old master must have been an admirable magus. A familiar isn't meant to act independently, and he must have taught her to obey that rule.@
+`...Of course, that's also why she's managed to keep her shape all this time.@ But that can't go on.@ She'll disappear soon unless she makes another contract with a human and gets blood or essence.@ ...Say Arcueid gave her an order and she used her power. That would be the last thing she did."
+\
+cl a,crossfade,400
+`"[line=4]But then..."@
+`Then what was she doing?@
+`Ciel said she never acted on her own. But she was still here, making this dream.@
+`If she was so weak she'd disappear just from moving, why was she running all over town? Why was she trying so hard[line=8]?
+\
+play "*10"
+ld c,"tachi/cel_t07a",crossfade,400
+`"Tohno, have you met that dream demon?"@
+`"Huh[line=4]?@ No. Not exactly."@
+ld c,"tachi/cel_t02",crossfade,400
+`"Ah, yes.@ You did have occasion to accept her services once, didn't you, Tohno?"@
+cl a,crossfade,400
+`Ciel wore a wicked little smile.@
+`I couldn't even react to that right now.
+\
+`"Tell me, Ciel.@ What's going to happen to her if nothing changes?"@
+ld c,"tachi/cel_t07a",crossfade,400
+`"Sooner or later she'll disappear.@ But there should be time.@ If Arcueid doesn't ask anything of her, she can probably last another year.@
+`...Then again, if something happened to you, I can see Arcueid giving her an order.@ That familiar is much better than Arcueid at keeping humans alive."
+\
+`"[line=4]That's what I mean.@ If she does use her power, what happens?"@
+`"What I said before. She'll disappear as soon as the magecraft is done."@
+`Ciel's answer was absolute.@
+`"[line=9]"@
+`My throat refused to work.@
+`I didn't feel like talking anymore. I left her apartment.
+\
+bg #000000,crossfade,1500
+playstop
+!w1000
+bg "bg/bg_40d",crossfade,1500
+play "*2"
+`...I collapsed onto my bed.@
+`Night had come, and every light in the mansion was dark.@
+`Usually this was when my time started. Tonight I couldn't summon up the energy for it.
+\
+`What Ciel had told me:@
+`the familiar had been alone all this time,!w1000
+`she'd never take the first step on her own,!w1000
+`and she was so weak she could disappear at any moment.
+\
+`"[line=8]"@
+`I couldn't even decide what to be angry at. I just clenched the sheets.@
+`...This world had begun to collapse.@
+`Simple enough.@ If this was Shiki Tohno's dream, then Shiki Tohno was dying out there in the real world.@
+`She had been running all this time to hold it all together.@
+`It wasn't that she'd wanted to trap me here. I'd have died if she let me get to the next day. So she'd been fighting to give me this same day again, and again.
+\
+`"[line=8]"@
+`But there was a limit, and she'd reached it.@
+`She had nobody giving her magical energy. She was going to die.@
+`I'd been enjoying myself without noticing a thing, and she'd been wearing her own life away to give me a little more time.
+\
+bg #000000,crossfade,1500
+`...I heard the sound of a bell.@
+br
+`"[line=9]"@
+`And then the drowsiness came.@
+`...I knew how hard she'd been trying. But did she have to get it right, every single time? It was starting to make me mad.@
+`I already knew how the trick was done.@
+`She didn't have to keep watching me like this, putting me to sleep every time I asked myself what was wrong.
+\
+`"[line=4]Fine. Do what you want.@ But I'm going to do what I can."@
+`I said it to the dark. Just like that, I was gone.@
+br
+`What I could do now.@
+`There was only one thing.@
+`If this world was dying, and you were trying so hard to patch it up,@
+br
+`then all I had to do was beat the one going around killing it. With my own hands[line=8]
+\
+playstop
+!w1000

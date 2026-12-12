@@ -1,0 +1,85 @@
+monocro off
+wavestop
+bg "bg/bg_34a",notrans,0
+play "*13"
+`Everyone had their own things to do. I'd go back to my room and take a breather.
+\
+bg #000000,lcartain,800
+!w1500
+bg "bg/bg_40a",lcartain,800
+`The door clicked open, and I stepped inside.@
+`I'd lived in this room long enough to know it by heart. Nothing had changed. Nothing at a[line=3]
+br
+`"...Wait. There's a cat asleep on my bed."@
+br
+`Rub, rub.@
+`Maybe I was still half-asleep. I rubbed my eyes, but the cat was still there.@
+`I had no idea how it got in, but there it was, a great big steamed bun of a cat in the middle of my bed.@
+`...All right, it hadn't turned into one. It was just curled up enough to fool you.
+\
+`"Wait. Could that be...?"@
+`I crept over and looked down at it, careful not to wake it.@
+`"I knew it.@ The same black cat."@
+`Busy little thing. Here at the mansion, there at school.@ Wasn't that an awfully big territory for a cat?@
+`"...Well, never mind that."@
+`What was I supposed to do now?@
+`The bed was under occupation. Shiki Tohno was out of moves.
+\
+`"[line=6]"@
+`I thought about it for a bit, then decided the whole thing wasn't worth thinking about.@
+`The pleasant sunlight entering through the window may have helped.
+\
+`"Yaaawn..."@
+`I stretched, sat down on the floor, and rested my back against the bed.@
+`"...Yep. Sleep, sleep..."@
+`I slowly closed my eyes.@
+`Of course it had come to this. How could it not?@
+`A cool fall breeze and warm sunlight in the room. A cat I hardly knew, fast asleep on my bed and looking very pleased about it.@
+`With all that, it would've been rude not to have a nap myself. Right...?
+\
+bg #ffffff,crossfade,1500
+playstop
+!w1000
+wave se_20
+`I dreamed.@
+`A car going by.@
+`That was all.
+\
+bg "bg/bg_24a",crossfade,400
+bg #ffffff,crossfade,400
+`Oh, and that screech of brakes. That stuck with me.@
+`Was that really all?
+\
+wavestop
+bg "bg/bg_51",crossfade,400
+bg #ffffff,crossfade,400
+`And still I slept.@
+`The faint breeze against my skin was pleasant.@
+`I was dozing in the daytime. Even with my eyes closed, I could tell the sky was clear.@
+br
+`And there, for just a moment, I dreamed that I was dreaming.
+\
+`[line=4]Then—@
+`Something brushed my cheek.@
+`A rough sensation. A tiny presence.@
+`Oh. The black cat must've licked my cheek, I thought, not quite awake[line=3]
+\
+!w1000
+bg "bg/bg_40a",crossfade,1500
+`"[line=6]?"@
+`I woke.@
+`I touched my cheek. Nothing to tell me I'd been licked.@
+`"Hey, kitty."@
+`I looked toward the bed.@ ...The black cat was already gone.@
+ld c,"tachi/ren_t12",crossfade,400
+cl a,crossfade,400
+`It had made it to the windowsill. Out it went, without so much as a meow.
+\
+`"...Well, aren't you a charmer."@
+`I'd like to hear the cat meow sometime. But maybe I ought to find out her name first.@
+`"What? It's noon already."@
+`I'd been asleep a good three hours.@
+`Well, I'd better get out of my room[line=3]
+\
+bg #000000,crossfade,1500
+!w1000

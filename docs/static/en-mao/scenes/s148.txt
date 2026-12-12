@@ -1,0 +1,32 @@
+monocro off
+wavestop
+bg "bg/ima_07",notrans,0
+play "*4"
+`I'd been to Messian at lunch, but Ciel lost it. There was no sitting down to eat after that.@
+`"All right. Time to avenge lunch."@
+`First I'd get the money I'd tucked away in my room. Then into town.
+\
+bg #000000,lcartain,1500
+!w1000
+bg "bg/bg_25b",lcartain,1500
+`Messian was a proper Indian restaurant on the second floor of a building full of offices, bookstores, all sorts of things.@
+`Authentic how? All the music they played was Indian.@ And just to clinch it, the owner was Canadian and looked Indian.@
+`The food, of course, was the real deal too.@
+`The dinner sets were a hit with Japanese customers.@ They'd been seasoned to suit local tastes, and you got change from two thousand yen. I came here when I had something to celebrate, or came into a little money. That always seemed to involve Arihiko.
+\
+bg #000000,lcartain,800
+!w1000
+`"Except it's closed."@
+`The sign said the restaurant was temporarily closed because it had run out of food.@
+bg "event/yume_e17z",crossfade,400
+bg #000000,crossfade,400
+bg "bg/bg_25b",tshutter,1500
+`"............................................"@
+`So. She'd eaten them out of house and home.@ At least all they'd had to do was close for the night.@ Better than her threatening the owner for seconds and somebody having to call the cops.@
+`"...Damn. I guess I'll settle for the soba place downstairs."@
+`A Japanese soba restaurant occupied the first floor, directly beneath Messian.@
+`The name, incidentally, was Meshi-an. Same sound, different spelling.
+\
+bg #000000,lcartain,1500
+playstop
+!w1000

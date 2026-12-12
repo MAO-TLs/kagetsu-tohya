@@ -1,0 +1,188 @@
+bg "bg/ima_31a",notrans,0
+bg "bg/ima_31b",crossfade,1500
+waveloop se_25
+!w4000
+bg "bg/ima_31c",crossfade,1500
+br
+br
+br
+br
+`I could hear the insects.@
+`The day's heat had been blinding. It eased a little once night came.@
+`Was summer nearly over, then?@
+`A cool, gentle breeze had sprung up around dusk. There was something festive in it, and something lonely.
+\
+bg #000000,crossfade,1500
+wavestop
+bg "bg/bg_103",bcartain,1500
+play "*8"
+br
+`[line=4]"Let's go to the festival," Ciel had said.@
+br
+`Late August. Tonight was the fireworks display.@
+`The shrine out at the edge of town was holding a festival for the fireworks.@
+`There was nothing all that unusual about suggesting we go.@
+`For people in this town, the shrine festival was how you saw summer out. And who didn't love a summer fireworks show?
+\
+`But coming from Ciel, it was a little different.@
+`She was from abroad, so she wasn't used to Japanese festivals. And most of all[line=4]
+ld c,"tachi/ciel_nt05",lshutter,800
+`"Oh, I can hear the flutes.@ It sounds like fun up there."@
+`I'd never expected her to look so at home in a yukata, for one thing.
+\
+`"Tohno?@ What's the matter? You haven't seemed much like yourself."@
+`"Huh[line=4]?@ No, I'm fine. More than fine.@ You just look so beautiful in that yukata that I'm a little nervous, that's all."@
+ld c,"tachi/ciel_nt04",crossfade,400
+`"Thank you, Tohno.@ Then it was worth going to all that trouble to get one."@
+`Ciel gave me a gentle smile.@
+`"Urk."@
+`So grown-up.@ The way she said it only made me more nervous.
+\
+`"Oh, right.@ Is this your first Japanese festival?"@
+ld c,"tachi/ciel_nt04",crossfade,400
+`"Yes.@ I'd heard about them, but I've never actually been to one.@ My father came to Japan once and saw a festival, apparently.@ When I was little, his stories made me want to play the drum at a Bon dance."@
+`"[line=4]Wow, the drum, huh?@ That's too bad. They don't do the Bon dance at this shrine.@ Lots of stalls, but I hear there's no room to put up the platform."@
+`"I see.@ That is a little disappointing."@
+`She smiled again.@
+`...Maybe it was the yukata, but she looked even more grown-up than usual.
+\
+`"Oh, but the food's great.@ The grilled squid, the fried noodles. You can't go wrong."@
+`"Oh, I've already looked into it.@ They say this festival has the best food stalls in town."@
+`She gave a little laugh and flashed me another of those grown-up smiles.@
+`"..."@
+`...Right. I should've known. This is Ciel.@
+`However grown-up she looked, she still had her priorities straight.
+\
+bg #000000,tcartain,800
+!w1000
+bg "bg/bg_104",crossfade,800
+`The stairs hadn't prepared me for how packed the shrine grounds were.@
+`Forty stalls wedged in side by side. People streaming past without a gap. Festival music in the air and the smell of everything anyone was cooking.@
+`And then—
+\
+ld c,"tachi/ciel_nt05",crossfade,400
+`"[line=3]Thank you for the meal.@ Even better than I'd heard, and such a generous helping. I'm thoroughly satisfied."@
+`One demon with a bottomless stomach.@
+`"Still, it lacked that little something, didn't it? Maybe the sauce was too mild. Somehow I don't quite feel satisfied."@
+`Ciel had polished off an okonomiyaki the size of a baseball mitt. Now she had her eye on her next target: the fried-noodle stall.@
+`A terrifying digestive system, and with an obi cinched around it, too.
+\
+`"C-Ciel, how about we lay off the food and do something normal for fun?@ ...Urk."@
+`Oh no. The takoyaki was coming back up.@
+`"Oh, Tohno. We have been having fun.@ Eating is something you do for fun, too."@
+`"Don't you smile at me as if that settles it.@ It's almost time for the fireworks,@ and we still have to find a spot.@ That's what we came for, remember?"
+\
+cl c,crossfade,400
+`"Hmph... That is true, but..."@
+`Ciel looked from the stalls to me with a very serious expression.@
+`"Ah.@ The food was even better than you expected."@
+`"Exactly!@ Good old Tohno. You understand me without my having to say a word!"@
+`Her face lit up.@
+`"[line=4]Denied.@ I don't understand a thing. I'm taking you anyway."@
+`I caught her sleeve and began to walk.
+\
+`"No!@ I haven't tried Jōshō's fried noodles, Oh Yeah's grilled corn, or Nerodō's animal cakes!"@
+`"You don't need anything from stalls with such suspicious names. Come on."@
+`I dragged her away from the food stalls and all their temptations.
+\
+bg #000000,tcartain,800
+!w700
+bg "bg/bg_105",crossfade,800
+`"Dai Teito's skewers... Shōra's strawberry crêpes... The Thomas Journal's candy apples..."@
+`Ciel recited the stall names like an incantation.@
+`"We'll come back before the fireworks are done.@ You can eat whatever you want then, okay?@ The food isn't going anywhere. The fireworks are. Fireworks first."@
+`"...But there are times when the food stalls are at their best, too, you know..."@
+`...Oh, great. Now she'd crouched down and started scratching something in the dirt.@
+`I was just starting to wonder how serious this was when[line=3]
+\
+bg #ffffff,crossfade,400
+bg "bg/bg_105",crossfade,400
+`A tremendous boom shook the night sky.@
+`"Ah."@
+`Ciel and I said it in perfect unison.@
+`We looked up as one. Above us—
+playstop
+waveloop se_40
+br
+bg "bg/bg_107",bshutter,800
+`Flowers of gunpowder blooming in every color.
+\
+`Bang. Bang. Bang.@
+br
+`Maybe it was the hill. The fireworks felt awfully close.@
+`A flash of falling petals.@
+`Flowers of flame so close I thought I might smell the powder, might even feel the bits come raining down.@
+`Smoke turned the sky white. In it, patterns of red, blue, and orange kept blooming and falling apart.
+\
+`"[line=6]They're... beautiful."@
+`Only then did I hear Ciel beside me.@
+`"[line=6]Yeah."@
+`That was all I could think to say. I kept looking up at the sky as it flashed and flashed.
+\
+`Light appeared and vanished, again and again.@
+`Watching that light, thinking how lovely it was, I suddenly felt[line=3]@
+`I'd never get another day quite like this one.
+\
+bg "bg/bg_105",crossfade,800
+`The fireworks climbed without pause.@
+`Down here looking up, you could see eternity in a single flash.@
+br
+`"Oh, that was a good one.@ Four in a row—no, five."@
+br
+`Her voice came from beside me.@
+`Ciel watched the fireworks color the sky.@
+`I watched her in profile and wondered how long we could go on like this.
+\
+`"Ha..."@
+`But that had nothing to do with this moment.@
+`We had problems enough ahead of us. It was hard even to hope things could stay like this.@
+`But what did that have to do with now?@
+`Nothing lasts forever, any more than those fireworks glittering for an instant overhead.@
+`And still, I could see eternity in that light.@
+`You keep the moments you can't replace, can't go back to. You carry them with you and run, on into tomorrow and the next tomorrow.
+\
+`When the fireworks ended, so would the festival.@
+`And when the festival ended—@
+br
+`"[line=5]And that's summer over, too, Ciel."@
+br
+`The end of the very first summer I'd spent with her.
+\
+ld c,"tachi/ciel_nt05",crossfade,400
+`"Did you say something,@ Tohno?"@
+`"[line=4]No, nothing.@ Just that one then. Six in a row!"@
+`"Wasn't it great?@ Now that's what I call fireworks!"@
+`Ciel's voice rang with delight.@
+`I returned her smile and looked back at the sky.
+\
+bg "bg/bg_105",crossfade,800
+`Great flowers of fire in full bloom overhead.@
+`An ending loud enough to blow away all those summer days we'd sweated through.@
+`Soon the flowers would be gone, and the night would be quiet again.@
+`[line=3]The days are only flashes of light as they pass.@
+`But when their fire burns you over and over, it leaves scars that don't go away.
+\
+`"[line=3]Oh, eight!@ That was eight in a row, Tohno!"@
+wavestop
+br
+`And here beside me was the smile of someone dear to me.@
+`The fireworks would die out, the festival would let out, summer would end.@
+`And when I stopped to notice, my hands would be full again this year: all I'd gathered and all the marks the year had left on me.@
+play "*9"
+br
+`"[line=3]Oh, here comes the last one, Ciel.@ Never mind ten. I bet this'll be twenty in a row."
+\
+`So for now I'll run on, without thinking about the dark stuff.@
+`The seasons go by, you get older, the end comes. Until then, round and round and still forward. That's life.@
+`So even if I became a star someday—@
+`For now, all I want is to make more memories than I can carry, with someone dear to me.
+\
+bg #000000,crossfade,1500
+br
+br
+br
+br
+br
+`Until next time.@
+`May next summer bring us some wonderful, sweltering days[line=4]
+\

@@ -1,0 +1,21 @@
+monocro off
+wavestop
+bg #000000,notrans,0
+play "*14"
+`"I really shouldn't go in when she's out. ...Wasn't the spare key stuck to the inside top of her mailbox?"@
+`I went downstairs to the mailboxes.@
+bg "bg/bg_16c",bshutter,1500
+`All the buildings here looked the same. Almost like a housing project.@
+`Ciel lived in Unit C of Building Two.@
+`"Let's see. This is the mailbox for 2-C."@
+`I felt around inside and found the spare key taped in place.
+\
+bg #000000,tshutter,1500
+`"...Honestly. I'll have to warn her the next time I see her."@
+`I locked the door and returned the spare key to its hiding place.@
+`"All right, time to go home.@ It's still early, so I'll ask Kohaku to make takoyaki!"@
+`The thought of something good to eat made it easier to do the sensible thing and go home.@
+`Right. No funny ideas. Home.
+\
+playstop
+!w2000

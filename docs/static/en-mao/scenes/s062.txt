@@ -1,0 +1,11 @@
+bg #000000,notrans,0
+playstop
+monocro off
+wavestop
+!w1000
+`And then came dinner.@
+`Akiha and I alone sat at the table in the vast dining room. Hisui and Kohaku waited silently behind our chairs.@
+`Something about the hour and the lavish spread meant we had to mind our manners, whatever else we did.@
+`Akiha and I ate without even looking at each other. As usual, dinner came and went without a word.
+\
+!w1000

@@ -1,0 +1,10 @@
+playstop
+monocro off
+wavestop
+wave se_03
+bg "bg/bg_06a",crossfade,1500
+`Homeroom begins.@
+`The classroom's as loud as a midsummer day. Nothing like the usual dull lesson.@
+`Hm?@
+`Oh, come to think of it, today is[line=3]
+\

@@ -1,0 +1,1534 @@
+bg #000000,crossfade,1500
+bg "bg/bg_99",rcartain,1500
+play "*14"
+`A summer evening.@
+`I was driving through the mountains with Akiha, Hisui, and Kohaku.@
+`My cousin Akiha had wanted to go to the beach, so I'd been roped in as chaperone, driver, and boyfriend for the occasion.
+\
+`"This forest goes on and on.@ We've been driving at least an hour, and I still can't see the end of it."@
+`Akiha was in the passenger seat, wearing her usual dissatisfied look.@
+`"Oh, that doesn't bode well, Lady Akiha.@ We've got another five mountains or so to get over before we reach town."@
+`Kohaku had the map spread out in the back.@
+`"Master Shiki,@ there seem to be several bends coming up, one after another. It might be better to slow down."@
+`Hisui was beside her, telling me where to go.@
+`They both worked for the Tohnos, at the mansion.
+\
+`The ride home from a day trip.@
+`We'd left the beach toward evening. By the time we got to the mountain road it was already dark.@
+`"Ugh, what a gloomy road.@ We should've stayed the night."@
+`Akiha gazed at the passing mountainside, plainly bored.@
+`"You never think things through, Brother.@ A mountain road for the drive home? Some fiancé you are."@
+`"Ha.@ That's a relief. Want to call the engagement off when we get home?"@
+`"O-of course we can't do that!@ Our fathers arranged it. We don't get to call it off ourselves."@
+`Akiha turned sharply to the window.
+\
+`"Really, Shiki.@ You shouldn't tease Lady Akiha like that."@
+`Kohaku's laughter came from behind me.@
+`[line=3]Akiha and I had been seeing each other for a year.@
+`Apparently I, Shiki Nanaya, was the illegitimate son of a family with quite a history with the Tohnos. Next thing I knew, I was engaged to the only daughter of the chairman of the famous Tohno Group.@
+`Akiha and I had grown up like brother and sister, and we'd always got along. So for the time being, we left it at getting engaged.
+\
+`Trouble was, I still thought of her as my little sister.@
+`I didn't know how she thought of me. But that was the awkward part, and why we couldn't quite say we were a couple yet.
+\
+`"Brother,@ aren't you going a little too fast?"@
+`"Hmm?@ Oh, you're right.@ You don't want to hear that speed chime on a road like this."@
+`I eased off the accelerator.@
+`We took the bends slowly, one after another, following the road as it snaked along the ground.
+\
+playstop
+bg #000000,crossfade,800
+wave se_38
+`"[line=3]Oh. Those flowers again."@
+br
+`It came out of nowhere.
+\
+bg "bg/bg_99",crossfade,800
+`"Flowers?"@
+`"Look, over there too.@ Can't you see them? That funny color."@
+`Akiha pointed into the trees.@
+`I had my eyes on the road. I didn't see a thing.@
+play "*14"
+`"Oh, that's little-sisterwort.@ It's red as a pomegranate, so I suppose you can see it a long way off."@
+`Trust Kohaku to know that, too.
+\
+`"Little-sisterwort?@ That's not a name you hear often."@
+`"Oh, there's a proper name for it.@ Little-sisterwort is what the people around here call it, apparently."@
+`"Huh.@ Sounds like there's a story there."@
+`Akiha studied the red flowers with interest.@
+`"............"@
+`Hisui just listened quietly.
+\
+`[line=4]Then—@
+br
+`"...Huh?"@
+`All of a sudden the gas pedal felt heavy.@
+bg #000000,rcartain,1500
+`The car slowed and at last came to a stop.@
+`"What are you doing?@ There's no point stopping here."@
+`"It wasn't me. ...@This isn't good.@ I think something's broken.@ I'll have a look. You stay here."@
+`I took a flashlight and stepped out.
+\
+playstop
+bg "bg/bg_100",lcartain,800
+`Getting out of the car was like stepping into another world.@
+`No cars coming the other way. No streetlights. Not a sound in the middle of those mountains.@
+`The dark was deep. Too deep.@
+`It pressed in like there wasn't any world beyond the car.@
+`"[line=4]Great. How are we supposed to call for help out here?"@
+`I opened the hood first.@
+`Nothing looked wrong.@
+`I looked everything over. Nothing I could put my finger on. I turned the light toward the trunk, and then[line=3]
+\
+ld c,"tachi/man_t01",notrans,0
+wave se_16
+`"Aaaaaaaaaaaah!"@
+bg #000000,crossfade,400
+`"Brother?!"@
+`Akiha came flying out of the car.@
+`My fingers were shaking as I pointed the light behind me again.
+\
+bg "bg/bg_100",crossfade,1500
+`...There was nobody there.@
+`Nothing on that mountain road made a sound.
+\
+ld c,"tachi/aki_t17a",crossfade,400
+`"Brother, what happened?@ Why are you down on the ground?"@
+`"Oh, no— It's nothing."@
+cl a,crossfade,400
+`My eyes must've been playing tricks on me.@
+`I took a look around the trunk anyway.@
+`Nothing seemed to be wro[line=4]
+bg #000000,crossfade,800
+`"...Gasoline..."@
+`How had I missed that?@
+`Little black stains all down the road we'd just come up.@
+br
+`Gas. It had been leaking out.
+\
+!w1000
+play "*16"
+bg "bg/bg_100",tshutter,1500
+`"Well, that's not good.@ No gas, no signal. We're not going anywhere."@
+`There we were in front of a car that wouldn't go, trying to think what to do.@
+ld c,"tachi/aki_t03a",crossfade,400
+`"Oh, I don't believe it!@ Gas was leaking out the whole time! Wouldn't you notice if you were looking at the gauge like you're supposed to?!"@
+`"That's the thing. The gauge still says full.@ Looks like it was broken all along."
+\
+ld c,"tachi/aki_t07",crossfade,400
+`""Looks like it was broken all along"[line=3]how can you stand there and explain it so calmly, Brother?!@
+`Do you understand? We could be stuck here all night!@ I am NOT sleeping out here in the mountains.@ This is your fault, so you'd better make that car move if you have to do it by sheer willpower!"@
+cl a,crossfade,400
+ld l,"tachi/koha_t13",crossfade,400
+`"Lady Akiha, please don't ask him to do the impossible.@ Shiki didn't do it on purpose."@
+ld r,"tachi/his_t01",crossfade,400
+`"...Yes.@ If it's anyone's fault, I should think it's mine. I was the one who rented the car."@
+ld r,"tachi/his_t16",crossfade,400
+cl a,crossfade,400
+`Hisui bowed her head. Akiha grudgingly let the matter drop.
+\
+`"...Still, this really is bad.@ The clouds don't look friendly. It'll probably rain.@ It's summer, so we can stay in the car, I suppose, but in the dark like this[line=3]"@
+`Something might come along that I'd rather not meet.@
+`I should have left well enough alone, but I—
+br
+`1. Thought, 'This is always where the man dies first.'@
+`2. Shuddered as I remembered that trick of the light.
+\
+`shuddered as I remembered that trick of the light.@
+ld c,"tachi/his_t01",crossfade,400
+`"...Um, Master Shiki.@ What do you think that light is over there?"@
+cl a,crossfade,400
+ld l,"tachi/aki_t01a",crossfade,400
+`"A light?@ What are you talking about, Hisui? There isn't going to be a light this far into the mountains[line=4]"@
+ld r,"tachi/koha_t02b",crossfade,400
+`"...There it is.@ It's a long way off, but I think that's an electric light."@
+`"You're right!@ Hisui,@ how on earth did you spot something that small?"@
+cl a,crossfade,400
+ld c,"tachi/his_t02",crossfade,400
+`"...@Before the car stopped, I saw what looked like a mansion in the distance."
+\
+cl a,crossfade,400
+ld l,"tachi/aki_t04a",crossfade,400
+`"You did?@ Well, that settles it.@ It doesn't look far. We'll explain what happened and ask to borrow a car."@
+ld r,"tachi/koha_t15",crossfade,400
+`"That's right!@ We'd do the same for them, wouldn't we? Helping people in need is a virtue!"@
+`Kohaku clapped her hands, looking pleased.@
+cl a,crossfade,400
+ld c,"tachi/his_t01",crossfade,400
+`"............"@
+cl a,crossfade,400
+`All three of them wanted to go.@
+`...I didn't much like leaving them here in the dark, either. We'd be better off if all four of us went together.
+\
+playstop
+bg #000000,tshutter,1500
+!w1000
+play "*5"
+bg "bg/bg_101",tshutter,1500
+`We left the highway and entered the forest.@
+`I went first, of course, pushing the grass aside to make it easier for Akiha and the others.@
+`...At least there was a light to follow. The woods couldn't have been creepier at night.@
+`And on top of that, I—
+br
+`1. Was absolutely starving.@
+`2. Couldn't forget the gruesomely vivid thing I'd seen beside the road.
+\
+`couldn't forget the gruesomely vivid thing I'd seen beside the road.@
+ld c,"tachi/koha_t03b",crossfade,400
+`"Shiki?@ Is something wrong?"@
+`"No, nothing.@ Just watch your step, Kohaku.@ It's a little muddy here."@
+cl a,crossfade,400
+`We kept on, pushing our way through the undergrowth.
+\
+bg #000000,lcartain,1500
+!w1000
+playstop
+bg "bg/ima_13b",crossfade,1500
+wave se_38
+`We walked out into a sea of blood.
+\
+`"[line=4]"@
+`My mind went cold.@
+`It looked so real I couldn't even get a sound out. I was standing there staring when[line=3]
+br
+`"Oh, look how beautifully they've bloomed!"@
+br
+`Kohaku's voice came from behind me.
+\
+bg "bg/ima_29",crossfade,1500
+`"...Little-sisterwort...?"@
+`Red flowers. That's what I'd seen as blood.@
+`Kohaku loved flowers. She was having a fine time picking the little-sisterwort.@
+ld l,"tachi/aki_t08a",crossfade,400
+`"Huh. Pretty enough up close.@ I thought that red was a little too much like blood to be tasteful, but I suppose they'll do."@
+ld r,"tachi/his_t01",crossfade,400
+`"[line=4]"@
+`The other two followed Kohaku through the flowers.
+\
+cl a,crossfade,400
+`"............"@
+`They were going to leave me behind at this rate.@
+`I shook off what I'd thought I'd seen and set one cautious foot in the flowers.@
+ld c,"tachi/koha_t02b",notrans,0
+`"Shiki!"@
+`"Ah! ...@Kohaku? What is it?@ Please don't sneak up on me like that."@
+`"Hmm?@ Did I scare you, Shiki?"@
+`"...No, it's not that.@ What is it, anyway?@ Did something happen?"@
+ld c,"tachi/koha_t05b",crossfade,400
+`"Oh, no.@ I just thought I'd ask if you knew the story about the little-sisterwort."
+\
+`Kohaku beamed at me.@
+`Kohaku had three faults. One of them was that she loved a ghost story.
+\
+`"...I don't. Why?"@
+ld c,"tachi/koha_t03b",crossfade,400
+`"Hee hee. There's a rather interesting story about that flower.@
+`Once there were two sisters who lived on this mountain, with no parents.@ They looked so much alike that nobody but the two of them could tell the older sister from the younger."@
+`"...Huh.@ Sounds like a story I've heard somewhere before."
+\
+bg #000000,crossfade,800
+play "*16"
+`"Well, one day,@ the lord of the castle took a liking to the older sister.@ "I'll come for you in seven days," he said. "Be ready."@
+`So when the younger one heard about it, she tied her sister up and shut her in the house. When the lord came for her, she went out and pretended to be her sister."
+\
+`"[line=4]That's awful.@ What happened next?"@
+`"Well, she had no further use for her sister, did she?@ So she hired some bandits to go after her, while she was still tied up."@
+`"...They killed her?"@
+`"Oh, no. She was made of tougher stuff than that. She got in with the bandits and stayed alive. Then, by one scheme and another, she made them into an army big enough to march on her sister's castle."@
+`"[line=4]"@
+`Now the story was getting ridiculous.
+\
+`"The bandits swept through the castle like a firestorm. The older sister cut off her traitor sister's head.@ Only the younger one had set a trap in the castle, too, and it all came crashing down on the bandits.@
+`And that, they say, is how two sisters brought down the whole country."
+\
+playstop
+bg "bg/ima_29",crossfade,1500
+`"I see.@ So what part of that had anything to do with little-sisterwort?"@
+ld c,"tachi/koha_t05b",crossfade,400
+`"Hee-hee-hee-hee-hee."@
+cl a,crossfade,400
+`Kohaku gave me a smile like she knew something I didn't and ran ahead to join the others.
+\
+bg #000000,lcartain,1500
+!w1000
+bg "bg/bg_32d",lcartain,1500
+`We came out of the flowers, and there was the mansion right in front of us.@
+`Quite a gate, too.@
+`The sight of it made me—
+br
+playstop
+`1. Almost shout, 'Yo!@ Rairai-ken delivery!'@
+`2. Wonder why such a splendid mansion stood this deep in the mountains.
+\
+`wonder why such a splendid mansion stood this deep in the mountains.@
+ld c,"tachi/aki_t17a",crossfade,400
+`"[line=4]"@
+`"Hm?@ What's wrong, Akiha?@ Did the walk wear you out?"@
+ld c,"tachi/aki_t12a",crossfade,400
+`"What...? No, it's nothing like that.@ I just felt a little sick looking at that gate.@
+`I keep thinking something awful will happen if we go any closer.@ ...Strange thing to think about somewhere I've never been, isn't it?"@
+cl a,crossfade,400
+`Akiha gave her head a slight shake, then placed a hand on the gate.@
+`...The heavy gate swung open just like that, as if it were letting Akiha in.
+\
+bg #000000,crossfade,1500
+!w1000
+`...We'd already gone too far to turn back, though we didn't know it at the time.@
+`Maybe the thorns of the nightmare had caught us already.@
+`And with no idea what was waiting for us, we stepped into that Western-style mansion, cursed every which way[line=3]
+\
+!w1000
+play "*15"
+bg "bg/cmo_14",crossfade,%smooth
+wait 100
+bg "bg/cmo_10",crossfade,%smooth
+wait 100
+bg "bg/ima_23",crossfade,%smooth
+wait 100
+bg "bg/cmo_09",crossfade,%smooth
+wait 100
+bg "bg/cmo_18",crossfade,%smooth
+wait 100
+bg "bg/cmo_16",crossfade,%smooth
+wait 100
+bg #ffffff,crossfade,%smooth
+bg "bg/ima_13",crossfade,1500
+bg #000000,crossfade,1500
+bg "bg/ima_27b",crossfade,1500
+!w2000
+bg #000000,crossfade,1500
+playstop
+!w1000
+bg "bg/bg_48c",crossfade,1500
+`The lights were on inside the mansion.@
+`That must have been what Hisui saw, and what we'd seen from the road.@
+ld c,"tachi/aki_t12a",crossfade,400
+`"...Brother, perhaps you should knock and say who's here."@
+`"Right.@ They've got lights on. We might actually get to borrow a car."@
+cl a,crossfade,400
+`Failing that, their phone would do.@
+`Bang, bang. I knocked on the great front door.
+\
+!w1000
+ld l,"tachi/koha_t09b",crossfade,400
+`"...There is no answer."@
+ld r,"tachi/his_t01",crossfade,400
+`"And there doesn't seem to be anyone inside."@
+`They both sounded perfectly calm about it.@
+`"There has to be someone. They've got the lights on."@
+cl a,crossfade,400
+`I wanted so badly to believe it I went right on knocking.
+\
+`Bang, bang.@ Bang, bang.@ Bang, bang.@
+br
+!w1000
+`Nobody answered, however many times I knocked.@
+ld c,"tachi/aki_t17a",crossfade,400
+`"...Brother, shouldn't we go back if nobody's here?@ For all we know, it's somebody's summer place and it usually sits empty."
+\
+`You didn't often hear Akiha sound that unsure of herself.@
+`"Maybe, but there aren't any other houses out here.@ We only need a phone. There must be some way to[line=3]"@
+cl a,crossfade,400
+`get inside. I put a hand on the door.@
+`"Oh."@
+`Not so much as an ominous creeeak. The front door just opened.
+\
+bg #000000,lcartain,1500
+playstop
+!w1000
+bg "bg/bg_33d",lcartain,1500
+waveloop se_11
+`"Wow. It's every bit as fancy as your place, Akiha."@
+ld l,"tachi/koha_t02b",crossfade,400
+`"It is, isn't it?@ Somehow it doesn't feel like a stranger's house."@
+ld r,"tachi/his_t01",crossfade,400
+`"............"@
+cl a,crossfade,400
+ld l,"tachi/aki_t21",crossfade,400
+`"Wait, all three of you!@ It's rude to walk into someone's house when they're out!"@
+`"Come on, don't be like that.@ We only want to use the phone. They'll understand when we explain.@ We're not robbing the place."@
+`"That may be true, but still—"
+\
+ld r,"tachi/his_t18",crossfade,400
+`"Lady Akiha,@ I don't think this is the time to worry about appearances.@ Please don't make things any harder for Master Shiki."@
+`Hisui said it like she was telling her off.@
+`...That was new.@ Had I ever heard Hisui talk back to Akiha before?@
+ld l,"tachi/aki_t10",crossfade,400
+`"Wh[line=3]Hisui! You're a servant. Do you mean to tell me what to do...?!"@
+ld r,"tachi/his_t01b",crossfade,400
+`"I only stated a fact.@ Master Shiki is doing what seems best under the circumstances."@
+cl a,crossfade,400
+`Hisui couldn't have said it more politely.@
+`Things were getting rather ugly between those two.
+\
+`"Oh, in here!@ Shiki! Lady Akiha!@ There's a phone!"@
+`When had she left the foyer? Her voice came from somewhere off to the right.@
+`"There. Kohaku found a phone.@ Quit glaring at each other and come on."@
+ld l,"tachi/aki_t21",crossfade,400
+`"............"@
+ld r,"tachi/his_t01",crossfade,400
+`"[line=4]"@
+cl a,crossfade,400
+`Hisui went on as if nothing had happened. Akiha followed, grudgingly.
+\
+bg #000000,lcartain,1500
+!w1000
+bg "bg/bg_34b",lcartain,1500
+`The parlor had been kept as neatly as the foyer.@
+`"Oooh, this is a nice sofa.@ Just the thing after a long ride!"@
+`Kohaku sat down and bounced on it, having a lovely time.@
+ld l,"tachi/aki_t02",crossfade,400
+`"Kohaku! Don't go bouncing around in somebody else's house!"@
+ld r,"tachi/his_t23",crossfade,400
+`"Is it really, though?@ This house feels a little..."@
+cl r,crossfade,400
+ld r,"tachi/koha_t14",crossfade,400
+`"Yes. It doesn't feel like somebody else's house, does it?@ And Lord Makihisa would have liked these furnishings."@
+ld l,"tachi/aki_t16a",crossfade,400
+`"[line=4]"@
+`It must've struck Akiha, too. She looked away without saying anything.
+\
+cl a,crossfade,400
+`Anyway, the phone.@
+`An old black rotary phone.@
+`I picked up the receiver and worked the dial.@
+br
+`"[line=4]Huh?"@
+br
+`Weird.@ Not a sound.@
+`I tried the dial again.@
+`Not even the beep, beep of a busy signal.@
+wave se_38
+`I looked closer. There wasn't anything that looked like a cord.
+\
+ld c,"tachi/koha_t09b",crossfade,400
+`"Is something wrong, Shiki?"@
+`Kohaku peered over my shoulder.@
+`"Oh... Well, it's the phone. The cord..."@
+`I picked up the black telephone and showed her the back.@
+`The line that should've run out of the back just wasn't there.@
+`"So it's cordless!"@
+`I wish she wouldn't say those things with a straight face.@
+cl a,crossfade,400
+`"No!@ You don't get old rotary phones that are cordless.@ It's a toy or something.@ There must be a real phone somewhere. Let's look for it."@
+`I set the telephone down and turned to the others.
+\
+!w1000
+`[line=4]Then—@
+br
+`Brrring. Brrrrring.@
+br
+`The black telephone began to ring.
+\
+waveloop se_02
+`"[line=4]!"@
+`Everybody froze.@
+`"Wait, Brother[line=3]I thought you said it didn't work."@
+`"I did. It doesn't, but—"@
+br
+`Brrring. Brrrrring.@
+br
+`The black telephone kept ringing.@
+`Something about that noise made me feel we couldn't let it go on.@
+`...I remembered how my eyes had played tricks on me back on the road.@
+`The ringing sounded like a spell calling something here, something I didn't want to meet.
+\
+`"Master Shiki..."@
+`Hisui sounded worried.@
+br
+`Brrring. Brrrrring.@
+br
+`I made up my mind and lifted the receiver.
+\
+`"...Hello?"@
+`"[line=8]"@
+`There was someone breathing, very faintly, on the other end.@
+`"Hello?!@ Who is this?!"@
+`That scared me enough that I shouted without meaning to.@
+`"[line=8]"@
+`The breathing grew louder.@
+`A little click, and then[line=3]
+\
+!w1000
+wavestop
+textcolor #ff0000
+br
+br
+br
+br
+br
+br
+br
+`[center]You can't go home.
+\
+textcolor #ffffff
+`That's what the voice said.@
+bg #000000,notrans,0
+wave se_16
+`"Waugh!"@
+`"Ahh!"@
+`The lights went out.@
+`"Akiha!@ Hisui! Kohaku!"@
+`I rushed to Akiha and the others.@
+`"Brother?!@ What's going on?!"@
+`"I don't know! Maybe the power's out.@ Just stay calm and take Kohaku's and Hisui's hands!"@
+`I caught hold of somebody's hand as I said it.
+\
+!w2000
+bg "bg/bg_34d",crossfade,400
+bg #000000,crossfade,400
+bg "bg/bg_34d",crossfade,400
+bg #000000,crossfade,400
+bg "bg/bg_34d",crossfade,1500
+`...My eyes finally got used to the dark.@
+br
+ld c,"tachi/aki_t23",crossfade,400
+`"...The moon has come out."@
+`It was Akiha's voice.@
+`It was my hand Akiha had been holding.@
+ld c,"tachi/aki_t19",crossfade,400
+`"Oh... I-It was your hand, Brother."@
+`Akiha let go, looking embarrassed.
+\
+cl a,crossfade,400
+`"...Sister?@ Sister...!"@
+`Hisui looked wildly around the parlor.@
+`"Hisui?@ What's wrong?"@
+ld c,"tachi/his_t07",crossfade,400
+`"My sister's not here.@ I was holding her hand just a moment ago. Now she's gone."@
+`"!"@
+cl a,crossfade,400
+`I hurriedly looked around the room.@
+`...I could barely see, but I couldn't make out Kohaku anywhere.
+\
+`"Kohaku!@ Where are you? Answer me, Kohaku!"@
+`No one answered.@
+br
+`[line=4]This was bad.@
+br
+`I didn't know what was going on. I just had a terrible feeling about leaving Kohaku on her own in this house.
+\
+wave se_01
+!w1000
+`"[line=4]"@
+`Just now, something[line=3]@
+wave se_01
+!w1000
+`Upstairs, a sound like somebody dragging something.@
+ld l,"tachi/his_t07",crossfade,400
+`"...Master Shiki, that sound came from the second floor..."@
+ld r,"tachi/aki_t12a",crossfade,400
+`"Yes. I heard something, too."@
+`We stared at one another in silence.@
+`"[line=3]Let's take a look.@ It could be Kohaku."
+\
+bg #000000,lcartain,1500
+!w1000
+bg "bg/bg_46c",lcartain,1500
+`...We climbed to the second floor.@
+`Maybe the power was out completely. The only light left in the house was moonlight.@
+br
+`"I think the sound came from over there."@
+br
+`Hisui went on down the dark hall.@
+`Akiha followed, and I came last.@
+wave se_01
+`"!"@
+`There it was again.@ This time there was no doubt. It came from behind the door where Hisui was standing.@
+`"Both of you, stay back."@
+`I put my hand on the knob.@
+`The door opened just like that.
+\
+bg #000000,lcartain,800
+bg "bg/bg_40d",lcartain,800
+`...It was a bare room.@
+`Sad to have to say it myself, but it really was a bare room.@
+`A bed, and that was about it. Except for[line=3]the red flowers scattered thick all over the floor.@
+`They were little-sisterwort.
+\
+`"...Kohaku?"@
+`Akiha called out. ...@We'd definitely heard something in here, but there was no one.@
+ld c,"tachi/his_t01",crossfade,400
+`"...Master Shiki, Lady Akiha.@ Over here."@
+cl a,crossfade,400
+`She beckoned us over. She'd found something by the wall, apparently.
+\
+ld l,"tachi/aki_t01a",crossfade,400
+`"What is it, Hisui?"@
+ld r,"tachi/his_t01",crossfade,400
+`"Look."@
+`Hisui pointed at a calendar hanging on the wall.@
+cl a,crossfade,400
+br
+`The calendar was ten years old.@
+`The month, at least, was right. It was open to August.@
+`The days of the week were off, but there was an X gouged into August tenth.@
+br
+`"August tenth is... today, isn't it?"@
+`"............"@
+`I didn't answer. I was staring at the little words just beneath that date.@
+`Below August tenth, crossed out with an X, it said[line=3]
+\
+!w1000
+br
+br
+br
+br
+br
+br
+br
+wave se_22
+`First day of Comic Market 60.
+\
+ld c,"tachi/his_t17",crossfade,400
+`"Not that part, Master Shiki."@
+`Oh. Figures.@
+`Right, then. Try that again.
+br
+`Below August tenth, crossed out with an X, it said[line=3]
+\
+bg #000000,crossfade,800
+br
+br
+br
+br
+br
+br
+br
+textcolor #ff0000
+wave se_16
+`[center]Welcome, Akiha and Shiki.
+\
+!w500
+textcolor #ffffff
+bg "bg/bg_40d",crossfade,800
+`"What[line=4]"@
+`"No... Why does it have my name and yours, Brother...?!"@
+`I couldn't say a word.@
+`We'd only ended up here by chance. So what was a thing like that doing here[line=3]?
+\
+!w1000
+ld c,"tachi/his_t01",crossfade,400
+`"Master Shiki.@ There's something that's been bothering me."@
+`"...What is it, Hisui?"@
+play "*16"
+`"Do you know the legend of the little-sisterwort, Master Shiki?"@
+`"Sure.@ Kohaku told me.@ Two sisters long ago, and they got into a fight. That one?"@
+`"No.@ The legend my sister told you was wrong.@
+`...The sisters who lived up here long ago belonged to a family that knew how to make an elixir of agelessness.@ The story goes that they hid away in the mountains because they feared what people would do to get it."
+\
+`"...Look, Hisui.@ What does any of that have to do with what's happening now?"@
+ld c,"tachi/his_t01b",crossfade,400
+`"Quiet, please. I haven't finished.@
+`...But the sisters didn't get to live that way for long.@ The older sister slipped up and people found out about them. They threatened the sisters, demanding the secret of the elixir.@
+`Finally the older sister couldn't take any more. She told them it was made from their blood. They drained the younger sister's blood, every drop, and she died."@
+`...That was horrible.@
+`And yet—
+playstop
+`"No, really. What part of that had anything to do with little-sisterwort?"
+\
+!w1000
+ld c,"tachi/his_t19b",crossfade,400
+`"............Heh."@
+cl a,crossfade,400
+`Hisui smiled like she knew perfectly well and didn't answer me.@
+ld l,"tachi/aki_t01a",crossfade,400
+`"...Hisui.@ You and Kohaku seem to know plenty about the flower. You can tell me what it means, at least, can't you?"@
+ld r,"tachi/his_t01",crossfade,400
+`"Yes.@ If I remember correctly, in the language of flowers, little-sisterwort means[line=4]"
+\
+cl a,crossfade,400
+!w1000
+br
+br
+br
+br
+br
+br
+br
+wave se_38
+`[center]You are no match for me!
+\
+ld c,"tachi/his_t01",crossfade,400
+`"—or something to that effect."@
+`"........."@
+`"[line=4]"@
+`Well, that's a hell of a thing for a flower to mean.
+\
+cl a,crossfade,400
+`"Oh, forget it. What about Kohaku?@ The phone, the blackout, the calendar. There's something wrong with this house.@ Who knows what could happen if we leave her alone?@ We have to find her and get out of here, now."@
+ld c,"tachi/his_t01",crossfade,400
+`"How about we leave my sister here and run?"@
+`"...Hisui. Come on.@ How am I supposed to tell when you're joking?"@
+ld c,"tachi/his_t01b",crossfade,400
+`"I apologize.@ I was trying, in my own way, to lighten the mood."
+\
+cl a,crossfade,400
+ld c,"tachi/aki_t17a",crossfade,400
+`"[line=3]But Brother,@ Hisui may be right.@ There is something wrong with this house.@ Shouldn't we get out as fast as we can?"@
+`"Don't be ridiculous. We can't leave Kohaku.@ And we still need to find a phone.@ ...We'll be fine if we're careful."@
+cl a,crossfade,400
+`Akiha, especially. I'd feel sorry for anybody who tried anything with her.@
+`"Anyway, let's split up.@ I'll take the west side upstairs. You and Hisui take the east side together, Akiha."
+\
+bg #000000,lcartain,1500
+!w1000
+bg "bg/bg_46c",lcartain,1500
+`"[line=4]"@
+`The second I was on my own, I wished I wasn't.@
+`...The body I'd seen back on the road.@
+`The phone that wasn't supposed to ring.@
+`All those red flowers on the floor. The words on the calendar.@
+`The house that seemed to have been waiting for us. Kohaku, gone.@
+`...Must've been those flowers, red as blood.@
+`What if somebody had already gotten to Kohaku, and now she was[line=3]!w1000
+`"Hah. No way."@
+`I walked on, trying to shake the thought.
+\
+wave se_27
+!w2000
+`"...?"@
+`A sound came from outside the window.@
+`A bird, maybe. I glanced over and[line=3]
+\
+bg #000000,crossfade,800
+ld c,"tachi/kino_t01",lscroll,1500
+!w200
+cl a,lscroll,1500
+bg "bg/bg_46c",crossfade,800
+`"[line=4]"@
+`My eyes were playing tricks on me.@
+`I decided to ignore it and keep looking.
+\
+bg #000000,tshutter,1500
+!w1000
+bg "bg/bg_46c",tshutter,1500
+`No sign of Kohaku on the west side.@
+`Except for one room I couldn't look in.@
+`"...This is the only door that's locked."@
+`There had to be one door you weren't supposed to open.@
+`Maybe someone had locked Kohaku in he[line=4]
+!w1000
+wave se_26
+!w1000
+`"Hm?@ Akiha? You're over here already?"@
+`I turned to face the figure coming toward me.@
+`And there[line=3]
+\
+ld c,"tachi/man_t01",notrans,0
+wave se_16
+`"[line=4]!"@
+bg "bg/ima_14",notrans,0
+play "*16"
+bg #000000,crossfade,400
+`"Aaaaaaaaaaaaah!"@
+`The machete came down!@
+`The man was covered in blood, and he came at me moving like a puppet!@
+`"What, what, what, what is this...?!"@
+`I ran without thinking.
+\
+!w1000
+bg "bg/bg_33d",lcartain,1500
+`"Hah, hah, hah, hah...!"@
+`I raced down the stairs.@
+ld c,"tachi/his_t21b",crossfade,400
+`"[line=4]"@
+`Hisui was in the foyer.@
+`"H-Hisui..."@
+`I took a deep breath and tried to get a grip.@
+`"You're all right. Good... Look, there's definitely something wrong with this place.@ I don't know who's doing it, but somebody's hiding in here, and they're up to something."
+\
+`"[line=4]"@
+`Hisui said nothing.@
+`I—
+br
+`1. Was terrified by the thought that Hisui might be one of them too.@
+`2.@ Invited Hisui to run away with me to a private paradise for two.
+\
+playstop
+bg #000000,crossfade,800
+`was terrified by the thought that Hisui might be one of them too.@
+`"Hisui...?@ Is that really you?"@
+play "*15"
+ld c,"tachi/his_t01b",crossfade,400
+textcolor #ff0000
+`"[line=2]Hisui?@ And just WHO might that be, you bastard who falls for everybody?"@
+textcolor #ffffff
+`"Eek[line=2]?!@ Y-you're not Hisui...!"@
+textcolor #ff0000
+`"That's right! I am the EVIL SPIRIT of this mansion.@ Hee hee. C'mon in, you sacrifices!@ WELCOME TO MY TERRITORY! Ahahahahahahahaha!"@
+textcolor #ffffff
+`"Wh[line=3]an evil spirit? That's ridiculous...!"@
+textcolor #ff0000
+`"Hee-hee-hee! Not one of you will escape!"
+\
+textcolor #ffffff
+ld c,"tachi/his_t16",notrans,0
+wait 100
+ld c,"tachi/his_t01b",notrans,0
+wait 100
+ld c,"tachi/his_t16",notrans,0
+wait 100
+ld c,"tachi/his_t01b",notrans,0
+wait 100
+ld c,"tachi/his_t16",notrans,0
+wait 100
+ld c,"tachi/his_t01b",notrans,0
+wait 100
+ld c,"tachi/his_t16",notrans,0
+wait 100
+ld c,"tachi/his_t01b",notrans,0
+wait 100
+ld c,"tachi/his_t16",notrans,0
+`Hisui shook her head back and forth like she was possessed.@
+`Yeah. She really was possessed.@
+ld c,"tachi/his_t16",notrans,0
+wait 100
+ld c,"tachi/his_t01b",notrans,0
+wait 100
+ld c,"tachi/his_t16",notrans,0
+wait 100
+ld c,"tachi/his_t01b",notrans,0
+wait 100
+ld c,"tachi/his_t16",notrans,0
+wait 100
+ld c,"tachi/his_t01b",notrans,0
+wait 100
+ld c,"tachi/his_t16",notrans,0
+textcolor #ff0000
+`"Let's start with you, Master Shiki. I'm gonna plaster you into the wall, baby!"@
+textcolor #ffffff
+`"Aaaaaaaaaah!"@
+cl a,crossfade,400
+`Here came Hisui-with-evil-spirit, shaking up a storm!@
+`The whole thing was so deranged I couldn't move.
+\
+playstop
+`"Look out, Brother!"@
+`"Urk—YAAAH?!"@
+ld c,"tachi/aki_t05a",rscroll,400
+bg "bg/ima_24c",notrans,0
+wave se_19
+quakex 4,375
+bg #ffffff,crossfade,400
+`Akiha's Limon Chōchū exploded into action.
+\
+bg "bg/bg_33d",crossfade,1500
+ld c,"tachi/aki_t08a",crossfade,400
+`"That was a close one, Brother.@ Are you hurt?"@
+`"Oh... No, I'm fine, but..."@
+cl a,crossfade,400
+`I was more worried about Hisui. She was the one who'd hit the wall.@
+ld l,"tachi/his_t09",crossfade,400
+`"...Lady Akiha.@ Thank you for saving me from that evil spirit."@
+`Hisui swayed to her feet.@
+ld r,"tachi/aki_t06",crossfade,400
+`"Quite.@ Try not to make so much work for me next time."@
+`Akiha said it like it went without saying.@
+`Things had never been quite so tense between those two.
+\
+bg #000000,tshutter,1500
+!w1000
+bg "bg/bg_34d",lcartain,1500
+`We returned to the parlor.@
+`They hadn't found Kohaku either.@
+ld l,"tachi/aki_t12a",crossfade,400
+`"...@Brother, I feel like I know this house.@ It's just an impression, but I can almost picture how it's laid out..."@
+`Akiha spoke uneasily.@
+`...Come to think of it, she'd said something like that when we got here.
+\
+`"You're imagining it.@ With one weird thing after another, of course you'd be on edge."@
+`"...Do you think so?@ I hope you're right."@
+ld r,"tachi/his_t01",crossfade,400
+`"Lady Akiha,@ do you know how the house is laid out?"@
+ld l,"tachi/aki_t01a",crossfade,400
+`"What?@ ...Yes. I can somehow picture it in my mind."@
+`"Then where might somebody have shut my sister in?@ I don't think she's upstairs."@
+`"Come on, Hisui. How would Akiha know a thing like that?"@
+ld l,"tachi/aki_t12a",crossfade,400
+`"...No, I can tell you.@ There's a passage just behind the stairs, out of sight.@ There's a storeroom at the end, so maybe[line=3]"
+\
+cl a,crossfade,400
+`Akiha looked at me uncertainly.@
+`...Well, no getting out of it now.@ I'd have to show her she could count on me. I was supposed to be the man here, wasn't I?@
+`"All right, I'll go look.@ Somebody else is in this house, we know that much.@ It's not safe to go wandering around. Wait here, both of you."@
+`They both nodded.@
+`I took a knife that looked like it'd do for a weapon and headed for the foyer.
+\
+bg #000000,lcartain,800
+!w1000
+bg "bg/bg_33d",lcartain,800
+`"[line=4]There it is."@
+`Just as Akiha had said, there was a door behind the staircase.@
+bg #000000,lcartain,800
+bg "bg/bg_20a",lcartain,800
+`"...The lights are on."@
+`The corridor still had power.@
+`Creepy passage, all the same.@
+`The light only made the patches of shadow look that much murkier.
+\
+`"...If anything comes at me in here, I'm done for."@
+`I thought of the man covered in blood.@
+`Something like that coming at me from both ends, and I'd have nowhere to go.@
+`I—
+br
+`1. Decided not to think about anything so inconvenient.  2.@ Thought that even so, a pickled-plum sandwich was out of the question.
+\
+`decided not to think about anything so inconvenient.
+\
+bg #000000,tshutter,1500
+!w1000
+bg "bg/bg_20a",tshutter,1500
+`"...There's a door at the end."@
+`Was this the storeroom Akiha had meant?@
+`I braced myself and opened the door.@
+bg #000000,lcartain,400
+bg "bg/bg_87",notrans,0
+`"Waugh?!"@
+bg #000000,lcartain,400
+bg "bg/bg_20a",lcartain,400
+`Bang!@
+`I slammed it shut in a hurry.@
+br
+`...My eyes playing tricks on me again?@
+`I got a grip and opened it again.
+\
+bg #000000,lcartain,400
+wave se_18
+bg "bg/bg_89",lcartain,400
+`"[line=4]It's an open-air bath."@
+`And it was full of hot water, just as it should be.@
+`The water was clean, too. You could've got right in.@
+!w1000
+`"Kohaku[line=2]?!"@
+`Kohaku was lying there. Passed out, by the look of it.
+\
+bg #000000,lcartain,1500
+!w1000
+bg "bg/bg_34d",lcartain,1500
+`I carried Kohaku back to the parlor.@
+`Maybe somebody had made her breathe something in. We kept calling her, but she wouldn't wake up.@
+`"...Wonderful.@ Guess I'll have to carry her on my back."@
+`It wouldn't be easy getting back through the mountains, but how else were we going to do it?@
+`What worried me was the man covered in blood. What if he came after us with Kohaku on my back?
+\
+ld l,"tachi/his_t01",crossfade,400
+`"Master Shiki, Lady Akiha.@ Dinner is ready."@
+`"Huh?@ D-dinner? How come?"@
+ld r,"tachi/aki_t08a",crossfade,400
+`"Oh, that was my idea.@ We haven't had dinner, and I thought you might be hungry too, Brother.@ The lights work in the kitchen, and there was plenty of food."@
+`"...But eating? Now?"@
+ld l,"tachi/his_t04",crossfade,400
+`"Please eat.@ You won't have the strength when you need it if you don't eat properly."@
+`"See? Hisui's right.@ We've found Kohaku. Let's eat what we can and get back to the car."
+\
+cl a,crossfade,400
+`"............"@
+`Well,@ I guess we were having dinner.
+\
+bg #000000,lcartain,800
+!w1000
+bg "bg/bg_35",lcartain,800
+`Hisui had laid the food out in the kitchen.@
+`Not that any of it needed cooking. Bread, ham, that sort of thing.@
+`Among all that, right in the middle of the table, was a covered plate.@
+`Silver, with a domed lid. The sort of thing you'd serve a main course on.
+\
+ld l,"tachi/aki_t13a",crossfade,400
+`"Hm?@ What's that? It wasn't there before, was it, Hisui?"@
+ld r,"tachi/his_t23",crossfade,400
+`"No.@ I don't remember setting it out either."@
+`Both women tilted their heads in confusion.@
+cl a,crossfade,400
+`But steam was coming out. Looked like whatever was in there had just been cooked.@
+`I—
+br
+`1. Decided it must be an incredible feast and eagerly lifted the lid.@
+`2. Decided I would rather help myself to the sleeping Kohaku.
+\
+`decided it must be an incredible feast and eagerly lifted the lid.
+\
+`I decided it must be an incredible feast and eagerly lifted the lid.@
+`"Think it's steak?@ Bread alone hardly counts as dinner."@
+`I wasn't about to let Akiha get to it first.@
+`I lifted the silver lid. Under it[line=3]
+bg "bg/ima_28",notrans,0
+wave se_16
+`"Aaaaaaaaaah!"@
+`A dead cat lay inside.
+\
+bg #000000,crossfade,400
+`"What the hell is that...?!"@
+`The sight was so raw I jumped back.
+\
+wave se_27
+`The dead cat's eyes moved.@
+`Its neck was barely hanging on. It saw Akiha, hauled itself up, and sprang.
+\
+wave se_13
+bg "bg/ima_13b",notrans,0
+`"Nooooooooo!"@
+bg "bg/bg_35",crossfade,800
+`Akiha screamed.@
+`The cat leaped at her and burst over her head.@
+`With a wet pop, blood, entrails, bits of flesh, and even paw pads rained down over Akiha.@
+`"What is this? It's disgusting...!"@
+`Her uniform was sticky with blood and guts.@
+`Akiha looked ready to cry.
+\
+`After everything else, the dead cat looked like it was just about to be the last straw for Akiha.@
+`I—
+\
+br
+`1. Remembered the open-air bath.@
+`2. Consoled Akiha by saying,@ 'Cats are tasty, you know?'
+\
+br
+`remembered the open-air bath.
+\
+`I remembered the open-air bath.@
+`"Akiha, there's a bath in the back."@
+`"Really, Brother?!"@
+`Akiha brightened immediately.@
+`"Yeah.@ Use it if you want.@ I'll keep watch outside. It ought to be all right if you're quick about it."@
+ld c,"tachi/his_t01",crossfade,400
+`"...Yes.@ I'll stay with my sister. Lady Akiha ought to go get herself clean."@
+`"Hm.@ Something about the way you said that, Hisui."@
+ld c,"tachi/his_t01b",crossfade,400
+`"I merely stated a fact.@ That smell of yours is hard to ignore, Lady Akiha."@
+`There they went again.
+\
+`"All right, that's settled. Come on, Akiha.@ Hisui, look after Kohaku for me."@
+ld c,"tachi/his_t16",crossfade,400
+`"Yes.@ As you wish, Master Shiki."
+\
+bg #000000,lcartain,1500
+!w1000
+bg "bg/bg_20a",crossfade,1500
+`"Brother, are you still there?"@
+`Akiha's voice came through the door.@
+`"I'm here.@ I said you could get on with your bath."@
+`How many times had I said that by now?@
+`I guess being out there by herself made her nervous. She kept calling to me.
+\
+`"Brother?"@
+`"Still here.@ I told you I wasn't moving till you came out."@
+`"...No, not that.@ Um, Brother, would you like to come in as well...?"@
+`She could barely get the words out.@
+`"Wh... You mean, take a bath with you...?"@
+`That came out of nowhere. My head was spinning.@
+`I—
+br
+`convinced myself that we would certainly be safer together.
+\
+`I convinced myself that we would certainly be safer together.@
+bg #000000,lcartain,800
+!w1000
+bg "bg/bg_89",lcartain,400
+play "*5"
+`"Then... excuse me."@
+`We were supposed to be a couple, and here I was still asking permission like that.@
+ld c,"tachi/aki_nt07",crossfade,400
+`"............"@
+`Akiha just stared at me without a word.
+\
+`"[line=4]"@
+`God, she was cute.@
+`Her face was red. Embarrassment, maybe, or just the hot water.@
+`Even the figure concealed by her bath towel had an unmistakable allure. For the first time, I saw Akiha not as my little sister, but as a woman.
+\
+`"Brother, aren't you going to get in?"@
+`"Oh, no[line=3]I'm clean enough. And what if something happened while I was undressed? How would I keep you safe?@ I'll stay here and keep watch."@
+`"...I see.@ It's reassuring having you here, Brother, but..."@
+cl a,crossfade,400
+`Akiha looked up at me. What was she unhappy about?@
+`But I—!w1000
+br
+`1. Could not tear my eyes from Akiha's skin.@
+`2. Decided to get into the bath with Akiha.
+\
+`could not tear my eyes from Akiha's skin.@
+`"I have to say, this took me by surprise."@
+ld c,"tachi/aki_nt07",crossfade,400
+`"...Expecting what?@ The cat, you mean?"@
+`"No.@ I mean, when did you grow up like that? I can't think of you as a kid anymore.@ It's got me a little flustered, to tell you the truth."@
+ld c,"tachi/aki_nt08",crossfade,400
+`"...!@ B-Brother, this is not the time to go saying things like that...!"@
+`And just like that, she was the one getting flustered.@
+`I really don't understand girls.
+\
+`"It's all right. We've found Kohaku. We just have to get out of here.@ And if I get to see this side of you, it'd be rude to pretend I hadn't, wouldn't it?"@
+`Her skin looked soft as mochi. Wanting to run my tongue over it, I moved closer.@
+`"B-Brother, don't...!@ The bookmark hasn't even turned pink yet...!"@
+`"Careful, you'll give people the wrong idea.@ This story doesn't change, no matter how many times you play it."@
+`Heh-heh-heh. I closed in on Akiha.
+\
+playstop
+!w1000
+`At that moment—@
+bg #000000,notrans,0
+br
+`"Aaaaaaaaaaaaaah!"@
+br
+bg "bg/bg_89",crossfade,800
+`It came from the foyer. Kohaku's scream.
+\
+`"[line=4]Brother?!"@
+`"I know...!"@
+bg #000000,lcartain,400
+`I bolted out into the hall.@
+`I ran as fast as I could to the foyer, and there[line=3]
+!w500
+bg "bg/ima_13b",crossfade,1500
+br
+`was Kohaku, or what was left of her.
+\
+bg #000000,crossfade,800
+bg "bg/bg_33d",crossfade,800
+`"N-No... This can't—"@
+`It had only been a few minutes.@
+`We'd taken our eyes off her for a few minutes and now she was dead.@
+`"Hisui... That's right, where's Hisui...?!"@
+`I searched for her.@
+`...She too had disappeared.@
+`I didn't want to think it, but what if she'd ended up like Kohaku[line=4]
+\
+ld c,"tachi/aki_t17b",crossfade,400
+`"No... Kohaku..."@
+`Before I'd noticed her, Akiha was behind me. She'd changed back into her clothes.@
+`"It can't be...@ Only a moment ago, she was..."@
+`"............"@
+`I could think of nothing to say.@
+`All I could do was stand there and watch her.@
+play "*16"
+ld c,"tachi/aki_t20b",crossfade,400
+`"...It was my sister."@
+`And then—@
+`Just like that, Akiha said something that made no sense at all.
+\
+`"Akiha...?@ What do you mean, your sister?"@
+`"My sister, Brother!@ I remember now. I had a twin sister...!"@
+`"You had a sister? Well, that came out of nowhere."@
+`Even a parody ought to foreshadow a thing like that, shouldn't it?@
+ld c,"tachi/aki_t10b",crossfade,400
+`"That doesn't matter...! I remember.@ This is where she lived.@ It's our villa. I lived here myself when I was little!"@
+`"...R-right.@ But that's got nothing to do with Kohaku being killed, does it?"
+\
+`"Ugh, you really don't get it, do you?@ My sister is the one trying to kill us!"@
+bg #000000,lcartain,400
+`She went thundering off.@
+`Either she'd got confused or she wanted to confuse things even more.@
+`"Wait, Akiha...!@ Oh, for God's sake. Why can't one of you just stay put?!"@
+`The cry from the heart of every last player.
+\
+playstop
+bg "bg/bg_46c",lcartain,1500
+`"[line=5]Damn it. Where'd she go?"@
+`I'd lost Akiha. Somehow I'd ended up back at that door I'd found locked.@
+`...I had a feeling I'd find all the answers in there.@
+`I broke the lock with the knife and went in.
+\
+bg #000000,lcartain,800
+!w1000
+bg "bg/bg_37",lcartain,800
+`A girl's room.
+\
+`"...A photograph."@
+`A photograph stood on the shelf.@
+`Akiha, smiling in front of the mansion.@
+`Only the hair was red. And something about her didn't quite look like the Akiha I knew.@
+`On the back was written 'Akiha Tohno'—the same name, but with the character for 'tooth' in place of 'leaf.'
+\
+`"...Akiha's sister. So there really was one..."@
+`That's what I said. Boy, was I good at playing along.@
+`There was a battered diary beside the photo.@
+`...I opened it and read.
+\
+bg #000000,crossfade,1500
+ld r,"tachi/ari_t07",crossfade,1500
+`Month ○, Day ×.@
+`Tried eating udon with meat sauce.@
+`Worked pretty well.
+\
+`Month ×, Day ×.@
+`Idea for a new product.@
+`Umaibō ice cream.@
+`It'll be a hit this summer, no question.
+\
+bg #000000,crossfade,1500
+bg "bg/bg_37",crossfade,1500
+`Wrong one.@
+`Still a diary, all right. I wanted the one without the fungus on the cover.@
+`...I opened it and read.
+\
+bg #000000,crossfade,1500
+bg "bg/ima_15",crossfade,1500
+play "*10"
+`Month ○, Day ×.@
+`It's such a pain going up into the mountains every week.@
+`Father bought this place for a villa.
+\
+`Month ○, Day ×.@
+`...I found out today that I have a sister.@
+`I couldn't believe it.@
+`All my life I've been the only daughter. How can I have a sister?@
+`When I asked Father, he brushed me off. He said he didn't know what I was talking about.
+\
+`Month ○, Day ×.@
+`Someone showed me her photograph.@
+`She truly does look like me.@
+`I was just surprised at first. Now I want to know about her.@
+`Father won't like it. But I'd like to meet her if I can.
+\
+`Month ○, Day ×.@
+`They took me to a new hospital today.@
+`It was a psychiatric hospital.@
+`"Forget about your sister," Father told me. He was angry.@ He said I'd never be able to see her anyway.@
+`It feels like Father is hiding something.
+\
+`Month △, Day △.@
+`[line=56].
+\
+`Month ×, Day ×.@
+`Someone showed me her photograph.@
+`...I envy her.@
+`She looks so much like me. The only difference is her hair, and she gets to go outside.@
+`"You hate her, don't you?" they asked. I said yes. It was the truth.
+\
+`Month ×, Day ×.@
+`I'm going to get to meet my sister.@
+`Without telling Father, of course.@
+`I just wanted to be mean to her, because I hated her.@
+`But they told me to take her place. I thought that might be nice.@
+`So first I'll have to kill the people around her. All of them.
+\
+`Month ×, Day ×.@
+`Tomorrow. It's been decided.
+\
+bg #000000,crossfade,1500
+playstop
+bg "bg/bg_37",crossfade,1500
+`"[line=4]"@
+`The last entry was August ninth. Yesterday.@
+`There was a stamp on the back: ASAKAMI SANATORIUM.@
+`Not a diary, then. A notebook from the sanatorium.@
+`This house must have been the sanatorium.@
+`That would explain a mansion out here in the middle of nowhere.@
+`If you wanted to keep psychiatric patients away from everybody else, what better place?
+\
+`"...Take Akiha's place? That's ridiculous."@
+`Saying it out loud, I could feel something wasn't quite right.@
+`After what Akiha told me, there should've been one word in that diary that simply wasn't there.@
+ld c,"tachi/his_t01",notrans,0
+wave se_16
+`"Shiki-don."@
+`"[line=4]Whoa, Hisui?!"@
+`"You SAW it, did you, Shiki-don?"@
+`"W-wait. Why are you talking like that, Hisui...?!"@
+ld c,"tachi/his_t18",crossfade,400
+`"Lady Tooth-Akiha's ORDERS are final.@ Prepare yourself."
+\
+`[line=4]Murderous intent!@
+br
+`I realized Hisui meant it. I had the knife up before I knew it.@
+`"Stop, Hisui! Snap out of it...!"@
+ld c,"tachi/his_nt05d",crossfade,0
+`"Here I come."@
+`Hisui swept both hands into position.@
+`Just like that the world went white[line=4]
+ld bg,#ffffff,crossfade,1500
+play "*15"
+mov %2100,0
+ld c,"tachi/his_nt05a",crossfade,50
+ld c,"tachi/his_nt05b",crossfade,50
+ld c,"tachi/his_nt05c",crossfade,50
+ld c,"tachi/his_nt05d",crossfade,50
+inc %2100
+if (%2100<5) skip -5
+br
+`"Hwatatatatatata," Hisui muttered.@
+br
+`"H-heh—wahahahahaha! Stop, Hisui!@ My stomach hurts! Ow, my stomach...!"
+\
+bg #ffffff,crossfade,1500
+bg "bg/ima_24c",notrans,0
+wave se_19
+quakey 4,375
+wave se_19
+quakex 4,375
+bg #ffffff,crossfade,400
+`"Dabekya?!"@
+`There was no getting out of the way.@
+`Marvelous.@ Truly marvelous. Before that perfect circle, I went out cold[line=4]
+\
+bg #000000,crossfade,1500
+playstop
+!w2000
+bg "bg/bg_36b",crossfade,1500
+`...I came to in a room I didn't know.@
+`Red candlelight.@
+`Apparently I was in a coffin.@
+`Somebody had been kind enough to tie my hands and feet, too. I wasn't going anywhere.
+\
+play "*16"
+ld c,"tachi/aki_t11c",crossfade,400
+`"Oh.@ You're awake, Mr. Nanaya."@
+`"What[line=4]"@
+`Akiha, with red hair, stood looking down at me in the coffin.
+\
+`"You're[line=3]you're Tooth-Akiha, aren't you...?!@ What the hell do you think you're doing, stuffing me in a coffin?"@
+`I knew perfectly well. Boy, was I good at playing along.@
+ld c,"tachi/aki_t28",crossfade,400
+`"Oh, haven't you worked it out, Mr.@ Nanaya? You're going to die here with Akiha.@ Naturally, we'll cremate you both. That's why you're in coffins."@
+`Ho ho ho. That laugh suited Akiha perfectly.@ ...No. Tooth-Akiha.
+\
+`"...Hm?@ Wait. You said both of us...!"@
+`"Yes.@ Another coffin, right beside you.@ I don't suppose I need to tell you who's in it?"@
+cl a,crossfade,400
+`"[line=4]"@
+`I listened closely.@
+`...There it was. A groan of pain, right beside me.
+\
+`"You don't really mean to[line=3]!"@
+ld c,"tachi/aki_t28",crossfade,400
+`"Of course I do.@ Why do you think I've dragged the story out this long?@ I'm getting rid of my sister and all of you, and then I'm Akiha Tohno.@ There. End of the farce."@
+cl a,crossfade,400
+waveloop se_28
+`Tooth-Akiha snapped her fingers.@
+`There was a roar as something close by caught fire.@
+`"Goodbye.@ If you want to blame someone, blame yourself for choosing Akiha, Brother."
+\
+bg #000000,notrans,0
+`Down came the coffin lid.@
+`...I could hear the carpet crackling all around me.@
+`It was already unbearably hot inside. Another minute and the flames would have me.@
+`"Damn it[line=4]"@
+`Damn it. What was I going to do?@
+`I hit the coffin in frustration. Thump.@
+`...I hit it. ...@I can hit it?
+\
+!w1000
+bg "bg/bg_36b",tshutter,1500
+ld c,"tachi/frame_t01",crossfade,400
+`"Huh. The rope's already loose."@
+`That idiot.@ Shouldn't have tried tying somebody up with rope she wasn't used to.@
+`"No, never mind that. Akiha[line=3]!"@
+`I immediately opened the coffin beside mine.@
+`Little-sisterwort carpeted the coffin.@
+`And in among the flowers[line=3]!w1000
+ld r,"tachi/his_t21b",crossfade,400
+br
+`"[line=6]Hisui?"@
+br
+`Hisui was lying limp in the coffin. Maybe she'd passed out from the heat.@
+`Her hands and feet were tied tight.
+\
+`"[line=4]!"@
+`The flames were coming up around us. I fumbled at the ropes till they came loose.@
+`No time to wake her. I took Hisui in my arms and ran.
+\
+bg #000000,lcartain,400
+bg "bg/bg_46b",lcartain,400
+ld c,"tachi/frame_t01",crossfade,400
+`"The fire's already reached this far...!"@
+`A little too convenient, if you ask me. All the same, the whole place was on fire by now.@
+`If I didn't hurry, we'd be caught in it too[line=3]!
+\
+bg #000000,lcartain,400
+bg "bg/bg_33b",lcartain,400
+ld c,"tachi/frame_t01",crossfade,400
+`"...Damn. Kohaku..."@
+`Kohaku's body was still there in the foyer.@
+`...I was sorry, but I could barely manage Hisui.@ There was no way I could take Kohaku too[line=3]
+\
+`And then,@ from the foyer, I could see into the parlor.@
+bg #000000,tshutter,800
+playstop
+bg "bg/bg_34c",tshutter,800
+ld c,"tachi/frame_t01",crossfade,400
+ld r,"tachi/aki_t19b",crossfade,1500
+`"A-Akiha...!"@
+`Akiha looked back at me like she hardly saw me.@
+ld r,"tachi/aki_t11c",crossfade,400
+quakex 4,375
+cl r,crossfade,400
+ld c,"tachi/frame_t02",crossfade,400
+wave se_19
+bg #000000,notrans,0
+!w1000
+`"Ah..."@
+`Too late.@ The fire spread so fast that the parlor ceiling came down. In an instant she was buried.
+\
+`"Ah[line=4]ah."@
+`Why, even for a second, had I thought Tooth-Akiha was Akiha?@
+`I pushed the thought away and got out of the house, still carrying Hisui.
+\
+!w1000
+waveloop se_28
+bg "bg/bg_102",crossfade,1500
+ld c,"tachi/frame_t02",crossfade,400
+`[line=4]It went on burning.@
+`The old Western-style mansion went on burning, taking Kohaku and Akiha with it.
+\
+bg "bg/ima_22",crossfade,1500
+`I laid Hisui in the grass and stood watching the whole thing.@
+`...And then—@
+wavestop
+`"Okay, Hisui. You can stop pretending you've passed out."@
+`I said it to the person behind me.
+\
+play "*2"
+ld c,"tachi/his_t01",crossfade,400
+`"You noticed, then, Master Shiki."@
+`"Yeah.@ I started to suspect something when I read that diary."@
+ld c,"tachi/his_t01b",crossfade,400
+`"...I see.@ I should've waited a little longer to show it to you."@
+cl a,crossfade,400
+`Hisui said it quite plainly.@
+`...There was one thing wrong with that diary.@
+`A tiny thing. It ought not to have mattered.@
+`Once I'd noticed it, though, I couldn't stop thinking about it.@
+`That diary—@
+`It seemed to belong to that girl I'd been calling Tooth-Akiha. All it ever said was "sister." Never once did it say who was older and who was younger.
+\
+`"[line=3]Akiha had been here in the clinic all along, hadn't she?@ It was because of that split-personality thing?"@
+ld c,"tachi/his_t01b",crossfade,400
+`"Yes.@ She was treated for it as a child, apparently, but it came back in the last few years.@ In other words, that diary[line=3]"@
+`"Akiha wrote the first half. By the second half it was an invented person calling herself Tooth-Akiha."@
+`Someone had whispered to Akiha that she had an older sister called Tooth-Akiha. And when Tooth-Akiha turned up, that same person told her Akiha was her older sister[line=3]
+\
+`"...I don't get it.@ Why, Hisui? You dragged Kohaku into it, too.@ What's the point of setting something this stupid up?"@
+ld c,"tachi/his_t01",crossfade,400
+`"There wasn't a point.@ I wanted to try pulling the strings like my sister, just once."@
+playstop
+`"What[line=4]?"@
+`"Like I said, I wanted to pull the strings the way she does.@ And I was tired of hearing that next to her I'm dense and don't have any special talents."@
+cl a,crossfade,400
+`"Oh... Right.@ So that was your motive?"@
+`Hisui nodded.
+\
+`...She hated being compared to Kohaku. For that, she'd gone and set up the whole ridiculous thing.@
+`Hmm. I mean, I can sort of see how you'd feel with Kohaku for a sister, but...
+\
+`"No, but still."@
+ld c,"tachi/his_t01",crossfade,400
+`"Besides, Master Shiki,@ there's one important thing you still haven't noticed."@
+`"What?@ What important detail?"@
+`"It's called Little Sisterwort, isn't it?@ Well,@ I'm somebody's little sister too."@
+`"Y-you think that's a punch line, you idiot?!@
+`I got that right at the beginning!"@
+ld c,"tachi/his_t17",crossfade,400
+`"........."@
+`Hisui frowned at once.
+\
+cl a,crossfade,400
+`"And you don't get to do away with Akiha and Kohaku for a reason like that! Look at the place.@ It's burned to the ground!@ You can't laugh this off!"@
+`"[line=4]"@
+`"Besides, the trailer was funnier than this!@ It's a dumb joke. It didn't need a proper plot!"@
+`"[line=4]"@
+`"Are you listening?@ Think of the people who went to the trouble of sending things in. How are we supposed to show our faces after this[line=3]"@
+`"[line=5]Master Shiki. You're being loud."@
+play "*15"
+ld c,"tachi/his_nt05d",crossfade,50
+`Oh.@ Hisui was angry.
+\
+mov %2100,0
+ld c,"tachi/his_nt05a",crossfade,50
+ld c,"tachi/his_nt05b",crossfade,50
+ld c,"tachi/his_nt05c",crossfade,50
+ld c,"tachi/his_nt05d",crossfade,50
+inc %2100
+if (%2100<4) skip -5
+`"Whoa, wait a second...! Not that.@ Anything but that...!@ That one's not funny, I'm telling you!"@
+playstop
+ld c,"tachi/his_t01",crossfade,400
+`"[line=4]"@
+`...Still alive.@
+`I don't know why, but that thing Hisui does goes straight to my head.@ ...Maybe I just laugh too hard.
+\
+`"...@You say we can't laugh it off, Master Shiki. But this is our dream. It was a joke from the start.@
+`You'll forget again, Master Shiki, but Lady Akiha and my sister[line=3]"
+\
+play "*3"
+cl a,crossfade,400
+ld l,"tachi/aki_t20b",crossfade,400
+`"Ah, I thought I was going to die.@ You can get fancy with the staging, Hisui, but that was too much."@
+`Akiha popped up out of the ground.@
+ld r,"tachi/koha_t11",crossfade,400
+`"I agree.@ Your scripts are all muscle, Hisui. It's hard work keeping up."@
+`Kohaku popped up next.@
+`"Bwuh[line=4]?"
+\
+ld l,"tachi/aki_t08b",crossfade,400
+`"Well, that makes it my turn next.@ Mine's a mansion story too, but you'll see the difference.@ Hee hee. I've watched horror movies practically nonstop for this. Time to show you what I got out of them."@
+cl a,crossfade,400
+`""Come on, then." Akiha pointed at the place that had just burned down.@
+`A long rumble from the ground.@
+`And then—@
+bg "bg/bg_48c",bscroll,1500
+quakey 4,375
+`a brand-new mansion popped up out of the waste ground.
+\
+`"Ha[line=4]haha... ha."@
+`Oh.@ Now I got it.@
+`In other words—@
+`"You mean this is still part of the dream...?!"@
+ld l,"tachi/aki_t08b",crossfade,400
+`"Yes.@ Now that you're here, Brother, you're going to have to sit through every nightmare we come up with.@ We'll let you go when we run out of ideas. You'll just have to hope that happens and hang in there."@
+ld r,"tachi/koha_t15",crossfade,400
+`"That's right!@ Now, it's nearly morning. Time to give you a new part to play, Shiki.@
+`Right, Hisui. The usual, please."@
+cl a,crossfade,400
+ld c,"tachi/his_t01",crossfade,400
+`Hisui nodded once and stood in my way.
+\
+`"N-no. No more! I've had ENOUUUUGH!"@
+bg #000000,lcartain,400
+`I ran.@
+`I ran to get away.@
+bg "bg/ima_24c",crossfade,1500
+`Aaaaaah, I knew you'd do that!@
+ld c,"tachi/his_nt05d",crossfade,400
+`And Hisui's cosmos just kept climbing.@
+`"Wahahahahaha!@ Damn it, that background's cheating!@ A hit like that won't just wipe my memory. It'll wipe my whole personality!"@
+`"[line=4]"@
+`Hisui had no intention of listening to me.@
+`And on top of that—
+\
+mov %2100,0
+ld c,"tachi/his_nt05a",crossfade,50
+ld c,"tachi/his_nt05b",crossfade,50
+ld c,"tachi/his_nt05c",crossfade,50
+ld c,"tachi/his_nt05d",crossfade,50
+inc %2100
+if (%2100<7) skip -5
+`"Hee—heeheeheehee! Oh, come on.@ Is this all I do in this story?!"
+\
+bg #ffffff,crossfade,1500
+playstop
+wave se_19
+bg #000000,notrans,0
+!w2000
+bg "bg/ima_05",crossfade,1500
+`...Almost dawn.@
+`The sky was going white in the east.@
+`Didn't look like I was about to wake up, though.@
+br
+`Took me this long to get it.@
+`Doesn't matter how funny it gets. A nightmare's a nightmare because you can't wake up. Or something.@
+br
+`Anyway.@
+`It looked like the little story of Little Sisterwort had finally called it a day.
+\
+bg #000000,crossfade,1500
+!w1000
+br
+br
+br
+br
+br
+br
+`...It did end, didn't it?@
+`No, seriously. Please...
+\
+!w2000

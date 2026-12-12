@@ -1,0 +1,243 @@
+bg #ffffff,crossfade,1500
+bg "bg/ima_05",crossfade,1500
+br
+br
+br
+br
+br
+br
+`[line=8]And then[line=3]@
+`[center]I awoke from the long dream.
+\
+bg #ffffff,crossfade,1500
+bg "bg/bg_51",crossfade,1500
+play "*7"
+`First thing I notice: how bright the sun is.@
+`Second thing: it's only just morning.@
+br
+`"[line=10]Hot."@
+br
+`A little sweat on my forehead. Must be the sun coming through the window.@
+`It's not a bad sort of heat. I almost feel better for it.
+\
+`Then, somebody on the other side of the door.@
+`The handle turns, and someone enters.@
+ld c,"tachi/ark_t01a",crossfade,400
+`"Oh. You're awake."@
+`The moment the door opens, there's Arcueid, saying it as if it's nothing.@
+`"Hey. Good morning."@
+`I try saying hello as if it's nothing, too. Two can play at that.
+\
+ld c,"tachi/ark_t04",crossfade,400
+`"........................"@
+`Arcueid looks like she's about to complain. Then
+ld c,"tachi/ark_t01a",crossfade,400
+`"Morning, Shiki.@ You look like you're all better."@
+`she says it as if it's nothing, same as before.@
+br
+`That's real life.@
+`When she's like this, everything up till now feels like a dream, and I feel silly for taking it so seriously.
+\
+`"[line=9]Pfft."@
+ld c,"tachi/ark_t16",crossfade,400
+`"Hey.@ What are you laughing at, Shiki?@ Haven't you got anything else to say?@ Honestly, you just slept on and on like you hadn't a care in the world. No idea what that was like for me."@
+`"Yeah?@ How long was I out?"@
+ld c,"tachi/ark_t03",crossfade,400
+`"Hmm, three days or so.@ The injury wasn't much, but you wouldn't wake up. You should've heard your sister."@
+`"...Oh, right.@ It's not like you'd know how to get me into a hospital.@ What, you called Akiha?"
+\
+ld c,"tachi/ark_t01a",crossfade,400
+`"Nope.@ The driver took you to the hospital. Your sister came running without anybody calling her."@
+`"[line=4]Hmm.@ I'm going to get an earful later, aren't I?"@
+cl a,crossfade,400
+`I sigh and touch my forehead.@
+`...Bandages all around my head.@
+`Maybe it's the three days of sleep. My body feels so heavy I doubt I'll move much yet.@
+`And on top of that, my head's so fuzzy I'm not really fit for conversation yet.
+\
+`"Hey, sorry.@ Could you get me some water, Arcueid?"@
+ld c,"tachi/ark_t01a",crossfade,400
+`"Sure, sure.@ I'll let your sister and the others know you're awake while I'm at it, so don't expect me right back."@
+`"That's fine.@ I'm not actually thirsty. No rush, no panic, no fuss. Take your time."@
+ld c,"tachi/ark_t06",crossfade,400
+`"Hmph.@ Your head may still be fuzzy, but there's nothing wrong with that smart mouth."@
+`"Yeah. With you, my head's always clear."
+\
+`"[line=9]"@
+cl a,crossfade,400
+`Oh. Must've hit a nerve or something. She goes off to get me a drink without another word.
+\
+bg #ffffff,crossfade,800
+bg "bg/bg_51",crossfade,800
+`"[line=8]Hah."@
+`I start drifting the moment she's gone.@
+`I cannot make out the hands of the clock.@
+`Maybe it's from sleeping that deeply. It's like the part of me that keeps track of time hasn't woken up.@
+`Case in point. Well, how do I explain this?
+\
+!w1000
+ld c,"tachi/cel_t08",crossfade,400
+`"Honestly, Tohno. I take my eyes off you for a second and look what happens.@ Won't you spare a thought for those of us who worry about you?"@
+`Ciel sounds exasperated to the bone, but she lets out a little sigh of relief all the same.@
+ld c,"tachi/cel_t04",crossfade,400
+`"But you're in luck, Tohno.@ You missed finals because you were hurt, but they'll let it slide if you take make-up classes over summer break."@
+`"...Oh no.@ You weren't the one who suggested that, were you?"@
+ld c,"tachi/cel_t12",crossfade,400
+`"Oh, very good.@ Half asleep and still sharp, aren't we, Tohno?"@
+`There was Ciel, saying something positively diabolical.
+\
+!w1000
+bg #ffffff,crossfade,400
+bg "bg/bg_51",crossfade,400
+ld c,"tachi/aki_t17a",crossfade,400
+`"Brother, how are you feeling...?"@
+`Akiha sounds worried.@ I give her a little wave to show I'm still alive and kicking.@
+ld c,"tachi/aki_t21",crossfade,400
+`"...Oh. Well, that's a relief.@ The doctor said you could go as soon as you woke up. I'll go take care of it now.@ You're getting entirely too many visitors here!"@
+`"Yeah,@ I should get back.@ I've got things piling up at home."
+\
+ld c,"tachi/aki_t13a",crossfade,400
+`"What sort of things,@ Brother?"@
+`"Let's see...@ Well, first I've got to put my futon out in the sun."@
+`Can't let a day this fine go to waste, I tell her.@
+`And Akiha, looking unconvinced as she leaves, saying, 'Well, if you say so, Brother...'
+\
+!w1000
+bg #ffffff,crossfade,400
+bg "bg/bg_51",crossfade,400
+ld c,"tachi/koha_t03b",crossfade,400
+`"Good morning, Shiki.@ Is there anything I can do for you?"@
+`Kohaku, as collected as Arcueid. Some things never change.@
+`"...Well, when I get home I'd love something you cooked, Kohaku.@ Three days on a drip. I'm dying for actual food."@
+`Meat, mostly.@ Grilled meat.@ I've missed out on it so many times.@
+ld c,"tachi/koha_t12",crossfade,400
+`"Of course.@ Nothing too heavy, though, Shiki. You've only just gotten better.@ Something easy on the stomach.@ Is there anything you'd like?"
+\
+`...Hmm.@
+`Easy on the stomach, easy to eat, something I actually want[line=3]
+`"A plum sandwich."@
+`"Pardon?"@
+`"I'd like to try a sandwich with pickled plum in it. Is that okay?"@
+`"[line=8]"@
+`Kohaku thinks about that for a moment. Then
+ld c,"tachi/koha_t15",crossfade,400
+`"Of course! I'll make you the best one I can!"@
+`she says it with a smile that lights up her face.
+\
+!w1000
+bg #ffffff,crossfade,400
+bg "bg/bg_51",crossfade,400
+ld c,"tachi/his_t04",crossfade,400
+`"[line=3]Oh. You're awake, Master Shiki."@
+`She lets out a long breath, as though a cord pulled tight has finally gone slack.@
+`...Still, who wears an outfit like that to a hospital?@
+`"[line=4]Hey."@
+`I start to say hello and get a little dizzy.@
+`Looks like I can't quite get myself moving yet.@
+ld c,"tachi/his_t07",crossfade,400
+`"Master Shiki...?@ Are you still feeling unwell...?"
+\
+`"Mm... No, it's just a dizzy spell. Don't worry.@ I slept for three days, so I feel a lot better.@ My muscles have just gotten lazy. Give me a little time and I'll be up and about."@
+ld c,"tachi/his_t02",crossfade,400
+`"Oh[line=3]then you can still go to the summer festival?"@
+`I can hear the hope in her voice.@
+`...Summer festival? Oh[line=3]the usual one at the shrine. It's coming up, isn't it?@
+`Akiha and the others said they'd never been. I'd asked them to come with me this year.
+\
+`"Yes.@ I'm sure I'll be completely recovered by then."@
+ld c,"tachi/his_t03",crossfade,400
+`"[line=4]I'm glad.@ My sister and I have never been to a festival before."@
+`And Hisui, who hardly ever smiles, but looks so gentle when she does.
+\
+!w1000
+bg #ffffff,crossfade,400
+bg "bg/bg_51",crossfade,400
+`I can't tell who came in after whom anymore. I'm still a little drunk on whatever the dream left behind.
+\
+`"Ngh[line=5]"@
+`Come on, I tell myself, tapping my head.@
+`Summer is almost here.@
+`The sun'll get hotter and hotter. The days will get busier and busier.@
+`I've been in a daze long enough. I'd better get out of bed right now.
+\
+ld c,"tachi/ark_t11",crossfade,400
+`"Oh?@ Did your sister and the others leave?"@
+`Arcueid comes back with both arms full of juice. More than she can carry, by the look of it.@
+`"Yeah, there's paperwork.@ Looks like I'm here for another hour or so."@
+ld c,"tachi/ark_t01a",crossfade,400
+`"Oh.@ I'll go home for now, then.@ It takes more out of me when I'm up and about in daylight."@
+`"What are you talking about?@ It's only going to get hotter. Get used to it.@ I mean, when summer comes I'm going to take you all over the place."@
+cl a,crossfade,400
+`I look away while I say it. It's embarrassing.
+\
+`"[line=3]Okay.@ I'm looking forward to it, Shiki."@
+`Just like that, she answers and goes to the door.@
+`Arcueid, I call after her.@
+ld c,"tachi/ark_t01a",crossfade,400
+`"What?"@
+`"[line=3]Were you worried?"@
+`There was a pause, the tiniest one, I think.@
+`Arcueid doesn't have to think about it. She says exactly what she feels,
+ld c,"tachi/ark_t09",crossfade,400
+`"Yeah, I was worried!"@
+`and she smiles.
+\
+bg #ffffff,crossfade,1500
+!w1000
+bg "bg/bg_51",crossfade,1500
+`The white curtains stir.@
+`"[line=5]Now then."@
+`Now that we're alone, I finally meet the eyes of the one who's been watching me all this time.@
+`"So that's about the size of it."@
+`On the shelf by the window,@
+`the black cat lies curled in the sun. I think I see her give a little nod.
+\
+`"You were there from the minute they brought me in.@ I don't know how the nurses never spotted you."@
+`No, of course they wouldn't.@
+`Neither Akiha nor Ciel noticed. It might even have gotten past Arcueid.
+\
+`"[line=3]Aren't you hot over there?@ I'm fine now, you know. You can go on ahead to the mansion."@
+`Under the chair in the courtyard. That was her favorite spot, if I remember right.@
+`Unbothered, she lifts her head and slides the window open with a paw. Rattle. Just like that.@ She's good.@
+`"Bye.@ See you later."@
+`She doesn't even nod. Just jumps out the window.@
+`Not so much as a look back. Aloof as ever.
+\
+`"[line=3]Haaah.@ Same as ever, Len."@
+`I look through the window after her.@
+br
+`[line=4]The sunlight is white without end[line=3]
+`              with a slow, steady burn against the skin.@
+br
+`Autumn's still a long, long way off.@
+`She jumps out into the world she's only ever watched. Probably her first summer.
+\
+`"[line=8]Hot."@
+`I wipe the sweat from my brow.@
+`The air outside shimmers. The asphalt keeps breathing up mirages.@
+`"All right. Time to get up!"@
+`My arms and legs haven't quite woken up. I make them move anyway and stretch as far as I can.@
+`Crack, crack, all along my spine.@
+`Even that hurts in a good way. Feels like something's about to start.
+\
+`It's almost August.@
+`It's just going to get hotter, so I'd better get myself in gear again this year.@
+`Life is short, fall in love, et cetera. No time to sit around.@
+br
+`"[line=3]This year looks especially busy."@
+br
+`I get my slack arms and legs moving and look at that blue, blue sky.
+\
+bg "bg/ima_05",crossfade,1500
+br
+br
+br
+br
+br
+`White clouds drift beyond the window.@
+`I was only asleep for a little while, and here it is already. This one summer, hot and never coming again[line=4]
+\
+!w1000
+bg #ffffff,crossfade,1500
+!w3000
+playstop

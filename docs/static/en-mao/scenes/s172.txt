@@ -1,0 +1,186 @@
+monocro off
+wavestop
+bg "bg/bg_48a",notrans,0
+play "*13"
+`Jinan Clinic? Dr. Sogen Jinan's place?@
+`I'd been feeling fine lately. It wasn't as if I needed to see a doctor.@
+`"[line=3]Oh. I was supposed to drop by sometime soon, wasn't I?"@
+`Hadn't that been Tokie?@
+`"...Right.@ If I've got nothing else to do, I might as well go ask him a few things."
+\
+bg #000000,lcartain,1500
+!w2000
+bg "bg/bg_67",lcartain,1500
+`Thirty minutes on the bus and I was at Jinan Clinic, which didn't look like a clinic at all.@
+`It wasn't a place you could just walk into off the street. More like a back-alley practice.@ He had a pharmacist's sign out front, but hardly anybody came for that either.@
+`You could argue that didn't make it much of a clinic.@ Then again, if he really was the Tohno family's doctor, why would he see anyone else?
+\
+`"It's Tohno. Is old man Sogen free?"@
+`I called through the intercom.@
+`A housekeeper you could forget as soon as you looked away opened the door and showed me to the dojo.
+\
+bg #000000,lcartain,800
+playstop
+bg "bg/bg_68",lcartain,800
+play "*4"
+ld c,"tachi/jinan_t01",crossfade,400
+`"There you are, boy. Took you long enough."@
+`I had been waiting in the examination room for several minutes.@
+`Sogen Jinan arrived looking about as unlike a doctor as anybody could.@
+`"If Tokie tells me to come, I come.@ Once a month is about as often as I'd like to see you, though, Dr. Jinan."@
+`"Hmph. That's my line.@ The sooner I'm rid of a troublesome patient like you, the better. But I knew your father.@ That's one tie I can't cut."@
+cl a,crossfade,400
+`Sogen Jinan sat down across from me.
+\
+`After all these years with him, I knew the drill. He didn't have to say a word.@
+`I took off my shirt and bared my upper body.@
+`"Hmph. You've been feeling all right lately, haven't you?"@
+`"Yes.@ Thanks to you, I'm the picture of health."@
+`"Idiot. If you're the picture of health, we'll have people working themselves to death in hospitals.@ Don't talk big when your body's running as short of everything as it is."@
+`As he spoke, he prodded and pressed my sides and back.
+\
+`"...............Hm!"@
+`"Gah—! That hurt!@ That one really hurt, you quack!"@
+`"Of course it hurt. I'm undoing all the damage you do to yourself in one go.@ If it didn't hurt, how would you know to be grateful?"@
+`"...Ow. How come I come in for a checkup and get my bones cracked instead?"@
+`"Idiot. I'm the one who ought to complain.@ You think I enjoy feeling up a man?"@
+`My bones continued to crack and pop.
+\
+bg #000000,tshutter,1500
+bg "bg/bg_68",tshutter,1500
+`"...Hm.@ What have you been up to this time?"@
+`He'd taken longer over the examination than he usually did. He looked troubled.
+\
+`"Doing something?@ No. I haven't done anything."@
+`"Then why's your body screaming?@ It'll put up with most of what you do to it, but it can't recover.@ Keep pushing harder than a person ought to, and when the dam breaks, you'll drop dead just like that."@
+`"I see.@ You mean I shouldn't exercise too much?"@
+`"Get the exercise anybody else gets.@ It's all the jumping around I'm talking about.@ ...Though that much isn't your fault, I suppose.@ When the sparks fly at you, you've got to brush them off."@
+`He slapped my back to announce that he was finished.
+\
+`"That's it?@ Usually you follow this with X-rays and blood tests."@
+ld c,"tachi/jinan_t01",crossfade,400
+`"Hah. Nothing too bad going on inside you right now.@ Thank the girl for that. She knows just what your body needs.@ A good diet is good medicine, as they say. Shiki Tohno's doing a sight better than he ever did with the Arimas."@
+`"Hmph. You don't have to tell me to be grateful to Kohaku.@ She's a lot more use than a certain quack I know.@ I'd take her as my doctor any day."@
+`"Hmph. You little pervert.@ Not that you'd know what to do with a girl like that.@ You'd end up like a certain fool I knew, thinking you were the one keeping her when she was keeping you."
+\
+`He gave a mean little chuckle. Maybe he and my old man hadn't gotten along after all.@
+`"There is nothing wrong with your body.@ If you have time to spare, let Tokie give you some acupuncture."@
+`The quack rose, evidently considering the examination over.@
+`"Oh[line=3]hold it.@ There's one thing I want to ask you about, Dr. Jinan."@
+`"Hm?@ Well, let's hear it."@
+`"It's going to sound completely ridiculous."
+\
+bg #000000,tshutter,1500
+!w1000
+`I told him about the last few days.@
+`How yesterday wouldn't come back to me.@
+`How I could swear I'd done all these things yesterday too.@
+`...How it felt wrong, like the same day kept happening to me over and over.
+\
+bg "bg/bg_68",tshutter,1500
+ld c,"tachi/jinan_t01",crossfade,400
+`"[line=5]Hm."@
+`He listened to the whole thing and gave it more serious thought than I'd expected.@
+`"I think I've got the gist.@ ...You've been getting worse for years, boy. So now you've gone senile."@
+`"...I take it back.@ I was an idiot to ask a quack for advice."@
+cl a,crossfade,400
+`I stood and made to leave the room.@
+`"No, no, wait.@ What goes on in your head isn't my field. I can't give you a straight answer about it.@ But something you said did stick with me."
+\
+`I stopped on my way out.@
+`"[line=4]Something stuck with you?"@
+ld c,"tachi/jinan_t01",crossfade,400
+`"That's right.@ Let's see what we can make of that wrong feeling of yours.@
+`Like I said, I don't deal with what's in the skull.@ Can't see a thing with bone in the way."@
+`"I see.@ Most people can't see beneath the skin either."@
+`"Don't be clever.@ If you want my opinion, you're wrong to say yesterday and today are the same day."@
+`"...A mistake?"
+\
+`"That's right.@ You can't remember yesterday.@ So how would you know it was the same as today?"@
+`"[line=8]"@
+`"See? Not a word.@ By your reasoning, tomorrow would be the same as today too.@
+`...Now listen. You're starting from the wrong place.@ You forget everything when you wake up. Then you go and decide a yesterday you know nothing about was the same as today."
+\
+`"No, that's—but..."@
+`It wasn't that simple.@ I might've forgotten, but the feeling that I'd done the same things before was real[line=4]
+\
+`"Well, suppose you're not imagining it. That leaves one answer.@ In your head, yesterday, today, and tomorrow are all one and the same.@ That would account for it."@
+`"...What does that mean?"@
+`"Slow, aren't you, boy?@ This one day is all you've got. You're a mayfly.@ Waking up is being born. Going to sleep is dying.@
+`...Reincarnation without end, you might say.@ No past or present or future.@ Everything you are fits inside one day."
+\
+`"...Then how come everybody else is still here putting up with Shiki Tohno?@ Do you die when it gets dark too, Dr. Jinan?"@
+`"Idiot. I told you, it's all in your head.@ Everybody else has a tomorrow.@ You're the only one going round and round. Tokie, the young lady, me—we all left for tomorrow a long time ago.@ Only Shiki Tohno stayed behind. The rest of us are characters you came up with, just like the real ones... No, not 'like.' To you, we are the real ones."@
+`"[line=9]"
+\
+cl a,crossfade,400
+`...A story I had no reason to believe.@
+`But far too much of it fit. I had the awful feeling I couldn't get away from it being true[line=3]
+playstop
+quakey 4,375
+br
+`"Got you! Wahaha!@ You actually believed me, you little fool!"@
+br
+`[line=4]What?
+\
+play "*14"
+ld c,"tachi/jinan_t01",crossfade,400
+`"Of course none of that's true!@ For one thing, Tokie and I are in the same boat.@ I'll have you know I can't remember yesterday all that well myself!"@
+`Sogen Jinan puffed out his chest and laughed merrily.@
+`Behold, the old goblin in his element.@
+`"I feel like you came yesterday, and Tokie swears you didn't.@ But I think yesterday we were each saying just the opposite. So no, you're not the only one who's not quite right."@
+`"...Listen, you quack.@ For a moment there, I genuinely wanted to kill you."
+\
+`"Hmph. You've got some spirit in those eyes after all.@ But I might not have been altogether wrong.@ I didn't think to question any of this until you told me your story.@ We knew, or at least I did. But we didn't know we knew.@ ...Could be there is something different about you."@
+`"[line=3]What do you mean?@ You really didn't think there was anything to question?"@
+`"That's right.@ It doesn't worry us the way it worries you.@ Looks like you've got a lot of your father's blood in you.@ Maybe you see things we can't."
+\
+cl a,crossfade,400
+playstop
+`Seeing what other people could not.@
+`...I could've sworn I'd heard those words before[line=4]
+\
+`"Dr. Jinan.@ Does that mean Akiha was like me too?@ That the Tohno—"@
+play "*2"
+ld c,"tachi/jinan_t01",crossfade,400
+`"Hm?@ I didn't mean Makihisa when I said your father.@ I meant that fool Kiri Nanaya."@
+`"[line=10]"@
+`Kiri...?@ What name was that?@
+`I didn't remember ever hearing it. It felt like it'd been carved somewhere deep inside me the day I was born.
+\
+`"He could see things he shouldn't have seen, too.@ Though you couldn't call what he had Pure Eyes.@ He said he saw people's thoughts like wisps of fog, or some such. Not much use in that, I'd think.@
+`"Even so, as head of the Nanaya, he must have been the finest practitioner of his generation[line=4]"@
+`"Is he dead?"
+\
+`"Yes.@ Those who'd turned hated him like poison. But Kiri's line of work was humans. Mixed blood, fine.@ Nobody could touch him there. A monster that was never human to begin with was another matter.@
+`"—It is the duty of demon hunters to bind the supernatural.@
+`"Thus the Nanaya were called only when the laws of yin and yang no longer held."
+\
+cl a,crossfade,400
+`"That was likely why he earned the hatred of men.@ These days, human hatred is more dangerous than a monster's curse.@
+`"He didn't want any more sparks flying at him, so he retired. By then there was more blood on him than he could wash off.@ In the end it was human hands that covered him in his own."
+\
+bg "bg/bg_82a",crossfade,400
+bg "bg/bg_68",crossfade,400
+`"..........................."@
+`Something was wrong.@
+`Why did hearing about some stranger I'd never heard of make me want to throw up?
+\
+`"Is that all?@ Then I should be going."@
+ld c,"tachi/jinan_t01",crossfade,400
+`"All right.@ ...I don't understand it, though.@ Why tell you about Kiri now?@ I meant to take that to the grave."@
+`He frowned in displeasure.@
+`"Maybe you're simply going senile.@ You are getting old, Dr. Jinan."@
+`"The hell I am. I'll outlive you, at any rate."@
+`"Ah. I might not be able to argue with that."@
+`At this rate, the old man might outlive his own grandchildren.
+\
+bg #000000,crossfade,1500
+!w1000
+playstop
+bg "bg/bg_67",lcartain,1500
+`"Thanks for seeing me.@ I'll come back sometime. I hope you'll put up with me then, too."@
+`"Bring a more interesting story next time."
+\
+bg #000000,tcartain,1500
+!w3000

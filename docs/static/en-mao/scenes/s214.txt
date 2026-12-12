@@ -1,0 +1,56 @@
+playstop
+monocro off
+wavestop
+bg "bg/bg_01a",notrans,0
+`Right.@
+`It was still early evening, but Ciel should be home from school by now—
+\
+bg #000000,lcartain,1500
+!w1000
+bg "bg/bg_18a",lcartain,1500
+play "*14"
+`"Preparing for the school festival[line=4]?"@
+ld c,"tachi/cel_t03",crossfade,400
+`"Yes.@ We're finally in the last stretch, so I've been coming home late these past few days."@
+`"That@ explains why you're never in the tea room lately.@ So which are you spending more time on?@ Your class project or the student council's?"@
+ld c,"tachi/cel_t04",crossfade,400
+`"You'll have to wait until the day itself.@ If you have time, please come and watch."@
+`...Come and watch? It must be some kind of play.@
+`Come to think of it, I'd heard a rumor that this year's student council had reserved the gymnasium for the entire afternoon.
+\
+ld c,"tachi/cel_t12",crossfade,400
+`"But what about you, Tohno?@ Your class still hasn't filed its plan, has it?@
+`President Maki was quite confused when she received three submissions from Class 2-C."@
+`"Oh, that's fine.@ It'll be one of those three.@ We're getting all three ready to go, then we'll vote the day before."@
+ld c,"tachi/cel_t08",crossfade,400
+`"Oh.@ Things sound rather complicated in your class, too."
+\
+`"Yes.@ The boys and girls don't get along, so opinion split cleanly in two—no, three.@ We decided the fairest solution was a vote the day before.@
+`They're probably right in the middle of that meeting now."@
+ld c,"tachi/cel_t10a",crossfade,400
+`"What!?@ T-Tohno, should you really be relaxing here!?"@
+`"It's fine.@ I'm completely neutral. Whatever they choose, I'll simply give it everything I have."@
+cl a,crossfade,400
+`Ciel breathed out, reassured.
+\
+bg #000000,tshutter,1500
+!w1000
+bg "bg/bg_18a",tshutter,1500
+`Our tea for two was nearly over when—@
+ld c,"tachi/cel_t07a",crossfade,400
+`"So, Tohno. What did you come to ask me today?"@
+`Ciel's expression was perfectly serious.@
+`"Huh?@ I didn't come to ask anything in particular."@
+`"That's not true.@ You walked away from an important vote to come here. There must be something you need to ask me right now.@
+`Even if you don't know what it is yet."@
+`"[line=9]"
+\
+playstop
+`The way she looked straight at me hit home.@
+`Put that way, there were more questions than I knew what to do with.@
+`Something I'd overlooked because there was so much I didn't understand.@
+`Something I'd tried to overlook because I couldn't solve it on my own.@
+`Yes. It was[line=8]
+cl c,crossfade,400
+br
+!w1000

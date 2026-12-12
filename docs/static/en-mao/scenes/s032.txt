@@ -1,0 +1,96 @@
+playstop
+monocro off
+wavestop
+bg "bg/bg_06a",notrans,0
+`It might be nice to take my time over lunch in the courtyard for once.@
+`"I've decided.@ Today, I'm eating lunch in the sun."@
+ld c,"tachi/ari_t01",crossfade,400
+`"Now that's healthy!@ I'd join you,@ except sunlight after an all-nighter is pure agony.@ I'm afraid this is where we part ways, Tohno."@
+`"Fine by me.@ I wanted a quiet lunch today."@
+`"Whatever you say.@ Just watch out for that cat in the courtyard. Don't let it steal your lunch."@
+cl a,lshutter,400
+`Maybe he had somewhere to be. Either way he let it go and headed off.
+\
+bg #000000,lcartain,800
+play "*13"
+bg #ffffff,crossfade,1500
+bg "bg/bg_04",crossfade,1500
+`I stepped into the courtyard.@
+`The sunlight was pleasantly warm, the breeze gentle against my skin.@
+`Basically, perfect picnic weather.@
+`On such a beautiful day, the courtyard had to be packed—
+br
+`"...So why is there nobody here?"@
+br
+`Somehow, that irritated me instead.@
+`Sure, it was nice having it to myself. But who would spend a day like this shut up in a classroom? What a waste.
+\
+`"...Fine, then! I'll just sprawl out on the lawn."@
+`Muttering to myself, I climbed over the fence.@
+`Even the grass was rich with the scent of sunlight. Falling asleep here would feel incredible.
+\
+`"[line=3]Hm?"@
+`A black@ shape rustled out of the bushes.@
+ld c,"tachi/ren_t12",crossfade,400
+cl a,crossfade,800
+`"Oh. There really is one."@
+`Arihiko had been right. Or at least the rumors about the black cat had.@
+`The black cat sniffed the grass, inching closer while making quite sure I knew she couldn't possibly be interested in me.
+\
+`"Haven't@ I met you before?"@
+`...That stupid thing where I couldn't remember yesterday was getting in the way here, too.@
+`Still, I could've sworn I'd spent time doing nothing in the sun with a black cat before.
+\
+`"Oh well.@ Here, want some bread?"@
+`I tore a piece from my sandwich and tossed it to the cat.@
+ld c,"tachi/ren_t13",crossfade,400
+`...Wow. The little thing wouldn't even look at the bread!@
+cl a,crossfade,400
+`"Hm.@ A cat of some breeding, I take it."@
+`In that case, I would try throwing the cat some of the ham inside.@
+ld c,"tachi/ren_t12",crossfade,400
+ld c,"tachi/ren_t13",crossfade,400
+`Oh. That got a twitch.@ Still wouldn't eat it, though. A proud foe.
+\
+cl a,crossfade,400
+`"All right, this one can't fail.@ Take this—tuna-wrapped ham bomb!"@
+`Toss, toss, toss.@
+`Down they came, one after another: pieces of ham plastered with tuna.@
+ld c,"tachi/ren_t12",crossfade,400
+ld c,"tachi/ren_t13",crossfade,400
+cl a,crossfade,400
+`The black cat turned away from the ham.@
+`More ham awaited in that direction.@
+ld c,"tachi/ren_t12",crossfade,400
+ld c,"tachi/ren_t13",crossfade,400
+cl a,crossfade,400
+`The cat turned partway back.@ Ham there too.@
+ld c,"tachi/ren_t12",crossfade,400
+ld c,"tachi/ren_t13",crossfade,400
+cl a,crossfade,400
+`Ham, ham, ham, ham—hamhamham!
+\
+playstop
+quakey 2,250
+!w1000
+`"Oh. It fell over."@
+`After spinning in circles, the black cat collapsed face-first into the grass.@
+`"...If you're going to all that trouble not to eat it, do you actually hate it that much?"@
+`I spoke to the cat in a low murmur.@
+`The instant the black cat's ears twitched—
+bg #ffffff,notrans,0
+bg "bg/bg_04",crossfade,400
+`she shot into the bushes. Whoosh would've been about right.
+\
+`"...Whoops. Guess it hates me now."@
+`Grumbling, I took another bite of my sandwich.@
+`"Ugh! It's just bread now[line=3]!?"@
+`...What was I, an idiot?@
+`I'd thrown everything that made it a sandwich all over the lawn. Of course there was nothing left inside.@
+`"...I won the battle and lost the war."@
+`Yes.@ Next time, I would bring a can of cat food.@
+`Well—@
+`assuming I still remembered the black cat tomorrow.
+\
+bg #000000,crossfade,1500
+!w1000

@@ -1,0 +1,35 @@
+monocro off
+wavestop
+bg #000000,notrans,0
+play "*11"
+bg #000000,lcartain,400
+`[line=4]He's faster...!@
+br
+`His right arm shoots out and sweeps straight across!
+\
+wave se_13
+bg "bg/ima_24d",notrans,0
+bg #ffffff,crossfade,400
+bg "bg/bg_80",crossfade,400
+`"...You[line=3]!"@
+`I throw all my weight onto my left leg and leap sideways.@
+bg #000000,lcartain,400
+wave se_28
+`That's the last of it.@ I can't feel my left leg anymore.@
+`"[line=8]!?"@
+`At the same instant, the tree comes down with a great crack.@
+`[line=4]Monster.@
+`I'd jumped behind the tree so he wouldn't see me.@
+`This is how that worked out.@
+`No blade. Just an arm, a blunt thing, and it cut the tree in two. Down it comes.
+\
+bg "bg/bg_81a",lcartain,400
+`"[line=8]"@
+`The tree coming down. Dead leaves everywhere.@
+`I can't see a thing. If I stay here, it'll come down on me.@
+`This is bad for both of us.@
+`Which is exactly why it's my only chance...!@
+br
+`This is my second chance[line=5]!
+\
+wavestop

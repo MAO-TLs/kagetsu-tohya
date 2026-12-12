@@ -1,0 +1,10 @@
+playstop
+monocro off
+wavestop
+bg #000000,crossfade,1500
+`And then, dinner.@
+`Akiha and I alone sit at the table in the vast dining room. Hisui and Kohaku wait silently behind our chairs.@
+`Something about the hour and the lavish spread means we have to mind our manners, whatever else we do.@
+`Akiha and I eat without even looking at each other. As usual, dinner comes and goes without a word.
+\
+!w2000

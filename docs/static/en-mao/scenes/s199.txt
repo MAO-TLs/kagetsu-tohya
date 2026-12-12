@@ -1,0 +1,62 @@
+monocro off
+wavestop
+bg "bg/bg_14a",notrans,0
+play "*4"
+`...Come to think of it, Arcueid's bed was something of a mystery.@
+`Lately she'd been coming to the mansion instead. Nobody slept in this bed but Arcueid.@
+`She'd started taking an interest in decorating, too. Something might've changed.@
+`"...There's nothing strange about looking at a bed, right...?"@
+`I muttered my unconvincing excuse and crept into the back room.
+\
+bg #000000,lcartain,800
+bg "bg/bg_15a",lcartain,800
+`The bed was perfectly made.@
+`The white sheet didn't have a wrinkle in it. Like a desert on a day without wind.@
+`"...Whoa.@ My heart's pounding for some reason..."@
+`Was it guilt? Heh.@ I could get used to this little thrill, yo!@
+`"Right. That's enough idiotic monologue."@
+`I eagerly dropped to my knees and checked beneath the bed.@
+`...Nothing. Not a single speck of dust.@ It was spotless.
+\
+`I was relieved. I was disappointed. How did I manage both?@
+`"[line=4]Stripping off the sheets and rolling around on the bed would be going too far."@
+`I didn't trust myself to get the sheets that smooth again. And more importantly,@
+`there was the reputation of Shiki Tohno to think of. I'd put too much work into it.@
+`"...That leaves under the pillows."@
+`Right. I'd always thought there was something fishy about having that many pillows lying around!
+\
+`"[line=4]Pardon me."@
+`I lifted the pillow at the far left.@
+`"...Hm."@
+`Several books had been hidden underneath.@
+`"Oh, the paperback I lent her.@ And a Japanese dictionary. And...a slang dictionary?"@
+`The paperback was titled Little Hisui's Inversion Impulse.@
+`The dictionary made it look as if she was stopping to look words up while she read.
+\
+`"...That's odd.@ Couldn't she learn anything she needed to know just by deciding to?"@
+`So why had she chosen a method that took so much time?@
+`"...Ciel said something about that.@ True Ancestors can pick up information from their surroundings, but every time they do it, a bit of what makes them themselves gets smoothed away. Something like that."@
+`The more they took from the world around them, the more the world could change who they were. Was that what she'd meant?@
+`If Arcueid wanted to stay who she was, she'd have to learn things a little at a time. Like a human.
+\
+`"[line=8]"@
+`That got to me more than I'd expected.@
+`I silently put the pillow back, then lifted the one in the middle.@
+`[line=4]And there.@
+`There was one of those cheap plush dolls you could win at an arcade.@
+`Black hair. Clothes that looked a whole lot like the ones Shiki Tohno wore every day.@
+`It even had glasses. Very, very familiar glasses.@
+`"[line=8]!"@
+`Whump. I dropped the pillow back onto the bed.
+\
+`My face was suddenly burning.@
+`Why did she have that thing? Had she made it herself? Seen one that looked like me and tried till she won it? Asked somebody to make it? Under her pillow, though. Did that mean she held it when she slept? Did she talk to it when she was alone[line=8]?
+\
+bg #000000,lcartain,400
+`"~~~~~~~~!"@
+`My face burning as though it might burst into flame, I bolted from the apartment.@
+`Served me right.@
+`...How was I supposed to face her tomorrow[line=8]?
+\
+playstop
+!w2000

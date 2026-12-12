@@ -1,0 +1,27 @@
+monocro off
+wavestop
+bg #000000,lcartain,1500
+play "*10"
+bg "bg/bg_28a",lcartain,1500
+`[line=4]I found a bench and made do with something for lunch.
+\
+`A day off at noon, and the park was full of people.@
+`Happy parents with their children.@
+`A bunch of girls around middle school age went by laughing.@
+`The pounding feet of boys racing one another to the fountain.@
+`A scene as peaceful and contented as any scene could be.@
+`Anybody looking at me would see another student taking it easy in the sun.@
+`"Which is exactly what I'm doing."@
+`I fit right into the picture. Nothing about me stood out.
+\
+`And then, for no reason I could see, I felt terribly lonely.@
+`Say I were in a hospital room.@
+`Say I had something nobody could cure, and I could see this park down below through the window. Then I'd know why I was lonely.@
+`But I wasn't watching from somewhere else. I was here, in the picture.@
+`Why should I feel this empty? I wanted to cry. I couldn't even do that, because I didn't know what this loneliness meant.
+\
+`"...What is with me lately?@ I keep getting the blues out of nowhere."@
+`Puzzled, I rose from the bench.@
+`Well, if I was going somewhere else, where should I go[line=4]?
+\
+playstop

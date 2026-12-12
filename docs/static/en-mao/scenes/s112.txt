@@ -1,0 +1,35 @@
+monocro off
+wavestop
+bg "bg/ima_05",crossfade,1500
+play "*10"
+`By noon, the mansion felt farther than ever from the noise of town.@
+`A Western-style mansion on a hill.@
+`Right in the middle of town, and a world away.@
+`People in town could look up at it, and that was all.@ It was too far from their world for them to care who lived here.@
+`In a world like that, what had the girl been waiting for all this time?@
+`No. It wouldn't even have occurred to her to wait for anything.
+\
+`She'd never even dreamed anything might change. Not even some tiny little thing that might put an end to all those days of just watching.@
+`It did not matter if a dream never came true.@
+`A dream isn't real.@ But people can't live without something unreal to feed on.@
+`And she didn't even have that to live on.@
+`Because—!w500No one had ever taught her that dreaming could be a joy.
+\
+`...The black cat did nothing but watch the landscape before her.@
+`The one who had loved her most,!w500The one she had loved most.@
+`The one who had always stayed beside her,!w500The one she had always stayed beside.@
+`And still, a stranger. Farther away than anyone.
+\
+wave se_31
+`...A bell rang out.@
+`Below the hill, a funeral procession made its way through a small village.@
+`Brown grass as far as the eye could see.@
+`Wind rolling through the grass in waves.@
+br
+`[line=4]One day.@
+br
+`Her master breathed his last. Quietly, without warning, as if there were nothing special about it at all.
+\
+bg #000000,crossfade,1500
+playstop
+!w1000

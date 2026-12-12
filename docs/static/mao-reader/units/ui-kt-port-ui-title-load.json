@@ -1,0 +1,1 @@
+{"schema":"mao-kagetsu-reader-unit/1","id":"ui-kt-port-ui-title-load","unit_id":"ui:kt:port:ui:/title/load","label":null,"display_label":"kt:port:ui:/title/load","kind":"ui","order":813,"line_count":1,"bound_count":1,"pending_count":0,"rows":[{"ordinal":22931,"ref":"kt:port:ui:/title/load","kind":"ui","japanese":"ロード","mao_english":"Load","english_status":"bound"}]}

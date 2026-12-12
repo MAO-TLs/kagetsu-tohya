@@ -1,0 +1,18 @@
+monocro off
+wavestop
+bg "bg/bg_15a",notrans,0
+play "*14"
+`[line=3]All right. Time to be heartless and walk away.@
+br
+`"No. I told you, I've got school.@ I'll come by on my way home. Be good and stay in bed till then."@
+ld c,"tachi/ark_t11",crossfade,400
+`"Aww.@ I wanted to eat your cooking."@
+`Arcueid rolls about on the bed in protest.@ But one morning spent indulging Her Highness and my whole day's shot.@
+`"I'll cook for you next time I get the chance. Today, I'm passing.@ I mean it, now. Stay put and get some rest."
+\
+bg #000000,lcartain,800
+`I slam the door and flee Arcueid's room.@
+`Barely any time left.@ I'd better run all the way to school...!
+\
+playstop
+!w1000

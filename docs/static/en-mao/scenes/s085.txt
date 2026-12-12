@@ -1,0 +1,190 @@
+playstop
+monocro off
+wavestop
+bg "bg/bg_40d",notrans,0
+br
+br
+br
+br
+br
+br
+br
+`[line=4]Why not go for a walk through town after dark?
+\
+`"Exactly!@ I've been in a real funk lately. If I don't clear my head soon, I'm in trouble!"@
+`I sprang out of bed.@
+`I usually only went for walks by day. One night wouldn't hurt.@
+`A rare change of pace.@
+`If I didn't turn things around now and then, I'd drive myself straight into a rut.
+\
+`"Settled, then. I won't need you tonight."@
+`I left the knife on my desk and slipped on a light jacket.@
+`A weapon seemed to arm its owner's mind as surely as his body.@
+`I hadn't parted with the knife in a long time[line=3]a really long time. The moment I let it go, I felt lighter.@
+`"[line=4]Well.@ Not my usual thing, but shall we go for a walk in the dark?"@
+`I said it lightly and went out into the night, my feet so light they barely seemed to touch the ground.
+\
+bg #000000,crossfade,1500
+!w1000
+play "*2"
+bg "bg/bg_22c",crossfade,800
+`The night was deep, and each footfall against the asphalt vanished as though swallowed by the dark.@
+`No one was in sight. The lights in every building had long since gone out.@
+`"[line=6]"@
+`Perhaps it was because the darkness lay so thick.@
+`My breath misted faintly white, and the air was nearly as cold as winter.
+\
+`"[line=4]Cold."@
+`The chill of the night against my skin.@
+`But I didn't mind it. There was something beautiful about the cold. It made me happy.@
+bg "bg/ima_18",crossfade,1500
+`A perfectly round moon hung overhead.@
+`The make-believe winter air polished the blue moon till it shone like glass.
+\
+`"[line=8]"@
+`I breathed another white cloud into the air.@
+`This night, this perfect sleep. Nothing in it that didn't belong.@
+`Petty lapses of memory, a killer who existed only in rumor, a shape of death trying to make me remove my glasses—all of it lay on the far side of the moon.@
+bg "bg/bg_22c",crossfade,1500
+`"[line=4]Hah."@
+`I felt so good I started to hum.@
+`Simple was good.@
+`You could understand simple.@
+`Tonight I'd leave the contradictions alone and have myself a nice quiet walk.
+\
+bg #000000,lcartain,1500
+!w2000
+bg "bg/bg_52",lcartain,1500
+`"[line=4]And here we are."@
+`I stopped humming and came to a halt.@
+`At the edge of the main avenue, a passage led into the back alley.@
+`A hole leading backstage, you might say.@ I felt good enough to stick my head in.
+\
+bg #000000,crossfade,1500
+bg "bg/bg_30b",crossfade,800
+!w1500
+bg #000000,crossfade,1500
+bg "bg/bg_31b",crossfade,800
+`This alley sometimes collapsed.@
+`Perhaps its image of death was too powerful. No matter how often it was repaired, it always fell apart again.@
+`Like a spot notorious for suicides, where one fatal accident followed another.@
+`Assuming death could draw more death the way a magnet draws iron, that is.
+\
+`"[line=6]?"@
+`There was someone here before me.@
+`A little pitch-black shadow was pattering around, working away at the wall.@
+`"Hey. There you are again."@
+ld c,"tachi/ren_t06",tshutter,400
+`"[line=9]!"@
+`Utterly startled, the girl leapt into the air and spun around.
+\
+`"......................!?"@
+`"Good evening.@ Fancy meeting you here.@ So, what have you been doing all this time?"@
+`"[line=8]"@
+`She didn't know what to do with herself.@
+`...Oof.@ She was so flustered that one more question would've made me feel like the villain here.
+\
+`"Oh, you don't have to say anything.@ I'll forget by tomorrow anyway. Sorry.@ Here you are working so hard, and I'm asking you silly questions."@
+cl c,crossfade,400
+ld c,"tachi/ren_t11",crossfade,400
+`Her face fell. She looked sorry.@
+`...@She hardly said a word, but you could see just what she was feeling.@ She must be a straightforward person.@ Not like me at all.
+\
+`"I know. Forget that—why don't we walk together?@ Quiet or not, it's still nighttime. A girl shouldn't be out here alone, should she?"@
+ld c,"tachi/ren_t07",crossfade,800
+`"............................"@
+`"Um, what I mean is... Oh, right. Would you like to go to the park?@ I bet the moon looks beautiful from there."@
+cl a,crossfade,400
+`Perhaps the mention of the park appealed to her. After thinking it over for a moment—
+ld c,"tachi/ren_t04a",crossfade,800
+ld c,"tachi/ren_t04b",crossfade,800
+ld c,"tachi/ren_t04a",crossfade,800
+`The girl gave one small nod.
+\
+bg #000000,crossfade,1500
+!w4000
+bg "bg/bg_27b",lcartain,1500
+br
+br
+br
+br
+br
+br
+`[line=4]And so the two of us walked through the night.
+\
+br
+br
+br
+br
+br
+`She was as quiet as ever. It wasn't as if we talked.@
+`I went wherever I felt like going, and she just followed a few steps behind.
+\
+`"You know the ice cream stand at the park? Isn't their mint a little strong?@ It's fine with the matcha, but on its own, I don't know."@
+`Every now and then, I voiced whatever happened to cross my mind.@
+ld c,"tachi/ren_t01",crossfade,800
+`"............................"@
+`Who knew if she understood a word of it. She just pattered along behind me without getting fed up.
+\
+bg #000000,crossfade,800
+bg "bg/bg_28b",crossfade,800
+`The moon was reflected in the fountain.@
+`On the shifting, blurry water, our shadows melted into each other.@
+`Pitter-patter.@ Pitter-patter.@
+`She'd look up at the sky, then back at the town.@ For all her wandering attention, she followed my footsteps very nicely.@
+`"[line=4]Pfft."@
+`I smiled at the sight. I felt like a kid again.
+\
+`As kids, Akiha and I would go out together and come home without having done anything in particular.@ That was how we played. How boring those days were. How happy.@
+`...Walking with her brought back little things like that. I couldn't help smiling.
+\
+`"You're lost again tonight, aren't you?"@
+ld c,"tachi/ren_t01",crossfade,800
+`"............................"@
+`"That doesn't make it a good idea to stay out this late.@ Have you still not found where you're going back to?"@
+ld c,"tachi/ren_t02a",crossfade,800
+ld c,"tachi/ren_t02b",crossfade,800
+`...?@ Wait. Did that mean she knew where she had to go?@
+`"Oh, that's easy, then.@ If you know the way, I'll walk you there.@ I've got nowhere in particular to go. You lead, I'll follow."
+\
+ld c,"tachi/ren_t02a",crossfade,800
+ld c,"tachi/ren_t02b",crossfade,800
+`"...Hm?@ You don't want me to know where you live?"@
+ld c,"tachi/ren_t01",crossfade,800
+`"............................"@
+`...I couldn't read the look on her face.@
+`After staring at me, the girl abruptly sank to her knees.
+\
+cl c,tshutter,800
+playstop
+`"[line=4]!"@
+`I rushed to catch her as she began to collapse.@
+`"............................!"@
+`But she pulled away, still struggling to breathe. Maybe she didn't want me touching her.@
+ld c,"tachi/ren_t05",crossfade,800
+`Her shoulders rose and fell almost imperceptibly.@
+`Her breath was so faint it could stop any second. She gave a tiny shake of her head.
+\
+`"I'm sorry. I don't really understand what you're trying to[line=4]"@
+`When I said understand,@
+`"............................"@
+cl a,crossfade,1500
+!w1000
+`Her lips barely moved. And then she really was gone.
+\
+`"[line=6]"@
+`Drowsiness swept over me in a rush.@
+`I looked down. I was starting to disappear, just like her.
+\
+bg #000000,crossfade,1500
+`"[line=4]Why...?"@
+br
+`My consciousness faded.@
+`What I'd just seen began to slip away as if it hadn't mattered. The way it always did.@
+br
+`"[line=4]Why would you say you're sorry..."@
+br
+`Why, I asked.@
+`I murmured it as I watched the moon tremble on the water.
+\
+!w2000

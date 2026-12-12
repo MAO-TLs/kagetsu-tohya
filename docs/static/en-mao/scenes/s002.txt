@@ -1,0 +1,74 @@
+monocro off
+wavestop
+bg #000000,crossfade,1500
+!w1000
+br
+br
+br
+br
+`I had an OUTRAGEOUS dream.@
+`It made absolutely no sense—
+`whether it had been OUTRAGEOUSLY fun
+`or OUTRAGEOUSLY frightening,
+`I couldn't even be sure.
+`It was all a jumble[line=5]
+\
+bg #ffffff,crossfade,1500
+!w1000
+play "*13"
+`"Master Shiki?@ Are you awake, Master Shiki?"@
+`Hisui's hesitant voice.@
+`"Um, it's time to get up.@ Would you mind waking up now, Master Shiki...?"@
+`When someone whispers like that by your pillow, you can't just go on sleeping.@
+`"[line=9]"@
+`My body still wanted a little more sleep. I made it obey and opened my eyes.
+\
+bg "bg/bg_40a",crossfade,1500
+ld c,"tachi/his_t16",crossfade,400
+`"Good morning, Master Shiki."@
+`"...Nn. Morning, Hisui.@ Sorry you always have to deal with such a sleepyhead."@
+ld c,"tachi/his_t19",crossfade,400
+`"Not at all.@ I enjoy bringing you the morning, Master Shiki."@
+`"Y-you do?@ Well, if you enjoy it, then I suppose..."@
+`I wouldn't want to look after a sleepyhead like me.@
+ld c,"tachi/his_t01",crossfade,400
+`...Wait.@ Hisui was looking very closely at my face.
+\
+`"Master Shiki.@ You look a little pale. Are you feeling unwell?"@
+`"No, I feel fine.@ It's not like I'm even sweating."@
+`As I said it, I put a hand to my forehead.@
+`...Just a little sweat.@ Now that I thought about it, hadn't I had a strange dream last night?
+\
+`"Oh, it's nothing.@ I should try getting up on my own once in a while, though. ...I know!@ I'll buy an alarm clock today. It won't do any good, but still!"@
+`I clapped my hands together at the idea.@
+ld c,"tachi/his_t17",crossfade,400
+`...@At that, Hisui fell silent. For some reason, she looked displeased.
+\
+`"Hisui...?"@
+ld c,"tachi/his_t04",crossfade,400
+`"[line=3]Master Shiki.@ Are you... dissatisfied with my bringing you the morning?"@
+`"What? No, that's not it. Not at all, I just—"@
+ld c,"tachi/his_t13",crossfade,400
+`"Then please, do not say such things.@ If I have caused you any inconvenience, I will no longer be able to serve you."@
+`Hisui held my gaze.@
+`Her words sounded apologetic, yet somehow I felt like I was being threatened. Surely that was my imagination.
+\
+`"Ah—yes.@ You're much more reliable than any alarm clock, Hisui... right."@
+ld c,"tachi/his_t01",crossfade,400
+`"I'm glad to hear you say that.@
+`By the way, Master Shiki, what will you be doing this morning?"@
+`"What?@ This morning? Obviously I'm—"@
+`I started to say it was obvious, and my thoughts stopped dead.
+\
+`I couldn't think what I was supposed to do this morning.@
+`What had I planned for today when I went to sleep last night?@
+`I started trying to remember yesterday, then decided I probably couldn't.@
+`Besides, remembering yesterday wouldn't change today.
+\
+`"Master Shiki, please tell me your plans for today."@
+cl a,crossfade,400
+`"Oh, right.@ Today, I'll—"@
+`Yes. Today, I would—
+br
+playstop
+!w1000

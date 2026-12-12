@@ -1,0 +1,35 @@
+monocro off
+wavestop
+bg "bg/bg_34a",notrans,0
+play "*14"
+`"Come to think of it, Akiha said something strange earlier..."@
+`She'd asked whether it had arrived. Said she'd probably never use it, but wanted to try it once. Whatever it was.@
+`"............."@
+`Why was I so curious about that?@
+`Right. Time to visit Akiha's room.[line=4]
+\
+bg #000000,lcartain,800
+bg "bg/bg_46a",lcartain,800
+`I arrived outside Akiha's room.@
+`I knocked twice and put my hand on the knob.@
+`"Akiha, I'm coming in."@
+`I called out as casually as ever and opened the door.@
+bg #000000,lcartain,800
+bg "bg/bg_36a",lcartain,800
+`"Huh?"@
+`I stepped inside.@ To my surprise, there was no sign of Akiha.
+\
+`"That's odd. We didn't pass in the hall, so she ought to be here..."@
+`I strode toward the center of the room.@
+`"...Hm?"@
+`I heard a soft swish.@
+`Next door. ...@Now that I stopped to listen, I was sure someone was in there.@
+`And next door to this room was her bedroom.
+\
+`"Going back to bed right after breakfast, Akiha? Slacking off, aren't we?"@
+`I supposed it was a little early to call it a nap. Minor detail.@
+`"She gripes when I take a nap, but nipping back to bed herself is just fine, is it?"@
+`Not so fast, Akiha.@ Your big brother's found you out. So much for sleeping like a baby...!@
+br
+playstop
+!w1000

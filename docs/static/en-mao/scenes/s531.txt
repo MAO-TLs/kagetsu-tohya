@@ -1,0 +1,1184 @@
+bg #000000,crossfade,1500
+br
+br
+br
+br
+br
+br
+br
+`[line=5]Let me tell you an old story, then.@!w2000
+\
+bg "word/kishin_01",crossfade,800
+!w2000
+bg "word/kishin_02",crossfade,800
+!w2000
+bg #000000,crossfade,1500
+play "*16"
+bg "bg/ima_25a",tshutter,400
+wave se_19
+bg "bg/ima_25b",crossfade,400
+`A faint, muffled crack. A clean sound.
+\
+bg #000000,crossfade,400
+`"Ah[line=4]gah."@
+`The blow came from in front and crushed his neck. The man died.@
+`Not at once. From the time he took the blow to the time he died, he had a few seconds.@
+`Even so, he never saw the person who must have been right in front of him.@
+`For those few seconds he had room for only one thought. He had to warn the man beside him.
+\
+bg "bg/ima_25a",crossfade,400
+wave se_19
+bg "bg/ima_25b",crossfade,400
+`Another clean crack.@
+`The other guard was right beside him, close enough to touch. He had died the same way.@
+`It's a bad dream, the man thought, and laughed.@
+`Nothing got past them in the area they watched. Not even a mouse.@
+`He hadn't even noticed the man beside him die, and now he was dying himself. It had to be a dream.
+\
+`[line=3]But this was real. There was no mistaking it.@
+br
+`No human being could have done this.@
+`A familiar good at hiding its presence, perhaps. Or some demon they didn't know about.@
+`His pupils dilated.@
+`Before his eyes stopped working, their last picture caught the figure that had killed his companion.
+\
+`"[line=7]"@
+`It was smiling. There was no mistaking that.@
+`Human in shape.@
+`It felt like a person. It smelled like one, too.@
+`In its hands were[line=3]yes, they could only be drumsticks.@
+`One of those had crushed his neck? More astonishing still, the person holding them really was human. Nothing more.
+\
+`The assailant walked on, unhurried.@
+`Another clean crack.@
+`Farther off, the guards in the other sectors died in the same way.@
+br
+`[line=4]A vile nightmare, the man thought, and laughed.@
+br
+`No presence. No intent to kill.@
+`One plain human, with no other blood in him at all, was smashing through defenses held by people of uncanny bloodlines.
+\
+bg #000000,crossfade,1500
+br
+br
+br
+br
+`I see, he thought, as consciousness slipped away.@
+`That was the enemy they faced.@
+`The head of the Nanaya, hailed as a demon god, a name the hybrids spoke of as if it were forbidden[line=4]
+\
+playstop
+!w2000
+bg "bg/ima_02",crossfade,400
+br
+br
+br
+br
+br
+br
+`[center]The assailant's name was Kiri Nanaya.
+\
+`Half an hour had passed since the attack began.@
+`Kiri had dealt with the guards outside. The only thing left was to kill the target hiding in the manor.@
+`There had been twenty outside.@
+`That was more than he'd been told to expect, by a fair margin.@
+br
+`"...Twenty, of all things."@
+br
+`Bit excessive, Kiri thought, and laughed.@
+`An innocent laugh, almost a child's.
+\
+bg #000000,tcartain,800
+`The young man named Kiri Nanaya made his living as an assassin.@
+br
+`A hired killer, to put it plainly.@
+`A hired killer with a fine pedigree, no less. The trade had been in the family for generations.@
+`Of course, theirs was a trade no one recognized in the past or recognizes now. One hopes no one ever will.@
+`If it isn't recognized, it ought not to exist.@
+`So the Nanaya family went on living in the shadows behind the shadows, where it was darker still.@
+`...No. If they had to live in hiding, it wasn't because of their trade. It was because of their blood.
+\
+bg "bg/cmo_17",crossfade,800
+waveloop se_30
+`There are things in this world called demons.@
+`There are powers that belong to nature's laws and yet have no place there, because they bend nature out of its course.@
+`Those powers take many forms. On the whole, anyone who follows the proper course sees the beings who wield them as something wrong.@
+`Hence demons. And where there were demons, naturally there arose those who hated them: demon hunters.
+\
+`A demon is a distortion. A demon hunter is one of those who set about putting distortions right.@
+`But distortion takes more than one form.@
+`What demon hunters put right is distortion in nature. Distortion in human beings is beyond their reach.
+\
+`Take, for example, the beings known as oni.@
+`They never belonged to nature's proper course, not even in the beginning.@ These are demons born and bred, and demon hunters are well equipped to bind them. Mix human blood with theirs, though, and it's a different story.
+\
+`Humans devised the demon-hunting orders and their sorcery to protect human society. Neither was meant to harm people.@
+`So when it comes to beings of mixed demon and human blood, the hunters are always a step behind.
+\
+`Long ago,@ plenty of people wanted to mingle their blood with that of demons, beings above them. Some of them managed it.@
+`Human themselves, with something demonic in them, they were sometimes the hunters' allies and sometimes their greatest adversaries.@
+`The balance was precarious.@
+`The hybrids who sided with the hunters and the hybrids who could never make common cause with them hated each other. Beneath the surface, the two sides never stopped fighting.@
+`Naturally, the hybrids who opposed the demon-hunting orders were their enemies as well.
+\
+`As a rule, though, demon hunters put distortions right. That is what they do.@
+`A demon is a distortion simply by existing. The hunters bind it at once.@
+`A demon of mixed human blood, however, is not a distortion in itself.@
+`A hybrid counts as a distortion only when its demonic blood grows stronger than its human blood.@
+`A person of mixed blood who can no longer hold on to their human side is said to have strayed. Only then do the hunters move to punish them.
+\
+`But a hybrid that has strayed can be the worst enemy a demon hunter will ever face.@
+`Its human side keeps the binding edicts from taking hold. Its demonic powers are more than a human body can stand against.@
+`In the old days, before there were better weapons, punishing one of the strayed cost a great many lives.@
+br
+`[line=4]But.@
+`[center]There was one exception.
+\
+bg "bg/cmo_19",crossfade,800
+`Psychic power.@
+`Demons and demon hunters repel each other, but at bottom their power comes from the same place.@
+`That's why the same rules apply to both, and why they can fight on equal terms within them.@
+`Only rarely does something come along and overturn those rules.@
+`The gifts that do so are called psychic powers. The people with those gifts are called psychics.
+\
+`Humans, pure and simple, with strange gifts that do not follow the rules of demons.@ They are said to be a counterforce thrown up by the unconscious of the species.@
+`And what do they act against? Anything that threatens humans, of course, at the head of the primates.@
+br
+`A person with such powers has no need to learn an acquired skill like magecraft.@
+`A way to act upon nature that disregards the laws of yin and yang. Psychic power is the farthest humanity has come as a species apart from nature.
+\
+`Humans who don't work on nature the way demons do, yet can do things no human should be able to do.@
+`Like hybrids, except they owe nothing to blood from outside their own kind. They're born with some peculiarity all their own.@
+`A power that appears by chance, at birth, and dies with the person who has it.@
+`That's a psychic, as the term is generally used. To the hybrids, they were an intolerable nuisance.
+\
+bg #000000,crossfade,400
+bg "bg/ima_02",crossfade,400
+`[line=3]In short, the Nanaya clan was one such exception.@
+br
+`Does that make psychic power stronger than demonic power? Not one chance in ten thousand.@
+`A psychic power is a tiny needle, and no more. It just happens to fall outside the rules of yin and yang.@
+`What their gifts do bears no comparison to the ways demons and hunters can bend nature. A psychic alone is no match for a hybrid.
+\
+`Still, to people who live within the rules, anything from outside them is a threat.@
+`The hunters kept psychics in reserve and brought them into a fight halfway through, when the hybrids weren't expecting them.@
+`Think of two people staring each other down. A psychic's help amounts to throwing a stone between them.@
+br
+`With a power that doesn't fit the rules,
+`a psychic makes one opening, at one decisive moment. That's all.@
+br
+`That was what the hunters used psychics for. And to the hybrids, they were still just a nuisance, something they hadn't accounted for.
+\
+br
+br
+`Yes.@
+`Could psychic power, a thing peculiar to humanity, surpass the demon called nature? Not one chance in ten thousand. That was the way of the world.@
+br
+`[line=4]But here was the one in ten thousand: a demon god.
+\
+wavestop
+`Since the old days, the Nanaya had passed from one generation to the next without mixing their blood with anyone else's.@
+`They culled many of the children born of those unions between close kin. Those who grew up carried tremendous power.@
+`A psychic gift was supposed to be a mutation that lasted one generation. It came through so strongly in their descendants because the Nanaya kept up that one obsessive practice.
+\
+`The Nanaya also honed their craft as assassins. They learned to bring their psychics home alive when most people would simply have used them up.@
+`And so, in time,
+`in time there came to be a clan called the Nanaya, whose people had gifts outside the human range and trained their human bodies to the very limit.@
+`By then they weren't a clan that happened to have psychic powers. In them, humanity's will to rid itself of demons had come down in a form all its own.
+\
+`The Nanaya were a family of psychics, at times treated even worse than the hybrids. The only way they knew to survive was to make sure no one could doubt what use they were.@
+`And so the demon-hunting orders kept the Nanaya as the one weapon they could count on absolutely.@
+`A long and tedious age followed.@
+br
+`...The Nanaya remained at the summit of their craft.@
+`No one understood better than the Nanaya that the day they fell from that height would be the day their bloodline ended.
+\
+bg #000000,crossfade,1500
+bg "bg/ima_25b",lshutter,400
+play "*16"
+`A clean crack.@
+`Only minutes inside the manor, and Kiri had already dealt with his sixth.@
+`Kiri Nanaya did some of his best work indoors.@
+`Walls. A ceiling.@
+`That alone gave him more room to move. He went about his business like a spider feeding on its prey.@
+`Only the speed was a beast's, not a spider's.@
+`Had there been anyone watching, they would have marveled that a human could move so strangely and so gracefully at once.
+\
+br
+`[line=4]Two farther in.@ No, three.@
+br
+`Kiri located his targets through the wall.@
+`More than thirty by now.@ All of them kin to his target, a man named Saiki. Every last one a hybrid monster.
+\
+`One thing can be said for certain: in sheer bodily capability, Kiri Nanaya was the weakest creature in that manor.@
+`However far a human honed the gifts of a demon hunter, there was pitifully little one person could do.@ Nothing to match a demon, bound to the world and able to change it.@
+`And Kiri's own gift was only an aid: he could see the current of human thought.@
+`A thin thread to take into a nest of monsters that could drive your body temperature below zero with a glare.@
+br
+`[line=3]But that one thread was enough for Kiri.
+\
+`He strung that thin thread through the monsters' lair until it was his own hunting ground. Then he took his prey, one by one.@
+`No intent to kill, of course. Not even tension.@
+`For the head of the Nanaya, this was an ordinary day.
+\
+bg #000000,lshutter,400
+bg "bg/ima_12b",lshutter,400
+`He killed three more.@
+`All he had in his hands were iron drumsticks.@
+`He favored those plain, unassuming weapons, driving them into the body's vital points.@
+`It was a gruesome method called point-striking, far removed from any elegant art of assassination.@ With the ends of rods neither slender nor thick, he crushed bone instead of flesh.@ At times he struck down through the crown of a victim's skull and drove the neck into the torso.@
+`As his name suggested—kiri, an awl—they were more like oversized awls than drumsticks.@
+`They couldn't cut. Sometimes they made holes.@
+`So there were times, like now, when he came away spattered with blood.
+\
+`"[line=3]Hmph."@
+`Kiri flicked the blood from the drumstick in his right hand.@
+`Only two people remained in the manor.@ He had intended to unsettle his prey by spreading the scent of blood, but apparently he had put a hole in someone far more full-blooded than expected.@
+br
+`"...Ugly blood.@ Doesn't even smell right."@
+br
+`The assassin muttered in disgust.@
+`Blood all over him. For the first time, Kiri Nanaya stopped walking.@
+`He didn't like blood. He wondered whether that red film sticking to him would make him less precise.
+\
+`Murder had never appealed to Kiri Nanaya.@ He'd been born a Nanaya and had more physical talent than his siblings. That was how he'd come to do it.@
+`He didn't enjoy killing like his older brother, and he didn't startle at the least sign of a demon like his younger sister.@
+`If there was anything to say about him, it was that he could give himself wholly to one thing.
+\
+`How best to stop a human body.@
+`Anyone born to the Nanaya had a duty to think about that. Kiri Nanaya simply saw the question through, to the exclusion of everything else.@
+`By the time he looked up, nobody around him was any better at it. They made him head of the family before he knew it. For years now he'd done nothing but go from place to place, killing people of mixed blood.
+\
+`Looking back, there was probably nothing else to his life.@
+`But Kiri wasn't given to that kind of sentiment.@
+`All he thought about was how to kill well.@
+`That was the only question he pursued. It was what being born a Nanaya had meant for him from the start.
+\
+`"[line=3]The eighth one was good.@ I'll try that again when I get home."@
+`Kiri thought back over the thirty-odd people he had killed that night, recalling the method that had dispatched one of them most swiftly.@
+`No pleasure in it. No pain, either.@
+`That part of him was missing.@
+`That was why he made a fitting head of the Nanaya.@
+`He didn't enjoy murder. He didn't fear it.@
+`He could lose himself in it as an act, nothing more. That was his gift as a killer.
+\
+bg #000000,lshutter,400
+`"[line=7]"@
+`And then, quite suddenly, the killer sensed something wrong.@
+`There should have been two people left. Something else had entered his field of vision.@
+br
+`[line=3]A current of vermilion in the manor.@
+br
+`Kiri Nanaya could see human thought.@
+`It came in waves, usually a cloudy kind of clear. From the quickening and slowing of the current he could just make out what someone felt.@
+`Sometimes, though, a person's current had a color of its own.@
+`Those people were invariably monsters. Calling them human was a stretch.@ Kiri knew a handful of people in the orders whose thoughts ran blue or silver, colors close to the divine.
+\
+`And this was vermilion.@
+`No. Closer to the source, it would probably look a brighter, sharper red.@
+`Never had he seen such a force of thought, or such naked ill omen.@
+br
+`"[line=6]"@
+br
+`Kiri Nanaya went on without wiping away the blood still dripping from his hair.
+\
+playstop
+bg "bg/bg_98",bcartain,1500
+`It was a child, ten at most. Maybe not even that.@
+`The child was wounded all over. Chains held his wrists and ankles.@
+`Even the hybrids treated this one as something apart. That was plain. And one look told Kiri what he was looking at.@
+`Not that it had anything to do with him.@
+`If the child had been charged with protecting Kiri's target, he would simply have killed it. But no such role had been given to this creature.@
+`To Kiri Nanaya, the child was a pebble in his path.@
+`His job was to walk on by as if it weren't there.
+\
+`The clink of a chain.@
+`The child lifted his head and looked at Kiri Nanaya.@
+br
+wavestop
+`[line=4]And in that instant.@
+bg "bg/ima_13",notrans,0
+br
+`Kiri Nanaya drove his weapon into the child's face.
+\
+`He dragged the buried drumstick free.@
+`The weapon had utterly destroyed the child's right eye.@
+`"[line=8]"@
+`The child lowered his head. He never screamed.@
+`Blood spread across the tatami as Kiri left the room.
+\
+bg #000000,tcartain,800
+`It was the only time this singular assassin ever tried to kill for a reason of his own.@
+br
+`[line=4]He would only learn the reason at the end of his life.
+\
+!w3000
+waveloop se_02
+`The first murderous impulse he'd ever had on his own account broke the precision of his thinking.@
+`He must have been worked up.@
+`What Kiri Nanaya did next was enough to make you sick.
+\
+bg "bg/bg_97",lcartain,400
+`He went straight through the door of the room where Saiki was hiding with the man sent to watch him.@
+`[line=3]Not how Kiri Nanaya did things.@
+`His encounters with hybrids had always been assassinations. That was how he'd lived through them.@
+`Something this reckless was close to suicide.@
+`This was no infiltration but an invasion. Faced with Kiri Nanaya, the hybrid named Saiki let loose the full force of his powers without mercy.
+\
+bg #000000,tshutter,400
+br
+br
+br
+br
+br
+`No. That isn't quite right.@
+`What happened was merciless to the killer named Kiri Nanaya himself.
+\
+monocro #ff0000
+bg "bg/bg_97",bshutter,400
+br
+br
+br
+br
+br
+br
+`[line=3]And he had seen it all from nearer than anyone else.
+\
+`He was the eldest son of a family of mixed blood with ties to old Saiki.@
+`But unlike old Saiki, he worked with the demon hunters.@ His family's safety mattered far more to him than any ancestral pride.@
+`He'd made a pact with the hunters in secret. He served old Saiki as a watcher, and kept them informed.
+\
+`He'd reported all of it himself. Old Saiki had eaten human flesh and strayed; by now there were more than a thousand victims.@
+`Saiki came from an older generation of hybrids, and wanted nothing so much as to rule. To somebody who just wanted a quiet life, he was a noisy old nuisance.@
+`There was another thing. When that old despot died, there'd be an opening in the Saiki Group.@ The businessman in him wanted a hand in that.@
+br
+`So he sold out the Saiki line,
+`and the hunters who bought it sent an assassin named Kiri Nanaya.
+\
+bg #000000,crossfade,400
+monocro off
+bg "bg/ima_13b",crossfade,400
+`"Ah[line=4]"@
+`It came out a thin little sound. He realized then what danger he was in.
+\
+`"Aha... ha[line=4]"@
+`The sound a broken doll might make.@
+`Even that was drowned out by the clean cracks, one after another.@
+br
+`Crk.@ Grk.@ Skrr.@ Splatter.@ Splatter.@ Splatter.@ Squish.@
+br
+`So this was what "no questions asked" meant.@
+`He couldn't stop laughing at the thing in front of him.@
+`He could only watch.
+\
+`It was like a storm had forced its way into the room. The assassin left nothing of old Saiki's body.@
+`...When the door first slid open and the assassin appeared, he'd clicked his tongue.@
+`That would get him nowhere.@
+`Old Saiki had fully awakened his demonic blood. You could take a dozen demon hunters and still not beat him head-on.@
+`So much for the head of the Nanaya, he'd started to think. And then it happened.
+\
+`A low lacquered table stood in the Japanese-style room.@
+`The moment he appeared, the assassin slid beneath it.@
+`"Hm?"@
+`It took him and old Saiki equally by surprise.@
+`It was beneath a table.@ Before either could imagine what he meant to do in such a place, the assassin seized Saiki by the ankle and dragged him underneath.@
+br
+`[line=3]And now there was this.@
+br
+`Old Saiki hadn't had time even to scream.@
+`The instant he was pulled under the table, the severed head of the old man called Saiki came rolling across the tatami.
+\
+`Then scraps of flesh began scattering out, one after another.@
+`Under that table.@
+`Within a space barely large enough for one man to lie facedown, an unspeakably gruesome dismemberment was taking place. And then[line=3]
+br
+`the assassin crawled back out, drenched from head to foot in blood.
+\
+monocro #ff0000
+bg "bg/bg_97",crossfade,400
+`"Ah[line=3]ahaha... ha[line=4]"@
+`"[line=11]"@
+`Kiri Nanaya came toward him. He was still laughing.@
+`Those blank eyes settled on him. He, too, was a hybrid.@
+`"Haha[line=4]hahahahahahaha!"@
+`He's going to kill me. Of course he's going to kill me. He knew it at once.@
+`He pointed at the killer and laughed. None of this made the slightest sense.@
+`The killer stood before him, a bloody weapon in each hand, and drove one of his drumsticks into old man Saiki's severed head where it lay at his feet.
+\
+wave se_13
+`A heavy, wet sound.@
+`The killer lifted the impaled head. As casually as if he were waving off a gnat,
+`"Quiet."@
+`he brought the other weapon down on the heart of the man who was still laughing.
+\
+wavestop
+bg #000000,tshutter,800
+monocro off
+`Kiri Nanaya missed the vital point, probably because he was still so worked up.@
+`The laughing man went down. Kiri left the manor without checking whether he was dead.@
+br
+br
+br
+`His chest had been pierced, but he lived.
+\
+!w4000
+bg "word/kishin_03",crossfade,800
+!w3500
+bg #ffffff,crossfade,1500
+`For some reason beyond me, I dreamed four dreams.@
+br
+`A dream of being a child again.@
+`A dream of becoming a child.@
+`A dream in which I thought of a child.@
+br
+`Ah, yes. And one more.@
+`A garden in the sun. I was laughing, so badly out of place, and my younger self was smiling just as I was[line=4]
+\
+bg #000000,crossfade,800
+playstop
+!w2000
+play "*10"
+bg "bg/bg_82b",crossfade,800
+`He was in a dark room.@
+`As far back as he could remember, this was the room they'd given him. It was the only place he could be free.@
+`He was still little. The size of the room didn't bother him.@
+`If anything, he remembered thinking it was too big.
+\
+`He had never been comfortable with people.@
+`It was his eyes. He had eyes that looked inside people.@
+`So it was a long time before he learned words.@
+`Why would he, when he could tell who was feeling what without a word?@ Besides, words were how other people told one another what they meant, and the words didn't seem to fit what they felt.@
+`So he didn't learn words.@
+`What was the use of learning to talk to people if it was always that far off?@
+br
+`It seemed the most natural thing in the world.
+\
+`They taught him one thing to begin with.@
+`A whole year went by after that.@
+`No one in particular came to see him in all that time.@
+`There was nothing else to do, so he did what he'd been taught over and over. When that got dull, he began working out how to make it easier on himself.
+\
+`When they came to teach him a second thing, he'd learned it already.@
+`Maybe he was better off without a teacher. He'd never learned the usual rules for what he could do with his body.@
+`By then, his talent had already been discovered.
+\
+`He'd known since birth that these were ways of killing people.@
+`That was the sort of family he'd been born into. He understood perfectly well that there was no getting out of it.@
+`So the rest was easy.@
+`He accepted it and went on honing his skill. Nothing else.@
+`That was why he existed. That was what he existed for.@
+`It must have been a nuisance to them, having to think about anything else.
+\
+`And so he ran.@
+`He just ran on somewhere, anywhere, without looking back, so he wouldn't have to think about anything else.@
+`There were times, as a child, when he thought his whole life would be a single question he'd have to carry: how to kill well.@
+br
+`...As it turned out, he was wrong.
+\
+bg #000000,crossfade,800
+playstop
+!w3000
+play "*10"
+monocro #ff0000
+bg "bg/bg_82a",crossfade,1500
+`The boy was in a dark room.@
+`As far back as he could remember, this was the room they'd given him. It was the only place he could be free.@
+`He was still little. I don't think the size of the room bothered him.@
+`If anything, he stared so hard at all that empty space that I worried he found it too big.
+\
+`The boy had never been able to understand human beings.@
+`The things they did, the faces they made, the words they used: none of it made much sense to him.@
+`The boy thought he must be a dog or something, not a human being.@
+`There was a gulf between him and them big enough to drive him mad if he thought otherwise.@
+`The gulf didn't close until he met a person of his own kind.
+\
+`Those around him called the boy a demon child.@
+`His family had been mixing its blood with the oni, demons born and bred, for generations. And yet no sooner had a boy been born with just the purity they wanted than they did everything they could to hide him.@ Even people as far from ordinary as they were must have understood that he was a thing that ought never to have been born.@
+br
+`The sin that bloodline had been accruing for centuries had taken shape in their generation.
+\
+`They were the Kishima. Only when they got what they wanted did they see that the road they'd been on led to ruin.@
+`Of course, that's where every bloodline that seeks to mingle with demons ends up.@
+`For the Kishima,
+`it had only taken much longer to happen than for the others.
+`Or it had happened much sooner. That was all.
+\
+`No one taught the boy a single thing.@
+`Nobody ever spoke to him. He had no reason to learn words, and no chance to make himself understood.@
+`The boy's baleful eye threw what was inside other people into sharp relief.@
+`Most people faced with the boy felt only fear.@ So that's what he learned human beings were like. And if that was all a human ever felt, why bother learning words?@
+br
+`It seemed the most natural thing in the world.
+\
+`The boy liked the forest. He wanted to be among the animals.@
+`They wouldn't let him.@ He was to inherit the house, even if only in name, and they couldn't have him living like that.@
+`Above all, they must have thought it a disgrace for the next head to want to live like an animal.@
+`But he wasn't the fool they took him for. You could even say he'd grown up early.@
+`He'd known early on how to keep himself sealed away. In fact, not a day had gone by since his first cry that he'd let himself out of that cage.
+\
+`It was something like a fast that began the moment he was born.@
+`The boy did nothing but hold down his thirst and keep the monster that was himself in check.@
+`Ordinarily, you grew up human and found a great many things to protect before you had to stand against that ache in the blood.@
+`That reversion to the ancestors, which afflicted the boy's bloodline without fail, could ruin its host in less than a year, even against a grown person's reason.
+\
+`The boy bore it, quietly and steadily.@
+`How could a child who didn't know words, let alone what a family was, have done that?@
+`Yet in his own way he was protecting his family, without knowing why.@
+`Father, mother, brothers, sisters. He couldn't have said what any of them were to him.@
+`He just held himself back to keep them safe.@
+`Perhaps he knew that the right thing was to be quietly, gently forgotten, until at last he went back to the earth.
+\
+`But that didn't last much longer.@
+`It wasn't the boy who brought the curtain down.@
+br
+`[line=3]You've never been sane. Not since the day you were born.@
+br
+`Someone spoke that curse. Then the boy was shot in the head with a pistol.@
+`...It was true, what they said.@
+`The boy had been different since the day he was born.@
+`That was why he'd held back his blood longer than they could. It was why he hadn't come down with it like they had.@
+`And so—@
+`a boy who'd never been sane wasn't going to die of a little thing like that.
+\
+bg #000000,tcartain,1500
+monocro off
+`When an old man named Saiki came with his people, it was all over.@
+`The manor had burned down. All but one of the family had been crushed to death.@
+`The boy had never known what a family was. I suppose it had been easy, after all, to finish it.@
+br
+`And so he was possessed.@
+`No regrets. No remorse. Not a feeling, not even an opinion about it.@
+br
+`In the end, it came down to this:@
+`from the very beginning he had been a creature that couldn't have been anything else.
+\
+playstop
+!w3000
+play "*12"
+bg "bg/bg_82a",crossfade,800
+`And now, an old room. You're in it.@
+`The room had been a prison to him. You took it willingly.@
+`You're kneeling in a room much too big for a child, looking out idly at the forest at night.@
+`Every time he sees you like that, he's afraid.@
+`Perhaps because there was so much about you he couldn't fathom.
+\
+`After you were born, he left the organization.@
+`A lot of people objected. He put them down by force.@
+`It was the wrong way to go about it. I don't think there was another way, all the same.@
+`He went back to the manor where he'd spent his childhood. And so you found yourself shut away in a dark forest.
+\
+`He didn't mean for you to live the life he'd lived.@
+`He still taught you what little he thought you needed to protect yourself. Sometimes you'd play in that room by copying him.@
+`But if that makes you sound like him, you weren't. You were an unbelievably gentle child.@
+`You told him you liked those empty mountains. You said you would probably spend your whole life there, quietly wasting away. And again he was afraid.@
+`What the child wanted was what he wanted, too. And he knew it was the one wish that would never come true.
+\
+`Perhaps because he said so little, you didn't say much, either.@
+`Still, anyone could tell you loved him, awkward as he was, and her, sickly as she was.@
+`You felt things so plainly that people knew what was in your heart without being told.@
+`It seemed only natural that you didn't need words, either.
+\
+`Still, he never took you out in daylight while you couldn't look after yourself.@
+`By the sixth winter, that was just about to change.@
+`It was the time of year when you wait for spring. He heard a troubling rumor.@
+br
+`Someone of mixed blood was after him and his family.@
+`He felt no anger at all.@
+`His family had done plenty of killing in the name of the order, after all.@
+`Now that the order wasn't protecting them, plenty of people would want revenge.@
+br
+`That, too, seemed the most natural thing in the world.
+\
+bg #000000,crossfade,1500
+playstop
+!w2000
+play "*4"
+bg "bg/bg_68",tcartain,1500
+`Kiri Nanaya heard that their manor was about to come under attack and smiled a little.@
+br
+`"You fool, this is no time to smile!@ There isn't much time. If you mean to do something, do it now.@ You're the head of a clan. Don't let the bloodline die out over a trifle like this."@
+br
+`The doctor glared at Kiri.@
+`They'd known each other a long time.@ Kiri had left the order, but the old ties still counted for something. That was why the doctor had told him in secret what was really coming.@
+`And all Kiri Nanaya, the man it concerned most, did was curl his lip as if it amused him. He had no intention of getting up.
+\
+`"Well, thanks for the warning.@ But running won't change a damn thing.@ If they're coming anyway, I'll meet them in my own yard.@ You don't owe me any favors, and besides[line=3]"@
+`It's been a while since I went hunting. Kiri narrowed his eyes.@
+`"Kiri.@ Didn't you leave so you could wash your hands of that work?@ You knew there was no need for assassins in this day and age. That's why you forced the issue, isn't it?@ Then[line=3]"@
+`"Ha. Spare me the sermon.@ I come here to get patched up and I have to listen to all this?@ Less talking, more doctoring, you quack.@ First time doing guard work in ages and I go and mess up my shoulder."
+\
+`"...I don't understand you.@ Here you've washed your hands of the work, or so I thought, and someone's after you. Meanwhile you go and take a job guarding the Tohzaki.@
+`No, that's precisely it. You can't do things by halves and then be surprised when some fool decides the Nanaya are a problem again."@
+`"What was I supposed to do? We've had ties with the Tohzaki since the last generation.@ And if there's one thing they've got, it's money. Wasn't a bad job."@
+`"Hmph.@ I thought having a child would settle you down, but you're the same as ever.@ Someone told me you doted on the boy. I'm beginning to wonder."@
+`"[line=3]You talk too much.@ Get it over with."@
+`Kiri shut his mouth after that. The doctor set to work without a word.
+\
+`Then, without warning—@
+`"Hey, old man."@
+`The assassin they'd once feared as a demon god sounded extraordinarily calm.
+\
+`"Life's a funny thing. It has a way of working itself out."@
+`"Is it now?@ What makes you say that?"@
+`"Nothing.@ Just saying."@
+`Kiri murmured the words, then closed his mouth.@
+br
+`[line=4]Six years earlier.@
+`As head of the Nanaya, he'd fathered an heir.@
+`The Nanaya changed generations early to keep their skill as assassins from declining.@
+`By the time a parent's body began to fail, the child would be grown and the Nanaya would pass into new hands.@
+`His older brother and younger sister already had children. The children were being trained to stand a chance of leading the clan one day.@
+`Kiri had waited a long time by comparison.
+\
+`He hadn't had children for the simple reason that he saw no need.@
+`His brother's children or his sister's could take over well enough.@
+`All Kiri had ever cared about was how to kill people. A child was something entirely outside his understanding.
+\
+`No, there was something he might have understood.@
+`He'd grown up without ever ceasing to be a child himself.@
+`A man who'd pared away everything a person needed, just to get better at one thing.@ A man who'd never looked at anything he didn't like.@ A child who knew one thing and nothing else.
+\
+`A child like that couldn't raise a child. It hadn't even crossed his mind to try.@
+`To Kiri Nanaya, a child of his own would have been one thing too many.@
+br
+`[line=3]Until he actually laid eyes on his son.
+\
+`He'd thought he wouldn't feel a thing.@
+`He had no need for a son, after all. A son would only get in the way.@
+`He'd take one look and leave the rest to the woman.@
+br
+`[line=4]One look, though, and the world changed.@
+br
+`It felt as if something had dropped into place.@
+`Or had something that had possessed him from birth fallen away?@
+`Whatever it was, the moment he saw that creature, Kiri Nanaya knew his days as an assassin for hire were over.
+\
+`It wasn't that he'd found the child cute. He probably still wouldn't say he had.@
+`He just knew he had to stop. After that, nothing in his life was quite the same.@
+`Until then, he'd known one thing: how to kill people.@
+`Now he was going to try to keep someone alive. If that wasn't a turning point, what was?@
+`Life had a way of working itself out, Kiri had said.@
+`And it was. Everything about keeping someone alive was new to him. All of it was hard.@
+`He'd grown used to killing. The years that followed weren't dull anymore.
+\
+`"Let me ask you this.@ Did you give up the work because you were so fond of the boy?"@
+`"Not a chance.@ I quit for myself."@
+`Yes.@ If a child really was another self,
+`"You didn't want him walking the same road?"@
+`"I wanted to see if he could take a different road from mine."@
+`"I see." The doctor nodded.@
+`The doctor was done. Kiri turned away.
+\
+`"See you.@ If our paths cross again, I'll be counting on you."@
+`The doctor did not answer.@
+`Once Kiri Nanaya was gone, the doctor kept coming back to what he'd said.@
+`"If he could take a different road..."@
+`He'd said he'd done it for himself. Did he know that what he'd just described was a father's love?
+\
+`"[line=3]Idiot.@ Of all the times to start feeling like a human being."@
+`Everything had come too late.@
+`That extraordinary killer had drawn the lot of ordinary human happiness. That was his misfortune.@
+br
+`"You can't do it.@ That's one thing you'll never have."@
+br
+`The doctor was talking to himself now. The laugh came out half a sigh.@
+`The man himself must have known it better than anyone.@
+`He'd accepted that the end would come sooner or later.@
+`He'd stepped off the assassin's road knowing he'd take the clan with him. All of them, even his son.
+\
+`As head of the Nanaya, he could hardly have missed it.@
+`The Nanaya had survived only by staying at the top of their trade.@
+`...The day they fell from that height would be the day their bloodline ended.@
+br
+`This was just the story of that day arriving six years late.
+\
+bg #000000,crossfade,1500
+playstop
+!w1000
+bg "word/kishin_04",crossfade,800
+!w1000
+bg #000000,crossfade,1500
+br
+br
+br
+br
+br
+br
+`[center]And then night fell.
+\
+bg "bg/bg_82b",crossfade,1500
+play "*16"
+`"You can't raise anyone below?"@
+`"[line=3]That's right.@ Our lookout has also seen groups in two places down below.@ About fifty all told. Most likely[line=3]"@
+`"The Tohnos' private troops.@ With that many, they mean to finish every last one of us."@
+`Kiri Nanaya gave an amused smile.@
+`Not a trace of nerves.@
+`An armed force of some fifty men was advancing on the manor, tightening its encirclement as it came.@
+`They were deep in the mountains, and the agents of the organization responsible for this region had been bought by the architect of the attack.@
+`They couldn't call for help. And no one would've come if they had.
+\
+`And there was Kiri, smiling.@
+`Of course. He'd been ready for this from the start.@
+`If anything, for the past few days he'd been wondering what was taking them so long.
+\
+`"The Tohnos, though.@ I don't know that lot.@ When did we get on their bad side?@ Can you think of anything?"@
+`"...No, sir.@ The Tohnos aren't in our jurisdiction.@ They've had an understanding with the order all along, so none of us has touched them."@
+`"Right. Some petty business, then. Ha.@ What sort of fool comes all this way to throw his life away over that?"@
+`"[line=3]Sir.@ Surely you don't mean to go out there?"
+\
+`"Of course I do.@ If you don't crush trouble while it's still sprouting, you won't sleep soundly.@ If the higher-ups intend to look the other way, so much the better.@ No matter how many I kill, they'll be the ones cleaning up afterward."@
+`"...But we will not escape unscathed either.@ These are armed humans, not hybrids.@ As professional killers go, the enemy may be the more thorough side."@
+`"Hmph. True, I can't do much about a stray bullet.@ [line=2]Fine. I'll go ahead and dispose of their leaders.@ My brothers can take care of the scraps."
+\
+`With that, Kiri began to walk.@
+`He knew the shape of this mountain down to every tree. No one needed to report the invaders' route to him.@
+`If he knew the direction from which they had appeared and the place they intended to reach, their path followed naturally.
+\
+`"[line=3]Master."@
+`"What is it?"@
+`"What about your son?@ Give the word and we'll see him out, whatever it costs us[line=3]"@
+`"Don't. You'll only be riddled with bullets.@ If you count as fighting strength, then act like it.@ He isn't even that much yet—he's only a child.@ That makes your lives the priority."@
+`"[line=3]But Shiki is our child."@
+`"Then let him sleep.@ Odd as it sounds, that might be his best chance."@
+`Kiri laughed and left the room, as cheerful as anything.
+\
+bg #000000,lcartain,800
+playstop
+!w1000
+bg "bg/ima_02",crossfade,400
+`Kiri Nanaya went ahead to strike the invaders first.@
+`Kiri had always worked alone. Working with other people was just a nuisance. It threw him off.@
+`On he went through the forest in the dark, knowing it all by heart.@
+`The enemy numbered fifty,@ and they were climbing the mountain trail armed with heavy weapons.
+\
+`"[line=4]Which idiot came up with that?"@
+`Kiri cursed as he wove between the trees.@
+`If they meant to spend that kind of money, they should have come straight down upon the manor from above. Climbing all the way up from below was spectacularly inefficient.@
+`Or did they truly imagine they could move unseen on this mountain?@
+`Here, in the Nanaya forest, where every inch was buried beneath one trap after another.
+\
+bg #000000,lcartain,400
+!w2000
+wave se_34
+bg "bg/bg_80",crossfade,%smooth
+wait 100
+bg #ffffff,crossfade,%smooth
+wait 100
+bg "bg/bg_80",crossfade,%smooth
+wait 100
+bg #ffffff,crossfade,%smooth
+wait 100
+bg "bg/bg_80",crossfade,%smooth
+wave se_36
+wait 100
+bg #ffffff,crossfade,%smooth
+wait 100
+bg "bg/bg_80",crossfade,%smooth
+wait 100
+bg #ffffff,crossfade,%smooth
+wait 100
+bg "bg/bg_80",crossfade,%smooth
+wave se_36
+wait 100
+bg #ffffff,crossfade,%smooth
+wait 100
+bg "bg/bg_80",crossfade,%smooth
+wait 100
+bg #ffffff,crossfade,%smooth
+wait 100
+bg "bg/bg_80",crossfade,%smooth
+wave se_19
+`And then a faint, muffled crack. A clean sound.@
+br
+`An attack out of nowhere. Men found dead before anyone had seen them fall. And then the traps, all at once.@
+`The machine guns answered. A rattle that went on and on, sparks flashing in the dark.@
+br
+`In the confusion they fell away, one and then another.
+\
+`"[line=6]?"@
+`"[line=6]!"@
+`They shouted and moved in no particular order. The chain of command must have broken down.@
+`But they were each good at what they did. They made up their own minds and got out of there.@
+`Then silence.@
+`Only the dead were left in the forest.@
+`Corpses crushed beneath falling trees. Corpses caught in their comrades' fields of fire. Corpses whose necks had been twisted off from behind. Corpses impaled from crown to throat. The dead came in many varieties.
+\
+`"[line=8]"@
+`Kiri waited until he'd seen where every last one of the scattered men had gone. Then he moved.@
+`A little more than ten enemies remained on this side of the mountain.@
+`It wouldn't take Kiri long to hunt them down.
+\
+bg #000000,crossfade,1500
+bg "bg/ima_02",crossfade,800
+`When the last of them was down, Kiri stopped.@
+`Two choices.@
+`Go after the other party. Or go down to take the head of whoever was behind this, probably watching from below.@
+`The other party had probably fanned out around the manor by now.@ There wouldn't be much point in going after them one by one.@
+`Should he leave them to the people at the manor and go after the one in charge? Just as he thought it[line=3]@
+br
+`Kiri Nanaya came face-to-face with another intruder.
+\
+bg #000000,crossfade,1500
+bg "bg/bg_80",crossfade,1500
+waveloop se_01
+`[line=4]A young man. One eye.@
+br
+`No gun, and no sign of any other weapon. He came swaying out between the trees, all by himself.@
+`"[line=8]"@
+`Kiri's pulse kicked up a notch.@
+`No assassination had ever made him so much as raise an eyebrow. One glimpse of this young man and his face went still.
+\
+bg #000000,lshutter,400
+`"[line=4]"@
+`Kiri was out of there in an instant.@
+`In the same motion, he triggered every trap laid there.@
+`A volley of blades.@ Toppling trees.@ Ranks of spears bursting from the earth.@
+`The ground shook. In less than a second, there was no telling that the wreckage had ever been a forest.@
+`None of it had been necessary, though.@
+`The newcomer was never going to be hurt by anything like that.
+\
+bg "bg/bg_80",lshutter,400
+`"Kiri Nanaya?"@
+`He walked out of what was left of the forest and asked it as calmly as anything.@
+`"[line=6]"@
+`Kiri gave no answer. He stared at the young man.@
+`...A current of vermilion, even more vivid than the one he'd seen that day.@
+`The young man was a Kishima.@
+`Descended from people who'd mingled with the oni, not only in blood but in flesh.@ You might call them the Nanaya of the hybrids, a family from whom nothing was wanted but the power to destroy.@
+`The story was that the Kishima always produced someone who went mad. But the bloodline had died out a few years back, or so he'd heard.@
+`No one else had done it. The madman they'd brought into the world had killed every last one of them.
+\
+`The one who'd gone mad was called Kishima[line=3]Kouma, wasn't it?@
+`Not even ten when he turned the tables on the whole demon clan of Kishima.@ He woke the thing sleeping inside him and became a demon without ceasing to be human.@
+br
+`The old traditions called such a being Crimson Red Vermilion.
+\
+`"We've met once before, haven't we, kid?"@
+`Kiri sank into a deep stance and let Kouma enter his range.@
+`"[line=9]"@
+`The young man, Kouma, didn't answer. He just raised an arm.
+\
+br
+br
+br
+br
+br
+br
+`[line=8]In that instant.@
+`[center]The battle began.
+\
+wavestop
+bg #ffffff,crossfade,%smooth
+wait 100
+bg "bg/ima_24b",crossfade,%smooth
+wait 100
+bg #000000,crossfade,%smooth
+`Kiri was a step behind.@
+`One step carried him inside an enemy's guard, where he crushed the neck before the victim knew he had been struck.@
+`He'd taken pride in how no one could touch him at it. One blow from this man, and it literally fell to pieces.
+\
+`Before Kiri Nanaya had taken that first step, Kouma Kishima was already in the air.@
+`A rush of air, and there he was in front of Kiri, thrusting out the arm he'd lifted so casually.@
+`"[line=6]"@
+`Even in his astonishment, Kiri evaded the blow and drove a drumstick through the elbow of the clumsily extended arm.@
+`Kouma shouldn't have been able to use his arm after that.
+\
+`There wasn't a mark on him.@
+`So the man was as hard as steel. Kiri took that in at once and jumped back to make room.@
+br
+`The hand of the one-eyed demon came after him, close as an embrace.
+\
+wave se_13
+bg #ffffff,crossfade,%smooth
+wait 100
+bg "bg/ima_24",crossfade,%smooth
+`Kiri put a great tree at his back.@
+`He drew in Kouma's thrusting arm and escaped it by a hair.@
+`The arm kept going. It hit the tree.@
+`"[line=8]"@
+`Got him, thought Kiri. Get back, he told himself.
+\
+bg #000000,lshutter,400
+`He listened to the second thought.@
+`He made his whole body a spring, trying to put distance between himself and the utterly exposed Kouma.@
+`Just then the tree Kouma Kishima had struck went down.@
+`"Wha[line=8]?"@
+`It was a night of firsts, all right.@
+`Kiri had never cried out in a fight to the death before.
+\
+`Hardly his fault this time.@
+`The trunk was nearly a meter thick. No tree of that size could be felled by a human fist.@
+`And down it went all the same.@
+`Not with the force of the impact, either. The man had crushed the trunk in one hand and brought the great tree down.@
+`There wasn't much use calling that brute strength anymore.
+\
+`"[line=7]"@
+`That one eye shifted.@
+`It caught Kiri trying to get away.@
+`"[line=7]Ha."@
+`Kiri laughed.@
+`Until then he'd laughed at the results of what he'd done. Now, for the first time, the thought of the fight still to come made his mouth curl into the widest grin.
+\
+!w3000
+bg "bg/ima_02",crossfade,800
+`What a time he was having.@
+`Nothing he did left a mark on the Kishima kid,
+`and he couldn't do anything but run.@
+`Not one of the countless traps laid throughout the forest had any effect,
+`and Kiri's weapons could not raise so much as a bruise on Kouma's flesh.@
+br
+`[line=4]Any prospect of victory.@
+`[center]No hope of coming back alive, either. Or next to none.@
+br
+`And what a time he was having.@
+`That was how it felt to Kiri, anyway.
+\
+`Kouma Kishima charged.@
+`Just a charge.@ The speed had startled him at first, but there wasn't much to it once you got used to it.@
+`The man didn't know the first thing about assassination.@
+br
+`That charge like a gust of wind,
+`the arm that came out like the Reaper's scythe,
+`the body like steel that turned away every weapon.@
+`He'd been born with all of it.@
+`The young man called Kouma Kishima had never done a thing you could call training.@
+br
+`Destruction that simple, that primitive. Not a thing it didn't need.
+\
+`"Ha[line=4]ha."@
+`Kiri's mouth contorted in a grin.@
+`Before him swept a demonic arm that would crush his body with the merest touch.@
+`He slipped left past it by a hair and drove his weapon into the exposed left side of his enemy's neck.@
+`Of course that did nothing, either.@
+`Dozens of tries and not a scratch on Kouma's neck.
+\
+`"[line=6]"@
+`Kiri laughed to himself.@
+`Best assassin of his age? He'd tried this many times and couldn't kill one man.@
+`Still, what was there to be ashamed of?@
+`Anyone ordinary would've died forty times over by now.@
+`Without deviating by so much as a millimeter, he struck the identical point again and again while evading a demonic hand that promised instant death.@
+`Who else but Kiri Nanaya could have kept up anything so close to a sickness?
+\
+wave se_13
+bg #ffffff,crossfade,%smooth
+wait 100
+bg "bg/ima_24",crossfade,%smooth
+`Another tree down. How many had it been?@
+`Kouma's hand had crushed the trunk.@
+br
+`Watching it fall, Kiri thought:@
+br
+`If Kiri Nanaya was a demon god who had made a study of killing,
+`then Kouma Kishima was a demon god who had taken breaking as far as it could go.
+\
+`Their powers looked alike. They weren't.@
+`Maybe they had no business being compared. Kiri knew he came out the worse anyway.@
+`Only somebody who had taken death as far as it would go could stand against this demon god.@ Kiri had only studied death. It had never been his to begin with. That height was beyond him.@
+`If anything could stand against him, it was something that, like him, had been broken from birth.
+\
+bg #000000,crossfade,400
+br
+`[line=10]But.@
+wave se_01
+br
+`And that, precisely,
+`the fact that Kiri had not been born with death,!w600
+`was why there was a horizon only he could reach.
+\
+wave se_13
+bg #ffffff,crossfade,%smooth
+wait 100
+bg #9c0120,crossfade,%smooth
+wait 100
+bg #000000,crossfade,%smooth
+wave se_01
+`"[line=6]"@
+`Kouma's hand came at him again. How many times was that now?@
+`Not a thing changed in Kouma Kishima's face.@
+`Killing didn't matter to him one way or the other. Not to the Kiri Nanaya of old, either.@
+`A killer who didn't fear dying and stood in no awe of the person he meant to kill. He gave himself over to the act, and that was all.@
+br
+`[line=4]We've missed out, kid. Both of us.@
+br
+`That was what Kiri thought. He swallowed the laugh and got ready for his last blow.
+\
+bg "bg/ima_25a",crossfade,400
+wave se_01
+`They really had missed out.@
+wave se_01
+`He'd never known it could feel this awful to fight to the death.@
+wave se_01
+`Fear enough to turn your heart over.@
+wave se_01
+`That sick rush of wondering whether your next blow would be enough.@
+wave se_01
+`And right in the middle of it, your mind going white until you didn't care about a thing.@
+wave se_01
+`He felt like throwing up. It was hard to keep from laughing.@
+waveloop se_02
+`...Ah, he'd missed out. He really had.@
+`Never mind the form it took. It was as simple as one life coming up against another.@
+`When else could he ever have felt so sure he was alive[line=4]!
+\
+bg "bg/ima_25b",crossfade,400
+`That demonic arm again.@
+`Once again Kiri evaded it by a hair, but this time he circled to the right.@
+`"[line=8]"@
+`Something shifted in Kouma Kishima's one eye.@
+`Like Kiri Nanaya, he felt for the first time that he himself might die.
+\
+bg #ffffff,notrans,0
+`Kiri had evaded obsessively to the left throughout the battle. Kouma could not follow the target now slipping past him on the right.@
+`And besides.@
+`With his right eye destroyed, this side was his absolute blind spot.
+\
+`The weapon in motion.@
+`With every ounce of his strength, Kiri drove it into Kouma's neck.@
+`Not on the left, where he'd struck so many times. On the right.@
+`Exactly across from the spot on the left. Perfect symmetry.
+\
+bg "bg/bg_81a",crossfade,400
+wave se_19
+quakey 2,100
+br
+`[line=3]Why he'd taken the child's eye the instant he saw him.@
+br
+`This was why.@
+`Even back then,@
+`he'd known on sight he was no match for the monster called Kouma Kishima. Just that once, for a reason of his own, he'd given himself a chance.@
+`If he ever had to fight that monster,@ far in the future, perhaps this one blow could decide it.
+\
+`"[line=7]You..."@
+`Kouma's voice was dry as a dead man's.@
+`"[line=7]Tch."@
+`Kiri was the one who clicked his tongue.@
+`The laugh he'd been swallowing died in him.@
+`His weapon had sunk almost a centimeter into his enemy's neck.@ The force of the impact must surely have carried through to the left side.@
+`All that damage should have broken Kouma Kishima's neck.@
+`"[line=8]What... are you?"@
+`Then why@ was Kouma Kishima still speaking?
+\
+quakex 4,100
+`And then Kiri hit a tree.@
+`Kouma seized him around the waist in one hand and threw him bodily through the air.@
+`The grip crushed Kiri Nanaya's abdomen. Only his upper body remained to slide down the trunk.@
+`In the next instant,@
+bg "bg/ima_12",crossfade,400
+`Kouma Kishima rushed the tree and pulverized Kiri Nanaya's face.
+\
+bg #000000,crossfade,800
+`...If anything had defeated Kiri Nanaya, it was the life he'd lived.@
+`Kiri Nanaya was no homicidal maniac. He was an assassin.@
+`That was why he'd stopped at one eye.@
+`He'd sensed that thing would become a deadly enemy one day. Still, he hadn't killed the child.@
+br
+`That was the simplest reason Kouma Kishima was alive and Kiri Nanaya was dead.
+\
+!w4000
+monocro #ff0000
+bg "bg/bg_81a",crossfade,1500
+play "*15"
+`Kouma Kishima put a hand to his neck slowly.@
+`A dull ache.@
+`Kouma didn't know what it was.@
+`He'd grown up without ever knowing pain.@
+`So he didn't know, either, that if it had hurt just a little more his head would have come off.
+\
+`"A[line=5]h."@
+`His heart jumped.@
+`Some command he couldn't identify went racing through him.@
+`His fingers shook. His eye wouldn't focus.@
+`For the first time, he thought about every breath as he took it. Then he looked down at the body before him.@
+`"A[line=8]"@
+`His heart beat again.@
+`His body was hot, like it belonged to somebody else.@
+br
+`It felt like a dream, Kouma thought.
+\
+`Only it wasn't.@
+`He'd finally woken up from the dream.@
+`Just as Kiri Nanaya had six years before.@ Kiri had lost his reason when he harmed the child who would kill him, the first time he'd done such a thing for a reason of his own.@
+`A haze had lifted, that was all. The haze around the muddled self to whom everything had seemed empty and pointless.@
+`But he couldn't make out what was happening to him.@
+`Suppose he did nothing and the haze came back? Suppose he turned into that empty self again? He couldn't bear it.
+\
+`[line=3]Hot.@
+br
+`But the heat felt good.@
+`Being alive. Breathing. This was what it meant.@
+`He'd had his first taste of it when he killed that man.@
+`And so[line=4]
+br
+`And so he thought if he did it again, and kept doing it, the heat would last.
+\
+`"[line=8]H."@
+`A sound came out of the monster's mouth.@
+`The monster set off through the Nanaya forest.@
+br
+br
+br
+br
+br
+textcolor #ff0000
+`[line=7]He'd lost all restraint.
+\
+textcolor #ffffff
+playstop
+bg #000000,crossfade,1500
+monocro off
+!w5000
+bg "bg/ima_02",crossfade,1500
+play "*17"
+br
+br
+br
+br
+br
+br
+`[line=4]They screamed like reed warblers.
+\
+`The moon far away.@
+`The forest still.@
+`I went on walking through the dark. There was no one there.
+\
+`In a black field I came upon an oni.@
+`The ground was sizzling. Where the grass had been, there was nothing but waste.@
+`Vermilion, like the ground was covered with snakeberries. Red as blood as far as I could see.
+\
+`And there stood a demon, all vermilion.@
+`It wavered like a mirage. Maybe that's why it didn't scare me much.@
+`I looked up, not thinking much of anything. It looked like it was SMILING.@
+`Only it didn't look very happy. Maybe it didn't know how to smile.
+\
+`"Are you one of the Nanaya?"@
+`It was SMILING as it spoke.@
+`I nodded. Uh-huh. I asked if it knew my father.@
+`The oni twisted its mouth into a bigger smile.
+`"You'll meet him someday."@
+`It narrowed its red eye and said it under its breath. Then it disappeared as if the grass had swallowed it.
+\
+`...Someone's calling from far away.@
+`It's scary being alone. I have to go farther into the forest.@
+`On the other side of the veil of trees, the noise goes on and on, like a festival.@
+br
+`Shiki Nanaya walks deeper into the forest.
+\
+bg #000000,crossfade,1500
+bg "bg/ima_01",crossfade,1500
+`Here the curtain comes down on the story.@
+`An old story that no one remembers anymore. So there's no one who knows how it all turned out.@
+`If anything knows, it's probably that thing alone.
+\
+br
+br
+br
+br
+br
+`[line=4]A blue moon overhead.@
+br
+`This is where the story begins.
+\
+bg #000000,crossfade,1500
+playstop
+!w2000

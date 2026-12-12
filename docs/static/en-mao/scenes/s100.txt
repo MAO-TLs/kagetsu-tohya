@@ -1,0 +1,138 @@
+monocro off
+wavestop
+bg "bg/bg_36a",notrans,0
+`It had not been long since we parted in the sitting room.@
+`Even if she'd dropped off right away, she'd only just be asleep.
+\
+`"[line=8]Heh."@
+`Sooo, this was my chance to get a look at Akiha half asleep.@
+`"Hey, Akihaaa!@ It's morning! No going back to bed!"@
+`I threw open the bedroom door. Here we go!
+\
+bg #000000,crossfade,800
+!w1000
+play "*4"
+bg "event/yume_e02",bshutter,1500
+`"[line=8]What?"@
+!w2000
+`The door flew open. I think we both said it at exactly the same time.@
+`"[line=9]"@
+`"[line=9]"@
+`A few seconds went by.@ Neither of us so much as twitched. We might've turned to stone.@
+`...I knew I'd done something awful.@
+`Akiha must've known something awful was happening to her, too.
+\
+`I think we'd just missed our chance to yell. Neither of us had managed it in time.@
+`The second one of us made a sound, something awful would start.@ Nobody wanted awful. So for the time being, neither of us was about to do anything.
+\
+`...Not that coolly assessing the situation was going to help.
+\
+`"[line=8]Bro..."@
+`Akiha's lips trembled around the word "Brother."@
+`She was red to the tips of her ears. I don't think I'd ever seen her so flustered.@
+`"[line=9]"@
+`Hm. Wasn't that our school's uniform?@
+`Ah, that explained it.@ She'd had one of our uniforms sent over. She didn't mean to wear it to school, but she wanted to try it on once.@
+`...Aw, I missed it.@ A minute later and I'd have gotten to see Akiha, blazer edition.
+\
+`"[line=4]Bro... ther, what are you[line=4]"@
+`What are you doing, was what she seemed to be trying to say.@
+`Her mind was still stuck. She didn't seem to realize she was standing there in her underwear.@
+`"[line=9]"@
+`And for my part, I barely noticed the pale skin, the soft curves, the slight shoulders. Nothing like that really registered.@
+`No, just one thing kept going through my head.
+\
+br
+br
+br
+br
+br
+br
+`"Akiha.@ You're as flat as ever."@
+`Well, that really was the first thing that struck me.
+\
+`"Y-you're the WORST!"@
+`Snap.@ As if some very fine thread had just broken.
+\
+wave se_22
+quakey 2,250
+bg #000000,bscroll,800
+playstop
+`There was a bang, and the floor vanished beneath me.@
+`Down I went, with a whistle.@
+`"Wh-when did you install a trap like thiiiiis!?"@
+`Headfirst into the abyss.@
+`Wasn't this a bit much, even for peeping?
+\
+`"Idiot! Go die[line=4]!"@
+`Her voice came from Akiha's room, now far above my head.@
+`Whoa. We'd skipped the trial and gone straight to what was looking a lot like an execution.
+\
+!w3000
+bg "bg/cmo_14",crossfade,1500
+play "*15"
+`[line=4]And that's how I ended up in the dungeon.
+\
+`"Ow, owowowow............"@
+`I must've landed hard on my lower back. My whole body creaked when I stood up.@
+`"Damn it. This really is a dungeon..."@
+`Clink. I wiped the sweat off my forehead.@
+`Wait. Clink...?@
+`"Wait—waaaaaah!@ M-my hands and feet are chained up!"@
+`Well, that was thorough.@
+`And if Kohaku was going to be that thorough, did that mean she was actually serious?
+\
+`"Ugh. Cold..."@
+`Shivering, I wrapped my arms around myself.@
+`Clink again. That sound alone was enough to get a guy down.@
+`"This isn't funny. One day in a place like this and I'd lose my mind."@
+`I grabbed a rock and banged it against the bars. ...@What were they made of, some superalloy? The rock broke like nothing.@
+`"Mmm. This is a problem."@
+`Still, hadn't someone once sung that basements were comforting?@ ...Hm. If anything, that song might as well be SHIKI's theme.
+\
+`"[line=4]Wait. This is happening to me.@ If I'm not out by sundown, I'm in real trouble."@
+`I looked around for a stone that might serve in place of my knife.@
+`I found one easily.@
+`"[line=4]Huh?"@
+`What exactly had I meant to do with it once I found it?@
+`You couldn't cut through bars with a rock.@ Why had I been so sure I could do it that easily?
+\
+`"Hee hee. No, Shiki.@ You mustn't remember such dangerous things."@
+`Footsteps rang against the stairs as someone descended.@
+`"K-Kohaku!?"@
+`"That's me. Sorry for the wait.@ Just a second and I'll have you out."@
+`With a rusty groan, the cell door opened.@
+`...Thank goodness.@ A nasty joke, but at least it was only a joke... Wait. Wait a minute!
+\
+bg "event/yume_e14",crossfade,1500
+`"K-Kohaku, what are you holding!?"@
+`"What does it look like?@ Time for your shot. Believe me, it pains me to do this.@ But you won't learn your lesson, Shiki, so I'm going to give you a little something to help you behave."@
+`"Liar!@ That's a total lie!@ You're having the time of your life!"@
+`"Oh, no, no.@ I don't like pain, you know."@
+`"Idiot! Everyone hates pain!"@
+`The demon in the apron came closer, all smiles. ...@No, the demon who'd taken her apron off.
+\
+`"All right, I understand!@ I won't leave any dinner on my plate again!@ I'll eat out less, too!@ I'll even start getting up early!"@
+`"Hee hee. You're not getting out of it that easily, Shiki.@ Now hold still and it won't hurt. Let's get this over with, shall we?"@
+`"W-w-wait! How about this?@ You've got a point, Kohaku.@ You really do. Just please, only use one of them!"@
+`"Oh, don't worry about that.@ The other one's a spare in case I miss the first time."@
+`Smiling brightly, Kohaku drove the syringe into my arm.
+\
+bg #ffffff,notrans,0
+bg "event/yume_e14",crossfade,400
+!w1000
+bg #000000,crossfade,1500
+`"Can you hear me, Shiki?@ Listen. This is your room now.@ So please don't even think about leaving.@
+`...That's right. As long as you do that, I won't have to be rough.@ I'll keep you as my pet, and I'll be so gentle with you, you won't be able to think at all[line=4]"@
+`Kohaku chuckled softly.
+\
+br
+br
+br
+br
+br
+br
+`...Ugh. I've had plenty of bad endings, but this one takes the cake...
+\
+playstop
+!w3000

@@ -1,0 +1,59 @@
+play "*14"
+bg "bg/bg_06a",notrans,0
+ld r,"tachi/tiel_t04",notrans,0
+`"The Expert course, then."@
+`This game has a rather troublesome system. You play the same day over, collect points here and there, and what happens that day changes according to the points you've picked up.@
+`It's awfully hard to tell what you picked up where, or what it changed. I expect a lot of screaming and crying this time."
+\
+ld l,"tachi/ark_t31a",tshutter,400
+`"Right, meow.@ So is it true the game's got three stages, Professor Ciel?"@
+`"Yes, that is correct."@
+`Twilight Glass Moon is more or less divided into three stages.@
+`"You might call them the Introduction, Development, and Truth stages."@
+`And you[line=3]are still in the Introduction."
+\
+ld l,"tachi/ark_t30",crossfade,400
+`"Huh.@ So how do you get past the Introduction stage?"@
+`Well, there are a few things you have to do first.@
+`Here are the big ones:
+`1. Meet the black cat in different places.
+`2. Try spending the day different ways.
+`3. Go out of town once in a while.
+`4. Sometimes, walk around town on your own.
+`Four steps. That's what you need."
+\
+ld l,"tachi/neko_t01a",crossfade,400
+`"I understand one and two, but what do three and four mean?"@
+`"Out of town means the next town over.@ And for number four, stay in town until the day ends.@ Nothing will happen if you haven't seen 'The End of the World,' though."
+\
+ld l,"tachi/ark_t31a",crossfade,400
+`"...Mrrr.@ Having the same places change with your points makes this game such a pain in the tail, meow."@
+`"Exactly.@ Points are your worst enemy.@ Besides the ones that move the story along, there are points that turn on all sorts of extras.@
+`"For example, suppose you acquire the keyword 'school festival' somewhere[line=3]"@
+ld l,"tachi/ark_t30",crossfade,400
+`"Does Professor Ciel's house explode?"
+\
+`"Of course it doesn't!@ The school part of the day might turn into the school festival!"@
+ld l,"tachi/ark_t31a",crossfade,400
+`"Tch. No imagination, meow."@
+`"Naturally.@ Please don't come to a lesson expecting plot twists.@
+`That's all you need for now. Enjoy Twilight Glass Moon, everyone!@ I'll see you once you've finished 'The Moon, the Cat, and a Walk at Night.' That ends the first stage."
+\
+bg #000000,crossfade,1500
+playstop
+!w1000
+play "*6"
+bg "bg/bg_88",crossfade,800
+ld c,"tachi/osiete_b",tshutter,800
+!w1500
+cl c,tshutter,800
+bg #000000,crossfade,800
+playstop
+ld c,"tachi/ark_t30",lshutter,800
+`"All right! Out of nowhere, it's Professor Arcueid's Quick Tip!@
+`Here's my pick: the tea room at lunch.@ Go to school like a good boy in the morning, then head for the tea room. You'll see me do all sorts of cool stuff, meow."
+\
+wave se_33
+quakey 3,100
+cl c,bscroll,400
+!w2000

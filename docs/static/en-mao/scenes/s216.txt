@@ -1,0 +1,40 @@
+monocro off
+wavestop
+bg "bg/bg_18a",notrans,0
+play "*14"
+`...School, I guess. If there was anything I wanted to ask her about, it was school.@
+`The festival was coming up, and there was one other big problem I'd forgotten.@ ...Not a good one. I'd rather have left it forgotten.
+\
+`"...I remember now.@ It's about school, Ciel..."@
+ld c,"tachi/cel_t03",crossfade,400
+`"Yes?@ Why so formal all of a sudden?"@
+`"Well,@ have you heard anything in the teachers' lounge about Tohno missing his finals and having to take make-up classes?@ Or anything from the guidance office about his grades slipping, or how often he's been late?"@
+`...Ugh. Was my voice getting quieter?@
+ld c,"tachi/cel_t05",crossfade,400
+`And there was Ciel with that wicked little grin! She knew something!
+\
+`"Ugh... So they're really going to make me take make-up classes?"@
+ld c,"tachi/cel_t01a",crossfade,400
+`"Well, I have heard something.@ Something about you being in trouble if you don't average over ninety on the quizzes after the festival."@
+`"O-Ow, ow, ow, ow..."@
+`Make-up classes, at a prep school of all places. This was brutal.@
+`I had never particularly disliked studying, but this might finally make me hate it.@
+`"...Ugh.@ Ninety's a tall order.@ Guess it's make-up classes for me."
+\
+`God, what a miserable prospect.@
+`Why did I have to spend my days off in one-on-one lessons?@
+`"I wish you were my homeroom teacher,@ Ciel.@ Then I'd take studying seriously."@
+ld c,"tachi/cel_t02",crossfade,400
+`"Oh?@ You wouldn't be upset if I were your teacher, Tohno?"@
+`For some reason, Ciel sounded unusually excited.@
+`"Of course I wouldn't.@ I'd be thrilled.@ Yeah, if you were my teacher, I wouldn't have a thing to complain about."@
+`I collapsed face-first onto the table and went right on complaining.
+\
+bg #000000,crossfade,1500
+bg "bg/bg_16b",crossfade,1500
+`And so the relaxed evening with Ciel passed.@
+`When it was time to head back to the mansion, I said the usual "See you tomorrow" and left Ciel's apartment.
+\
+bg #000000,lcartain,1500
+playstop
+!w2000

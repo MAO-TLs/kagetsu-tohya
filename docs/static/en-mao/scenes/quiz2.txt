@@ -1,0 +1,43 @@
+bg #000000,notrans,0
+play "*3"
+mov %answer_point,0
+ld c,"tachi/koha_nt02",notrans,0
+`"This round is all about the original Tsukihime.@ Let's see... If you've played it to death or you own the Tsukihime Reader, you might make it through without breaking a sweat."@
+`The Kohaku lookalike sounds disappointed.@
+`...What's the Reader, anyway?
+\
+play "*6"
+`"And now, question one!"
+\
+prompt %answer,`"What color are Arcueid's Mystic Eyes when she gets serious?"`,`1. Red.`,0,`2. Blue.`,0,`3. Gold.`,1,`4. All the colors of the rainbow.`,0
+add %answer_point,%answer
+prompt %answer,`"Question two: your classmate Arihiko Inui is quite the troublemaker. What's his hobby?"`,`1. Making ramen.`,0,`2. Running away on a peak-season package tour.`,0,`3. Running away on an off-season package tour.`,1,`4. Taking the easy way through life.`,0
+add %answer_point,%answer
+prompt %answer,`"Question three: Ciel's a woman of mystery. What color is her umbrella?"`,`1. Blue.`,0,`2. Red.`,1,`3. Green.`,0,`4. Silver.`,0,`5. Black.`,0
+add %answer_point,%answer
+prompt %answer,`"Question four: what is the name of the academy Lady Akiha attends?"`,`1. Asazono Girls' Academy.`,0,`2. Reien Girls' Academy.`,0,`3. Asagami Girls' Academy.`,1
+add %answer_point,%answer
+`"Question five, the halfway mark!"
+\
+prompt %answer,`"Which one of these can summon animals?"`,`1. Nero.`,1,`2. Roa.`,0,`3. SHIKI.`,0
+add %answer_point,%answer
+`"Question six. You'll think you know this one, right up until you try to answer it."
+\
+prompt %answer,`"On which day does Shiki always, always collapse?"`,`1. The sixth day.`,0,`2. The seventh day.`,0,`3. The eighth day.`,1,`4. The ninth day.`,0
+add %answer_point,%answer
+`"Question seven is a kanji question."
+\
+prompt %answer,`"It's a terribly unfair reading, but how do you pronounce the characters for 'SA / AGE / HEAD'?"`,`1. Sarekobe.`,1,`2. Satoshizu.`,0,`3. Saremanju.`,0
+add %answer_point,%answer
+`"Question eight is all about you, Shiki."
+\
+prompt %answer,`"You're Shiki Tohno now. What was your last name before that?"`,`1. Arima (horse).`,0,`2. Ryogi.`,0,`3. Kishima.`,0,`4. Fujou.`,0,`5. Arima (interval).`,1
+add %answer_point,%answer
+`"Just about at the end now!"
+\
+prompt %answer,`"Let's see what you remember. Which of the animals Professor Nero summons never appears in the main story?"`,`1. A bear.`,0,`2. A wolf.`,1,`3. A crocodile.`,0
+add %answer_point,%answer
+`"And now for the grand finale!"
+\
+prompt %answer,`[line=4]Now then, who am I?`,`1. The ever-lovely Kohaku.`,1,`2. The ever-gloomy little Hisui.`,0,`3. A spider.`,0,`4. Brainwashing Detective.`,0,`5. Broom Girl Magical Amber.`,1
+add %answer_point,%answer

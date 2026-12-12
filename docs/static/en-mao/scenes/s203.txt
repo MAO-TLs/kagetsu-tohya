@@ -1,0 +1,37 @@
+monocro off
+wavestop
+bg "bg/bg_15a",notrans,0
+play "*5"
+`I couldn't stop thinking about the black cat.@
+`For one thing, this was the first I had heard of Arcueid owning a cat.@
+`"Hey, Arcueid.@ Is that black cat yours?"@
+ld c,"tachi/ark_t01b",crossfade,400
+`"The black cat?@ You mean Len? I suppose Len is my cat, technically..."
+\
+ld c,"tachi/ark_t11",crossfade,400
+`"That's odd.@ I told you about her before.@ You know Len, Shiki.@ She's the dream demon I sent you to thank you for taking down Nrvnqsr."@
+`"[line=8]A dream demon?"@
+ld c,"tachi/ark_t01a",crossfade,400
+`"That's right.@ I took her in as a familiar, but I don't need one. I just let her go where she likes.@
+`A magus made her to be a familiar. She doesn't act on her own wishes.@ I told you she wouldn't hurt anybody if you left her alone. Don't you remember?"@
+`"No, I don't.@ Did we really talk about this?"
+\
+ld c,"tachi/ark_t02",crossfade,400
+`"I did.@ Remember Ainnash, one of the oldest Dead Apostles? A magus helped me bring it down. If they broke Ainnash's Reality Marble for me, I agreed to take Len in.@
+`...Though she was asleep along with me, so she's only been active as a familiar for the past year."@
+`"...I see.@ Then you and Len aren't very close."@
+ld c,"tachi/ark_t06",crossfade,400
+`"A familiar's a familiar.@ Master and servant, that's all it is, right?"
+\
+ld c,"tachi/ark_t03",crossfade,400
+`"Then again, I don't have a contract with Len, so maybe it's not even that.@ I'm looking after her because I agreed to. It's not like I'm weak enough to need a familiar."@
+cl a,crossfade,400
+`That was the last we said about the black cat. About Len.@
+`I stayed with Arcueid until it was time to head back to the mansion.
+\
+bg #000000,crossfade,1500
+`Through all those hours,@
+`even while we talked, I kept thinking about the way the cat had looked off into the distance.
+\
+playstop
+!w2000

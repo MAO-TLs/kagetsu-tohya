@@ -1,0 +1,8 @@
+monocro off
+wavestop
+bg "bg/bg_32b",lcartain,1500
+`I took the hill back up to the mansion.@
+`Still time before dinner. I'd go back to my room and take a breather.
+\
+bg #000000,lcartain,1500
+!w1000

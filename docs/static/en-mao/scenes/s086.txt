@@ -1,0 +1,18 @@
+monocro off
+wavestop
+play "*13"
+bg "bg/bg_40a",notrans,0
+`No school today. I'd stay at the mansion and take it easy.
+\
+`"I'll have breakfast first, then make an appearance at morning tea.@ After that, I'll play it by ear."@
+ld c,"tachi/his_t16",crossfade,400
+`"Very well.@ I'll be waiting in the dining room."@
+cl a,lshutter,400
+`Hisui bowed and left the room.@
+`Once she'd gone, I said, "Right!" and sprang out of bed.@
+`Pale sunlight streamed through the window.@
+`An early fall morning, clear and breezy. I couldn't have asked for nicer weather.
+\
+bg #000000,crossfade,1500
+playstop
+!w1000

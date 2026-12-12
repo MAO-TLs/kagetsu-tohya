@@ -1,0 +1,27 @@
+monocro off
+wavestop
+bg "bg/bg_27a",notrans,0
+`Akira seemed to have plans. This was probably where we ought to say goodbye[line=4]
+\
+play "*4"
+ld l,"tachi/souka_t05",crossfade,400
+`"Akira."@
+`An@ unfamiliar boy called out to her.@
+ld r,"tachi/seo_t01",crossfade,400
+`"Ah—there you are! You waited for me!?"@
+`"Of course.@ I'm looking after you. I don't just let you wander out of my sight."@
+`The boy gave me a look.
+\
+`"Come on.@ Being there an hour before curtain is basic manners."@
+ld r,"tachi/seo_t02",crossfade,400
+`"Oh, right.@ I'll call you, Shiki.@ Say hello to Akiha for me."@
+`Akira gave me a small bow, then followed the unfamiliar boy away.@
+ld l,"tachi/souka_t02",crossfade,400
+`"........................"@
+cl a,crossfade,400
+`Just before he left,@
+`the boy looked at me as if he meant something by it. Then he turned away.
+\
+bg #000000,crossfade,1500
+playstop
+!w1000

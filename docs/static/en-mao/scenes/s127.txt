@@ -1,0 +1,21 @@
+monocro off
+wavestop
+bg "bg/bg_69",notrans,0
+play "*14"
+`".....................Nothing."@
+`Of course not.@ If even Kohaku didn't know where the keys were, why would I?@
+`"Is something wrong?@ You look rather troubled."@
+`"Oh, no... I just felt like I knew where the keys were.@ But I can't remember, so that doesn't do us much good."@
+`I scratched my cheek.@
+`Kohaku listened to my nonsense with obvious delight.
+\
+ld c,"tachi/koha_t15",crossfade,400
+`"No, I think you do know, Shiki.@ Oh, when you open it, will you let me be there?@ I have a feeling there's something in there that matters a great deal to me."@
+`"Uh... All right.@ Just don't get your hopes up."@
+`"Yes. It's a promise, Shiki!"@
+`Kohaku clapped her hands together in delight.@
+`...Well, now I couldn't let her down.@ I didn't have the faintest idea where to look, but I'd have to find those two keys somehow[line=4]
+\
+bg #000000,lcartain,1500
+playstop
+!w2000

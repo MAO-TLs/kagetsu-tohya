@@ -1,0 +1,15 @@
+monocro off
+wavestop
+bg #000000,tshutter,1500
+play "*4"
+bg "bg/bg_33a",tshutter,1500
+`I searched all over the mansion for Hisui, but she was nowhere to be found.@
+`"...That's strange.@ I checked everywhere Hisui was likely to be."@
+`She wasn't in the guest room, the storeroom, the study, the halls, or even the attic.@
+`Maybe she'd been sent out on some errand in Kohaku's place.@
+`"Can't be helped.@ I'll just relax in my room."@
+`My shoulders slumped. Back to my room, then.
+\
+bg #000000,lcartain,1500
+playstop
+!w1000

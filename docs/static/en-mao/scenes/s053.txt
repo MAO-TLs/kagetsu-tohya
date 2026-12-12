@@ -1,0 +1,75 @@
+playstop
+monocro off
+wavestop
+bg "bg/bg_22b",crossfade,1500
+play "*10"
+`I climbed the hill.@
+`Maybe it was the lack of people, but I felt the warmth go out of things all at once.@
+`I remembered my day at school as if it had happened to someone else.@
+`Some cold part of me stood back and watched. Maybe a perfectly ordinary day was really so far away I couldn't reach it.
+\
+bg "bg/ima_07",crossfade,800
+`Long ago, a circus came to the next town over.@
+`I was a child then.@
+`I begged to go, but my parents would not allow it.@
+`That evening, around the time the circus started, I sat in my room with my arms around my knees and watched the clock.@
+`Once darkness fell, I gathered the kind of courage it would take to set out for the end of the world and ran out of the house alone.
+\
+`A road at night.@
+`I was only a kid, but I kept walking toward the next town.@
+`It was so far. So far I couldn't go back anymore. I cried and kept walking toward the circus.@
+`Hours later, I finally reached it.
+\
+`Late at night by then.@
+`Alone in the vast, deserted lot, I looked up at the enormous circus tent.@
+`The entrance shut tight.@
+`The night sky impossibly far away.@
+`The great tent rising under the floodlights.@
+`It shone as brightly as a landed UFO, and not another soul was there.
+\
+br
+`[line=4]Oh.@ The show was already over.@
+br
+`But the tent was so big. Just looking up at it still made my heart race.@
+`How much fun it must have been.@
+`I knew nothing was going to happen for me there, but I kept looking up at it for a long, long time.
+\
+bg "bg/bg_22b",crossfade,800
+`I remembered nothing after that.@
+`I couldn't possibly have had the strength to walk home. My parents must have come looking and taken me home.
+\
+`"[line=9]"@
+`An old story.@
+`Back when I thought there'd be a great wall when you got to the next town. I couldn't imagine what world lay beyond it.@
+br
+`[line=4]The warmth was gone.@
+br
+`Maybe it was because nobody was around. For no good reason, I suddenly thought I was all alone.
+\
+bg #000000,crossfade,1500
+playstop
+bg "bg/bg_32b",lcartain,1500
+play "*12"
+`At the top of the hill I came to the mansion.@
+`Hisui was waiting at the gate.@
+ld c,"tachi/his_t17",crossfade,400
+`"Welcome home, Master Shiki.@ Have you been feeling all right?"@
+`"Uh[line=3]I'm home, Hisui.@ I feel fine. What are you doing out here?"@
+ld c,"tachi/his_t19",crossfade,400
+`"I happened to see you approaching, Master Shiki, and thought I should greet you here."@
+`Hisui spoke with a faint smile.
+\
+`"Oh. Well, thank you."@
+`I'd felt so lonely only moments ago that Hisui's smile caught me completely off guard.@
+`Struggling not to blush, I stole another glance at her face.@
+`"Shall we go inside?@ Are Kohaku and Akiha here?"@
+`"Lady Akiha is home as well.@ I think my sister was doing something in the courtyard."@
+`"I see. So everything's as usual."@
+`"Yes." Hisui smiled again, and we went in through the gate together.
+\
+bg #000000,lcartain,1500
+bg "bg/bg_40b",lcartain,1500
+`I set down my bag and took a moment to breathe.@
+`Now, what should I do until dinner?
+\
+playstop

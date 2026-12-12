@@ -1,0 +1,22 @@
+playstop
+monocro off
+wavestop
+bg "bg/bg_40d",crossfade,1500
+br
+br
+br
+br
+br
+br
+`[line=5]And so the long day ended.
+\
+`I lie in bed, staring blankly at the ceiling.@
+`Maybe it's the exhaustion. As soon as I lie down, the sleepiness seeps into every part of me.
+\
+`"[line=5]Before... that."@
+`Right. Before that. There was something I meant to do.@
+`A space that's opened up in my chest.@
+`Words I forgot to say.@
+`Something I have to do.@
+`It was[line=4]
+\

@@ -1,0 +1,30 @@
+monocro off
+wavestop
+bg "bg/bg_01a",notrans,0
+play "*14"
+`All right.@
+`Going straight home would be boring. I'd drop by Ciel's, just for a minute.
+\
+bg #000000,lcartain,1500
+bg "bg/bg_16c",lcartain,1500
+`I reached Ciel's apartment in the residential district.@
+`She was probably still at school, but I thought I'd knock anyway. See what happened.
+\
+bg #000000,tshutter,1500
+`Knock, knock. I rapped on the door.@
+`No answer, and no sign that Ciel was home.@
+`"Missed her after all."@
+`I laughed and tried the doorknob.@
+`Click.@
+`The knob turned, almost as if it weren't locked.
+\
+`"...Not 'almost.' It isn't locked at all."@
+`Her secret life was suspicious enough. A fighting priest, for heaven's sake. And here she was leaving her door unlocked.@
+`"What would you do if a burglar came in, Ciel?"@
+`I let myself get good and indignant at how careless she'd been.
+\
+`And then.@
+`And what, having said all that, do you suppose Shiki Tohno meant to do next?@
+br
+playstop
+!w1000

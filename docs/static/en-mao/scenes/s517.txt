@@ -1,0 +1,24 @@
+monocro off
+wavestop
+bg "bg/bg_15a",notrans,0
+play "*14"
+`"No, I'll pass.@ I was asleep till a minute ago. I couldn't get back to sleep now if I tried."@
+`I quash the temptation and give her an answer she'll buy.@
+`"I see.@ You're right. That wouldn't work."@
+`Arcueid buys it.@ Present her with something that makes sense and she's got no defense.@
+`"Fine, I'll let you off.@ If you can't sleep, there's no point.@ But when I just want to lie here with you, that's different.@ ...You won't talk me out of that so easily."@
+`She sticks out her lip with a little hmph. Then she's asleep, just like that.
+\
+bg #000000,lcartain,1500
+bg "bg/bg_12a",lcartain,800
+`I leave the room without waking her.@
+`The sunlight dazzles me.@
+`The sun's so bright that just standing in it feels good.@
+br
+`"[line=5]Maybe I'll take a walk."@
+br
+`I shake it off. Maybe I'll walk around the park till noon.
+\
+bg #000000,lcartain,1500
+playstop
+!w1000

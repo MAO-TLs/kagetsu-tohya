@@ -1,0 +1,64 @@
+monocro off
+wavestop
+bg "bg/bg_18a",notrans,0
+play "*14"
+`The killer people said was stalking the city.@
+`The vampire killings were over. So why was someone still turning up dead every night?
+\
+`"...It's a little late to be asking you this, Ciel, but what's it been like out there at night?@ They say there's been another string of attacks. Is it the vampires that are still around?"@
+ld c,"tachi/cel_t07a",crossfade,400
+`"[line=4]Um.@ Tohno, what are you talking about?"@
+`"The attacker in town.@ They say several people have already been killed.@ You patrol at night, so I thought you might know the details."@
+cl a,crossfade,400
+`Ciel did not answer. For a long moment, she studied my face with a grave expression.
+\
+ld c,"tachi/cel_t09",crossfade,400
+`"...I haven't heard of any attacks like that, Tohno.@ There are still some of the Dead hiding in the city, but there's no sign they've killed anyone.@
+`I don't mean to dismiss it, but couldn't it just be an ordinary street crime...?"@
+`Ciel sounded apologetic.@
+`"[line=8]"@
+`I didn't know what to say to that.@
+`If that's what Ciel said, and she was out there every night, then the person behind the attacks had to be human.
+\
+`"I see. ...@That's a bad habit. Whenever something terrible happens, I immediately connect it to vampires."@
+ld c,"tachi/cel_t01a",crossfade,400
+`"Who could blame you? You were one of their victims not long ago. You're just a student, Tohno.@ Think of it as rehab. We'll get you used to ordinary life again, a little at a time."@
+`...Rehab for the mind, huh.@ She had a point.@ I'd only make myself miserable if I let those memories keep dragging at me.
+\
+`"...Yes.@ I need to stop reacting so strongly whenever I hear the words 'murder case.'"@
+ld c,"tachi/cel_t08",crossfade,400
+`"Wait. You mean the street attacks are murders?"@
+`"They are.@ It was on the news, and someone mentioned it too, so there can't be any mistake. And besides[line=4]"@
+`And besides[line=4]?@
+ld c,"tachi/cel_t12",crossfade,400
+`"I see.@ That's strange. If the case were that serious, I would at least have heard of it.@ ...Tohno, did you learn about this today?"@
+`"Huh—? No... Was it?@ Maybe it was yesterday."
+\
+bg #000000,crossfade,400
+playstop
+br
+br
+br
+br
+br
+`Answering her made me realize all over again how vague my memory had become.@
+`I couldn't even remember how I knew the things I knew.
+\
+bg "bg/bg_18a",crossfade,400
+play "*4"
+ld c,"tachi/cel_t09",crossfade,400
+`"It sounds dangerous, whatever it is.@ Promise me you won't go out alone at night, Tohno.@ I don't know why, but you do seem to have a knack for running into people and trouble like that."@
+`"Yeah, I know. I learned that the hard way."@
+cl a,crossfade,400
+`I said it half in jest and raised the cup to my lips.@
+`Maybe we'd talked too long. The tea had gone stone cold.
+\
+bg #000000,crossfade,1500
+!w1000
+bg "bg/bg_16b",crossfade,1500
+`And so the relaxed evening with Ciel passed.@
+`When it was time to head back to the mansion, I said the usual "See you tomorrow" and left Ciel's apartment.
+\
+bg #000000,lcartain,1500
+playstop
+!w2000

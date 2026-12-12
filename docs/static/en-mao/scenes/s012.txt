@@ -1,0 +1,80 @@
+playstop
+monocro off
+wavestop
+bg "bg/bg_33a",notrans,0
+`"Arihiko's house[line=5]Wait, why?"@
+`What possessed me to go over to Arihiko's for no reason?@
+`After school, dropping by to kill time would make sense. But why the Inui house first thing in the morning?@
+`"...Well, why not once in a while?"@
+`Life's more interesting when ideas like that come out of nowhere.
+\
+bg #000000,lcartain,1500
+play "*14"
+!w1000
+bg "bg/bg_84",lcartain,1500
+`And here we are: the home of young Arihiko Inui. How exciting. How embarrassing.
+\
+`I pressed the doorbell.@
+`Ding-dong. A few minutes later, the front door creaked open like something out of a haunted house.@
+`"Who."@
+`Showing only half her face around the door, the woman spoke with obvious displeasure.
+\
+`"Good morning, Ichigo.@ Since you're the one at the door, has Arihiko already left?"@
+`"Huh[line=4]?@ That idiot hasn't been home since yesterday[line=4]"@
+`The woman tilted her head with a questioning grunt.@ At last, she stepped out from behind the door.
+\
+ld c,"tachi/ichi_t01",lshutter,800
+`"...Oh. Wondered who it was, but it's only Arima.@ Give me a break. I'm just about to sleep for the first time in three days."@
+`"Sorry for waking you.@ It's been a while, Ichigo."@
+`"Mm.@ Still the same halfway-decent young man, I see."@
+`She breathed out a curl of purple smoke. The smile barely showed on her face.
+\
+`[line=3]This woman was Ichiko Inui.@
+`The surname said it all: she was Arihiko's older sister.@
+`Her occupation was unknown.@ According to Arihiko—
+\
+bg #000000,crossfade,400
+bg "bg/bg_83a",crossfade,1500
+ld c,"tachi/ari_t01",crossfade,400
+`"Hey, Tohno.@ Sorry to interrupt your Monopoly game with Takada, but listen to this."@
+`"Sure. What is it?"@
+`"You know, when I was in elementary school, I thought my sister was a detective."@
+`"Huh.@ So Ichigo wasn't a detective after all.@ That's a little surprising."@
+`"Yeah.@ Then, all through middle school, I thought she was a novelist. That was wrong too."@
+`"Huh. Not a novelist either.@ There goes number two.@ ...So what does she actually do?"
+\
+`"Hmm. Till I graduate, I'm betting she's a pro mahjong player. What do you think?"@
+`"Who knows?@ More importantly, could you quit quietly buying up all my properties?@ I don't think that's how Monopoly works."
+\
+bg #000000,crossfade,800
+!w750
+bg "bg/bg_84",crossfade,400
+`...We did have that conversation, didn't we?@
+`Anyway, what Ichigo did for a living would remain a mystery forever.
+\
+ld c,"tachi/ichi_t01",crossfade,400
+`"So. What brings you by?@ Our idiot get up to something again?"@
+`"No. He's bound to be up to something, but it hasn't done me any harm yet.@ ...I just thought for once we might walk to school together."@
+`"Right.@ Sorry you have to put up with him.@ You're the only one he makes a nuisance of himself with, Arima. Don't get tired of him, okay?"@
+`"Ha. He doesn't give me much chance to get bored.@
+`[line=3]So where is Arihiko?"
+\
+`"Who knows?@ Heard he's been staying at a friend's since yesterday.@ Told him to go to school, so let me know if he skips."@
+`I nodded.@
+`"[line=12]"@
+`Ichigo stared at me for a long moment. Then—@
+`"[line=8]Arima. Shake."@
+`She said it, brief and to the point.@
+`"What?"@
+`My hand went out before I thought about it.@
+`Ichigo tapped a finger against my open palm.
+\
+`"You can have it.@ Come by when I have some time.@ I'll buy you a meal."@
+cl a,lshutter,800
+`With a casual goodbye, Ichigo disappeared behind the door.@
+`"......................"@
+`Left alone, I stared down at my palm.@
+`A bent tube of golden-yellow paint lay in my palm, half used up.
+\
+playstop
+bg #000000,crossfade,1500

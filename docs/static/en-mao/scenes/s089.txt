@@ -1,0 +1,89 @@
+monocro off
+wavestop
+bg "bg/bg_34a",crossfade,1500
+play "*13"
+ld l,"tachi/koha_t02b",crossfade,400
+`"That's why I thought a Burgundy might be best with the scallops in butter."@
+ld r,"tachi/aki_t01b",crossfade,400
+`"I don't think so.@ If we're going with French wine, why not Bordeaux?@ Puligny has too much bite."@
+cl a,crossfade,400
+ld c,"tachi/his_t01",crossfade,400
+`"...Do you think so?@ I believe a red would suit the dish better than a white."@
+cl a,crossfade,400
+ld l,"tachi/koha_t11",crossfade,400
+ld r,"tachi/aki_t16b",crossfade,400
+`"................"@
+`"[line=4]Well, Hisui has a... special palate."@
+cl a,crossfade,400
+`The three of them stared at one another in silence.@
+`It was morning tea, for heaven's sake. Why was the air so tense?
+\
+`"Oh, enough! Who cares?@ Everyone's tastes are different.@ If it tastes good and makes you happy, isn't that all that matters?"@
+ld l,"tachi/koha_t08",notrans,0
+ld c,"tachi/his_t08",notrans,0
+ld r,"tachi/aki_t11b",notrans,0
+!w1000
+cl a,crossfade,400
+`...Right.@ None of them were about to give an inch when it came to seasoning.@ It all sounded like a spell to me. I couldn't have cared less.
+\
+`"Honestly, Akiha.@ You can't cook a proper meal yourself, but you never run out of demands."@
+ld l,"tachi/aki_t10b",crossfade,400
+`"Wh[line=4]! How rude!@ Lately even I have learned a little[line=4]"@
+ld r,"tachi/koha_t04b",crossfade,400
+`"What are you saying, Shiki!@ Lady Akiha doesn't have to set foot in the kitchen.@ She's the head of the Tohno family. What would the rest of the household think?"@
+ld l,"tachi/aki_t16b",crossfade,400
+`"............True.@ Kohaku is quite right."@
+`Akiha made a face, as if she'd been about to say something. She didn't.@
+`She'd probably been about to say she could cook a little by now. Backing Kohaku must have seemed like the better move.
+\
+`...Honestly, her pride was something else.@ I would probably never taste Akiha's cooking until she became good enough to impress Kohaku.
+\
+cl a,crossfade,400
+`"...Never mind.@ How'd we get onto wine anyway?@ Don't tell me you're throwing another party.@ If you're going to spend that much on a bottomless pit like Akiha, I'd rather you gave Kohaku and Hisui a raise."@
+ld l,"tachi/his_t23",crossfade,400
+ld r,"tachi/koha_t17",crossfade,400
+`"......................"@
+`"......................"@
+cl a,crossfade,400
+`They traded some signal I couldn't read. ...@Kohaku and Hisui were getting so good at this they might as well be telepathic.@ I wish they'd use words when the rest of us were in the room.
+\
+ld c,"tachi/aki_t03b",crossfade,400
+`"Don't use me as an excuse because you can't hold your liquor.@ And it's not 'bottomless pit.' It's 'champion drinker,' if you don't mind.@ At least I enjoy what I'm drinking."@
+`"Now, now. The law forbids minors from drinking."@
+ld c,"tachi/aki_t18b",crossfade,400
+`"......@Let me ask you one thing, Brother. Are you making fun of me?"@
+`"Of course not.@ You seemed to have forgotten how old you were. I was only looking out for you.@
+`Anyway, why wine?@ If you're about to announce another party tonight, I'm taking refuge at Arihiko's."
+\
+cl a,crossfade,400
+ld c,"tachi/koha_t05b",crossfade,400
+`"Oh, in that case we would simply invite Inui and hold the party anyway."@
+`Kohaku said it with a sweet smile, as if it were the most natural thing in the world.@
+cl a,crossfade,400
+`"...Please don't.@ Somehow Arcueid and Ciel'll get in on it, and by morning we'll all be sorry."@
+`I had a feeling I'd dreamed just that. Or maybe I hadn't.@
+`I liked that one and wouldn't have minded the full panoramic view. Oh well.
+\
+ld l,"tachi/his_t01",crossfade,400
+`"Nothing like that, Master Shiki.@ The subject came up because the cat in the courtyard seems to drink alcohol."@
+`"...Huh?@ That's news to me.@ A cat has moved into the courtyard?"@
+`"Yes. It seems to have made itself at home these past few days.@ The cats we used to keep all liked alcohol, so I poured a little into a saucer. It seemed quite pleased."@
+ld r,"tachi/koha_t03b",crossfade,400
+`"That's right.@ It seems especially fond of Hisui.@ It runs away whenever Lady Akiha or I approach, though."
+\
+cl a,crossfade,400
+`"...Hm.@ Trust a wild animal to know who's scary just by looking."@
+`I nodded. It all made sense now.@
+ld l,"tachi/aki_t04b",crossfade,400
+`"Oh?@ Brother, precisely what did you mean by that?"@
+ld r,"tachi/koha_t08",crossfade,400
+`"I was about to ask the same thing.@ I can't just let that one go."@
+`The two joined forces and glared at me.
+\
+cl a,crossfade,400
+`"Ah[line=4]No, I mean..."@
+`...I was trapped.@
+`I'd put my foot in it, sure. But why did morning tea always end with Akiha and the others getting the better of me[line=3]?
+\
+bg #000000,crossfade,1500
+playstop

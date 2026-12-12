@@ -1,0 +1,67 @@
+monocro off
+wavestop
+bg "bg/bg_69",notrans,0
+bg "event/yume_e09b",crossfade,1500
+play "*2"
+`"[line=8]Ah."@
+`I hear myself say it.@
+`It's me in that faded picture. Me as a boy, with that girl. No mistaking it.@
+`...Sunlight through the leaves in the courtyard.@
+`A boy and a girl, spending every day together as friends. Nothing like the way things are between us now.@
+`Even then, though, she must have meant something special to me.@
+`There she is, reaching out to little Shiki Tohno,
+`the red-haired girl who always came to drag me outside, with a smile on her face.
+\
+`"[line=9]"@
+`...Every last bit of it takes me back.@
+`Just one old, faded picture.@
+`And the only one that gave all those memories a shape.@
+`"[line=9]Ah."@
+`But was this really what Kohaku wanted?@ If anything, it was the sort of thing I'd have wanted for myself...
+`"[line=4]Kohaku, this[line=3]"@
+`Can I keep it? I swallow the question.
+\
+bg "bg/bg_69",crossfade,1500
+ld c,"tachi/koha_t09b",crossfade,400
+`Kohaku has tears in her eyes. I know what I saw.@
+`"[line=7]!"@
+cl a,crossfade,400
+`Kohaku looks away at once. Then she smiles as though nothing's happened.@
+`"[line=4]Kohaku, um..."@
+ld c,"tachi/koha_t12",crossfade,400
+`"Oh, excuse me.@ My mind wandered for a moment."@
+`"[line=9]"@
+`It doesn't sound a bit like Kohaku. Even I can put it together now.@
+`This faded little picture. It's what she's been looking for all this time.
+\
+`"...Kohaku.@ Could you hold on to this for me?@ I'd only lose it, and I haven't got an album."@
+ld c,"tachi/koha_t13",crossfade,400
+`"Oh... No, I can't.@ This is a picture of you and Hisui, Shiki. One of you ought to keep it.@ It wouldn't be right for me to... to take it."@
+`"I'm only asking you to keep it till I get an album.@ And, uh, don't tell Akiha or Hisui. It's embarrassing.@ ...@Actually, let's keep it between us. For good, if we can."
+\
+ld c,"tachi/koha_t09b",crossfade,400
+`"[line=8]"@
+`Kohaku says nothing.@
+`...I can dress it up all I want. She still might not take it.@
+`To Kohaku, this is one of Hisui's dearest memories.@ I know who it ought to go to.@
+`But it's her dream, too. Every bit as much.@
+`Back when they were children.@
+`She knew it could never happen, but she kept watching Hisui anyway. And there in the picture was the girl she'd always wanted to be.
+\
+`"Kohaku.@ Could you hold on to this for me?"@
+`I hold out the faded picture and ask her again.@
+`"[line=9]"@
+`For a moment, Kohaku looks as though she might cry again. Then—
+ld c,"tachi/koha_t12",crossfade,400
+`"[line=5]Yes.@ I'll take good care of it for you."@
+`She takes it, tentatively, in both hands.@
+`Then she holds the picture to her chest, like something she can hug.
+\
+`"Well, I'll get out of your way.@ I'll come down to the sitting room when it's time for dinner."@
+`"...Yes.@ Thank you, Shiki."
+\
+bg #000000,lcartain,1500
+`I wave to her and go.
+\
+playstop
+!w1000

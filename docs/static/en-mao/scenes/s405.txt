@@ -1,0 +1,52 @@
+monocro off
+wavestop
+bg #ffffff,crossfade,1500
+play "*04"
+bg "bg/bg_51",crossfade,1500
+br
+br
+br
+br
+br
+br
+`[line=8]And so I go on dreaming, never getting tired of it.
+\
+`A peaceful morning.@
+`Gentle sunlight, and a breeze stirring the curtains.@
+`Some fool is fast asleep in this clean white hospital room, without a care in the world. That fool is me.
+\
+br
+br
+br
+br
+br
+br
+`[line=3]...@Look at him, sleeping like nothing happened. Not a clue what he's put me through.
+\
+`I'd like to give him one good whack. But they'd only keep me in here longer if I started hitting myself.@
+`I'll be an adult about it and keep my mouth shut.
+\
+br
+br
+br
+br
+br
+br
+`[line=3]Still, thank God.@ It doesn't look like I'm hurt that bad.
+\
+`The bandage around my head doesn't look like much.@
+`I'd thought I might need stitches, but there's no sign anywhere that they operated. Bet Akiha just made a fuss and got me a private room.
+\
+bg #ffffff,crossfade,1500
+`...So there had never been anything to fear.@
+`Shiki Tohno will wake at any moment.@
+`It wasn't an accident that could have killed him. He wasn't hurt badly enough to die.@
+`So that thing, death with a body, was never my enemy in the first place.@
+br
+`[line=3]And that's exactly what's wrong with this.@
+br
+`Right. That's what doesn't fit.@
+`If nothing serious happened to Shiki Tohno, death should never have taken a body to begin with[line=3]
+\
+playstop
+!w2000

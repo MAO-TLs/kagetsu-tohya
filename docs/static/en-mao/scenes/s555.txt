@@ -1,0 +1,15 @@
+play "*14"
+bg "bg/bg_06a",notrans,0
+ld r,"tachi/tiel_t04",notrans,0
+`"Whaaaaaaaaaat!?@ This game still isn't over!?"@
+`"So cries the despairing player."@
+`Yes, the final trap.@ You've made the contract with Len and it looks like everything's settled.@ Still no credits.
+\
+`The story has one last thing to settle.@
+`Go back and try the thing that@ could be called the start of it all.@
+`That very first thing Shiki went through? It was part of the dream already.@ Len rewrote the second half.@
+`So don't let the rewrite fool you this time. Find out what really happened to Tohno!"
+\
+playstop
+bg #000000,crossfade,1500
+!w1000

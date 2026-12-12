@@ -1,0 +1,143 @@
+monocro off
+wavestop
+bg "bg/bg_46a",notrans,0
+br
+`[line=4]At last!@ Rise up, citizens!@
+br
+`Because this time, I knew I was going to win.@
+`Even God said there was no chance Akiha would come back and yell at me just when I was getting to the good part. Not this time.
+\
+`"[line=8]Heh."@
+`A smile crept across my lips.@
+`I'd get in there. Akiha's diary, Akiha's hobbies, Akiha's weak spots. I'd get the goods on her. ...@None of this said much for me as a big brother, but Shiki Tohno's living conditions weren't going to improve on their own.@
+`"All the mysteries are solved!"@
+`Even I knew I was losing it, but my hand kept turning the knob.
+\
+bg #000000,lcartain,1500
+bg "bg/bg_36a",lcartain,1500
+`"Good morning..."@
+`Not a sound as I turned the knob and opened the door. Not a sound as I closed it, either.@
+`As expected, the room was empty.@
+`As far as I could tell, nobody had seen me slip in.@
+`"All good, Snake. Continue the search."@
+`The instant I pressed my back against the wall—@
+bg "bg/bg_36b",notrans,0
+`The room's power suddenly went out.
+\
+play "*6"
+`"[line=8]!?"@
+`An infrared sensor!? S-seriously!?@
+`"Of course not.@ It's daytime, remember? The lights weren't on in the first place."@
+`Oh. Now that she mentioned it, that was true.@
+`"Right.@ It's just a fixed trap.@ The Tohno Group developed it to capture intruders. Officially, it's the Shiki Motel."@
+`...Right.@ A weapon with a very specific target.
+\
+`"...Got it.@ So what are you doing there, Kohaku?"@
+ld c,"tachi/koha_nt03",crossfade,400
+`"No, that isn't me at all!@ I am order incarnate, guardian of this mansion's peace from the shadows!@
+`The Aproned Devil, the Hypocrite, Broom Girl Magical Amber—call me anything you like!"@
+`She balled up one fist and really put her heart into it.@
+`"............."@
+`There were about three things I wanted to say, but for now I just nodded and resolved never to use that last name.
+\
+`"Now, Shiki, I challenge you!@ The real Shiki wouldn't sneak into his sister's room while she was out.@ You must be an impostor!@ A fake!@ And so, much as it pains me, I shall have to punish you!"@
+`The mysterious figure snapped her broom into position.@
+`...I didn't know why she'd been waiting for me, but she was certainly up for a fight.
+\
+`"...Huh. Okay.@ If Kohaku isn't really Kohaku, that makes this easy."@
+`I lowered my stance and prepared for battle.@
+ld c,"tachi/koha_nt02",crossfade,400
+`"Huh...?@ Shiki, you aren't... serious, are you?"@
+`The mysterious shadow faltered.@
+`Normally I'd have seen the error of my ways and gone home sorry.@
+`But—@
+`When the brakes go, you don't stop till you hit something!
+\
+`"C-come on, Shiki.@ I was only joking."@
+`The mysterious shadow edged backward.@
+`"Just so you know, I've got a screw loose today."@
+`Grinning, I stepped toward her.@
+`"W-wait, Shiki—you're looking at me just like you do when we have sex...!"@
+`The mysterious figure backed all the way to the wall. She seemed to think her virtue was in danger.@
+`"Of course!@ Now that I've gone this far, I'm taking it all the way!"@
+`I sprang at her, laughing at the top of my lungs.
+\
+playstop
+`And then—@
+quakey 2,250
+`Clunk. The floor opened in two beneath me.@
+`"Huh?@ Oh?"@
+`I kicked and flailed, but there was nothing under my feet. What good would it do?@
+`"One guest, right this way!"@
+`Her inexplicably delighted voice echoed above me.@
+`"Whoa, this is way too far to fall, though[line=3]!"@
+bg #000000,bcartain,800
+`Though... though... though... though...@
+`My last scream went echoing down the hole.
+\
+`"You've still got a lot to learn, Shiki.@ In a real fight, you make sure you've already won before you step onto the stage."@
+`Such was her advice as she watched me fall into the abyss.
+\
+!w2000
+bg "bg/cmo_14",crossfade,1500
+play "*4"
+`[line=4]And that's how I ended up in the dungeon.
+\
+`"Ow, owowowow............"@
+`I must've landed hard on my lower back. My whole body creaked when I stood up.@
+`"Damn it. This really is a dungeon..."@
+`Clink. I wiped the sweat off my forehead.@
+`Wait. Clink...?@
+`"Wait—waaaaaah!@ M-my hands and feet are chained up!"@
+`Well, that was thorough.@
+`And if Kohaku was going to be that thorough, did that mean she was actually serious?
+\
+`"Ugh. Cold..."@
+`Shivering, I wrapped my arms around myself.@
+`Clink again. That sound alone was enough to get a guy down.@
+`"This isn't funny. One day in a place like this and I'd lose my mind."@
+`I grabbed a rock and banged it against the bars. ...@What were they made of, some superalloy? The rock broke like nothing.@
+`"Mmm. This is a problem."@
+`Still, hadn't someone once sung that basements were comforting?@ ...Hm. If anything, that song might as well be SHIKI's theme.
+\
+`"[line=4]Wait. This is happening to me.@ If I'm not out by sundown, I'm in real trouble."@
+`I looked around for a stone that might serve in place of my knife.@
+`I found one easily.@
+`"[line=4]Huh?"@
+`What exactly had I meant to do with it once I found it?@
+`You couldn't cut through bars with a rock.@ Why had I been so sure I could do it that easily?
+\
+`"Hee hee. No, Shiki.@ You mustn't remember such dangerous things."@
+`Footsteps rang against the stairs as someone descended.@
+`"K-Kohaku!?"@
+`"That's me. Sorry for the wait.@ Just a second and I'll have you out."@
+`With a rusty groan, the cell door opened.@
+`...Thank goodness.@ A nasty joke, but at least it was only a joke... Wait. Wait a minute!
+\
+play "*15"
+bg "event/yume_e14",tshutter,1500
+`"K-Kohaku, what are you holding!?"@
+`"What does it look like?@ Time for your shot. Believe me, it pains me to do this.@ But you won't learn your lesson, Shiki, so I'm going to give you a little something to help you behave."@
+`"Liar!@ That's a total lie!@ You're having the time of your life!"@
+`"Oh, no, no.@ I don't like pain, you know."@
+`"Idiot! Everyone hates pain!"@
+`The demon in the apron came closer, all smiles. ...@No, the demon who'd taken her apron off.
+\
+`"All right, I understand!@ I won't leave any dinner on my plate again!@ I'll eat out less, too!@ I'll even start getting up early!"@
+`"Hee hee. You're not getting out of it that easily, Shiki.@ Now hold still and it won't hurt. Let's get this over with, shall we?"@
+`"W-w-wait! How about this?@ You've got a point, Kohaku.@ You really do. Just please, only use one of them!"@
+`"Oh, don't worry about that.@ The other one's a spare in case I miss the first time."@
+`Smiling brightly, Kohaku drove the syringe into my arm.
+\
+bg #ffffff,notrans,0
+bg "event/yume_e14",crossfade,400
+!w1000
+bg #000000,crossfade,1500
+`"Can you hear me, Shiki?@ Listen. This is your room now.@ So please don't even think about leaving.@
+`...That's right. As long as you do that, I won't have to be rough.@ I'll keep you as my pet, and I'll be so gentle with you, you won't be able to think at all[line=4]"@
+`Kohaku chuckled softly.
+\
+`...Ugh. I've had plenty of bad endings, but this one takes the cake...
+\
+playstop
+!w2000

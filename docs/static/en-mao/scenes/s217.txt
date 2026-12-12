@@ -1,0 +1,48 @@
+monocro off
+wavestop
+bg "bg/bg_18a",notrans,0
+play "*5"
+`[line=4]Of course I knew what I wanted to ask.@
+`That feeling that something was off, weighing on me ever since I woke up. Yesterday, a blur with no edges.@
+`Right. If I couldn't remember yesterday, I'd ask Ciel. She knew what I'd been doing.
+\
+`"[line=4]Ciel.@ Can I ask you something kind of silly?"@
+ld c,"tachi/cel_t01a",crossfade,400
+`"Of course. What is it, Tohno?"@
+`"What did I do yesterday again?"@
+ld c,"tachi/cel_t07a",crossfade,400
+`"[line=8]What?"@
+`Ciel's expression froze.@
+`...Come to think of it, everybody seemed surprised when I asked them that.
+\
+`"No, I don't mean anything by it. I just wanted to check something, um—"@
+ld c,"tachi/cel_t11",crossfade,400
+`"Huh? Ch-Check? Tohno, what are you saying?@ You're going to make me blush if you ask me like that...!"@
+`And then—@
+`Ciel went red and started squirming and squealing.
+\
+`"...Um, Ciel?@ I was asking about yesterday..."@
+ld c,"tachi/cel_t02",crossfade,400
+`"Yes, it was lovely.@ We hardly ever get a whole day together like that, so I was really happy. ...@And, um, you were sweet to me after you stayed over, too."@
+`"[line=9]"@
+`Th-That's not possible. I stopped myself just in time.@
+cl a,crossfade,400
+`...Take it easy, Shiki.@ You don't remember, so you just have to take her word for it. That's the kind of day it was.
+\
+`If I said, 'I don't remember any of that,' she'd be in her vestments and throwing swords at me before I knew it.@
+ld c,"tachi/cel_t03",crossfade,400
+`"But why did you ask me that, Tohno?@ Is there something you forgot to say?"@
+`Ciel leaned in to look me in the face, blissfully unaware.@
+`"N-No, there's nothing I've forgotten. Nothing.@ So let's not talk about yesterday anymore."@
+cl a,crossfade,400
+`I cut the conversation off and picked up my cup.@
+`I slurped down the hot tea in one go and held out my cup. More, please.
+\
+bg #000000,crossfade,1500
+bg "bg/bg_16b",crossfade,1500
+`And so the relaxed evening with Ciel passed.@
+`When it was time to head back to the mansion, I said the usual "See you tomorrow" and left Ciel's apartment.
+\
+bg #000000,lcartain,1500
+playstop
+!w2000

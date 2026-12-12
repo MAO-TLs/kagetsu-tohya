@@ -1,0 +1,10 @@
+playstop
+monocro off
+wavestop
+wave se_03
+bg "bg/bg_06a",crossfade,1500
+`Homeroom was over.@
+`The days must still be long. The sun showed no sign of setting.@
+`It was bright enough to feel like midday. Made me want to take the long way home, but[line=3]
+br
+!w1000

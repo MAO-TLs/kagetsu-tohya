@@ -1,0 +1,134 @@
+playstop
+monocro off
+wavestop
+bg "bg/bg_33a",notrans,0
+`I had time. I could stop by for a bit.@
+`I'd been so busy getting ready for the school festival that I'd hardly seen her. And I just wanted to see Arcueid.
+\
+bg #000000,lcartain,800
+play "*14"
+bg "bg/bg_32a",lcartain,800
+`I left the mansion just ahead of Akiha.@
+ld c,"tachi/his_t01",crossfade,400
+`"Master Shiki, have you forgotten anything?"@
+`Hisui had come to see me off. That was an unusual question for her.@
+`"Forgotten anything...?@ No, I think I've got everything."@
+`I opened my bag and checked inside, just to be sure.@
+`Pens, my student ID, the notebooks I needed that day—and a knife slipped in among them. Just like me.
+\
+`"Looks like I have everything.@ I'm off, then.@ I might be home late, so don't worry if I am."@
+ld c,"tachi/his_t19",crossfade,400
+`"Yes, the school festival preparations.@ If you'll be staying overnight, I'd appreciate a call."@
+`"Okay.@ I'm off...!"@
+ld c,"tachi/his_t16",crossfade,400
+`Hisui saw me off with her usual courtesy. I turned and ran for the familiar road down the hill.
+\
+bg #000000,lcartain,1500
+!w1000
+bg "bg/bg_12a",lcartain,800
+`"[line=8]Phew."@
+`I'd been running the whole way. I stopped for one deep breath.@
+`School was south of the intersection. Her building was east.@ I'd never make it to class if I walked; I had to get up early and run flat out.@
+`That's what it took to see Arcueid in the morning.
+\
+bg #000000,lcartain,800
+bg "bg/bg_13a",lcartain,800
+`The doorbell chimed.@
+`Naturally, there was no answer.@
+`"[line=9]"@
+`I let myself in with the spare key.@
+bg #000000,tshutter,1500
+bg "bg/bg_14a",tshutter,800
+`"Arcueid, you awake?"@
+ld c,"tachi/ark_nt06",crossfade,400
+`"...Mmm. Just woke up."@
+!w3000
+`Rubbing her sleepy eyes, Arcueid beckoned me in.
+\
+bg #000000,tshutter,800
+!w1000
+bg "bg/bg_15a",bshutter,800
+`Arcueid's room was as simple as ever.@
+ld c,"tachi/ark_t14",crossfade,400
+`Maybe she had been out last night. Arcueid sat on the bed looking even sleepier than usual.
+\
+`"You look rough. Did something happen?"@
+`"Mmm... sort of.@ I had a stupid dream last night and nearly got swallowed up by myself."@
+`Arcueid sighed.@ Maybe she was more down than tired.@
+`"A stupid dream...? I thought you almost never dreamed at all, Arcueid."@
+`"Barely ever.@ Everything shuts down when I'm asleep, even my thoughts.@
+`...I do think back sometimes, but that's just stuff that happened.@ That's not what you mean by a dream, is it?"
+\
+`"...Yeah, I suppose.@ Dreams are half reality and half wishes. They're different from memories."@
+`"Right? ...@I don't really get the 'half wishes' part, but a dream is something you experience without it ever having happened to you, right?@ Then I've never had one."@
+cl c,crossfade,400
+`Sleepy-eyed, she said something terribly lonely.
+\
+`"[line=3]I see.@ So the stupid dream was a memory from long ago?"@
+ld c,"tachi/ark_t17",crossfade,400
+`"...I don't know.@ Nothing like that has ever happened to me. I don't even know anyone like that.@ There were things I didn't recognize, so maybe it was what you'd call a dream."@
+cl a,crossfade,400
+`She sounded troubled. Then she flopped back onto the bed.
+\
+`"Some joke, huh?@ I finally get to dream and it's the one future I never wanted to see.@ You weren't even in it, Shiki. I feel cheated."@
+`Arcueid sighed again.@
+`...It seemed she was out of sorts this morning too.
+\
+ld c,"tachi/ark_t09",notrans,0
+`"Oh, hey, Shiki!@ If you're here, does that mean school's out today?"@
+`Arcueid shot upright.@ Her eyes were practically yelling, Take me somewhere! Right now!@
+`"Uh, no... I just came by to see you.@ I've got something to ask, and then it's straight to school."@
+ld c,"tachi/ark_t11",crossfade,400
+`"Oh. I knew it.@ You're so cold sometimes, Shiki.@ I was in trouble yesterday, and you didn't even come."@
+`She fixed me with a long, accusing stare.@
+`How was I supposed to answer for what happened in her dream? Still, it was nice to know she counted on me.
+\
+`"All right, all right. Next time you're in trouble, call me.@ I can't exactly drop in on somebody else's dream, though. That part's up to you."@
+`"Up to me?@ How am I supposed to do that?"@
+`Arcueid tilted her head as if she'd never pulled a stunt like that in her life.
+\
+`"...Arcueid. One question.@ Who was it that turned one of my dreams into something OUTRAGEOUS before?"@
+ld c,"tachi/ark_t08",crossfade,400
+`"[line=4]Oh.@ Ehehe. That was me."@
+`...Honestly.@ How does she manage to forget anything that doesn't suit her?@
+`"There you go.@ Dream demon or whatever she is, if you can meddle with other people's dreams, a nightmare shouldn't scare you.@ ...That doesn't mean you get to pull that stunt again.@ You've got a familiar, not a license to abuse her powers."@
+`Arcueid nodded like a model pupil. Good, good.@ Glad we understand each other.
+\
+`"That's right—I have Len!@ I almost never call on her, so I forgot, but of course! If I ask Len, anything goes!"@
+`".................................Listen."@
+`...@No, see, that's exactly what I meant by abusing her powers.
+\
+bg #000000,tshutter,1500
+!w1000
+bg "bg/bg_15a",tshutter,1500
+`[line=3]I needed to get moving or I'd be late for school.@
+`We'd gotten sidetracked. I still had to ask what I'd come to ask, then get to school.
+\
+`"Arcueid, there's something I want to ask."@
+`"Hm?@ What's with the serious tone?"@
+`"Did you...@ do something to me?"@
+ld c,"tachi/ark_t11",crossfade,400
+`"[line=9]What?"@
+`Hm?@ Arcueid@ tilted her head like a little bird.@
+`"What do you mean, something?"@
+`"I don't know. That's why I'm asking.@ I can't tell what's wrong myself, only that something feels wrong.@
+`The only people I can think of who might pull something like that are you and Ciel. So here I am."
+\
+ld c,"tachi/ark_t04",crossfade,400
+`"I ought to take issue with that. But the answer is no.@ I don't remember doing anything to you lately."@
+`"[line=9]I thought so.@ I don't remember you doing anything to me, either[line=8]"@
+`But if I couldn't even remember yesterday, my memory wasn't exactly reliable.@
+`Come to think of it, I felt as though I'd asked someone the same question yesterday.
+\
+`"...No, sorry.@ I must have gotten the wrong idea.@ I should get to school."@
+ld c,"tachi/ark_t14",crossfade,400
+`"What...? Are you really leaving, Shiki?@ You came all this way. Couldn't you stay a little longer?"@
+`[line=5]Ugh.@
+`When she looked at me like that, I nearly caved. I'm only human. A healthy guy, at that.
+\
+cl a,crossfade,400
+playstop
+`...What should I do?@
+`Maybe I should just[line=5]
+br
+!w1000

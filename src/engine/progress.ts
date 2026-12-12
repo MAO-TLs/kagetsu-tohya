@@ -7,7 +7,7 @@ class GameProgresses extends Stored {
 
     private _progresses: Array<GameProgress>
     constructor() {
-        super("progresses", false)
+        super("kt_progresses", false)
         this._progresses = new Array()
         this.restoreFromStorage()
     }

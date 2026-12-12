@@ -1,0 +1,60 @@
+playstop
+monocro off
+wavestop
+bg "bg/bg_40d",crossfade,1500
+play "*10"
+`"[line=4]The end of the world, huh."@
+br
+`The words sounded so absurd aloud that I could only sigh.@
+`The end of the world. There was such a thing as being too far-fetched.@
+`As a little kid I hadn't known how big the world was. By the time I knew any better, I'd been told it didn't have an end.@
+`However far you followed a road, it was still a road. The end was simply where you'd set out.@
+`A Möbius strip.@
+`You could walk and walk and never come to the end of the road. You could go on as long as you liked.
+\
+`The world had no end.@
+`The Earth was round. Reach the end, and you would merely return to the beginning.@
+`Just like this world. Go all the way to one edge and come out at the other.@
+br
+`[line=4]Which meant...@
+br
+`The scale was different, but didn't it mean we all lived inside a loop?
+\
+bg "bg/ima_23",crossfade,1500
+`...Then what was that?@
+`That rot that sometimes appeared when I tried to slip out through a crack in the world.@
+`I could not go past it.@
+`There was nowhere to go because there was nothing on the other side.@
+`And now the rot looked like it might spread over the whole town.
+\
+br
+br
+br
+br
+`A sunset that looked like the end of the world, if I could only reach it.@
+`A world riddled with holes.@
+`Myself, sealed shut so that nothing could spill out.@
+`A hazy day ruled by déjà vu.@
+`A world without a past could be redrawn any way one pleased.
+\
+bg #000000,crossfade,1500
+`"[line=4]Like a miniature garden."@
+br
+`An artificial paradise made from nothing but crystals of happiness.@
+`In the morning I'd probably forget I'd ever had such thoughts and wake the way I always did.@
+br
+`"[line=8]"@
+br
+`Then I ought to stay awake. Except if I could think like this at all, I was already asleep. Nothing I could do about that.@
+`Only in sleep could I get close to the shape of the world. That was the true world.
+\
+ld c,"tachi/ren_t01",crossfade,400
+cl a,crossfade,400
+`But when had it become like this?@
+`I tried as hard as I could to remember. It was all a blur.@
+`Had it been this way since long ago? Or had it begun today?@
+`Nothing I couldn't prove was certain. This one day went from something that was to something that wasn't.@
+`After all, if I could not remember yesterday, then tomorrow—identical to today—would begin as yet another brand-new day[line=3]
+\
+playstop
+!w2000

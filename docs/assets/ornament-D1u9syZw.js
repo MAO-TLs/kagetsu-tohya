@@ -1,0 +1,1 @@
+var e=`/kagetsu-tohya/assets/ornament-Bjls446_.webp`;export{e as t};

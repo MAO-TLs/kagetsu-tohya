@@ -1,0 +1,11 @@
+playstop
+monocro off
+wavestop
+bg "bg/ima_07",notrans,0
+`"All right. I'll go out for dinner!"@
+`I'd never get tired of Kohaku's cooking. But sometimes a guy wants to go out and wolf down something hearty.@
+`"...Now, where should I go?"@
+`If I was going out, it ought to be someplace that served things Kohaku didn't make.@
+`Which meant[line=4]
+\
+playstop

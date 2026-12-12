@@ -1,0 +1,56 @@
+play "*11"
+monocro off
+wavestop
+bg #000000,notrans,0
+br
+`[line=4]This is my final chance[line=4]!
+\
+bg "bg/ima_25a",notrans,0
+`I whip the knife up with everything I have.@
+`I'm bent backward, forcing the blow from an impossible angle. Yet I couldn't have made a cleaner stroke.@
+bg "bg/ima_25b",crossfade,400
+`The knife could pass through the eye of a needle. It's going straight into his heart.@
+`[line=5]That's the end of it.@
+`This time, I'm faster by a mile...!
+\
+bg #000000,crossfade,400
+playstop
+bg "bg/bg_80",bcartain,400
+`And then[line=3]@
+`my body slips.@
+`My left foot skids out. There's no strength left in it.@
+`"What[line=4]"@
+`Hold on. Wait.@
+`One little push.@ That's all it needs to go right through his chest and into his heart[line=4]
+\
+ld c,"tachi/kouma_t02",crossfade,400
+bg "bg/ima_24d",notrans,0
+bg #ffffff,crossfade,400
+`"Tch[line=5]!"@
+`That arm comes crashing down.@
+`I'm already falling. I can't get out of the way.@
+wave se_19
+quakey 6,500
+`Boom.@
+`His hand closes around my head and drives it into the ground.
+\
+bg #000000,crossfade,1500
+br
+br
+br
+br
+br
+br
+`[line=5]As far as living or dying goes,@
+`[center]that settled it.
+\
+bg "bg/ima_12b",notrans,0
+`The back of my skull was already in pieces[line=3]and then he closed his fingers.@
+`A bang in my ears, closer than any sound in the world.@
+`It didn't come from outside.@
+`I heard it from inside. Then everything went to pieces and disappeared.@
+br
+`I suppose all there was after that was a headless body on the forest floor[line=4]
+\
+bg #000000,crossfade,1500
+!w2000

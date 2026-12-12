@@ -1,0 +1,18 @@
+play "*14"
+bg "bg/bg_06a",notrans,0
+ld r,"tachi/tiel_t04",notrans,0
+`"And if it still doesn't end?@
+`Oh, that!@ You beat the thing and nothing's changed yet, right?@ You're really, truly almost there.@ This game can be mean, can't it?@
+`You beat it. Now the story's almost over.@ Go celebrate with the girl.@
+`Do you know where she's made herself at home?@ Kohaku's let the place slip now and then."
+\
+ld l,"tachi/ark_t31a",tshutter,400
+`"Meow, come on!@ Where is it?@
+ld l,"tachi/ark_t30",crossfade,400
+`"...This couldn't possibly mean Messian, could it, meow?"@
+`"Yes, yes. Go eat curry for the rest of your life.@
+`As for the rest of you, back to the game!@ The ending's right there. Just one more run for it!"
+\
+playstop
+bg #000000,crossfade,1500
+!w1000

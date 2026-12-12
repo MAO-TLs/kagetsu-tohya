@@ -1,0 +1,24 @@
+bg "bg/bg_06a",crossfade,800
+play "*14"
+wave se_03
+ld c,"tachi/osiete",tshutter,800
+wait 1500
+cl c,tshutter,800
+ld r,"tachi/tiel_t04",lshutter,800
+`"Hello, everyone.@ Welcome to the second period of Teach Me, Professor Ciel!@
+`Today we'll talk about how to move the story forward."@
+ld l,"tachi/neko_t01a",crossfade,400
+ld l,"tachi/neko_t01b",crossfade,400
+ld l,"tachi/neko_t01a",crossfade,400
+`"Right, meow.@ Shiki must be flirting with girls all over town by now.@ Heh[line=3]heh heh, heh heh heh heh..."@
+cl l,crossfade,400
+`"Yes, yes. Monster cat, put that down. Poison doesn't belong on your claws, all right?"
+\
+`"Now then, lesson two.@
+`If you've made it this far, you've probably noticed the three main parts of Twilight Glass Moon: school, the mansion, and town.@
+`School has the most variety. The mansion does the least to move the story forward.@ Within each route, you pick what to do in the morning and afternoon. Then it's dinner and off to bed."
+\
+`"Yep. Those are the basics, meow."@
+`"Now, with all that in mind, it is time to choose.@
+`Expert for hints and nothing more, or Beginner for the answers straight out. Which will it be?"
+\

@@ -2,21 +2,30 @@
 <html lang="en">
 	<head>
 		<meta charset="UTF-8" />
-		<link rel="icon" type="image/webp" href="/icons/icon_32.webp" />
+		<link rel="icon" type="image/webp" href="%BASE_URL%icons/icon_32.webp" />
 		<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 		<meta name="theme-color" content="#2b0d0c" />
-		<meta name="description" content="Enjoy the fandisc story from 2001 in your browser." />
-		<link rel="manifest" href="/manifest.json">
-		<title>Kagetsu Tohya</title>
+		<meta name="description" content="Play Kagetsu Tohya in English or read the Japanese and MAO English scripts side by side." />
+		<link rel="canonical" href="https://mao-tls.github.io/kagetsu-tohya/" />
+		<link rel="manifest" href="%BASE_URL%manifest.json">
+		<meta property="og:type" content="website" />
+		<meta property="og:site_name" content="MAO Translations" />
+		<meta property="og:title" content="Kagetsu Tohya — MAO Translations" />
+		<meta property="og:description" content="The MAO English browser edition and Japanese–English script reader." />
+		<meta property="og:url" content="https://mao-tls.github.io/kagetsu-tohya/" />
+		<meta name="twitter:card" content="summary" />
+		<meta name="twitter:title" content="Kagetsu Tohya — MAO Translations" />
+		<meta name="twitter:description" content="The MAO English browser edition and Japanese–English script reader." />
+		<title>Kagetsu Tohya — MAO Translations</title>
 
 		<script>
-			if (window.location.pathname === '/') {
-				if (!sessionStorage.getItem('app_entry_path')) {
-					sessionStorage.setItem('app_entry_path', '/');
+			const appBase = '%BASE_URL%';
+			const appRoot = appBase.endsWith('/') ? appBase.slice(0, -1) : appBase;
+			const playPath = `${appRoot}/play`;
+			if (window.location.pathname === playPath || window.location.pathname === `${playPath}/`) {
+				if (!sessionStorage.getItem('kt_disclaimer_seen')) {
 					document.documentElement.dataset.preloading = 'disclaimer';
 				}
-			} else if (!sessionStorage.getItem('app_entry_path')) {
-				sessionStorage.setItem('app_entry_path', window.location.pathname);
 			}
 		</script>
 		<style>
@@ -30,7 +39,7 @@
 			}
 			html {
 				font-family: var(--ui-font, system-ui), Arial, sans-serif;
-				font-size: clamp(1.1rem, min(2.13vh, 1.2vw), 1.75rem);
+				font-size: 1.1rem;
 				line-height: 1.5;
 				font-weight: normal;
 
@@ -47,7 +56,7 @@
 			body {
 				margin: 0;
 				display: flex;
-				touch-action: pan-x pan-y;
+				touch-action: manipulation;
 			}
 			#root {
 				background:

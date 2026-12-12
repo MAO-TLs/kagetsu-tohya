@@ -1,0 +1,46 @@
+playstop
+monocro off
+wavestop
+bg "bg/bg_40d",crossfade,1500
+play "*10"
+br
+br
+br
+br
+br
+br
+`[line=3]The sunset I'd seen from the hill flashed through my mind.
+\
+br
+br
+br
+br
+`...That sunset, so far away, had somehow felt like the end.@
+`That red sky. Far from where I stood, but if I ever got there, it felt as if the world would just stop.
+\
+br
+br
+br
+br
+`Something about that sunset felt terribly familiar, like a memory from long ago.@
+`When had I seen it?@
+`Today? Or yesterday?@
+`So close to sleep, I could feel my memory growing hazier still.
+\
+bg #000000,crossfade,1500
+`Perhaps that was only natural.@
+`I'd had the whole day to remember yesterday, and still couldn't.@
+`Once I fell asleep, today would be demoted to yesterday.@
+`See? How could I possibly remember?@
+`By tomorrow I'd have forgotten everything up to now anyway. Clean gone[line=3]
+\
+`I counted sheep so I could get to sleep sooner.@
+`One,!w1000Two,!w1000Three,!w1000Four.@
+`But no white sheep appeared.@
+br
+ld c,"tachi/ren_t12",crossfade,800
+cl a,crossfade,800
+`Just a black cat I thought I'd seen somewhere before, sitting and sitting on a chair all by itself.
+\
+playstop
+!w1000

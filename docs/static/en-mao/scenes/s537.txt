@@ -1,0 +1,1601 @@
+bg #000000,crossfade,1500
+!w1000
+`A dark road at night.!w1000
+br
+`A silent park.!w1000
+br
+`Silver moonlight drifts softly down.!w1000
+br
+`A white moon in the sky.!w1000
+br
+`I let out a little breath. Ah.
+\
+`—!w1000
+br
+`Something terribly heavy—!w1000Terribly fast—!w1000
+br
+`Something is coming.
+\
+`Right in front of me—a mass of black, darker than the night, tearing through the dark on every side.@
+br
+`There is no time to understand.@
+`Wind hits me. That's all I feel.@
+`My vision flips over.@ The moon hanging in the sky.@
+br
+`A hoarse sound escapes me. A scream.
+\
+!w1000
+br
+br
+br
+br
+br
+`—A RED MOON.!w1000
+`—SO—!w1000
+`—COLD—!w1000
+`—A TERRIFYING MOON.
+\
+`The enormous moon seems to bear down on me.
+\
+br
+br
+br
+br
+br
+br
+`—I'M SCARED.!w1000
+`—IT'S GOING TO SWALLOW ME.
+\
+`I hear water.@
+`A quiet sound, as if the surface of a lake were spreading out.
+\
+br
+br
+br
+br
+br
+`SINKING—!w1000
+`—SINKING INTO THE WATER.!w1000INTO THE BLACK—SINKING INTO THE LAKE'S SURFACE—!w1000
+`—COLD.
+\
+br
+br
+br
+br
+br
+br
+br
+`AH. THE MOON IS CRIMSON—
+\
+br
+br
+br
+br
+br
+br
+`A BLACK WORLD!w1000WITH—!w1000A CRIMSON MOON—
+\
+br
+br
+br
+br
+br
+`I dream—!w1000
+br
+`Alone, inside a dream from which I cannot wake—!w1000
+br
+`—I dream.
+\
+bg #000000,crossfade,1500
+bg "word/ssc_01",crossfade,1500
+!w2000
+bg #000000,crossfade,1500
+waveloop se_11
+bg "bg/bg_40d",crossfade,1500
+`I woke all at once.@
+`A clock by my pillow kept ticking to let me know it was there.@
+`It was a few minutes past midnight.
+\
+`Why had I woken?@
+`Not that it's anything to boast about, but once I'm out, I sleep straight through till morning. I don't even dream.@
+`For me, waking up this late at night isn't just strange. It's downright abnormal.@
+`Or had something—SOMETHING—brushed against my senses?
+\
+`I sat up.@
+br
+`White moonlight came through the window and lit the room.@
+`The same familiar room.@
+`Nothing was different[line=3]nothing.@
+`Shiki Tohno's room was exactly as it had always been.
+\
+!w1000
+`And yet—!w500Why did I feel this panic bubbling up in me?!w500
+br
+`My throat stung with thirst. It felt days since I'd had a drop of water.@
+`Something hammered behind my eyes.@
+`My heart hammered.@
+`I seemed to be getting hotter all over, fast.
+\
+`I stood and crossed to the desk.@
+`I opened the top drawer—!w500
+br
+`A knife lay inside.
+\
+`Nanatsu-Yoru.@
+`A rough, solid switchblade. Nothing else carved into the hilt.@
+`The knife that protected MY LIFE during the events six months ago—!w1000did it?@
+`—MY KNI—!w1000fe!w1000. Yes.
+\
+`I brushed away the dust and closed my hand around it.@
+br
+`It fit.@
+`It might've been part of my hand. I could hardly feel its weight.@ Just holding it settled me down.@
+`Something happens on nights like this.@ I've been through enough to know.@
+`But that hardly has anything to do with an ordinary person like me.@
+`Still,@ I couldn't shake the feeling there was a reason I'd woken up. An important one.
+\
+`I shifted the knife around in my hand a few times, closed my fingers around it, and headed for the terrace.@
+br
+`When I drew the heavy curtains—
+\
+bg #000000,lcartain,400
+wavestop
+br
+br
+br
+br
+br
+`PRICKLING IN MY EYES—!w1000A DEEP-CRIMSON MOON—!w1000
+br
+`A BLACK WORLD—LIKE THE SURFACE OF A LAKE—
+\
+play "*10"
+monocro #ff0000
+bg "bg/ima_18",crossfade,1500
+bg #000000,crossfade,1500
+monocro off
+bg "bg/ima_18",crossfade,1500
+`A perfectly round white moon shone beyond the glass.@
+br
+`I opened the window and let in air cooler than it had any right to be in summer.@
+`The stale air was pushed out.@
+`I drew a long, deep breath.@
+br
+`In—and out.@
+br
+`I looked up without thinking about it.
+\
+`A white moon.@
+br
+`An awful feeling.@
+`As though something were missing.@
+`A round emptiness gaped in me, like the moon in the night sky.@
+`I clicked my tongue. There wasn't even a reason to be uneasy.
+\
+bg #000000,lcartain,400
+`Out onto the terrace. Then I jumped.@
+`The wind roared behind me.@
+`Unfortunately even I couldn't jump clear of the Tohno grounds in one go.@
+`The front door would've been easiest. But then either HISUI or KOHAKU would see me, and AKIHA would hear about it.@
+`Then I'd get an earful at breakfast.@ I'd rather not.
+\
+!w1000
+br
+br
+br
+br
+br
+br
+`—I SHOULDN'T MAKE MY LITTLE SISTER WORRY.
+\
+`So I went from branch to branch toward the wall.@ I knew where all the security cameras were.@
+`Avoiding them required a considerable detour, but there was no helping it.@
+`A mansion with grounds this big can be a nuisance sometimes.@
+br
+`At last the wall came into view.
+\
+bg "bg/bg_32d",lcartain,400
+`I've never liked how high it is. As if they built it to cut themselves off from everything outside.@ Somehow it weighs on me.@
+`I jumped over the wall. It could've belonged to a fortress.@
+br
+`I wasn't even out of breath.
+\
+bg #000000,lcartain,400
+playstop
+`Then—
+!w1000
+`"What...?"@
+br
+wave se_01
+bg "bg/cmo_17",crossfade,400
+`I felt what might've been a single enormous heartbeat.@
+waveloop se_02
+bg "bg/cmo_18",crossfade,400
+`Then one,!w500 two,!w500 three,!w500 four,!w500 ten—!w500the heartbeats multiplied.@
+bg "bg/cmo_19",crossfade,400
+`Twenty.!w500 Fifty.!w500 One hundred—@
+br
+`As if I had several hearts and they'd all started beating. No.@ Could it be my ears ringing?@ There couldn't actually be a whole chorus of hearts sounding inside me.@
+`I went down, gasping.
+\
+bg #000000,crossfade,1500
+wavestop
+bg "bg/bg_47",crossfade,1500
+`Panic, unease, terror. They ran through me as if they were in my blood, spreading everywhere, taking over.@
+`Like a stranger had gotten hold of my body.@
+`And all the while my mind was perfectly calm.@
+`I put out a hand to keep from going down altogether. That was surprisingly loud, I thought. That might hurt.
+\
+bg #000000,crossfade,1500
+br
+br
+br
+br
+br
+br
+br
+`MY VISION FLIPPED OVER—
+\
+!w1000
+bg #9c0120,notrans,0
+waveloop se_02
+br
+br
+br
+br
+br
+br
+br
+`Everything was red.
+\
+br
+br
+br
+br
+br
+br
+`A world of crimson.@
+`As though a child had splashed red paint everywhere for fun.@
+`Everything was red.
+\
+bg #000000,crossfade,1500
+br
+br
+br
+br
+br
+br
+`—STAINING MY CLOTHES BLACK—
+br
+`THE WORLD ON THE LAKE'S SURFACE—
+\
+br
+br
+br
+br
+br
+br
+br
+`It spread out before me.
+\
+!w2000
+monocro #ff0000
+bg "bg/bg_31b",crossfade,1500
+!w2000
+`I looked around. The whole world had changed.@
+`I could've sworn I'd been standing beside the Tohno mansion. This looked like an alley off the shopping district.@
+`Though I've never heard of an alley this red...
+\
+`That's when I saw IT.!w500
+br
+`For a second I couldn't tell what IT was.@
+br
+`Partly because it was dark.@
+`Partly because I couldn't make a shape out of it.@
+`Mostly, I suppose, because I didn't want to know what IT was.@
+`Understanding what I was looking at wouldn't be good for me. My brain must've made it harder to see on purpose.
+\
+`But I understood soon enough.@
+`It took practically no time for my senses to clear.@
+`In a fight or an emergency, the quicker you take things in, the likelier you are to live.@ I've come close to dying enough times that I see things faster than most people, and recover much faster too.@
+br
+`For once, I cursed it.@
+br
+`The air reeked of fresh blood.
+\
+bg #000000,crossfade,400
+wavestop
+monocro off
+br
+br
+br
+br
+br
+br
+`IT was—!w1000A MASS OF FLESH.
+\
+play "*15"
+bg "bg/ima_13b",notrans,0
+`Ground!w1000, crushed!w1000, torn!w1000, shattered!w1000, dissolved!w1000—utterly destroyed—!w1000Human beings.@
+br
+`White showed through in places.@
+`Pink organs lay scattered across the alley.@
+`Something gray stuck out of a round thing that looked as though it used to be a head.@
+`Something the size of a ping-pong ball had rolled away trailing strands behind it.@
+`There was too much of IT for just one person.@
+`A vast ruin of flesh that no human being could bear to look upon.
+\
+`"Ugh..."@
+`Bitterness rose in my throat.@
+`Asking anyone to stomach this would be cruel.@ You'd have to be more than ordinary to look at a body like that and bear it.@
+`I raised my hand to cover my mouth and saw it,!w1000 red all over.
+\
+bg #000000,crossfade,400
+bg #9c0120,notrans,0
+`Warm blood still fell from it, drop by drop.@
+`The smell of blood, sharp as only blood can be, worked its way up my nose.
+\
+`Had I DONE that?@
+`Had I killed those people and turned them into that thing, like some bizarre piece of sculpture?@
+`From the mansion to here, nothing.@ My memory skipped like a broken projector.@
+`Was that when I'd done it?@
+`It couldn't be.@ This isn't something a person can do.@
+`An ordinary HUMAN couldn't pull people apart like that.@
+`Then why were my hands covered in blood?@
+`I'd have bet@ anything it was their blood.
+\
+bg #000000,crossfade,1500
+playstop
+!w1000
+wave se_26
+`Click. Click.@
+`Footsteps.@
+`That brought my thoughts into focus.
+\
+bg "bg/bg_31b",crossfade,1500
+`Could I let anyone find me here?@
+`Whether or not I had done it, being found here would be disastrous.@
+br
+`I looked around.@
+br
+`A dead end.@
+`Nowhere to hide. No way out.@
+`So I just stood there, unable to think, until they came into view.
+\
+bg #000000,crossfade,1500
+wave se_08
+bg "bg/bg_31b",crossfade,1500
+`The footsteps grew louder. Someone came out into the moonlight.
+\
+play "*12"
+ld c,"tachi/cel_t01b",crossfade,1500
+`A woman in black vestments,@ roughly my own age.@
+`She looked at me as if it'd been a long time since she'd seen me.@
+br
+`Had she not noticed the corpses?@
+`That must be it.@ A person with any common sense wouldn't look like that with bodies lying around.@
+`Not while facing someone whose hands were drenched in blood.@
+br
+`"Long time no see, Tohno."@
+`She spoke with easy familiarity.
+\
+`"What?"@
+`Even I could hear how stupid that sounded.@
+br
+`"Huh. Have you forgotten me, Tohno?@ You're colder than I thought.@ It only took you six months."
+\
+br
+br
+br
+br
+br
+br
+`—TOHNO?@
+`—YES. THAT IS MY NAME.
+\
+br
+br
+br
+br
+br
+br
+`—IS IT REALLY?@
+`...Right.@ Shiki Tohno would know her.
+\
+`"...Ciel?"@
+`‘That's right, Tohno.’@ She smiled.@
+`"I thought you went back to the Vatican."@
+`"I did.@ I was there until yesterday.@ My superiors sent me to—"@
+`She hesitated, suddenly reluctant to continue.@
+ld c,"tachi/cel_t10b",crossfade,400
+`"Um... Tohno, are you still seeing her?"@
+`"Her?"@
+`"Arcueid Brunestud.@ The princess of the@ True Ancestors."
+\
+br
+br
+br
+br
+br
+br
+`—WHO?
+\
+`"...Oh."@
+`"I thought so.@ It seems she hasn't been back to the Millennium Castle, and she doesn't seem to be fighting any of the other Dead Apostles. The people above me got worried about what she might be up to. I'm here to check on her for the Burial Agency."@
+ld c,"tachi/cel_t07b",crossfade,400
+`"Still..."@
+`Ciel surveyed the alley and shook her head.@
+`"What happened, Tohno?@ In trouble again?"@
+`"What?"@
+`"This is something.@ Look at the force it took.@ Was it her, by any chance?"@
+`"What?!"
+\
+`"A person couldn't do this.@ Look at that arm.@ Twisted clean off.@ No human being is strong enough for that.@ If something is,@ it isn't human."@
+`Ciel looked right at me.@ There wasn't anything kind in those eyes now.@ That cold look could've killed me all by itself.@
+`I swallowed without meaning to.@
+`"Tohno.@ Was it her? Arcueid?@ Or was it another Dead Apostle?@ If you know anything, please tell me."@
+`"I only just arrived myself. I don't know what happened."
+\
+`"...I see.@ Well, I'll take your word for it, Tohno."@
+cl a,crossfade,400
+`She looked thoughtful for a second, then walked past me toward the heap of flesh.@
+`Something caught her eye. She crouched and picked up what looked like a stick.@
+ld c,"tachi/cel_t01b",crossfade,400
+`"You dropped this, Tohno."@
+`A knife lay in her hand.@
+`"You wouldn't want to lose it, would you?"@
+`"Yes."
+\
+`I took the knife.@ Not a trace of blood on the blade.@ As soon as I touched the handle, I smeared blood all over it.
+\
+ld c,"tachi/cel_t10b",crossfade,400
+`"By the way, Tohno.@ Aren't you hot in that coat?"@
+`Ciel pointed at it in disbelief.@
+br
+`A long black coat, in summer. It's not a matter of fashion.@ It's buttoned up, too.@ Just looking at it ought to make you hot.@
+`Though I was not nearly as hot as she imagined.
+\
+`"I don't think a Hawaiian shirt is quite you either, Tohno, but a coat? In this weather?"@
+`"Yes."@
+`Ciel sighed at my reply.@
+`"Tohno, she's a True Ancestor.@ She can go out in a shirt in the dead of winter.@ You're human.@ You don't have to make yourself keep up with her."@
+`"Yes."
+\
+ld c,"tachi/cel_t07b",crossfade,400
+`"In any event, I will need to discuss this incident with her.@
+`You do know where she is, don't you?"@
+`"No. I don't."@
+`"...I won't pick a fight with her the minute I see her.@ I've grown up, you know."@
+`"I honestly don't know."@
+`"...You really don't?"@
+`"No."@
+ld c,"tachi/cel_t01b",crossfade,400
+`"...Oh.@ All right, I'll look for her myself.@ You should get out of here too, Tohno.@ I'm about to take down the bounded field."@
+`"All right."
+\
+`"Well, then.@ I'll see you when this is over, Tohno."@
+cl a,lshutter,400
+`Ciel turned and walked away.
+\
+`I began walking too.@
+`Wash my hands first. Then go back to the mansion.@
+`Of course.@
+`I had a whole life as Shiki Tohno to get back to.@
+br
+`—SHIKI TOHNO?@
+`[center]IS THAT MY@ NAME?
+\
+playstop
+bg #000000,crossfade,400
+bg "bg/bg_31b",crossfade,400
+wave se_01
+`My vision suddenly swayed.@
+`Strength drained from my entire body.@
+`It felt as if something were taking my body away from me.@
+`As if someone else, someone who wasn't me, were starting to move.@
+`If I called out now, would she hear me?@
+`"Ah..."@
+`If I collapsed here, the coat would get bloody.@
+`That was what I thought, of all things, as[line=3]
+\
+bg #000000,crossfade,1500
+!w2000
+br
+br
+br
+br
+br
+br
+br
+`MY VISION FLIPPED OVER—
+\
+!w2000
+br
+br
+br
+br
+br
+br
+`—EVEN NOW—!w1000
+`[center]I AM STILL DREAMING—
+\
+bg #000000,crossfade,1500
+!w2000
+waveloop se_25
+bg "bg/bg_28b",crossfade,1500
+`I woke all at once.@
+br
+`A park bench.@
+`That was the first thing I had in my head.@
+`I had apparently been lying there.@
+`I sat up for the time being.@
+`No one else was around.@
+`The only bright spots in the park were under the streetlights.@ Otherwise it was dark, except for the light coming down from above, prickling in my eyes[line=3]
+\
+bg #000000,crossfade,400
+wavestop
+monocro #ff0000
+bg "bg/ima_18",crossfade,1500
+br
+br
+br
+br
+`—CRIMSON CRIMSON CRIMSON CRIMSON CRIMSON CRIMSON CRIMSON CRIMSON CRIMSON CRIMSON CRIMSON CRIMSON CRIMSON CRIMSON CRIMSON CRIMSON CRIMSON CRIMSON CRIMSON CRIMSON CRIMSON CRIMSON CRIMSON CRIMSON CRIMSON CRIMSON CRIMSON CRIMSON CRIMSON CRIMSON—
+\
+bg #000000,crossfade,1500
+monocro off
+bg "bg/ima_18",crossfade,1500
+`—Moonlight.@
+br
+`I didn't like the feeling. Still, it was good to be able to see.@
+bg #000000,crossfade,1500
+bg "bg/bg_28b",crossfade,1500
+waveloop se_25
+br
+`I stood and looked around. Only insects.@ I supposed that was normal in a park at night.@
+`I happened to look at my hands.@
+br
+`No blood.@ None on the coat either.@
+`It was as if I'd dreamed seeing those bodies. No trace of blood anywhere on me.
+\
+`That's right.@ A dream.@ Of course I'd only dreamed I'd seen those bodies.@
+`Then I felt something like a stick in my coat pocket.@
+`I took it out.
+\
+`A knife. Something dark red clung to the handle.@
+br
+`Proof that it had not been a dream.@
+`There it was.@
+`...Even if it had really happened, what did I have to be afraid of?@
+`That woman called Ciel had said it herself.@ A human being couldn't have done it.@ The only weapon I had was that knife, and its blade had been clean.@
+`That was right.@
+`I had done nothing.
+\
+`A relieved breath escaped me.@
+br
+`No offense to the people who'd died, but what mattered first to me was that I hadn't killed them.@
+`At least for now, I wasn't a murderer.@
+`I sank back onto the bench.@
+br
+`What now?@
+`First I'd go home, obviously. The question was what to do after that.
+\
+`Do something for the dead? Avenge them?@
+`Out of the question.@
+`I didn't fancy my chances against something that could do that to a person.@
+`The sensible choice was to stay quietly at the mansion until the storm passed.@
+`What kind of hero would I make?@ A little thing like me, who cares about their own skin first.
+\
+`"Up we go."@
+br
+`I got up with a grunt like an old man.@
+`The sky was beginning to brighten.@
+`Four in the morning, maybe.@
+`If I went straight home, I could crawl into bed without meeting anyone.
+\
+bg #000000,crossfade,1500
+!w1000
+wavestop
+`"Shikiii."@
+br
+`A voice called to me.
+\
+bg "bg/bg_28b",crossfade,400
+`I turned toward the voice. When had she gotten there?@
+`She stood there alone.@
+play "*13"
+ld c,"tachi/ark_t01a",crossfade,1500
+`A woman in white,@ with golden hair to her shoulders and deep crimson eyes.@
+`She gave me a dazzling smile.@
+`She was beautiful.@ You don't meet someone that beautiful every day.@ Ciel was lovely, but she couldn't compare.@ This woman shone.@ Even another woman would look at her and wish she could be like that.@
+br
+`"What's wrong, Shiki?"@
+`"Oh."
+\
+br
+br
+br
+br
+br
+br
+`—DANGER.!w1000
+`—THIS IS DANGEROUS.
+\
+`"Arcueid?"@
+`"Hm?"@
+`What is it?@ her smile asked.@
+`A warm smile you could lose yourself in.@ It had the light of someone who knew how to enjoy being alive.@
+`I was terribly envious.
+\
+`Then—!w1000
+playstop
+ld c,"tachi/ark_t07",crossfade,400
+`Arcueid's smile froze.
+\
+`"You're not Shiki[line=2]are you?"@
+br
+wave se_01
+`A shiver tore through me like a fever chill.@
+`And then my body sprang on its own.@
+bg #000000,lcartain,400
+bg "bg/bg_28b",lcartain,400
+`I leapt backward.@
+`One leap put about thirty meters between us.@ I was still shaking all over.@ My body knew I was well within her reach.
+\
+ld c,"tachi/ark_t05b",crossfade,400
+`"Who are you?"@
+br
+wave se_01
+`Those crimson eyes.@ The force of them as she stared at me.
+\
+`Like an icicle driven into my spine.@
+br
+`Danger.@
+`Mortal danger.@
+`I could feel how close death was.
+\
+`"What are you?"@
+br
+wave se_01
+`The air around Arcueid seemed to change.@ As if some other kind of air were rising off her, wavering like a heat haze.@
+br
+`My body locked in place.
+\
+`Killing intent.@ It came off Arcueid and hit me with awful force.@
+`A lethal dose of killing intent.@
+`A few more seconds beneath it would drive me mad.@
+br
+`There was nothing I could do.@ How to run, how to fight?@ My mind spun and spun, getting nowhere.@
+br
+`She started toward me. That murderous look never left me.
+\
+`One step.@
+`Another.@
+`Thirty meters was nothing to her. She could be here in a breath. She took her time anyway.
+\
+bg #000000,crossfade,400
+`"Aaaaaaaaaah!"@
+`A scream tore from me.@
+`There was no fighting this thing and living through it.@
+`This body would be crushed.@
+`An elephant and an ant.@ No contest. And there it was in front of me, that difference in strength.
+\
+monocro #ff0000
+waveloop se_02
+!w1000
+br
+br
+br
+br
+br
+br
+`—SCARED SCARED SCARED.
+\
+br
+br
+br
+br
+br
+br
+`—THAT THING IS OFF THE SCALE.
+\
+br
+br
+br
+br
+br
+br
+`—I DON'T WANT TO DIE AGAIN!
+\
+`My coat billowed.@
+br
+`"What?"@
+`Arcueid sounded as foolish as I'd sounded a moment ago.@
+br
+`From inside my coat—
+\
+wavestop
+ld c,"tachi/kemo_t02",notrans,0
+!w1000
+`Three—
+br
+!w1500
+`Black beasts—
+br
+!w1500
+`Burst forth.
+\
+bg #000000,crossfade,400
+monocro off
+wave se_13
+bg "bg/ima_14",notrans,0
+bg #000000,crossfade,400
+play "*16"
+bg "bg/bg_28b",crossfade,400
+`[right]BLACK BEASTS—
+`Arcueid swept a slender hand and sent all three black dogs flying. Where they landed, they turned to lumps of black mud.@
+`She did not pursue me.@
+`She just watched me, those crimson eyes still on guard.@
+br
+`That suited me perfectly.@
+br
+`What the hell was that, anyway?@
+`What were those black beasts?@
+`Worse, it felt as if they'd come out of me.@
+`As though those monsters—
+`Were what my body was made of.
+\
+`And that wasn't the only thing that made no sense.@
+`What could a monster like Arcueid see in them worth worrying about?@ It only took her one hit to smash them.
+\
+ld c,"tachi/ark_t05a",crossfade,400
+`"Nrvnqsr Chaos...@ You're still around?"@
+br
+`Nrvnqsr Chaos?@
+`Who was that?@
+`Still around? What an odd way of putting it.@
+br
+`Arcueid went on as if talking to herself. None of my questions stopped her.@
+br
+`"So that's a Dead Apostle who lives up to the name Chaos.@ Even Shiki couldn't finish you off with his Mystic Eyes of Death Perception...@ Or is this a spare body? Did you make one before you fought us?"
+\
+br
+br
+br
+br
+br
+br
+`—NRVNQSR CHAOS?@
+`—BLACK BEASTS?
+\
+`Something unpleasant flashed through my head.@
+`Memories, one after another.@ No. Pieces of images from them.@
+`Missing frames, spliced together.@
+`No.@
+`THIS was dangerous.@
+`I'm Shiki Tohno. Isn't that enough?
+\
+br
+br
+br
+br
+br
+br
+`—DON'T REMEMBER.!w1000
+`—IF YOU REMEMBER—!w1000
+`[center]—YOU WILL DIE.
+\
+bg #000000,crossfade,800
+!w2000
+br
+br
+br
+br
+br
+br
+br
+`—BUT IS THAT ALL RIGHT?
+\
+bg "bg/bg_28b",crossfade,400
+ld c,"tachi/ark_t05a",crossfade,400
+`"I was weak that night. I'm not weak now."@
+`The air around Arcueid shimmered.@
+br
+`It felt as if the air around me was getting colder.@
+`No—it truly was growing cold.@
+br
+`As if what Arcueid imagined had turned straight into power.@
+br
+`"I can't finish you off myself.@ I know that.@ But I can stop you moving while I go get Shiki, Nrvnqsr."
+\
+playstop
+cl a,crossfade,400
+wave se_12
+quakex 4,375
+`The air froze all at once.@
+`No. It just felt like it had.@
+br
+`"What?"@
+`That oddly foolish sound from Arcueid again.@ Like someone had stopped her best shot cold.@
+br
+ld c,"tachi/ark_t13",crossfade,400
+`"...You can't be getting that close to Chaos. Can you?"@
+br
+`The killing intent hanging in the air let up.@
+bg #000000,lcartain,400
+`My coat gave a roar. More black beasts came flying out.
+\
+`At the same moment, I turned and ran.@
+`I heard Arcueid shout behind me. I had no time for her and no reason to answer.@
+`I just ran. As fast as I could.
+\
+!w2000
+bg #ffffff,crossfade,1500
+bg "bg/bg_22a",crossfade,1500
+play "*13"
+`The sun was blinding.@
+br
+`I was walking.@
+`Not anywhere in particular.@
+`I went wherever my feet took me.@
+`I'd run from Arcueid, and now here I was, wandering.@
+br
+`Where was it all right for me to go?@
+`Where was I supposed to go?@
+`I was not Shiki Tohno.@
+`So was I Nrvnqsr Chaos, this thing she'd named?
+\
+`I suppose I really did kill those people after all.@
+`Those beasts—the black ones—looked as if they could kill a person that way.@
+br
+`—BLACK BEASTS.
+br
+`Black beasts.@
+`There was something I had forgotten.@
+`Something terribly important.@
+`I tried desperately to remember. It wouldn't come back, any more than spilled water runs back onto a tray.@ The memory would rise to the surface of the lake and then sink quietly again.@
+`I opened the front of my coat.
+\
+bg #000000,crossfade,400
+`Darkness, with nothing but an outline to make it a body.@
+`I touched it and it sprang back strangely.@ It didn't feel like skin at all.@ More like soft rubber.@
+`Not a human body.@
+br
+`Was I even human?@
+br
+`Not with a body like this.@
+`I could hardly afford to laugh about it. I laughed anyway.
+\
+bg "bg/bg_24a",lcartain,1500
+`Students in uniform went past, maybe on their way to clubs. Then people on their way to work.@
+`All I got was a cold look as they passed.@
+`Was there anybody on my side in this whole world?@
+br
+`On the side of something with no memory,!w1000
+`that attacks people,!w1000
+`a monster[line=3]?
+\
+bg "bg/ima_05",crossfade,1500
+`The sun was blinding.@
+`Its light seemed to drain the strength from my body.@
+`Where could I go and be safe?@
+br
+`A hotel?@
+br
+`An abandoned house?@
+br
+`A park?@
+br
+`None of them would be safe. Then something came back to me.@
+`The safest place in the world.
+\
+bg #000000,lcartain,1500
+playstop
+bg "bg/bg_92",crossfade,1500
+`YAMASE.!w1000
+br
+`A house with@ YAMASE written on the nameplate.@
+`An ordinary detached house,@ built to sell.@
+br
+`I passed through the gate.@
+`I turned the knob. Naturally, the door was locked.@
+`I lifted the potted plant beside the entrance.@
+`Beneath it was a key.
+\
+`Though honestly, what a place to hide a key.@
+`They ought to choose somewhere less obvious.@
+`Even if you haven't got anything worth stealing, you ought to be that careful.@ A murderer could walk right in.
+\
+`I inserted the key and turned it.@
+br
+`Click.@
+`The lock opened.@
+br
+`I turned the knob.@
+br
+`And slipped inside.
+\
+bg #000000,lcartain,400
+`Not a sound in the house.@ It didn't feel as though anybody was home.@
+`I made myself right at home.@
+`"I'm ho-ome."@
+br
+`Of course nobody@ answered.@ They'd all gone out.@ Why else would the key have been there?@
+`With just the one parent, of course the mother would be at work at this hour.
+\
+`—I'M HO-OME.
+br
+`I gave a wry smile at how ridiculous I was being and looked around.@
+`What now?@
+`Just as I began to consider it—
+\
+!w1000
+br
+br
+br
+br
+br
+`—I WAS HUNGRY.@
+br
+`—I HAD TO FEED.@
+br
+`—OR MY BODY WOULD STOP HOLDING TOGETHER.
+\
+wave se_01
+bg "bg/cmo_17",crossfade,400
+`"What...?"@
+`I felt what might've been a single enormous heartbeat.
+waveloop se_02
+bg "bg/cmo_18",crossfade,400
+`Then one, two, three, four, ten—the heartbeats multiplied.@
+bg "bg/cmo_19",crossfade,400
+`Twenty. Fifty. One hundred—
+\
+`At last I understood what they were.@
+br
+`This was my body.@
+`The black beasts that made up my body. Those were their heartbeats.@
+`I opened the coat. Deep red eyes stood out all over that black, rubbery body.@
+`Hungry eyes everywhere.@ Waiting for a chance to spring.
+\
+`AWFUL HUNGER WENT ROUND AND ROUND IN MY HEAD.@
+`MY VISION WAS ABOUT TO FLIP OVER.@
+`NO.@
+`I WAS LOSING CONSCIOUSNESS.@
+br
+`No.@ No.@ No.@ No.@ No.@ No.@ No.@ No.@ No.@ no.@ nO.@ no no no no nO nO NO NO NO NO NO NO NO.
+\
+`IF THE BLACK BEASTS GOT OUT, THE ‘PEOPLE WHO LIVE HERE’ COULD COME HOME AND RUN STRAIGHT INTO THEM.@
+br
+`Beneath my clothes my body started twitching.@
+br
+`I held it down as hard as I could and made for the kitchen.
+\
+bg #000000,crossfade,1500
+wavestop
+bg "bg/bg_93",lcartain,400
+`My sight was almost gone. I could still see the REFRIGERATOR.@
+`I opened the pride of the Yamase household, their HUGE REFRIGERATOR. They grocery-shopped once a week, all in one go, and had the appliance store order it specially.@
+`I took out a piece of raw meat and pressed it against my body.@
+br
+`It sank right in with a wet sound.@
+`I heard chewing.@
+`I pressed another cut of meat against myself.@
+`It too was swallowed.
+\
+bg #000000,crossfade,1500
+!w1000
+`By the time there was nothing left of that enormous grocery haul, I wasn't hungry anymore.@
+br
+`For some reason, I felt terribly sad.
+\
+!w1000
+`I closed my coat and put one foot on the stairs to the second floor.@
+br
+`—DON'T GO.!w1000
+`—YOU'RE BETTER OFF NOT KNOWING.!w1000
+br
+`I took a step.@
+`The weakness came over me so hard I felt as if my body might buckle, but—
+`One step. Then another.@
+`And another.
+\
+`Two doors at the top. ‘Maiko's Room.’@ ‘Akemi's Room.’@
+`Two cute little signs, both in rounded hiragana.@
+`I stood before the room marked MAIKO.@
+`My throat was horribly dry.@ Somehow I knew I shouldn't open it.@ Probably the best thing would be to turn around and walk away.@
+`But somehow I also knew I had to open it.@
+`I looked at it without a word, and then[line=4]opened it.
+\
+bg "bg/bg_94",lcartain,1500
+play "*2"
+`The room was neat as could be.@
+`Pink carpet. A cute doll on the bed.@ A girl's room, by the look of it.@
+`I went in.@ My vision swayed.@ I wanted to get out again right away.@
+`But there was something I had to do.@
+br
+`For myself.
+\
+`There was something about the way the room looked.@ Something that really bothered me.@
+`It was too neat.@ As if nobody used it, but someone still cleaned it.@ So she'd have a room to come back to whenever she wanted.@
+`I looked in the trash can.@ Not a scrap of anything, just as I'd thought.@
+`Just dust.@
+`There was only one reason the@ dust would collect like that.@
+`Nobody used this room.
+\
+`I approached the desk.@
+`I picked up a notebook.@ The lessons were copied out neatly in round, almost girlish letters.@ That one notebook told me something about the person who used it.@
+`A picture frame caught my eye. It had been left sitting out on the desk.@
+`As I reached for it, my body froze.@
+`Was this feeling fear?@
+`Sheer terror, as if looking at that picture could kill me.@ I couldn't move.@ And yet there was only one thing I could do.
+\
+bg #000000,crossfade,400
+`I drew a deep breath, found the nerve, and picked up the frame.@ A family photograph, maybe.@
+`A woman who looked like the mother. And two girls.@
+`Two girls.@
+`One with long hair.@
+br
+`The other had short hair and looked a lot like the first.
+\
+`They were smiling happily.@
+`The mother looked on, smiling gently.@
+`AH. OF COURSE—
+br
+`[right]Bit by bit, it all crumbled.@
+`[right]The dream fell apart.
+\
+`I put the frame back on the desk and took an album down from the shelf.@
+`Two girls growing up. The proof was right here.@
+`They looked so happy together.@
+`Like two pieces from the same set.@
+`Both in the same photograph.@
+`what is this feeling@ running through my heart?
+\
+playstop
+!w2000
+br
+br
+br
+br
+br
+br
+`my head sways.@
+`my vision fills with red.@
+`and the world—breaks—apart.
+\
+bg #9c0120,crossfade,400
+waveloop se_02
+bg #000000,crossfade,1500
+monocro #ff0000
+`"Run!"@
+br
+bg "bg/bg_27b",crossfade,1500
+`A scream rang out from somewhere.@
+`What in the world was that about?@
+`I looked around. Nothing seemed to be happening.@
+`Was somebody in trouble?@ Whoever yelled sounded desperate.@ It didn't sound like a joke.
+\
+`If they were, I'd have to help.@ That's what people do.@ And I do have a black belt in karate.@ I could handle a knife, surely.@ Today of all days.@
+`I hurried toward the voice through the park, through the silver light falling around me.
+\
+bg #000000,crossfade,1500
+bg "bg/bg_28b",crossfade,1500
+`"I've only just been torn apart.@ I haven't had anywhere near enough to eat."@
+br
+`A quiet voice.@
+`Not the same person who'd yelled, from the sound of it.@
+br
+`"And here's nourishment, right on time."@
+`"Stop—!"@
+br
+`Thud, thud. Light steps and heavy at the same time. A huge black mass came running at me.@ A black beast, maybe.
+\
+bg #000000,lcartain,400
+wave se_13
+bg "bg/ima_13b",notrans,0
+`"Eek!"@
+`By the time I screamed, wind had already swept across my face.@
+`My vision flipped over all at once.@
+br
+`The dark red surface of a lake spread around me.@ My clothes turned wet and cold.@
+`Get away. I couldn't even twitch.@
+`My clothes would be red all over if this kept up.@
+`My favorite outfit, the one my sister got me for my birthday.
+\
+`Would it come out in the wash?@ What if it didn't?@ Maybe I ought to try the cleaners first.@
+br
+`A dragging feeling. Scrape, scrape.@
+br
+`I didn't want my clothes torn.@
+`She wouldn't mind. But I would.
+\
+bg #000000,crossfade,1500
+waveloop se_02
+bg "bg/ima_18",crossfade,1500
+`A blood-red moon in the sky.@
+`Blood-red, like fresh blood seeping into my eyes.@
+`I liked the white moon. I hated the blood-red one.@
+br
+bg #000000,crossfade,1500
+`Crunch.@ Crack.@ Crush.@
+`Grind.@ Tear.@ Gulp.@
+br
+`AH. I'M GETTING SLEEPY.@
+`BUT I HAVE TO GO home. It's MY SISTER'S birthday.@ I've got her present READY. The one SHE LIKED.
+\
+wavestop
+!w1000
+br
+br
+br
+br
+br
+br
+br
+`AH, RIGHT[line=4]THAT'S MY FACE.
+\
+!w1000
+br
+br
+br
+br
+br
+br
+br
+`THAT'S ME IN THE PICTURE[line=4]
+\
+!w1000
+br
+br
+br
+br
+br
+br
+br
+`I!w1000 DIED THERE—
+\
+!w1000
+br
+br
+br
+br
+br
+br
+br
+`...AH. THE DREAM BROKE.
+\
+monocro off
+!w1000
+`"I'm ho-ome.@ Mom, are you here?"@
+bg "bg/bg_94",crossfade,1500
+`Then light footsteps, running up the stairs.@
+`I did not know what to do.@
+`Should I run?@ Open the window and jump?@ This body could do that easily enough.@
+`But I couldn't.@ I wanted to see her. I, Maiko Yamase, wanted to see her.@
+br
+`Something heavy struck the floor behind me.@
+br
+`I turned.@ My sister—Akemi Yamase—stood there, too stunned to move.
+\
+play "*10"
+ld c,"tachi/mai_01",crossfade,1500
+`"...Maiko?"@
+`"...It's been a while.@ ...You look well. ...I'm glad."@
+br
+`"Maiko!"@
+cl a,crossfade,400
+`Akemi came at me with her arms out, crying.@ I moved out of the way.@ I'd just remembered what I'd eaten downstairs.@
+`"Maiko...?"@
+`"...Sorry.@ I can't let you hug me. You'll have to trust me about that."@
+`"That doesn't matter.@ I knew you were alive, Maiko.@ I was so worried."
+\
+`It hurt.@ My heart hurt.@ My sister was crying.@ It hurt so much.@
+`"Akemi... Listen.@ I am!w500... dead."@
+ld c,"tachi/mai_01",crossfade,400
+`"What?"@
+`"I asked God to let me come back.@ Just for today."@
+`"Th-That's a lie, Maiko."@
+`"It's true."@
+`I hesitated.@ Then I flung the coat open.
+\
+bg #000000,crossfade,400
+`"Ah!"@
+`Akemi covered her mouth with both hands and stepped back.@ A black mass with the outline of a woman. That's all my body was.@ Of course she'd be afraid.@ I knew she would. It still hurt, seeing my little sister look at me that way.@
+`"...See?@ This isn't a body that belongs in this world anymore."@
+`"...Maiko."@
+`"Listen, Akemi.@ I think maybe I came back so I could tell you happy birthday.@ That's what I think now, anyway."@
+`"M-Maiko..."
+\
+bg "bg/bg_94",crossfade,1500
+`"Be well.@ Take care of yourself.@ I'll always be watching over you.@ Oh, and don't go to the park at night."@
+`"Maiko, wait.@ At least let Mom—"@
+`"I'm sorry.@ There's no time."@
+`"N-No. Please.@ Big Sis, you only just—you only just came back!"@
+`Akemi's sweet face crumpled as tears poured from her eyes.@
+`...Big Sis?@
+`Oh. Of course.@
+`I hadn't heard that in such a long time.@
+`That was what Akemi had called me when she was little.
+\
+bg #000000,crossfade,1500
+`When had she stopped calling me Big Sis and started calling me Maiko?@
+`When she started high school, I think. I got mad and told her it sounded childish.@
+br
+`While Mom was at work, I had always looked after Akemi.@
+`That was why she'd followed me everywhere.@ Always right behind me, always sniffling.
+\
+`I took up karate so I could hold my own against the boys who picked on her.@
+`I showed her what I'd learned, and from then on she stuck to me like glue.@
+`She was so much smarter than me. Still took the entrance exam for my school, just so she could be with her big sister. She really couldn't bear to let go.@
+`So I pushed her away a little. I wanted her to be able to stand on her own.@
+`That was when she started calling me Maiko.
+\
+`"Big Sis.@ Mom and me, we knew you'd come back. We just knew you'd come home. We believed it and we waited. All this time, we waited for you!"@
+`It was like having the old Akemi right in front of me.@
+`My little sister, sniffling[line=4]@
+br
+!w1000
+`Oh, why wouldn't the tears come?
+\
+bg "bg/bg_94",crossfade,1500
+`"There's so much I have to tell you, Big Sis. I waited for you for half a year!"@
+br
+`It hurt.@
+br
+`"Please, just one day. Can't you give me one day?"@
+br
+`It hurt too much.@
+br
+`I said nothing. I simply walked past her.@
+`"W-Wait, Big Sis!"@
+`Akemi grabbed my arm.@ Her hand started to sink right into it.@
+`I jerked my arm away.
+\
+ld c,"tachi/mai_01",crossfade,400
+`"B-Big Sis..."@
+`My little sister stared at her own hand. Then she looked afraid.@
+`"...Take care of yourself."
+\
+bg #000000,lcartain,400
+`I said goodbye, not waiting for her to say it back, and went out the door.@
+`I could feel Akemi coming after me. I leapt and shook her off.@ What more could I possibly do?
+\
+playstop
+!w2000
+bg "bg/bg_28b",crossfade,1500
+waveloop se_25
+!w1000
+`Night came at last.@
+`I sat alone in the park.@
+`The park where I had died.@
+`I'd managed to get past the hunger. For now I'd still got control of my body,@ but I was almost at the limit.@
+`If I lost control, the beasts within me would pour out and devour everyone nearby to satisfy themselves.@
+`I couldn't let that happen.@
+`There shouldn't be any more people like me.@
+br
+`I said nothing. Just watched the night sky, watched the moon start to sink.
+\
+bg #000000,crossfade,400
+wavestop
+monocro #ff0000
+bg "bg/ima_18",crossfade,1500
+br
+br
+br
+br
+br
+br
+`AH. A CRIMSON MOON.@
+`DEEP CRIMSON, LIKE A RED LOTUS.
+\
+bg #000000,crossfade,1500
+monocro off
+bg "bg/ima_18",crossfade,1500
+`I was frantic. I was utterly calm.@ Ambivalence.@
+`Was this how it felt to await an execution?@
+`I didn't know how I'd ended up in this shape.@ A miracle, I suppose.@ I'd have liked a little more time with my family.@ But I couldn't risk it.@ I didn't know if I could hold my shape without eating anyone else.
+\
+bg #000000,crossfade,1500
+!w2000
+`How long had it been?@
+`Suddenly, I felt someone there.@
+`And—!w1000
+`"So this is where you've been.@ Making yourself comfortable, are you?"@
+`"I see you've changed your appearance."@
+`Two women's voices.@
+`Arcueid. And my uppercl—no. Ciel.@
+`I rose from the bench.
+\
+bg "bg/bg_28b",crossfade,1500
+play "*12"
+ld l,"tachi/ark_t05b",crossfade,400
+ld r,"tachi/cel_t07b",crossfade,400
+`The two I'd expected.@ And someone else, riding on Arcueid's back.@ A serious-looking man in glasses.@
+cl a,crossfade,400
+`That had to be Shiki Tohno.@ He staggered, barely on his feet.@
+`His color was terrible.@ No healthy person looks like that.@ Was he going to be all right?@
+`I was about to have him kill me, and here I was worrying about him.
+\
+bg #000000,crossfade,400
+wave se_13
+bg "bg/ima_14",notrans,0
+bg #000000,crossfade,400
+`Ciel hardly seemed to think about it. She flicked her hand.@
+br
+`Thud, thud. Three swords like nails went right through me.@
+`Their points emerged from my back.@
+`But there was no pain.@
+`I hadn't even felt them go in.@
+br
+`I pulled them free and threw them aside.@
+`They made quite a noise when they hit.
+\
+bg "bg/bg_28b",crossfade,1500
+`"I told you, Ciel.@ Our attacks don't work on that thing."@
+`"So it seems, Arcueid.@ An ordinary vampire doesn't take Black Keys without so much as flinching."@
+`I couldn't let that pass.@
+`"What?@ You two can't kill me...?"
+\
+ld l,"tachi/ark_t05b",crossfade,400
+`"Right.@ We can't.@
+`Your body is drawing closer to Chaos.@
+`Chaos is heaven and earth fused into one world.@ You're Chaos. To destroy you outright, we'd need enough power to destroy a whole world.@ Nothing has had that kind of power since the Earth came into being.@
+`But Shiki is different."@
+ld r,"tachi/cel_t07b",crossfade,400
+`"Exactly.@ Tohno's Mystic Eyes of Death Perception can kill your existence and nothing else.@ He doesn't have to kill the concept of Chaos. He can kill the concept of you."@
+`"...And for that you brought a sick man all the way out here."
+\
+ld l,"tachi/ark_t05a",crossfade,400
+`"Because you're the one who split off from his body!"@
+`She sounded angry.@ No, she was angry.@
+`"Nrvnqsr's remains were supposed to be part of Shiki's body. Somehow they started thinking for themselves.@ Now he has to keep two bodies going at once, yours and his!@ If those two girls hadn't given him blood, it wouldn't even have been safe to bring him here!"
+\
+bg #000000,crossfade,1500
+`...I see. Now I understood.@
+br
+`What was eating away at this body wasn't hunger. Not exactly.@
+`Whatever used to keep this body going must've had some way of holding it together.@
+`Somebody as ordinary as me wouldn't know how to do anything like that.@
+`Once it broke away from Shiki's body, it had to get new information from outside to make up for what it was losing. Otherwise it couldn't hold its shape.@
+`Hunger was too gentle a word for it.
+\
+`The collapse of existence.@
+`Back to Chaos. Completely.@
+`And the means of preventing it—@
+br
+`To keep the body together—to stay human in shape and not turn into Chaos—it needed more of what made something human in the first place.@
+br
+`It had to eat people.
+\
+`Oh...@
+`So I was a monster after all. I could only go on living if I killed people[line=3]
+\
+bg "bg/bg_28b",crossfade,1500
+`"...And aren't you the one who got us into this in the first place? Teaching Tohno half-baked magecraft from the little you know about it?"@
+`Arcueid braced herself when Ciel looked at her, almost as if she was scared.@
+`"C-Ciel!@ I was@ only thinking of Shiki!"@
+`"...And this is what came of it?@ I'm looking forward to hearing what you tell Akiha. I really am."@
+`Ciel gave her the sort of grin you could practically hear.@
+`"Oh, come ooon.@ Shiki, say something!"@
+`"Well, she did teach me because she was worried about how long I'd live..."
+\
+bg #000000,crossfade,1500
+`"...Oh."@
+br
+`I envied them.@
+`People who didn't hate each other, putting on a fight.@
+`Akemi and I used to fight like that.@
+`Why did these three have to show me something so cruel?@
+br
+`A little piece of an ordinary day.@
+`Wake in the morning. Eat with your family. Go to school. Sit through class. Talk with friends. Come home. Eat with your family. Sleep.
+\
+`The same dull little things, day after day.@
+`Mom there. Akemi there.@ Dull, and nowhere I'd rather be.@
+`I wanted it now with all my heart. I couldn't have it.@ Such a stupid wish, and so enormous. You don't even know you have it till you lose it.@
+br
+`Why did they have to let me see it...?
+\
+playstop
+bg "bg/bg_28b",crossfade,1500
+`I took the knife out of my pocket and threw it to Shiki.@ Arcueid caught it out of the air, just as I'd expected.@
+`She placed it in Shiki's hand.@
+`Then she and Ciel silently stepped back.@
+`Shiki was pale enough to be in a sickbed. And he was the one who was going to fight me.@
+ld c,"tachi/siki_t02",crossfade,400
+br
+`"You're sending a human against me?"@
+br
+`With a sigh, he slowly removed his glasses.
+\
+ld c,"tachi/siki_t03",crossfade,400
+wave se_01
+`"Blue... eyes?"@
+`Cold, ominous eyes that seemed to give off their own light.@ I felt myself being drawn in.@ Looking straight into Arcueid's crimson eyes had felt the same.@
+br
+`The beasts inside me suddenly began to rage.
+\
+waveloop se_02
+`As if something in those blue eyes had set them off. Or as if they knew what those eyes could do.@
+`The instinct to survive.@
+`It awakened.@
+`But I held them down.@ They fought me for a while, then settled, as if they hated having to.@
+`I seemed to have gotten better at this in the space of a few hours.
+\
+`Shiki watched me in silence through those cold eyes.@
+`"You think that little knife can kill me?"@
+`I made a show of mocking him.
+`He said nothing. He only watched.@
+`Maybe it was my imagination. He looked like an animal watching its prey.
+\
+`"...Aren't you going to say anything?"@
+bg #000000,lcartain,400
+`I charged.@
+`I felt so light.@ Everything around me streamed away behind me.@
+`The things this body could do on sheer strength alone.@
+`I clenched my right hand.@
+`A fist as hard as stone.@
+`One blow would be enough to kill a person.@ I could feel that much.@ So I held back.@ I didn't want to kill anybody else.
+\
+`I sensed Shiki duck beneath my fist and thrust the knife toward me.@
+`But that little knife could not kill me.@
+`So I didn't have to get out of its way.@
+`The least he could do was take it seriously.
+\
+wave se_13
+bg "bg/ima_14",notrans,0
+!w1000
+`The knife sank into my chest.@
+`And—
+`Cold, sinking right down to the bottom of my heart.@
+br
+`"Ah..."@
+br
+`The instant it went in, I knew I was disappearing.@ This was probably—no, it had to be fatal.@ I wouldn't be coming back again.
+\
+bg #000000,crossfade,1500
+`My awareness spread out and@ melted into the dark.@
+`At least it didn't hurt.@ I didn't want it to hurt anymore[line=3]
+\
+!w2000
+`Then—!w1000
+waveloop se_02
+bg "bg/cmo_19",notrans,0
+quakey 4,375
+br
+`My body jerked and started thrashing.@
+`With nobody at the controls anymore, the beasts I'd kept in check began to tear loose.@
+`Pull a thread as tight as it'll go, and it doesn't just go slack when it breaks.@
+br
+`Hungry black beasts shot out of me like water from the park fountain. Bears, tigers, lions, wolves, sharks. Others I couldn't even name.
+\
+wave se_13
+bg #000000,notrans,0
+`They came out in numbers and went for the three of them. Every time, nail-like swords ran them through, or Arcueid knocked them dead with a single blow.@
+`All right, then.@ Those three could kill me all the way.@
+`Nothing to worry about now[line=4]
+\
+!w1000
+wave se_01
+!w3000
+wave se_01
+!w3000
+wave se_01
+!w4000
+wave se_01
+!w4000
+br
+br
+br
+br
+br
+br
+br
+`[center]"Big Siiis!"
+\
+bg "bg/bg_28b",crossfade,1500
+play "*2"
+`A voice I knew. My own blood.@
+`At the edge of my fading sight, a few hungry beasts broke away toward the voice.@
+`I was almost gone into the dark. Then all of me came rushing back.
+\
+bg #000000,lcartain,400
+`"Aaaaaaaaaaaaaah!"@
+`Collapsing.@ Breaking.@ Vanishing.@
+`MY BODY—!w1000MY SOUL—!w1000MY HEART—
+\
+`If a miracle could bring me back once, surely it could happen again.@
+`I ran.@
+`What held me together was coming apart. My body—no, my soul, crumbling into a sticky mass of dark.@
+`Just a little farther—!w1000
+br
+`And there in front of that girl I knew so well was a beast.@ A huge black tiger.@
+`I—
+\
+`"Aaaaaaaaaah!"@
+`I screamed and grabbed hold of the beast.@ Akemi looked at me, stunned.@
+`Shiki was half a step behind. His knife flashed.
+\
+bg "bg/ima_14",notrans,0
+bg #000000,crossfade,400
+!w1000
+`The beast was coming apart.@
+br
+`And just like it—!w1000
+br
+`I too—!w1000
+br
+`was coming apart[line=4]
+\
+playstop
+!w2000
+bg "bg/bg_28b",crossfade,1500
+`"...See you..."@
+`Tears began to spill from Akemi's eyes.@
+`Behind her, Arcueid and Ciel looked as if they didn't know where to put themselves.@
+`Shiki looked lost. He probably didn't know what he was seeing.
+\
+`"B-Big Sis.@ I don't want this.@ I don't want this.@ Don't die.@ I-I'll do whatever you say. Please!"@
+`I gathered every last trace of strength and smiled.@
+`Let it be a good smile, if it was the last thing Akemi would see on my face...@
+`"B-Big Sis!@ Big Sis!@ Big Sis,@ Big Sis, Big Sis!"@
+`My sister was still a crybaby after all.@
+br
+`But!w1000 I couldn't protect her anymore.
+\
+bg #000000,crossfade,1500
+play "*10"
+`"A-Akemi... smile..."@
+`"What?@ ...I-I can't.@ If you came back, I could smile as much as you wanted. But I can't!"@
+br
+`...Getting far away.@ My awareness was going.@ My soul was going.@
+br
+`"...Akemi, smile.@ Smile for me, too. ...@One last time. Let me see you smile..."@
+`"...Oh... Big Sis... Okay.@ I'll smile.@ I-I'm smiling.@ I'm smiling..."
+\
+`"...Be strong. Be strong... I'll always be watching over you, Akemi..."@
+br
+`The world was dark.@
+`Everything... getting farther away...@
+br
+`"B-Big Siiis!"@
+br
+`Ah...@
+`Tears fell over my face, shining.@
+`Did it look... like I was... crying...?
+\
+!w2000
+monocro #ff0000
+br
+br
+br
+br
+`AH—THE MOON—!w1000
+br
+bg "bg/ima_18",crossfade,1500
+`HOW—!w1000
+br
+`BEAUTIFUL—!w1000
+br
+bg #000000,crossfade,1500
+`THE WHITE—MOON—
+\
+monocro off
+bg "bg/ima_18",crossfade,1500
+!w1000
+br
+br
+br
+br
+`A white moon in the sky.!w2000
+br
+`Tears washed the crimson away.!w2000
+br
+`The end of a dream.!w2000
+br
+`The end of a short, long dream[line=4]
+\
+bg #000000,crossfade,1500
+playstop
+!w2000

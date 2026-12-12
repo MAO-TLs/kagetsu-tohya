@@ -8,6 +8,9 @@ import cg from "features/gallery/utils/gallery";
 import { displayMode } from "app/utils/display";
 import { isImage } from "@tsukiweb/common/utils/images";
 import { VarName } from "@tsukiweb/common/script/types";
+import { toast } from "react-toastify"
+
+let warnedAboutMedia = false
 
 
 /**
@@ -64,10 +67,19 @@ assets.setProvider('graph', (id: string)=> {
 	const url = imageSrc(id)
 	return {
 		url,
-		value: url.startsWith('#') ? url : fetch(url).then(response=> {
-			if (!response.ok)
-				throw Error(`image file ${url} not found: ${response.statusText}`)
-			return url
+		// Upstream permits image display without granting CORS to fetch().
+		// A missing optional graphic should never halt script advancement.
+		value: url.startsWith('#') ? url : new Promise<string>(resolve => {
+			const image = new Image()
+			image.onload = () => resolve(url)
+			image.onerror = () => {
+				if (!warnedAboutMedia) {
+					warnedAboutMedia = true
+					toast.info("Some original game art could not load. You can keep reading or try again later.")
+				}
+				resolve(url)
+			}
+			image.src = url
 		})
 	}
 })

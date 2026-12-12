@@ -1,0 +1,29 @@
+playstop
+monocro off
+wavestop
+bg #000000,notrans,0
+!w2000
+wave se_03
+play "*14"
+bg "bg/bg_06a",tshutter,1500
+`The lunch break begins.@
+`At once the room's in an uproar. Most of the class is headed for the cafeteria.@
+ld c,"tachi/ari_t02",crossfade,400
+`"Tohno, what are you doing for lunch today?"@
+`Who knows when he got there. A hungry Arihiko, right in front of me.@
+`"What should I do?@ What about you?"@
+`"Me?@ I'm getting bread.@ If you're going to the cafeteria, this is where I leave you."@
+`"Funny.@ I suddenly want to go to the cafeteria more than anything..."
+\
+cl a,crossfade,400
+`Too bad the cafeteria's expensive.@ If I want to stretch the five hundred yen I get for lunch, I can buy some bread and eat in the courtyard. Or I can go to the tea room and beg Ciel for a share of hers[line=4]
+\
+ld c,"tachi/ari_t01",crossfade,400
+`"Aha. You're being cheap, Tohno. Figures.@ A guy who saved a hundred thousand yen in grade school knows how to hang on to his money."@
+cl a,crossfade,400
+playstop
+`"...Hm."@
+`Now he's getting on my nerves.@ Nothing wrong with Ciel or the courtyard, but today I could go for a katsudon from the cafeteria.@
+`Damn it. In that case[line=5]
+\
+playstop

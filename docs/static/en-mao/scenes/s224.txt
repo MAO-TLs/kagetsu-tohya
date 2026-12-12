@@ -1,0 +1,55 @@
+monocro off
+wavestop
+bg "bg/bg_06a",notrans,0
+play "*14"
+`...I suppose it has to be the café.@
+`It's a classic, and I went to all that trouble calling in favors and scrounging up cake ingredients.@
+`The guys were yelling about how they didn't want a cake shop, but the other two plans have problems of their own.
+\
+`"I've decided.@ My vote goes to the café."@
+`"Yaaaaay!"@ cheer the girls.
+`"Boooo!@ Hisssss!"@ jeer the boys.
+\
+`"I knew it!@ Tohno, always on the girls' side!"@
+`".................."@
+`Well, now I feel guilty. She makes it sound like I had an ulterior motive.@
+`"No, I just wanted to do the café. That's all."@
+`Figured I should say something in my defense.@ And here comes Arihiko.@
+ld c,"tachi/ari_t05",crossfade,400
+`"I knew it!@ Tohno, sworn enemy of all boys!"@
+`".............@ [line=4]Hmph!"@
+wave se_13
+ld c,"tachi/ari_t08",notrans,0
+quakey 4,375
+`Thud.
+\
+cl a,crossfade,1500
+`"Whoa!@ Did you see that? A short uppercut, straight up into the gut!"@
+`"I saw it!@ He pretended he was just walking past, then landed a body blow from point-blank range!"@
+`"Yeah!@ Inui came about five centimeters off the floor!"@
+`"Without question, that was a professional hit."@
+`"Quite right.@ Oh, would the class health rep take Inui to the nurse's office?"@
+`The entire class bursts into applause.
+\
+`"Oh, please. It was just a critical hit."@
+`They're making such a fuss I raise both hands to the crowd and do my best to look modest.@
+`By the way, what kind of teacher joins in the applause?
+\
+`"All right, then, it's settled!@ Tohno looks like he can hold his own, too. We're going to make this café a hit!"@
+`At the word,@ the entire company of Class 2-C gives a victory yell: YEAH!@
+`The girls don aprons. The boys dress more or less like waiters, then start strapping on shin guards and wrapping their fists. They're not even trying to hide that they're arming themselves.
+\
+`"Oh.@ We're really doing that part?"@
+`"You bet. This is a dine-and-dash café.@ Think you can get past us? You're welcome to try!@ The student council signed off on stiffing us for the bill and on the use of excessive force!"@
+`The first part, maybe. I'm pretty sure they didn't sign off on the excessive force.@
+`"...Right.@ There's so much wrong with this I don't even know where to start. But whose idea was it?"@
+`"Who knows?@ When we were taking suggestions for the café's name, didn't someone propose 'Low Kick' and get it picked?"
+\
+`"That's what I'm asking.@ Who calls a café 'Low Kick'?@ That's a hundred years out of step with anybody else's idea of good taste."@
+`"Hmm.@ Wouldn't that be our prime suspect?"@
+`A classmate casually points at the floor.@
+`Our casualty is being dragged along the floor.
+\
+bg #000000,crossfade,1500
+playstop
+!w2000

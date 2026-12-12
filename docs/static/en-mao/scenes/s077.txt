@@ -1,0 +1,40 @@
+monocro off
+wavestop
+bg "bg/bg_40d",notrans,0
+play "*5"
+br
+`[line=4]Search for the killer?@
+br
+`No need for that anymore.@
+`He was dead.@
+`Shiki Tohno's nightmare. The shape my bad dream had taken. Gone.@
+`If this world was anything like a dream, maybe even a dream could die.
+\
+bg #000000,crossfade,1500
+bg "event/yume_e20",crossfade,1500
+bg #000000,crossfade,400
+bg "bg/bg_40d",crossfade,400
+`I only wished Shiki Tohno had been the one to put him down.@
+`Couldn't I beat my own nightmare? Or was that man a worse nightmare made flesh?
+\
+bg #000000,crossfade,400
+br
+`Yes.@
+br
+bg "event/yume_e06a",crossfade,400
+bg #000000,crossfade,400
+`Shiki Nanaya was my nightmare: that I'd end up a killer myself.
+br
+bg "event/yume_e20",crossfade,400
+bg #000000,crossfade,400
+`And he'd been crushed by death in a shape I couldn't even remember, clear as day all the same.
+\
+`The nightmare of becoming a killer was gone. Then came that man, and with him the thought of a death I couldn't escape.@
+`...One ominous shadow after another.@
+`"[line=4]Hah."@
+`Now this is a nightmare, I was about to say. Then I thought of something.@
+`The killer was a nightmare dreamed by Shiki Tohno.@
+`Then was that man really the shape of a bad dream Shiki Tohno had been afraid to see[line=3]?
+\
+playstop
+!w1000

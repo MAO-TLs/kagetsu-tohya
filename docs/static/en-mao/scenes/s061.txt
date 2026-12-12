@@ -1,0 +1,48 @@
+playstop
+monocro off
+wavestop
+bg "bg/bg_40b",notrans,0
+`Come to think of it, Akiha was already home.@
+`No point sitting in my room staring at nothing. I'd go pester Akiha for a while.
+\
+bg #000000,lcartain,800
+play "*4"
+bg "bg/bg_36b",crossfade,1500
+`"Huh. So you don't get up to all that much in the dorm after all.@ Knowing you, I figured you ran the place too."@
+ld c,"tachi/aki_t03b",crossfade,400
+`"Of course not.@ The rules forbid student council officers from heading the dorm.@ School and dorm have different factions as a result.@ They're stricter with council officers than with anyone else, which is why Seo keeps saying she wants to quit. It's rather funny."@
+`"...Right.@ So Asagami Girls' Academy is a bit of a snake pit too."
+\
+ld c,"tachi/aki_t13b",crossfade,400
+`"It's more insular than your school.@ We'd be better off if the students didn't go around forming committees to play at being grown-ups. But after decades of it, try getting anyone to change.@
+ld c,"tachi/aki_t16b",crossfade,400
+`...Honestly. The Seven Mysteries, the council... Give a place enough history and all sorts of muck settle at the bottom."@
+`Akiha let out a long sigh.@
+`Akiha was vice president of the student council. She probably had plenty of headaches at school, too.
+\
+`"...Wait."@
+ld c,"tachi/aki_t01b",crossfade,400
+`"Yes, Brother?"@
+`"Oh, nothing. It's just[line=3]you do go to Asagami, right?"@
+ld c,"tachi/aki_t21b",crossfade,400
+`"Naturally.@ I commute from here now, but until you returned, I had always lived in the dormitory."@
+`"[line=3]Right. I know."@
+`...I did know. And yet something felt wrong.@
+`It didn't add up. No, today added up just fine. It was yesterday it didn't quite fit with.
+\
+`"...Akiha, doesn't something seem strange?"@
+ld c,"tachi/aki_t18b",crossfade,400
+`"Not in the slightest.@ The only strange thing here is your face."@
+`Akiha delivered that brutal verdict without hesitation.@
+`"........................"@
+ld c,"tachi/aki_t13b",crossfade,400
+`"Brother?@ Um, if you don't say something back, this gets rather awkward for me..."@
+`"[line=9]"
+\
+`Perhaps Akiha was right.@
+`Yesterday was hazy. I was probably just getting something mixed up.@
+`I was the only thing that didn't fit. Surely by tomorrow it wouldn't feel so strange anymore[line=3]
+\
+bg #000000,crossfade,1500
+playstop
+!w1000

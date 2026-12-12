@@ -1,0 +1,33 @@
+monocro off
+wavestop
+bg "bg/bg_81a",notrans,0
+play "*11"
+`"Gh[line=9]!"@
+`I knock aside a falling branch with my knife.@
+`Going in under that tree is like running into a building while it falls down.@
+`There's no way I'll land a killing blow in the middle of this.@
+`First I've got to back off and see where he is[line=3]
+\
+ld c,"tachi/kouma_t03",notrans,0
+`"What[line=5]"@
+`I can't believe what I'm seeing.@
+`Under the falling tree, with debris crashing down all around him, he's looking right at my throat. Doesn't even seem to notice what's falling[line=4]
+\
+bg "bg/ima_24d",notrans,0
+wave se_19
+bg #ffffff,crossfade,400
+`"Ghhhaaaaaaaaaa...!"@
+`I force a yell out of my throat and wrench myself backward.@
+`It's coming straight at me, as fast as he can swing. I bend back till I'm shaped like a shrimp, and then[line=4]
+\
+bg #000000,bcartain,400
+`A roar goes straight over my stomach.@
+`My left leg isn't going to hold me any longer.@
+`My body's done everything I've asked, however impossible. My nerves have stretched farther than they should go. They're done now.@
+`"Ha[line=5]"@
+`I tighten my grip upon the knife.@
+`This close.@ Either of us could reach out and grab the other by the throat. This is my last[line=4]
+br
+`my third chance...!@
+br
+!w1000

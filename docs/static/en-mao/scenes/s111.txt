@@ -1,0 +1,29 @@
+monocro off
+wavestop
+bg "bg/ima_05",crossfade,1500
+play "*10"
+`By noon, the mansion felt farther than ever from the noise of town.@
+`A Western-style mansion on a hill.@
+`Right in the middle of town, and a world away.@
+`People in town could look up at it, and that was all.@ It was too far from their world for them to care who lived here.
+\
+`And in turn—@
+`As long as we stayed here, we couldn't look out into their world either.
+\
+`"...@Maybe the world beyond these walls collapsed a long time ago."@
+`The edge of the world coming down with a clatter. Nobody there to see it.@
+`Was she still running herself ragged, that girl, patching up the places where the world came apart at the seams? All those contradictions.@
+`"[line=4]Huh?@ What was that?"@
+`A girl running around repairing a world as it fell apart?@
+`Maybe I'd read some fairy tale about it yesterday.@
+`Not that I remembered yesterday well enough to know.
+\
+`".................."@
+`Still, something about that image tugged at me.@
+`A girl who knew there was no use, still trying to make the dream right up till the last second.@
+`Even though there was nothing in it for her.@
+`What was she doing it for? Who was she doing it for? Why was she trying so hard to save this one happy day[line=4]?
+\
+bg #000000,crossfade,1500
+playstop
+!w2000

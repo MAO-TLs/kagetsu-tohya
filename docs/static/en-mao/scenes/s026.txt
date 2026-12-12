@@ -1,0 +1,379 @@
+playstop
+monocro off
+wavestop
+bg "bg/bg_06a",notrans,0
+`...In that case, I would go to the tea room and ask Ciel to share her lunch.@
+`Two sweet buns from the school store, then a share of Ciel's lunch, and I'd be full. The lunch-budget equivalent of a tax loophole.
+\
+`"...That's settled.@ I'm off to the tea room for some tea."@
+ld c,"tachi/ari_t05",crossfade,400
+`"Got it.@ Guess I'll sit here and eat my bread all alone, then!"@
+cl a,lshutter,400
+`"...?"@
+`Arihiko took off like@ he'd been waiting for his chance.@
+`"...What's with him?@ I was sure he'd come along."@
+`Well, the fewer people angling for a share, the better. I'd get to the tea room before he changed his mind.
+\
+bg #000000,lcartain,800
+play "*14"
+bg "bg/bg_11a",lcartain,800
+`"Oh. Ciel's here already."@
+`The tea room was unlocked.@ The club had exactly one member. That meant Ciel was inside.
+\
+bg #000000,lcartain,800
+bg "bg/bg_09a",lcartain,800
+`"Hey there."@
+`I announced myself and entered the tea room.@
+ld c,"tachi/cel_t01a",crossfade,400
+`"Welcome, Tohno.@ Eating lunch here today?"@
+`"Yep.@ I've come to partake of your tea and help myself to your lunch."@
+`I held up the two buns I had bought at the school store.@
+`A sausage bun and a curry bun.@ The sausage bun was for me. The curry bun was currency.
+\
+ld c,"tachi/cel_t05",crossfade,400
+`"Oh, this is the curry bread from the stand outside the office, isn't it?"@
+`"Yep.@ I thought you might be getting tired of the kind they sell outside the cafeteria."@
+ld c,"tachi/cel_t12",crossfade,400
+`"My, how thoughtful of you, Tohno.@ But I could never tire of curry bread, so you needn't worry about that."@
+`"Yeah.@ I had a feeling you might say that."@
+ld c,"tachi/cel_t04",crossfade,400
+`"All right.@ I'll make the tea, so please have a seat."@
+cl a,lshutter,400
+`Ciel went briskly about preparing the tea.@
+`Meanwhile, I laid out a cushion, opened the window to let in the breeze, and sat down on my heels.
+\
+bg #000000,tshutter,1500
+!w1000
+bg "bg/bg_09a",tshutter,1500
+`And so our usual lunch began.@
+`Ciel's lunch box was as enormous as ever. She gave me some hamburger steak and fried chicken, and still had a whole lunch left.@
+`And she still put away the curry bun. Something was wrong with that stomach of hers.@
+ld c,"tachi/cel_t02",crossfade,400
+`"Autumn certainly does sharpen the appetite..."@
+`Ciel sighed as she ate.@
+`...As if the season had anything to do with her appetite. But some things were best left unsaid.
+\
+playstop
+ld l,"tachi/ark_t30",crossfade,400
+cl l,notrans,0
+`"Like the season has anything to do with it, meow. Fatty Ciel."@
+`"[line=4]Pffft!"@
+`I nearly dropped my teacup.@
+play "*14"
+ld c,"tachi/cel_t04",crossfade,400
+`"...Did you say something, Tohno?@ It was so quiet, I couldn't quite make it out."@
+`"N-no! I didn't say anything...!"@
+`"Oh, of course not.@ What a relief. If I hadn't imagined that, I wasn't sure what I might have done."@
+`She had her usual smile on, but there was something scary about her voice.
+\
+ld c,"tachi/cel_t01a",crossfade,400
+`"More importantly, Tohno, are you finished with lunch already?@ If you're still hungry, please don't hesitate to have more."@
+`"No, I can't steal your entire lunch.@ The hamburger steak and fried chicken were plenty.@ Aren't you the one who'll go hungry after giving them to me?"@
+`"Not at all.@ I have the curry bun you gave me. I might have more than I can finish, but I certainly won't run short."@
+`...Was that so?@ Her chopsticks certainly showed no sign of slowing down, but again: some things were best left unsaid.
+\
+ld r,"tachi/ark_t30",crossfade,400
+cl r,notrans,0
+`"There's no point putting on airs.@ Two people's lunches could never satisfy Ciel the Glutton."@
+!w1000
+br
+`[line=6]Crack!@
+br
+`A crack ran across Ciel's teacup.@
+ld c,"tachi/cel_t04",crossfade,400
+`"Ahaha.@ What was that you said this time, Tohno?@ You were so quiet, I couldn't hear a single word."@
+`"I-I didn't say anything!@ I swear, none of that was me!"
+\
+ld l,"tachi/ark_t30",crossfade,400
+cl l,notrans,0
+`"My, how she stuffs herself when all those calories go straight to her rear.@ Keep this up and she'll break sixty kilos by winter, meow."@
+!w1000
+br
+`Crack, crack, crack.@
+br
+`Still smiling, she set down the cup, which looked about ready to shatter.
+\
+`"........................"@
+`Ciel rose without a word.@
+`"Um—Ciel?"@
+`"........................"@
+`No answer.@
+`She marched right up to me and—
+ld c,"tachi/cel_t07a",crossfade,400
+`"Hellooo.@ Is this the naughty little mouth saying all those awful things?"@
+`With a perfectly straight face, she seized my cheeks and pulled them wide.@
+quakex 2,250
+`"I-it hurths!@ Ciel, it hurths...!"
+\
+`"Now, how did you learn my weight, Tohno?@ If you don't answer properly, there will be trouble."@
+`"I dunno!@ I thwear I dunno!"@
+`I protested with all my might, but Ciel did not appear to hear me.@
+`"You mustn't go blurting out wild guesses about a girl's weight.@ Imagine how the poor girl would feel if, by some one-in-a-million chance, you happened to be right."@
+quakex 2,250
+`Wrench.@ The fingers pulling at my cheeks added a vicious twist.@
+`"Ow...!@ Ciel, it'th tearing—my mouth'th gonna tear...!"
+\
+`"Yes.@ A liar's mouth is better off torn.@ This is what you get for telling such outrageous lies about my weight being anywhere near sixty."@
+quakex 2,250
+`Creeeak.@
+`Ciel's fingers tightened.@
+br
+`And then—@
+br
+playstop
+cl a,crossfade,400
+`"Ahaha! Anyone could tell Ciel's weight at a glance.@ Who's the one making things up now?@ Where, oh where, is that little liar, meow?"@
+br
+`An unmistakable third voice rang through the room.
+\
+ld c,"tachi/cel_t07a",crossfade,400
+`"...Tohno."@
+`Ciel's fingers stopped dead.@
+`"...Yes.@ We both heard that."@
+`"...I see.@ So the rumors of a monster cat haunting the tea room were true."@
+cl a,crossfade,400
+`Ciel lowered her eyes and steadied her breathing.@
+`Then, after one enormous breath—@
+br
+`"Come out, you natural-born monster-cat vampire...!!"@
+quakex 4,375
+br
+`Ciel's voice tore through the tea room. I wanted to cover my ears.
+\
+!w2000
+quakey 2,250
+`"Unyaaa!"@
+`A mysterious object dropped to the floor with a soft thump.
+\
+play "*14"
+ld l,"tachi/ark_t18",crossfade,400
+`"...I let my guard down. I never thought you'd resort to such an old-fashioned trick."@
+`...Whatever had happened to her, Arcueid struggled painfully to her feet.@
+ld r,"tachi/cel_t07a",crossfade,400
+`"What exactly do you think you're doing?@ This is a school for humans.@ You can't seriously expect me to let something like you in here. You living among humans? Don't make me laugh."@
+ld l,"tachi/ark_t04",crossfade,400
+`"Hmph.@ I don't need you to tell me that, Ciel.@ I don't want to be in some room that might as well be your territory, either."
+\
+ld r,"tachi/cel_t06a",crossfade,400
+`"...@Then by all means, don't put yourself out. Leave.@ I don't just mean the tea room, or even the school. Get out of this town and go home."@
+ld l,"tachi/ark_t06",crossfade,400
+`"Bold words for someone who is no longer immortal,@ Executor."@
+`"[line=3]Immortality?@ Such a thing was never necessary for us to begin with."@
+`The two glared at each other, sparks flying between them.
+\
+cl a,crossfade,400
+`[line=4]This was bad.@
+`I had no idea what Arcueid was doing here. I did know we were in trouble if these two actually started fighting.@
+`"Hold it.@ Do either of you remember that we're in a school?"@
+`Just a gentle attempt to stop the fight on medical grounds.
+\
+ld r,"tachi/cel_t07a",crossfade,400
+`"I am perfectly aware of that.@ I simply don't expect this vampire to possess anything resembling common sense."@
+ld l,"tachi/ark_t01a",crossfade,400
+`"Oh, don't worry.@ I didn't come here to fight Ciel to the death."@
+`In stark contrast to the murderous Ciel, Arcueid was perfectly at ease.@
+`"...?"@
+`Ciel and I both cocked our heads.@
+`Arcueid looked around the room, and then—
+bg #000000,lcartain,400
+playstop
+`snatched Ciel's lunch box away faster than the eye could follow.
+\
+bg "bg/bg_09a",crossfade,400
+ld r,"tachi/cel_t10a",crossfade,400
+`"Wh-what do you think you're doing!?"@
+ld l,"tachi/ark_t08",crossfade,400
+`"Thanks for the food!"@
+cl l,crossfade,400
+`Ciel could only stare as Arcueid took her entire lunch in one bite.@
+`...Not the lunch box itself, of course.
+\
+`"Ah... Ah... Ah...!"@
+`Ciel trembled from head to toe.@
+`Arcueid chewed for a moment, then swallowed the lot in one gulp.@
+ld r,"tachi/ciel_nt02",crossfade,400
+`"Y-you ate it... You ate my—my lunch...!"@
+`A pillar of rage roared up behind Ciel.@ Wow. I had never seen her this furious.
+\
+`Arcueid, meanwhile...
+ld l,"tachi/ark_t20",crossfade,400
+playstop
+`"Ugh. That's awful."@
+`Clutching her stomach, she poured that verdict straight onto the fire.
+\
+`"A-awful!?@ You steal my lunch and eat it, and of all the things you could say, you call it awful? What's wrong with you!?"@
+`Ciel roared.@
+cl a,crossfade,400
+`"........................"@
+`...At this point, there was only one thing I could do.@
+`I got myself to a corner and settled in to see how it ended.
+\
+play "*3"
+ld l,"tachi/ark_t06",crossfade,400
+`"Phew, that's better.@ Nothing Ciel makes is ever any good.@ It's needlessly huge and packed with pointless calories.@ Listen, Shiki:@ that is why you must never eat anything she makes again.@ Keep letting her feed you that stuff and you'll end up a fatty just like her."@
+ld r,"tachi/cel_t04",crossfade,400
+`"Ah[line=3]haha.@ Ahahahahahahahahaha!"@
+`Oh.@ Ciel snapped.
+\
+ld r,"tachi/cel_t06a",crossfade,400
+`"You—who are you calling fat!? Who!?"@
+wave se_13
+bg "bg/ima_14",notrans,0
+bg #000000,crossfade,400
+`In a flash, Ciel sent a straight right at Arcueid's face[line=3]
+bg "bg/bg_09a",lcartain,400
+`"Whoa! Are you actually serious!?"@
+`Arcueid jumped back in alarm.@
+`Arcueid got out of the way. Ciel was still raring to go.
+\
+ld l,"tachi/ark_t30",crossfade,400
+`"Hm?@ Showing your true colors at school? How very immature of you, Ciel."@
+ld r,"tachi/cel_t06a",crossfade,400
+`"I have no interest in anything you have to say.@ Today, Arcueid Brunestud, we settle this once and for all."@
+`"Wow, Ciel's serious.@ Getting angry just because somebody told the truth? That's awfully childish."@
+`"Y-you damned monster cat...!"
+\
+wave se_13
+bg "bg/ima_14",notrans,0
+bg #000000,crossfade,400
+bg "bg/bg_09a",lcartain,400
+`Ciel fired a left jab.@
+br
+ld c,"tachi/neko_t01a",crossfade,400
+`"Unya."@
+br
+wave se_13
+ld c,"tachi/neko_t01b",crossfade,400
+`"Too slow, Ciel!"@
+br
+wave se_13
+ld c,"tachi/neko_t01a",crossfade,400
+`"Missed me, Ciel!"@
+br
+wave se_13
+ld c,"tachi/neko_t01b",crossfade,400
+`"You're terrible at this, Ciel!"@
+br
+`Arcueid danced lightly around Ciel, making a fool of her with every easy step.
+\
+cl a,crossfade,400
+`"[line=3]Hah! There!"@
+`But that did not last long.@
+wave se_23
+`A light smack.@
+`That was Ciel's jab, all right. It had caught Arcueid square on the arm.@
+ld l,"tachi/ark_t30",crossfade,400
+`"...Hm.@ Not bad, Ciehl."@
+ld r,"tachi/ciel_nt01a",crossfade,400
+ld r,"tachi/ciel_nt01b",crossfade,400
+ld r,"tachi/ciel_nt01a",crossfade,400
+ld r,"tachi/ciel_nt01b",crossfade,400
+`"You won't make a fool of me forever.@ This time I'll flatten that cat face of yours like a steamed bun."@
+`Oh! The Hitman stance!@ Ciel was definitely out to kill her.
+\
+`"...Mrrr.@ That puts me at a disadvantage.@ Getting a dedicated battle sprite is cheating, meow!"@
+ld r,"tachi/ciel_nt01a",crossfade,400
+ld r,"tachi/ciel_nt01b",crossfade,400
+ld r,"tachi/ciel_nt01a",crossfade,400
+ld r,"tachi/ciel_nt01b",crossfade,400
+`"...Hmph. Your taunts are wasted.@ I've read your movements.@ The next time you step into range will be your last."@
+`Ciel swung her left hand back and forth like a pendulum, slicing the air with every pass.@
+`That left was going to crack like a whip and go straight for Arcueid.@ [line=2]And Ciel could pull off a villain's stance like that? Quite the performer.
+\
+`"Mmm, guess I have no choice.@ Time to answer with my own secret weapon, meow."@
+cl a,lcartain,400
+`Arcueid stepped into Ciel's range.@
+ld c,"tachi/ciel_nt01b",crossfade,400
+`"...I've got you!"@
+`Certain of victory, Ciel let her punch fly.@
+`That left came whipping straight at Arcueid's face without mercy[line=3]!
+\
+bg #ffffff,crossfade,400
+bg "bg/bg_09a",crossfade,400
+ld c,"tachi/neko_t02",crossfade,400
+ld c,"tachi/neko_t01a",crossfade,400
+`"Meow."@
+`Except@ Arcueid slipped it with insulting ease.@
+cl a,crossfade,400
+`"!?"@
+`Startled, Ciel immediately launched a second blow.@
+`That dodge had left her face wide open. This time the reaper's scythe would get her!
+\
+ld c,"tachi/neko_t02",crossfade,400
+ld c,"tachi/neko_t01b",crossfade,400
+`"Meow-meow."@
+`"[line=3]!"@
+`Ciel followed with three more punches, each loosed like an arrow.@
+ld c,"tachi/neko_t02",crossfade,400
+ld c,"tachi/neko_t01a",crossfade,400
+`"Meow-meow-meow."@
+`Arcueid dodged again with that peculiar motion.@
+`"Why, you...!"@
+`Swish, swish, swish.@
+`Punch, punch, punch. Ciel's fists came like machine-gun fire.@
+ld c,"tachi/neko_t02",crossfade,400
+`"Meowmeowmeowmeowmeowmeowmeowmeow...!"@
+`Arcueid evaded them with a circling motion I could swear I had seen somewhere before!
+\
+cl a,crossfade,400
+`"Kh[line=2]!"@
+ld c,"tachi/ciel_nt01a",crossfade,400
+`Ciel sprang back and opened the distance.@
+`Arcueid didn't follow. She stayed put, practicing her sways, weaves, and parries as she watched.@
+`"........................"@
+cl a,crossfade,400
+`Ciel glared at Arcueid with naked loathing.@
+`Arcueid inched steadily closer.
+\
+ld c,"tachi/neko_t02",crossfade,400
+`"Heh heh heh. I've seen through that flicker now.@ Nyaow it's time to finish this and go play with Shiki!"@
+`"........................"@
+`Ciel had nothing to say.@
+`Had she accepted defeat, unable to catch Arcueid's endlessly shifting movements?@
+`"The finishing blow, meow!@ Die, Big-Butt Ciel!"@
+ld c,"tachi/neko_t02b",crossfade,400
+cl a,crossfade,400
+`Arcueid charged.@
+`"[line=8]Hss...!"@
+`Ciel's jab flashed out.@
+`But Arcueid dodged by spinning and spinning and spinning—and then stopping.
+\
+`Except—@
+`in that instant, Ciel's mouth curled into a vicious grin[line=3]
+br
+ld c,"tachi/ciel_nt01b",crossfade,400
+`"I know. You stop there...!"@
+br
+`[line=3]and her rising right fist exploded into Arcueid's defenseless face...!
+\
+playstop
+bg #ffffff,crossfade,1500
+wave se_39
+bg "event/yume_e16",notrans,0
+quakey 5,1000
+`A brutal whud-crack echoed through the room.@
+`And not in mono. In stereo.@
+`At precisely the same instant, each woman's fist had slammed into the other's face.
+\
+`"...That was spectacular."@
+`Neither of them could have heard me.@
+`Both arms were extended to perfection: a textbook cross-counter.@ Ciel's punch was especially impressive.@ To match Arcueid's absurd strength, she had twisted through the blow and wrung every last ounce of force from it.@
+br
+`Arcueid, the power. Ciel, the technique.@
+br
+`Their timing was so perfectly matched that I had to wonder whether these two were incredibly well suited to each other.
+\
+`"...Ngh. You truly are formidable, Arcueid[line=2]"@
+`"You too, meow[line=3]"@
+`They stared each other down with matching, dangerous grins.@
+`Then both slowly toppled onto the mat... or rather, the tatami.
+\
+bg "bg/bg_09a",tscroll,1500
+`"Oh. Lunch break's almost over."@
+`Before I knew it, lunchtime was drawing to a close.@
+`The two of them lay unconscious, still pinching each other's cheeks.@
+`"Right. Back to class."@
+`I wasn't sticking around to clean up. I'd go to class and pretend I'd seen nothing.
+\
+bg #000000,lcartain,1500
+!w1000

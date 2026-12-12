@@ -1,0 +1,37 @@
+playstop
+monocro off
+wavestop
+bg "bg/bg_06a",notrans,0
+`All of a sudden, for no reason I could name, I wanted to see Hisui and Kohaku.@
+`That settled it. I would get back to the mansion as fast as I could.
+\
+bg #000000,lcartain,800
+bg "bg/bg_01a",lcartain,800
+bg #000000,lcartain,800
+bg "bg/bg_23a",lcartain,800
+play "*4"
+`Just beyond the intersection at the center of town, I ran straight into Arihiko.@
+ld c,"tachi/ari_t01",crossfade,400
+`"Huh?@ Going straight home today, Tohno?"@
+`"Yeah.@ Are you heading toward the station?"@
+`"Mm. Shopping.@ I'm buying in bulk, so I thought I'd go someplace cheap."@
+`It was just Arihiko and his sister at home. He did the grocery shopping, apparently.@
+`His sister gave him a month's household money, and he got to pocket whatever he saved. An excellent way to train a housewife.
+\
+`"I see.@ Well, good luck hunting through the department stores."@
+ld c,"tachi/ari_t04",crossfade,400
+`"Will do. ...@Oh, that reminds me, Tohno.@ Remember how someone who looked like you was wandering around town a while back?"@
+`"[line=11]"@
+`That had happened one year ago.@
+`Back when there was a vampire named Roa, using SHIKI as his vessel[line=3]
+\
+`"[line=3]No.@ This is the first time you've ever mentioned it."@
+`"...Huh.@ Well, it's nothing important.@ My sister said she saw an Arima look-alike in town the other night.@ According to her, he looked like you did in the old days, or something."@
+`"Huh.@ Ichigo still comes out at night, then."@
+ld c,"tachi/ari_t02",crossfade,400
+`"Exactly!@ Heh heh heh. We Inuis never hit our stride until nightfall!"@
+cl a,lshutter,400
+`He said it cheerfully, called out a goodbye, and vanished toward the main avenue.
+\
+bg #000000,lcartain,1500
+playstop

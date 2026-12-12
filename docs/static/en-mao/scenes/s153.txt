@@ -1,0 +1,25 @@
+monocro off
+wavestop
+bg "bg/bg_34a",notrans,0
+`"That's right. It's such a beautiful day outside..."@
+`On a day like this it would be a waste to stay out of the sun.@ For once I'd do something good for my health.
+\
+bg #000000,lcartain,800
+play "*5"
+bg #ffffff,crossfade,1500
+bg "bg/bg_42a",crossfade,1500
+`"—!"@
+`Sunlight struck my eyes directly.@
+`I sat down and looked under the table. No sign of her.@
+`"—She's not here either."@
+`This courtyard was where she belonged.@
+`If I couldn't find her here, I wasn't going to find her anywhere in town.
+\
+`"—What am I doing?"@
+`If I knew that much, what was I waiting for?@
+`To that place.@
+`The place the boy named Shiki Nanaya held dearest, and the one he hated most[line=4]
+\
+bg #000000,crossfade,1500
+playstop
+!w1000

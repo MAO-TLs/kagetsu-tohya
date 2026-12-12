@@ -1,0 +1,1 @@
+#dreams{scrollbar-gutter:stable;padding:var(--page-padding);padding-right:calc(var(--page-padding) + var(--extra-bleed));padding-bottom:60px;overflow-y:auto}#dreams .scenes-list{isolation:isolate;grid-template-columns:repeat(auto-fit,minmax(min(320px,100%),1fr));gap:8px;display:grid}

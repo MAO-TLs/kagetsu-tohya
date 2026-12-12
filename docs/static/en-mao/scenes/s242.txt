@@ -1,0 +1,258 @@
+playstop
+monocro off
+wavestop
+bg "bg/bg_10a",lcartain,800
+play "*3"
+`I still don't feel like going back to class. Maybe I'll look around a little longer.@
+`I should stay close enough to hurry back, so I'll stick mostly to the second-year section. They say our year has the most elaborate attractions anyway.
+\
+!w1000
+`"...Hm?"@
+`Something's going on down the hall.@
+`Everybody's already wound up from the festival, but over there the buzz is getting louder.@
+`It's coming this way.@ The kind of commotion you get when a celebrity comes through with a camera crew.
+\
+`"Did somebody famous show up?"@
+`I poke my head through the crowd for a look.@
+playstop
+`"[line=9]What?"@
+`It's a face I see every day.@
+ld c,"tachi/his_t01",crossfade,400
+cl a,crossfade,400
+`"H-Hisui...!?"@
+`It's her, all right.@
+`Hisui walks down the packed, noisy hall as if she were at home.
+\
+`"[line=8]"@
+`She doesn't say a word. She just keeps going, peering into one classroom after another.@
+`The whole commotion follows her down the hall.@
+`...No mystery there.@ Even at a festival, nobody expects to see an outfit like that. And with somebody as beautiful as Hisui wearing it, of course people are going to stare.
+\
+`"[line=4]"@
+`Hisui appears entirely unconcerned by the noise around her.@
+`A few boys call out to her. She doesn't answer, doesn't even change her pace.@
+`You'd think the unfamiliar school didn't bother her at all[line=4]if you didn't know Hisui.@
+`"[line=5]Hisui!"@
+`I can't stand it. I call out to her.@
+`They can say whatever they want about me later.
+\
+play "*14"
+ld c,"tachi/his_t28",crossfade,400
+`"Master Shiki...!"@
+`Her face changes right away.@
+`She must have been scared. I can see it on her face before she has time to hide it.@
+`"Over here.@ Sorry I couldn't come meet you."@
+cl a,crossfade,400
+`I take her hand as if there's nothing unusual about it and get her out of the crowd.
+\
+bg #000000,lcartain,400
+`Behind us as we trot away—@
+`"Aww, she's leaving!"@
+`"What was that? A greeter for Class 2-C?"@
+`"No way. When did 2-C ever have anybody that cute?"@
+`"Forget that. Who's that guy?"@
+`"That's Tohno.@ Nobody knows if he's loaded or broke. Sometimes he eats plain soba with the rest of us in the cafeteria."@
+`"Oh.@ He sounds like a good guy."
+\
+`"You guys are missing the point!@ She called him Master Shiki!@ Master, for crying out loud!@ One cute little sister wasn't enough for him, now he's got a girl like that calling him Master! Tohno, you professor of perversion!"@
+br
+`...Yes. I knew it would come to this.@
+`Incidentally, Professor of Perversion is a title you hear a lot at our school.@ It means the other boys get to punch and kick you the next day. Not much of an honor, really.
+\
+bg "bg/bg_07a",lcartain,1500
+`No way am I hiding Hisui in a crowd like this. At least I can get her away from the classrooms and over to the stairs.@
+`People are still looking, but at least I can hear myself think.
+\
+`"So, Hisui. What in the world brought you here today?"@
+`I keep an eye out for anybody from class. Arihiko, especially.@
+ld c,"tachi/his_t17",crossfade,400
+`"[line=9]"@
+`Hisui only gazes at me, a troubled look on her face.
+\
+`"?"@
+`Hisui barely wants to set foot outside the mansion. And here she is, at my school of all places.@
+`Had something happened at home? Had she come to get me and Akiha?[line=3]
+br
+`"Wait.@ Is that a lunch box?"@
+br
+ld c,"tachi/his_nt01",crossfade,400
+`[line=4]Apparently not.
+\
+`".................."@
+`Um.@ In other words, could it be[line=4]
+`"...Yes.@ It's about something we agreed on earlier."@
+ld c,"tachi/his_t02",crossfade,400
+`"I'm afraid it didn't turn out very well, but I made you a lunch and brought it here.@ My sister said that since you were having your school festival today, it would be a good time to bring it."@
+`Her shoulders draw in as she speaks.
+\
+`"...But I shouldn't have presumed.@ There are so many places to eat here. I'm sure you'd much rather have something from one of them than anything I've made.@
+`If you'll excuse me, then.@ I'm sorry I caused such a commotion, Master Shiki."@
+`Hisui bows and turns away.@
+`"Wait.@ You made that for me, right?@ I'd love to have it."@
+`I catch her by the arm.
+\
+ld c,"tachi/his_nt01",crossfade,400
+`"...But I can't promise it'll taste good.@ I have so little practice. Surely what everyone here has made would be better?"@
+`"[line=3]Hisui,@ it doesn't have to taste perfect.@ It'd make me a lot happier to eat with you.@ When do we ever get the chance? Come on, let's have lunch together."
+\
+`"...You really don't mind eating something I made, Master Shiki?"@
+`"Right now, there's nothing I'd rather have.@ You went to all this trouble to make lunch,@ so let's eat outside.@ I know a spot where nobody'll see us."
+\
+cl a,crossfade,400
+`Still holding Hisui's hand, I pull her firmly down the stairs.@
+`I have to pull her along a little. There's no point minding the stares, so I head straight for the courtyard.
+\
+bg #000000,lcartain,1500
+playstop
+bg "bg/bg_04",lcartain,1500
+play "*13"
+`"There. Nobody to bother us here."@
+`I spread out a blanket. ...@I wouldn't bother for myself, but you can't just sit on the grass in an outfit like Hisui's.@
+`"Let's sit down.@ Did you bring anything to drink?"@
+ld c,"tachi/his_nt01",crossfade,400
+`"...Yes, tea. Is that all right?"@
+`"Perfect, perfect!@ Come on, don't look so glum. Cheer up a little.@ It's a festival. You might as well have fun!"@
+`After you, I say, showing her to the blanket.
+\
+`"..................Yes.@ If that is what you say, Master Shiki."@
+cl a,crossfade,400
+`Still hesitant, Hisui lowers herself onto the sheet.@
+`[line=3]Now, then.@
+`I have to thank her for making me lunch.@
+`It's not every day we get a little picnic like this.@ I'll think of some way to get her to smile[line=3]
+\
+bg #000000,tshutter,1500
+!w1000
+bg "event/yume_e04",tshutter,1500
+`"So at the afterparty they give an award to the most popular class in the whole school.@ There's a bonfire, and the principal himself puts a medal around the class rep's neck.@ It's not like you get anything out of it, exactly. It just feels good, somehow.@
+`How do I put it? You spend a whole month setting it all up and it's over in two days.@ At the end, one person goes up and gets a medal for the class that did best.@ They feel good, and even the classes standing there wishing they'd won feel just as good. It's dark by then.@ There's that big roaring fire lighting everybody up, and you all sort of let your shoulders drop at the same time. Ah, it's over. It's like being tired together, or something..."
+\
+`Urgh. I still cannot describe that feeling properly.@
+`"Oh—sorry.@ None of that made sense, did it?"@
+`She'd only asked what the afterparty was.@ I got carried away.@
+`I was thinking about last year and talking about how it felt. How was she supposed to make sense of that?@
+`"...Ugh. Sorry.@ That was a boring story."@
+`I scratch my cheek.@
+`Hisui watches me with gentle eyes.
+\
+`"Not at all.@ I understood just what you meant, Master Shiki."@
+`Hisui smiles softly.@
+`"[line=5]"@
+`...Oh, no.@ Here I was trying to make her smile, and the moment she does, I go bright red.@
+`"W-well, shall we eat?@ It's so nice out I forgot we weren't just here to sit in the sun."@
+`"Yes.@ Please, help yourself."@
+`The lunch box opens with a pop.
+\
+bg "event/yume_e04b",crossfade,1500
+`"Sandwiches.@ I saw the stacked lunch box and figured there'd be rice."@
+`"........................"@
+`"No, no,@ I didn't mean I'd rather have rice!@ I love sandwiches.@ You can pick them right up, and what's a picnic without them?"@
+`"...Yes.@ I thought the same, so today I decided on sandwiches."@
+`Hisui gazes at the lunch with a trace of embarrassment.@
+`[line=3]Whew. Close one.@ Cooking's the thing she's most self-conscious about. I've got to watch what I say. And do.
+\
+`"Wow, those are pretty.@ Such bright colors, and they look delicious.@ The ones on the left look like a pro made them."@
+`"....................."@
+`I'm not just saying that. They look really good.@
+`If it were a rice lunch, I guess the stuff on the right would be the main part and the stuff on the left would be the sides.@ ...Can you even do that with sandwiches? Anyway, look at all the different ones on the left.@
+`I doubt even a shop would sell sandwiches that look so appetizing.
+\
+`"Amazing, Hisui. If you can do this much, nobody can call you a hopeless cook anymore.@ Especially that chicken-and-lettuce sandwich on the left[line=4]"@
+`".....................@Master Shiki. I hate to say this, but my sister made the ones on your left."@
+`"[line=4]that one's not so different from what you'd get at the convenience store, when you look closer.@ Ha! Not so impressive after all, Kohaku!"@
+`".............................."@
+`Oof. I can feel her eyes on me...
+\
+`"...Um, then the ones on the right are yours?"@
+`"Yes.@ I used something you told me you liked once, Master Shiki. ...@I don't know if you'll like what I've done with it, though."@
+`She steals an expectant glance at me.
+\
+`"Ngh.................."@
+`I don't want to disappoint her, but, um... why are all the sandwiches on that side bloodred...?
+\
+`"...Master Shiki?@ Um, are you not going to eat...?"@
+`"[line=6]All right.@ Here goes."@
+`My fingers nearly go left. It takes every ounce of willpower I have to move them to the right.@
+`Squelch.@
+`Sandwich bread is supposed to be dry. This stuff's wet as a piece of meat dripping blood.
+\
+playstop
+`"..........................."@
+`Hisui stares fixedly at me.@
+`"[line=9]Chomp."@
+`I can't take it anymore. I eat it.@ Yes, I actually eat it!@
+bg #9c0120,notrans,0
+bg "event/yume_e04b",crossfade,400
+`"[line=9]"@
+`Sour.@ No, 'sour' doesn't cover it.@
+`The bitterness, the sourness, the way it feels against my teeth, the texture of it. I could cry.@
+`It spreads through my mouth and goes straight up into my brain. No mistaking that taste[line=4]
+\
+play "*14"
+`"Hisui.@ Is this pickled plum?"@
+`"Yes. Was that wrong?@ You told me you liked rice porridge with pickled plum, Master Shiki. I thought I'd be generous with it today."@
+`"[line=5]"@
+`G-generous? Are you trying to kill me?@
+`I like a hint of plum in things. I don't like that much of the actual stuff...
+\
+`"Master Shiki, um... do you like it?"@
+`"Huh? Oh.@ Th-the taste?@ It sure is original."@
+`I chew and chew. Somehow I manage to finish the plum sandwich. No. The sandwich from plum hell.@
+`"[line=3]Thank you very much!"@
+`Hisui's voice dances with delight.@
+`She's usually so reserved. She must be over the moon.@ ...It would appear I am now obliged to finish the lot.
+\
+`"[line=3]Um, you should eat too, Hisui.@ I can't finish all of this alone."@
+`"May I?@ Then I will have the ones Sister made."@
+`"[line=3]No, let's have some of each.@ Kohaku went to the trouble of making those. It wouldn't be fair if we didn't split them."@
+`Seriously, Kohaku, thank you.@ You saw this coming. You packed first aid.
+\
+`"...You're right.@ My sister said we should share. I forgot. ...@I'm sorry, Master Shiki. I think I'm so happy I can't think straight."@
+`And then a smile blooms across Hisui's face.@
+`...Oh, the irony.@ I see her let her guard down like this once a year, if that. Why do I have to be suffering like this when it happens?@
+`Oh, God save me.
+\
+`Hisui's pale fingers pick up a red sandwich.@
+`There is something oddly erotic about the sight. Then Hisui eats the plum sandwich with every sign of genuine enjoyment.
+\
+`"[line=3]H-Hisui!?"@
+`"Yes?@ What is it, Master Shiki?"@
+`"What do you mean, what? You just[line=4]!"@
+`She ate a plum sandwich, didn't she?@
+`"?"@
+`Hisui tilts her head in puzzlement.@
+`"Um[line=4]does it taste good?"@
+`"...Yes.@ They do not look very good, but I think they taste fine."@
+`Hisui answers with flushed cheeks.
+\
+`"[line=6]I see. I forgot."@
+`That was it.@
+`It wasn't that she couldn't use a knife. Or didn't know how to cook. Those were the little things.@
+`Cooking isn't Hisui's problem.@
+`Her palate is so far gone there's no hope of fixing it.@
+`She was born tasting things a little differently from the rest of us. So when Hisui thinks something's delicious, that means[line=3]
+\
+`"Master Shiki?@ Please, have as many as you like."@
+`Hisui offers me the tiered box.
+\
+`"Ha[line=6]haha."@
+`Oh, there's no getting out of this!@ Fine, I'll do it. Damn it all!
+\
+`"[line=3]Mmph.@ Mff, munch, munch munch munch."@
+`"Master Shiki, isn't it a little rude to put two in your mouth at once...?"@
+`"[line=3]Urgh.@ Mrrgh, mmgh."@
+`I nod along and cram in a third. I'm ending this business with the plum sandwiches once and for all.@
+br
+`[line=3]Ugh.@ Everything's starting to go fuzzy...
+\
+bg #000000,crossfade,1500
+playstop
+bg "bg/bg_04",crossfade,1500
+`[line=3]And somehow I got through it.@
+`Hisui and I sat in the sun for a while after lunch.@ Then some of the older students heard there was a maid out here and came to give us a hard time. We had to split up.@
+`...It was probably time anyway. I had to get back and help out, and Hisui said she was meeting Kohaku.@
+`"I'll see you at the mansion."@
+`And with that, I run back to class.
+\
+bg #000000,crossfade,1500
+!w2000

@@ -1,0 +1,17 @@
+monocro off
+wavestop
+bg #000000,lcartain,1500
+bg "bg/bg_29a",lcartain,1500
+play "*10"
+`My walk took me to the park.@
+`The scene was full of life.@
+`Sunlight still came down through the leaves. She'd tried so hard to protect it, and there it was, even with its guardian gone.@
+br
+`"[line=8]"@
+br
+`I could come here, but she wouldn't be waiting anymore.@
+`And all those cats that had loved her so much? Not a trace.
+\
+bg #000000,crossfade,1500
+playstop
+!w2000

@@ -1,0 +1,61 @@
+monocro off
+wavestop
+bg "bg/bg_14a",notrans,0
+play "*14"
+`What's in the dresser, you ask?@
+`Not some harmless kitchen cabinet, of course. We're talking about the dresser with her clothes in it.
+\
+bg #000000,lcartain,800
+bg "bg/bg_15a",lcartain,800
+`And so I came into the room.@
+`The dresser stood before me.@
+`No sign of Arcueid coming back. I would now like to see how far her taste had come in a year. The end.@
+`"...Bottom drawer. That's where the good stuff would be."@
+`I laid a hand on the lowest drawer.@
+`You save the best bite for last. But she could be back any minute. Who had time for that?
+\
+bg #000000,tshutter,1500
+`Clatter, rustle, rustle.@
+`I pulled out the drawer and rummaged through its contents.@
+`"[line=4]Heh."@
+`Bull's-eye.@ It was scary how right I'd been.@
+`"Huh. Looks like the stuff she usually wears... Wait, something shiny!"@
+`Rustle, rummage.@
+`One piece stood out from all the balled-up underwear. I picked it up and gave it a good, curious stretch.@
+`"Hmm. Personally, I don't know about gold underwear."@
+`But even as I said it, a grin spread across my face.
+\
+`Wouldn't suit just anybody, but on her? Maybe it could work. Glamorous, even[line=4]
+`"YOU. ENJOY THAT?"@
+`"Oh, absolutely. My heart's pounding."@
+`I said it without thinking. Then all the blood drained out of my face.
+\
+bg "bg/bg_15b",lcartain,400
+`"[line=8]Who's there!?"@
+`I spun around.@
+`...When had it gotten so dark? There on the hardwood floor,
+play "*6"
+ld c,"tachi/kemo_t04",notrans,0
+`we had this lovely gentleman.@
+`"KILLING JUNKIE."@
+bg "bg/ima_13b",notrans,0
+quakey 2,250
+`Chomp.@
+`The black panther went ahead and bit me. No arguments.
+\
+`"Ngh[line=4] To think she'd have a guard like this..."@
+`Arcueid didn't fool around.@
+`"Um, by the way, I think I might actually be dying."@
+`"ME, NO WAIT. DEATH."@
+quakey 2,250
+`Chomp, chomp.@
+`The panther's teeth went through the flesh of my neck. Then the bone broke.@
+`Whoa. This really wasn't funny anymore...!
+\
+bg #000000,crossfade,1500
+`"[line=4]Seriously?"@
+`By the time I whispered it, I was too late.@
+`Gold panties in hand, I got chomped to death by a black panther with a very peculiar way of talking.
+\
+playstop
+!w2000

@@ -1,0 +1,221 @@
+monocro off
+wavestop
+bg "bg/bg_40a",notrans,0
+play "*13"
+`"Maybe I'll visit the annex..."@
+`I had no reason to go, but the thought of it made my heart lift.@
+`Not a cloud in the sky. Why not treat myself to a nap in that old room for once[line=4]
+\
+bg #000000,lcartain,1500
+!w1000
+bg "bg/bg_45a",lcartain,1500
+`I stepped into the Japanese-style room and sat on the tatami.@
+`...How to put it? The smell of something old.@
+`The almost grassy scent of tatami.@
+`The softness of the paper doors.@
+`Wood grain ran across the ceiling. It made me feel as if the room were right in the middle of a forest.@
+`"...This room, at least, hasn't changed a bit."@
+`I murmured absently and lay down.
+\
+bg #000000,crossfade,1500
+`"................"@
+`A pleasant stillness.@
+`There was the wind outside, and the sound it made in the grass. It wasn't quite silence.@
+`"...............Mm."@
+`I knew this quiet.@
+`I only had to crack my eyes open and let my thoughts drift. It felt like I could go right back to being a kid.@
+`[line=3]Well. No wonder it felt like that.@
+`Years ago, Shiki Tohno had slept here like this on more afternoons than he could count.[line=4]
+\
+playstop
+bg #ffffff,crossfade,1500
+bg "bg/cmo_05",crossfade,1500
+!w1000
+play "*10"
+`...The sound of quick, lively footsteps.@
+`The girl who came to wake me would always smile right at me and say good morning.@
+`The days were so bright. It never occurred to me that those happy hours could end.@
+`The same old story, over and over back then, never to happen again.
+\
+`A life is made out of the things that are gone, the things that won't come back.@
+`And yet there is no such thing as something lost.@
+`Many things had certainly changed since those days.@
+`But all that was on the surface.@
+`What's inside, what makes you what you are, doesn't change easily even when you want it to.@
+`Take her, for example.@
+`She was so different from the girl I remembered. But she still had the same heart[line=4]
+\
+bg #ffffff,crossfade,1500
+`"[line=11]"@
+`...My sleep came to an end.@
+`I was still sleepy, but something in me was waking up.@
+`"[line=11]"@
+`...Something felt off.@
+`Quiet as it was, my body knew I couldn't go on sleeping.
+\
+`[line=5]Someone.@
+br
+`In that little room, a warmth that wasn't mine.@
+`Not yet properly awake, I listened. Yes, I could hear somebody breathing.
+\
+`[line=5]Is someone here?@
+br
+`And so another person's presence woke me.
+\
+playstop
+bg #ffffff,crossfade,1500
+bg "event/yume_e05",crossfade,800
+`I opened my eyes. The first thing I saw, all I could see, was Hisui's face.@
+br
+`"[line=14]"@
+br
+`Strangely enough, I was not particularly startled.@
+`I could tell right away she'd just been looking at me while I slept.@
+`Or maybe I was still too groggy for it to hit me how close her face was.
+\
+`"[line=14]"@
+`Whatever it was, I hadn't gone quiet from surprise.@
+`I was waking up just as I always did. Hisui went on looking at me as if nothing could be more natural.@
+`She must have felt much the same.@
+`Like two mirrors facing each other.@ No, like staring at a reflection in water.
+\
+`"[line=14]"@
+`Blue eyes held mine without wavering.@
+`[line=3]Ah.@
+`Hadn't something like this happened before?@ I hadn't exactly had time to lie there half-asleep then. Still, there was something about how we'd ended up like this.
+\
+`"[line=8]Hey. Morning."@
+`After all that thinking, that was what I came up with.@
+`"!@[line=13]"@
+`At once—@
+`Hisui flushed scarlet and drew away.
+\
+bg #000000,tshutter,400
+play "*12"
+bg "bg/bg_45b",tshutter,1500
+`"...Ah, it's evening already.@ You came to wake me, Hisui."@
+ld c,"tachi/his_t02",crossfade,400
+`"Ah... Yes.@ Lady Akiha couldn't find you, so she asked me to look for you, Master Shiki."@
+`"Akiha did...?@ Wait, does that mean it's already time for dinner...?"@
+`"...Yes.@ Lady Akiha is waiting for you in the dining room."@
+`"............Uh-oh."@
+cl a,crossfade,400
+`Not good.@ If Akiha found out I'd been sleeping here clear through to dinnertime, I'd get it again.
+\
+`"Then we'd better hurry.@ ...Oh, and thank you, Hisui.@ I'm sorry you had to come all this way just to wake me."@
+`I thanked Hisui and rose to my feet.@
+ld c,"tachi/his_t20",crossfade,400
+`"...No, please don't apologize, Master Shiki.@ I'm the one who owes you an apology."@
+`Still blushing, Hisui lowered her head.@
+`"Huh?@ What for?"@
+`I tilted my head, completely at a loss.@
+`"....................."@
+`Seeing the look on my face seemed to make her feel even worse.
+\
+`"I don't understand.@ Why do you need to apologize?"@
+`"...I'm sorry.@ It's been about an hour since Lady Akiha asked me to find you."@
+`She sounded ashamed of herself.@
+`But that was hardly something she needed to apologize for.@
+`"It's not your fault I fell asleep in the annex.@ An hour sounds about right when I'm this hard to find.@ I'm the one who should be sorry."
+\
+ld c,"tachi/his_t22",crossfade,400
+`"...I've been here about half an hour.@ I knew you were in the annex, Master Shiki."@
+`"What? Thirty minutes ago...?"@
+ld c,"tachi/his_t20",crossfade,800
+`"...Yes.@ I knew that I should wake you, but..."@
+ld c,"tachi/his_t21",crossfade,800
+`Her words broke off there, and she bowed her head even lower.@
+`...Oh.@ I'd done it again.
+\
+`"Sorry, Hisui.@ I didn't wake up when you called, did I? I never do.@ Sorry I kept you waiting half an hour."@
+ld c,"tachi/his_t20",crossfade,800
+`"...No. ...@You looked so peaceful, Master Shiki. I watched you sleep, and before I knew it I'd lost track of the time..."@
+`"What[line=4]You watched me? Asleep?"@
+ld c,"tachi/his_t22",crossfade,400
+`Hisui gave a tiny nod.@
+`"[line=11]"@
+`Heat flooded my face.@
+`"Wh—"@
+`I wanted to ask why,@ but couldn't get past the first sound.
+\
+ld c,"tachi/his_t26",crossfade,400
+`"...I'm sorry.@ You still look just the same when you're asleep, Master Shiki. And here, in this room, you looked even sweeter. ...@It felt like we were back in those days. I wanted to let you sleep as long as I could, and I took it upon myself to[line=4]"@
+cl a,crossfade,400
+`Hisui stumbled over the words. None of her usual composure this time.@
+`...To use her own words, she looked like she'd gone back to those days too. And she was sweet like that.@
+`"...I see.@ Then why don't we stay here a little longer, Hisui?"@
+ld c,"tachi/his_t28",crossfade,400
+`"M-Master Shiki...?"
+\
+`"We're late for dinner already.@ I'd rather stay a little longer and talk about old times."@
+`"But Master Shiki, you shouldn't go without dinner."@
+`"I'll be fine. Oh, I know.@ We can get some practice and make dinner together.@ Between the two of us, I bet we can make something that passes for dinner."@
+ld c,"tachi/his_t24",crossfade,400
+`"................................"@
+`Hisui fell silent, visibly uneasy.@
+`She probably couldn't say yes, not in her position. I took her silence to mean she wanted to.@ Or rather, I'd decided it did.
+\
+`"Settled, then!@ All we need is some tea. Have we got anything out here to make it with?"@
+ld c,"tachi/his_t02",crossfade,400
+`"...You needn't worry about that.@ My sister's brought things out a little at a time. Someone could live here now."@
+`"Really?@ Good old Kohaku."@
+ld c,"tachi/his_t03",crossfade,400
+`"Yes," Hisui said with a smile.@
+`"[line=8]"@
+cl a,crossfade,400
+`Ah.@ This was turning into a nice little moment. Or so I'd just started thinking when[line=3]
+\
+playstop
+!w1000
+`Rattle, bang, clatter-clatter-clatter. Footsteps.@
+`...No, footsteps coming this way fast.@
+play "*3"
+ld c,"tachi/aki_t07b",notrans,0
+quakex 4,375
+`"How long are you going to keep us waiting, Brother!?@ I take my eyes off you for one minute and this is what happens. Do I really have to put a collar on you?"@
+`Bang. Akiha came in right on cue, opening the paper door as if she meant to knock it off its track.@
+cl a,crossfade,400
+`"................................"@
+`There were so many things I wanted to say that I had no idea where to begin.@
+ld c,"tachi/his_t17",crossfade,400
+`Look at that. Even Hisui looked annoyed at being barged in on like that.
+\
+cl a,crossfade,400
+ld c,"tachi/aki_t21b",crossfade,400
+`"Listen. If you're going to live here, the least you can do is follow the rules.@ You're not a child. What are you doing, not coming back in time for dinner?"@
+`Akiha moved, very casually, to a spot right between me and Hisui.@
+`"Come along, Brother.@ Dinner's getting cold.@ Or is there something you don't like about Kohaku's cooking?"@
+`...Ugh.@ Once she put it that way, I had no choice but to obey.
+\
+`"Fine. I'll come right away.@ ...But first, let me ask one thing.@
+`This mansion really does have security cameras, doesn't it?"@
+ld c,"tachi/aki_t18b",crossfade,400
+`"Ask Kohaku about that.@ Nothing to do with me."@
+cl a,crossfade,400
+`"...Come on.@ You could at least deny it."
+\
+ld l,"tachi/aki_t08b",crossfade,400
+`"It really doesn't.@ You seem to have forgotten, Brother, but you and I might as well be twins.@ It may not make sense to you, but when you're in this house, I can tell what you're up to.@
+ld l,"tachi/aki_t04b",crossfade,400
+`I don't need anything as crude as a security camera.@ Do I, Hisui?"@
+ld r,"tachi/his_t05",crossfade,400
+`...Ugh. Now Akiha had started picking on Hisui too.
+\
+`"All right, I get it! I'm going back to the dining room!@ And Hisui—thank you for coming to wake me...!"@
+bg #000000,lcartain,400
+`I dashed out of the room.@
+`"W-wait, Brother! I'm not done talking to you!"@
+`Akiha followed at once, determined not to let me escape.@
+`...Excellent. Just as planned.@
+`I'd drawn Akiha off before she could start in on Hisui.@ I'd had to leave Hisui there by herself, but I'd thank her properly later and ask her to forgive me[line=4]
+\
+playstop
+!w1000
+`And then came dinner.@
+`Akiha and I were the only ones seated in the vast dining room. Kohaku stood silently behind us.@
+`Maybe Akiha was still smarting over what had happened. She was in a worse mood than usual and kept getting little digs in.@
+`Then again, that was the usual thing, if you wanted to call it usual.@
+`Akiha would get mad, then apologize, then do it all over again. It was fun, if you wanted to call it fun.@
+`And that's how we got through one very noisy dinner.
+\
+!w3000

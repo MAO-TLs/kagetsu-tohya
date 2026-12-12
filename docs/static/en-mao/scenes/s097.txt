@@ -1,0 +1,25 @@
+monocro off
+wavestop
+bg #000000,crossfade,1500
+bg "bg/bg_80",lcartain,1500
+play "*4"
+`I stepped into a bounded field dark even in the middle of the day.@
+br
+`[line=4]The black forest.@
+br
+`The garden of a bloodline that had once lived here—and died out here.
+\
+`"...I have no business here."@
+`Right. What could possibly bring me here?@
+`How was this forest even connected to the mansion?@ Bad enough that I'd thought of coming. Worse that I'd actually managed it.@
+`...I'd gone from the courtyard into Kohaku's garden, wandered along without thinking, and ended up here. That was it, wasn't it?
+\
+`"...Hmmm.@ Don't tell me Kohaku is secretly an all-purpose robot cat from the future..."@
+`Come to think of it, though, I didn't remember walking through a door.@
+`"Right. Let's go home."@
+`I clapped my hands once and turned back the way I had come.@
+`I'd once walked these mountains with nothing but moonlight to guide me.@ I left them behind in high spirits.
+\
+bg #000000,lcartain,1500
+playstop
+!w1000

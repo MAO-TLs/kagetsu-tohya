@@ -12,7 +12,7 @@ const restoreSymbol = Symbol("restore")
 
 class Settings extends SettingsBase {
   
-  language: string = "default"
+  language: string = "en-mao"
 
   trackSource: TrackSourceId = 'tsukibako'
   titleMusic: string = '"*8"'
@@ -47,7 +47,7 @@ class Settings extends SettingsBase {
   }
   
   constructor() {
-    super("settings", false)
+    super("kt_settings", false)
     if (this.constructor == Settings)
       this.init()
   }

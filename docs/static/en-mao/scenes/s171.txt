@@ -1,0 +1,190 @@
+monocro off
+wavestop
+bg #000000,lcartain,800
+wave se_22
+play "*14"
+!w1000
+bg "bg/bg_84",crossfade,1500
+`I rang the bell and waited several minutes.@
+ld c,"tachi/ari_t10",crossfade,400
+`"Yeees? Who is iiit?"@
+`Arihiko came to the door sounding bored out of his mind.@
+`Hospitality: minus a hundred.
+\
+ld c,"tachi/ari_t03",crossfade,400
+`"...Oh, it's you. Damn.@ I thought you were Mimimi. Got my hopes up for nothing."@
+`"Sorry to disappoint.@ But is that really how you greet somebody you want to see?"@
+ld c,"tachi/ari_t02",crossfade,400
+`"Nah, that's fine.@ Mimimi's sweet. I'll just act like a helpless slob and she'll make me breakfast."@
+`...He sure sounded pleased with himself. It wasn't even breakfast time anymore.@ And as far as playing a slob went, I didn't think he'd need to act.
+\
+ld c,"tachi/ari_t01",crossfade,400
+`"So what is it this morning?@ Need something?@ A gas burner, a pot, a carrot?"@
+`...I was going to tell him nobody comes all the way over to borrow a gas burner. Then I thought better of it.@
+`Life was long. It might happen once.@ For example, in the Sacchin scenario that wasn't included this time.@
+`"Nah, I'm just bored.@ Thought we could get a game in.@ It's been a while. Got plans?"@
+ld c,"tachi/ari_t03",crossfade,400
+`"Nope. ...@Two guys playing mahjong on a day off. Man, that's bleak, Tohno."@
+`"Idiot. You play two-player mahjong with a girl and that's still pretty bleak."
+\
+ld c,"tachi/ari_t05",crossfade,400
+`"Fair point. ...@Well, can't be helped.@ All right! This time, I'll crush you so badly you'll never hold another tile!"@
+`From that big laugh of his, you'd think he'd been waiting for this all morning.@
+`"Come on in, then.@ Lipo-D all right?"@
+`"Save that for when I start losing.@ I can make my own coffee.@
+`Is Ichigo asleep?"@
+`"Ichiko's working.@ So we don't have to play three-handed if we don't want to."@
+`"I see.@ Then we're playing in your room today."
+\
+ld c,"tachi/ari_t01",crossfade,400
+`"Okay.@ Go ahead and carry the table into my room—"@
+`Arihiko stopped mid-sentence and smacked himself on the forehead.@
+playstop
+ld c,"tachi/ari_t03",crossfade,400
+`"—Sorry.@ Wait here a minute."@
+cl a,lshutter,400
+`The front door slammed shut.@
+`Then feet pounding up the stairs.
+\
+bg #000000,tshutter,1500
+play "*3"
+!w1000
+`"Hey, nag.@ Clear out for a while."@
+`"Okaaay. Good morning."@
+`"Don't 'good morning' me.@ I said get out of this room."@
+`"Y-yesh, yesh! That's mean, Arihiko!@ You'll stretch my ears if you pull on them...!"@
+`"They were already that long!@ Now that you're awake, hurry up and get out!"@
+`"Oh, but I don't want to.@ I'm not done sleeping."@
+`"'I'm not done sleeping,'@ my ass!@ Who the hell do you think you are!?"@
+wave se_23
+`Oh.@ That sounded like a kick.
+\
+`"Waaah, it's tyranny, Arihiko...!@ What about my basic human rights...?"@
+`"Human rights!? Give you human rights and the whole pecking order goes upside down!"@
+wave se_23
+!w200
+wave se_23
+`Oh.@ Was that punching and kicking now!?
+\
+`"Cruel! Too cruel...!@ Besides, I don't have anywhere else to go!"@
+`"I didn't say to go outside!@ Just for today, go in Ichiko's room. Ichiko's room!"@
+`"Mmm, that won't do.@ Ichiko's room smells like cigarettes. Very bad for my health. Cough, cough. See?@ Just thinking about it gives me a fever."@
+`"You...quit faking it, you stupid nag!@ I've been getting the feeling you've got a taste for making a fool out of me!"@
+`"Yes.@ I did get a little taste while you were asleep, actually."@
+`A faintly sinister heh-heh-heh followed.
+\
+`"Y-You—you can't say creepy things like that!@ Coming from you, it isn't funny!"@
+`"But it's true.@ Oh, don't worry, Arihiko.@ You're always angry, so you're tough and not very tasty.@ ...I'd like to apologize, but as a person of taste, I'll have to cancel my order."@
+`"Ah, haha, ahahahahahaha! I'll kill you!@ Today is the day I finally kill you!"@
+wave se_19
+!w500
+wave se_12
+!w500
+wave se_24
+`Crash, bang, clatter. Something went flying.@
+`...It was true, then. Get somebody angry enough to go past the redline and they'll start laughing.
+\
+playstop
+!w1000
+bg "bg/bg_83a",tcartain,800
+play "*14"
+ld c,"tachi/ari_t04",crossfade,400
+`"You can come in.@ Whatever you do, don't open the closet.@ I take no responsibility for what comes out."@
+`Arihiko set down the mahjong table as he spoke.@
+`"I couldn't open it if I wanted to. There's a dresser in front of it."@
+`"Oh, right.@ I rearranged the room a little. Just now."@
+`"...@I see.@ Doesn't it make it kind of hard to use the closet if you can't open it?"@
+`"Who cares?@ There's nothing good in there anyway."@
+cl a,crossfade,400
+quakex 2,250
+`"[line=5]!"@
+`The closet doors rattled.
+\
+`"...Listen, Arihiko."@
+ld c,"tachi/ari_t04",crossfade,400
+`"What?"@
+`"I'm asking this as your friend. You haven't done anything the cops would want to know about, right?"@
+`Like somebody calls them and they end up rescuing a girl from your house. That kind of thing.@
+ld c,"tachi/ari_t03",crossfade,400
+`"I haven't.@ If anything, I'm the one who wants the police to rescue me."@
+`He seemed to know exactly what I meant. And he meant every word of it.
+\
+bg #000000,tshutter,1500
+!w1000
+bg "bg/bg_83a",tshutter,1500
+`Two-player mahjong was not mahjong.@
+`The great thing about mahjong is having four people all playing against one another at once.@
+`It's every player for themselves. But instead of one opponent, you've got three, and they aren't working together. Not many games are built like that.@
+`...Okay, sometimes people do work together. That's a strategy of its own, so let's not get into it.
+\
+`What I'm saying is, mahjong comes into its own when there are four of you.@
+`Playing face-to-face like this was less a serious match than a tune-up.@
+`Today's table was no exception.
+\
+ld c,"tachi/ari_t03",crossfade,400
+`"Tch. You still play it so damn tight, Tohno.@ There's no money on the table. Loosen up a little.@ Who else refuses to drop a dragon tile until I call riichi?"@
+`"[line=4]Hey, you make it sound like I'm scared.@ I know when to do it.@ Like when the guy across the table keeps looking around like he's dying to call my discards."@
+`"...Hm.@ So your plan is to clutch the Red Dragon to your breast and drag me into the grave with you?"
+\
+`"Depends on the hand.@ ...If mine's worth something, I'll trade shots.@ If you're in it for the risk, the payoff had better be worth it."@
+ld c,"tachi/ari_t04",crossfade,400
+`"Oh, there he is.@ Get to the part where it really counts and you turn into a whole different guy, Tohno.@ Mahjong sure brings it out of you."@
+`"...Not just mahjong. Any kind of gambling shows you what people are like.@ Mahjong's especially bad about it, though. A match goes on long enough for people to do something about the hand luck dealt them.@ Sort of like divination, really."
+\
+ld c,"tachi/ari_t05",crossfade,400
+`"Oh, like a fortune that can't be wrong either way?@ Well, I'm feeling lucky. Riichi!"@
+`"Thinking you're lucky isn't divination.@ Divination is supposed to set your fate straight."@
+ld c,"tachi/ari_t02",crossfade,400
+`"...Ugh. You discarded straight through the suji without a second thought, Tohno.@ But all that effort comes to nothing when I win by tsumo!@ ...Why am I drawing an honor tile now!?"
+\
+`"And that's the game.@ Seven Pairs, no extras—two thousand points."@
+cl a,crossfade,400
+`I laid my hand faceup with a clack.@
+`...We always ended up swimming in pairs when I played Arihiko.@ Two hanchan and not one winning hand but Seven Pairs or All Triplets. Ridiculous.
+\
+ld c,"tachi/ari_t03",crossfade,400
+`"Oh, you play dirty!@ You get a hand like that, go for a flush!@ What's this, Seven Pairs out of a busted Twice Pure Double Sequence?@ You did all that just to hold on to the Red Dragon!? You bastard!"@
+`"Of course I held it.@ And if you're in tenpai for Little Three Dragons, don't call riichi.@ ...Well, let's clear up.@ That was pointless, but it wasn't bad as a warm-up."@
+`"Sure, sure, good for you...wait. A warm-up? What have you got coming up?"@
+`"Nothing.@ We agreed in middle school we were done making big bets, remember?@ I haven't gambled since."
+\
+ld c,"tachi/ari_t04",crossfade,400
+`"Right.@ So why warm up?"@
+`"[line=5]Huh?"@
+`"Don't 'huh' me.@ You played like somebody brushing up for a big match, Tohno."@
+cl a,crossfade,400
+`"[line=8]"@
+`...Right.@ I hadn't put anything on the line lately. Had I?@
+`"...Wait.@ There's something there."@
+`I reached for the blurred memory of yesterday.@
+`The mansion, a table, Akiha and the others sitting across from me. Had we played something...?
+\
+`"Impossible.@ Akiha would never play mahjong with me.@ I'm not even sure she knows how to play cards, let alone mahjong."@
+`Phew. That settled that.@
+`And then—
+ld c,"tachi/ari_t04",crossfade,400
+`"Hm?@ Akiha said she was good at mahjong."@
+`And with one sentence, there went my theory.@
+`"Y-you're lying!@ Akiha?@ My Akiha!?@ What would she know about a disreputable game like mahjong!?"@
+ld c,"tachi/ari_t01",crossfade,400
+`"Apparently it was popular at her dorm.@ Old tradition: every resident joins either the mahjong faction or the baccarat faction."
+\
+cl a,crossfade,400
+`"What is this!?@ I thought Asagami Girls' Academy was a respectable school!@ Damn them for teaching Akiha that stuff. Don't ruin my picture of an innocent little sister, I beg youuu!"
+\
+quakey 4,375
+bg #000000,crossfade,800
+playstop
+`Youuu... youuu... youuu.@
+br
+`My scream echoed emptily away.@
+`Arihiko watched me, then—
+`"...I see.@ You have it pretty hard too, Tohno."@
+`He gave me a pat on the shoulder. The sympathy sounded real.
+\
+bg "bg/bg_84",crossfade,1500
+`...I left Arihiko's house.@
+`I might've lost something dear to me in there. I was also starting to think a game with Akiha, Hisui, and Kohaku sounded pretty good. That's how fickle I was.
+\
+bg #000000,lcartain,1500
+!w1000

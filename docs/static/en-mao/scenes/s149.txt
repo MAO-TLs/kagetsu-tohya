@@ -1,0 +1,172 @@
+playstop
+monocro off
+wavestop
+bg "bg/ima_07",notrans,0
+`...Ramen. I wanted ramen.@
+`Kohaku made Chinese food too, but it was always a little too elegant.@
+`A growing boy needed tonkotsu with fat swimming on top. Or shoyu ramen with garlic, then some more garlic for good measure.
+\
+playstop
+bg #000000,lcartain,1500
+!w1000
+bg "bg/bg_27b",lcartain,1500
+play "*14"
+`When I ate ramen, I chose a place that served nothing else.@
+`Give me dumplings and fried rice to think about and my resolve crumbles. I stood firm. The stall it was.
+\
+bg #000000,tshutter,1500
+bg "event/yume_e08",tshutter,1500
+`"So I figured I'd try a little something different with the toppings today."@
+`"Whoa, that's awful.@ What's with the sunflower in your ramen?"@
+`"Hey, nicely put, Tohno.@ ...Hmm. I tried replacing the chashu with about eight eggs, but now all I can taste is egg."@
+`A great yellow flower seemed to have bloomed in Arihiko's bowl.@
+`Egg, egg, egg, egg. Not a noodle in sight.@ I thought he'd done it as a joke, but he was tucking in like it was delicious.@ ...Sometimes I really don't get him.
+\
+`"So what brought this on today?@ You haven't asked me to eat at Mark II since you were living with the Arimas."@
+`"No special reason.@ I just felt like ramen from here for a change."@
+`With a plop, a slice of chashu fell into my bowl.@
+`"Huh?@ I didn't order chashu."@
+`"..................."@
+`The owner, Takada's big brother, also rode the illegally souped-up Yume Goman. With those long cooking chopsticks of his, he made a gesture that said, On the house.@
+`"Hey, no fair!@ You're playing favorites!"@
+`"................................"@
+`Next time for you, said the owner's chopsticks.
+\
+`[line=4]This was the Mobile Food Stall, Chinese Reversal Mark II.@
+`A ramen stand that could show up anywhere, north or south, on a little motorcycle tuned within an inch of its life.@
+`The guy behind it was our classmate Yoichi Takada's big brother.@ Just a hobby of his. Naturally, he didn't have a license.@
+br
+`"Damn. He only gives out one freebie a day.@ Fine, Tohno. You can have it this time."@
+`Arihiko tossed yet another egg into his mouth.@ Wouldn't eating that many make him sick?
+\
+`"Anyway, back to what I was saying. What's with eating out tonight?@ Screw up so bad you can't go home?"@
+`"Hm. If I screwed up that bad at my place, I'd be risking my life.@ ...No, I really didn't have a reason.@ I just felt like grabbing something to eat with you.@
+`What about you?@ Ichigo is back, right?@ Is it okay for you to be out at dinnertime?"@
+`"Ah, well.@ Things are kind of complicated at my place right now.@ I'd have gone nuts sitting there alone. Your call came right when I needed it, Tohno."@
+`Arihiko seemed to be having a hard time getting that out.
+\
+`"...Huh.@ Having trouble with a woman again?"@
+`"Idiot, nothing like that[line=3]well, okay, maybe a little. 'Female' about covers it.@ I wouldn't go as far as 'woman.' And somehow she always knows exactly what to say back. Drives me nuts."@
+`Scowling in thought, Arihiko ate another egg.@
+`"Wow. A girl giving you trouble?@ Didn't you always say a woman was cute no matter what she did?"@
+`"Idiot. I said a woman you're in love with.@ But yeah, I like most women, if you want to know."
+\
+`Arihiko ate another egg.@
+`...He ate and ate, and I still couldn't see a noodle. Were there really only eight eggs in there?
+\
+`"Huh.@ So the girl giving young Arihiko so much trouble isn't your type?"@
+`"...It's a whole weird mess.@ I'd rather not deal with her. Hey, Tohno.@ You believe in ghosts? Monsters, that sort of thing?"@
+`...Hm.@ Questions like that were tricky.@
+`Shiki Tohno was in that world up to his neck. If he told the truth, people would think he was lying. If he lied, they'd take him seriously.
+\
+`"...Well, I like a little mystery.@ Mystery and romance go hand in hand, don't they?"@
+`"Romance!@ That's a good one, Tohno. That dumb horse, romantic!?"@
+`Apparently my answer struck him as hilarious. Arihiko roared with laughter.@
+`"A horse...?@ What, does this girl wear her hair in a ponytail?@ You don't see many girls with ponytails these days, but I've always rather liked the style."@
+`"Nah, give me straight hair. ...@Wait, hers is short.@ There was a tail, though.@ It goes like this. Bob, bob."
+\
+`"Really?@ That sounds kind of cute. Like a cat."@
+`"Sure. Animals are cute as long as you only have to look at them."@
+`Arihiko ate still another egg.@
+`...That look on his face said he'd had about enough of egg yolk.
+\
+`"Still, I guess it's a nice problem to have.@ My place isn't a Night Parade of One Hundred Demons like yours, so I have it easy."@
+`"...Hm.@ The Night Parade of a Hundred Demons. Aptly put.@ Spoken like a true rakugo master, Inui-tei."@
+`"Heh heh. Right?@ Never mind the rakugo cushion. Pay me in pork. One slice'll do."@
+`Whip. Arihiko's chopsticks came at my bowl like a gust of wind.@
+`I knocked them away quick as lightning and stole an egg from his bowl.
+\
+bg #000000,tshutter,1500
+playstop
+!w1000
+bg "event/yume_e08",tshutter,1500
+play "*2"
+`"[line=3]Hey, Arihiko.@ I've got a weird question for you."@
+`I was ordering my second refill of noodles, Arihiko his third, when I felt like asking the question I always seemed to ask.@
+`"Would you believe me if I said the dream I had yesterday feels like something happening today?"@
+`"[line=5]"@
+`Arihiko narrowed his eyes.@ That was the thing about him. You could be talking complete crap a second before, and he'd still know when you meant it.
+\
+`"Believe you? How can I answer that? I'm not you.@ ...I get déjà vu sometimes, if that's what you mean."@
+`"...That's what I thought, but this is different.@ With déjà vu, something happens and you think, Oh, I dreamed this. Right?"@
+`"Right.@ The sense that you already know something. Familiarity, in other words."
+\
+`"But mine is different.@ It isn't that yesterday's dream happens today. It's more like what happens today becomes yesterday's dream..."@
+`"[line=3]What?@ Doesn't that contradict itself?"@
+`"Yeah.@ That's why I can't make sense of it.@ And it's always at night that I think about it.@ By morning I don't care anymore. Or I've forgotten yesterday's dream."@
+`"...Huh.@ More weird dreams, Tohno?@ Me, all I dream about lately is old times."@
+`Arihiko lifted his bowl and drank with a long slurp.
+\
+`"The past...?"@
+`"Yeah.@ I'd just as soon not remember, but you can't pick your dreams.@ All those fights we got into as kids. Climbing up on somebody's roof to talk about nothing.@
+`And man, did I ever have a lot of that stuff. Trauma after trauma."@
+`"Traumas?@ Are they bad dreams?"@
+`...Bad dreams.@ I'd never thought of it that way, but maybe a dream of yesterday was a bad dream too.
+\
+`"Mm. Trauma, or being scared of dying, I guess.@ I thought I was more ready for it than anybody our age.@ Like I knew something they didn't.@
+`Then I got put in a class with a guy even more screwed up than I was, and, well, we butted heads.@ Turns out all that stuff about knowing how easy it is to die was bullshit. I was trying as hard as I could not to believe it.@
+`...That's the stuff I dream about. Kid stuff, every damn bit of it.@ I don't want to see it again. We were a mess. But I guess there was something good about it too."
+\
+`"...I see.@ This is off topic too, but that guy who was in your class?@ I'm pretty sure he feels the same way."@
+`"Heh. Good. He's going places, that guy.@ Doesn't hurt to have him owe me one."@
+`Arihiko let out his familiar snickering laugh.
+\
+`[line=4]It was true. I did owe him.@
+`Without him, Shiki Tohno would've thrown away a childhood he'd never get back.@
+`I'd decided I'd figured it all out. I'd tried to protect myself by cutting off the world outside.@
+`Those were the brightest years I had. Maybe the only years you're allowed to smile without having to earn it. And I was ready to throw them away, with all the wisdom of a kid.
+\
+`"My turn to ask you something.@ Tohno.@ That question I asked you before. Would you still give me the same answer?"@
+`"[line=9]"@
+`Same look in his eyes as always. Only his voice had gone terribly gentle.@
+`...When had he asked me in that voice?@
+`Was it that last day, when we were both still in grade school and couldn't stand the sight of each other?
+\
+`"Hmm. Looks like it hasn't changed.@ What about you, Arihiko?"@
+`"Ah. Truth is, mine hasn't changed either."@
+`"Some progress we've made,@ huh?"@
+`"Hah. We've been stuck with each other so long it's turned nasty.@ At this point one of us would have to kill the other just to be rid of him."@
+`"What are you talking about?@ You kill me, or I kill you, and we're stuck with each other for good."@
+`"[line=9]"@
+`Arihiko's mouth fell open. Then—@
+`"Can't argue with that.@ You're scary as hell when you say things like that, you know."@
+`He burst out laughing as if it were the funniest thing in the world.
+\
+bg #000000,tshutter,1500
+playstop
+bg "event/yume_e08",tshutter,1500
+play "*4"
+`"...Whew. That was a good laugh.@ Haven't laughed that hard since lunchtime."@
+`"...That's one hell of a line.@ You couldn't make it sound cheaper if you tried."@
+`"Right?@ Things were getting too heavy."@
+`Heh heh heh, went his laugh.@
+`I knew that laugh meant he was embarrassed. I'd take that to my grave, though.@
+`"Anyway, don't make it harder than it is.@ Things go the way they go."@
+`"What,@ that's your big finish? I was expecting something clever."
+\
+`"Oh, I'll try again, then.@ Let's see. People are basically a bowl of ramen."@
+`"Oh? How's that?"@
+`"It's delicious when it's hot.@ Once it gets cold, it's garbage."@
+`"...Hey.@ That isn't a punch line."@
+`"There isn't one. I'm just telling you how it is.@ Nothing stays hot forever, no matter what you do. So you'd better eat it while it's hot.@
+`Every living thing is like that, isn't it?"
+\
+bg #000000,crossfade,1500
+playstop
+!w1000
+bg "bg/bg_40c",crossfade,1500
+play "*12"
+`"...Whew. That hit the spot."@
+`I kept up with Arihiko and wound up eating four bowls.@
+`It was nearly midnight.@
+`Nearly four hours of talking crap. I probably didn't even have the energy left to dream.
+\
+bg #000000,crossfade,800
+`I collapsed onto my bed with a soft thump.@
+`"[line=5]Mm."@
+`I could feel myself deflating.@
+`Just before I tumbled headlong into darkness—@
+`...Takada's brother must've liked listening to us. He'd let me put more than half the bill on my tab. Lucky me. That was the last, cheap little thing I thought.
+\
+playstop
+!w2000

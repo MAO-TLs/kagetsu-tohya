@@ -1,0 +1,72 @@
+playstop
+bg "bg/bg_06a",notrans,0
+`...In that case, I would go to the tea room and ask Ciel to share her lunch.@
+`Two sweet buns from the school store, then a share of Ciel's lunch, and I'd be full. The lunch-budget equivalent of a tax loophole.
+\
+`"...That's settled.@ I'm off to the tea room for some tea."@
+ld c,"tachi/ari_t05",crossfade,400
+`"Got it.@ Guess I'll sit here and eat my bread all alone, then!"@
+cl a,lshutter,400
+`"...?"@
+`Arihiko took off like@ he'd been waiting for his chance.@
+`"...What's with him?@ I was sure he'd come along."@
+`Well, the fewer people angling for a share, the better. I'd get to the tea room before he changed his mind.
+\
+bg #000000,lcartain,800
+play "*14"
+bg "bg/bg_11a",lcartain,800
+`"Oh. Ciel's here already."@
+`The tea room was unlocked.@ The club had exactly one member. That meant Ciel was inside.
+\
+bg #000000,lcartain,800
+bg "bg/bg_09a",lcartain,800
+`"Hey there."@
+`I announced myself and entered the tea room.@
+ld c,"tachi/cel_t09",notrans,0
+`"Oh, Tohno...!?@ Wh-what are you doing here all of a sudden?"@
+`"All of a sudden? I just thought we might have lunch together."@
+ld c,"tachi/cel_t08",crossfade,400
+`"What[line=4]? Oh, right. It is lunchtime, isn't it?"@
+`Ciel let out a breath and her shoulders dropped. She looked worn out.
+\
+`"...Ciel.@ Did something happen?"@
+ld c,"tachi/cel_t10a",crossfade,400
+`"N-nothing!@ Not a thing happened. Let's have lunch!"@
+`...Well, that wasn't suspicious at all.@
+`Ciel calmly brushed aside most things. If something had shaken her this badly, it had to be serious...
+\
+ld c,"tachi/cel_t03",crossfade,400
+`"Come on, Tohno. We'll run out of lunch break if we sit here talking.@ I'll share my food, and we'll have a lovely lunch together!"@
+`She spoke loudly, as if making sure someone else could hear.@
+`As though in response—
+br
+`[line=4]Rattle, rattle, rattle!@
+br
+`That came from inside the closet.
+\
+`"...Ciel."@
+ld c,"tachi/cel_t12",crossfade,400
+`"It's a mouse.@ Or a very big cat, perhaps.@ Either way, nothing to do with us. Please do not open that door."@
+`She made me sit down.@
+br
+`Rattle, rattle, rattle.@
+br
+`The noises inside the closet grew louder.@
+`Now that I looked, Ciel's arms were covered in scratches. There were strands of lovely blond hair on the tatami.
+\
+`"Ciel.@ Did Arcueid happen to come here[line=4]"@
+ld c,"tachi/cel_t07a",crossfade,400
+`...Ugh. I had a feeling something terrible would happen if I finished that sentence.@
+`"[line=3]No, it's nothing.@ Shall we have lunch?"@
+ld c,"tachi/cel_t04",crossfade,400
+`"Yes.@ The fried chicken came out very well today.@ Also, there is nothing in that closet, and I'd like you to forget about it.@ If you open it, you'll be the one in there."@
+`"Here you are," Ciel said as she opened the lid of her lunch box.
+\
+`"...Right.@ And if I did end up in there, how long would I have to stay?"@
+`"Until I'm satisfied, naturally."@
+`Ciel smiled sweetly.@
+`...Right.@ I had no idea why she'd shut Arcueid in the closet. Was Arcueid ever going to get out?
+\
+bg #000000,crossfade,1500
+playstop
+!w1000

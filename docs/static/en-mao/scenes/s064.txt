@@ -1,0 +1,105 @@
+playstop
+monocro off
+wavestop
+bg "bg/bg_34b",crossfade,1500
+play "*4"
+`Dinner over. Night.@
+`Tea after dinner had become a regular thing. Tonight there were four of us in the sitting room: Akiha, Hisui, Kohaku, and me.@
+`Depending on the night, that number might become five, six, or even seven. The mansion certainly had more people coming and going these days.
+\
+ld c,"tachi/his_t01",crossfade,400
+`"Would you care for a second cup, Master Shiki?"@
+`"Thank you.@ One spoonful of sugar, and no lemon."@
+cl a,crossfade,400
+`"Certainly." Hisui filled my cup with tea.@
+`Hisui and I sat on one sofa, Akiha and Kohaku on the other.@
+`We sat looking out at the courtyard. The conversation on the other sofa sounded rather more dangerous.
+\
+ld l,"tachi/koha_t02b",crossfade,400
+`"Then the eldest son of the Kugamine family has given up on the engagement, Lady Akiha?"@
+ld r,"tachi/aki_t04b",crossfade,400
+`"Yes. I made them come to me and beg off.@ The son had some ridiculous idea in his head, and his father was no better. This ought to have taught them both a lesson."@
+ld l,"tachi/koha_t05b",crossfade,400
+`"Poor Mr. Kugamine.@ Lady Akiha, once you start in on someone, you're like a snake that won't let go. I expect they're still trying to work out how to apologize."@
+ld r,"tachi/aki_t16b",crossfade,400
+`"[line=3]Kohaku.@ Would you mind not making me sound so awful?@ Brother can't tell when you're joking. He might believe you."
+\
+cl a,crossfade,400
+`Akiha took her to task, evidently for my benefit.@
+`"Oh, don't mind me.@ I've known for ages you're a sneaky, cold-blooded little queen.@ Go on, keep plotting. Whatever I hear goes in one ear and out the other.@ I'm staying out of it."@
+`I raised one hand without leaving the sofa.@
+ld c,"tachi/his_t04",crossfade,400
+`"...Master Shiki.@ Um, I wouldn't say such things in front of Lady Akiha[line=3]"
+\
+cl a,crossfade,400
+ld r,"tachi/aki_t02b",crossfade,400
+`"Brother.@ That last remark of yours is not going in one ear and out the other."@
+ld l,"tachi/koha_t05b",crossfade,400
+`"That's right, Shiki.@ Lady Akiha's doing all the plotting herself. Nothing to do with me."@
+ld r,"tachi/aki_t21b",crossfade,400
+`"...Ah.@ I should have dealt with the enemy beside me before taking on Brother."@
+cl a,crossfade,400
+`Akiha sighed.@
+`They were having fun in their own way, too.
+\
+ld l,"tachi/koha_t03b",crossfade,400
+`"Oh, Shiki, did you happen to visit the neighboring town today?"@
+`"The next town over?@ ...No, I didn't have time.@ I was a good boy and went to school."@
+`"Ah, I thought not.@ Must've been seeing things, then.@ I'm glad I didn't call out."@
+ld r,"tachi/aki_t01b",crossfade,400
+`"What, another look-alike?@ I hear you and Ciel taught the last impostor a lesson, Brother."@
+`"Ugh. I told you to let that go.@ Sulking forever because we left you out isn't like you, Akiha."
+\
+ld r,"tachi/aki_t07b",crossfade,400
+`"[line=3]That's not it!@ What bothers me is that you've been calling Seo ever since! Asagami Girls' Academy is very strict, you know.@ She could be suspended if they found out she's been talking to a boy on the phone!"@
+`"It's not like that just because I'm a boy.@ Oh, speaking of Akira, she says she's coming to the school festival."@
+ld r,"tachi/aki_t15b",crossfade,400
+`"Wh...!@ That's exactly what I mean! When did you have time to talk about that...!?"@
+cl a,crossfade,400
+`...Why did any mention of Akira put Akiha in such a foul mood?
+\
+ld c,"tachi/his_t23",crossfade,400
+`"Master Shiki,@ is Miss Akira the young woman attacked during the earlier murder case?"@
+`"That's her.@ We got to know each other by chance. We just talk every so often now.@ Why?"@
+`"Oh, no reason[line=3]it's just, when you mentioned the murders, I remembered hearing there'd been another attack in the next town over."@
+`"[line=8]"@
+br
+`In the next town over. Another random murder.@
+br
+`"...Oh. I think I heard something about that.@ Things have been dangerous lately."
+\
+bg #000000,crossfade,400
+playstop
+br
+br
+br
+`Yes. I definitely remembered hearing it.@
+`But where?@
+`In the morning?@ At noon?@ At night?@
+`At school?@ In town?@ Here at the mansion?@
+`Was it—@
+`yesterday?@ Today?@ Or was it tomorrow?
+\
+play "*4"
+bg "bg/bg_34b",crossfade,400
+ld c,"tachi/aki_t01b",crossfade,400
+`"Brother?@ We discussed that yesterday.@ Don't you remember yesterday's tea?"@
+`"What?@ Oh, no.@ It just slipped my mind."@
+ld c,"tachi/aki_t21b",crossfade,400
+`"Honestly.@ Your head's in the clouds enough as it is. The least you can do is remember what happened yesterday."@
+`Akiha pursed her lips in exasperation.
+\
+cl a,crossfade,400
+`"Hmph.@ If I forgot it, it can't have been that important.@ What matters to me, what I care about—I never forget any of that.@ Not a thing about you, or Hisui, or Kohaku.@ I'll remember every last bit, whether you like it or not."@
+`Hmph. Now I was the one sulking.@
+ld c,"tachi/his_t20",crossfade,400
+cl a,crossfade,400
+ld c,"tachi/koha_t12",crossfade,400
+cl a,crossfade,400
+ld c,"tachi/aki_t16b",crossfade,400
+cl a,crossfade,400
+`I thought one of them would have something to say to that. Instead, as if they'd arranged it beforehand, they all looked away. Not a word.
+\
+bg #000000,crossfade,1500
+playstop
+!w1000

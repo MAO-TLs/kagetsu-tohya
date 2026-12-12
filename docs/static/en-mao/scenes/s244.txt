@@ -1,0 +1,146 @@
+playstop
+monocro off
+wavestop
+bg "bg/bg_06c",crossfade,1500
+play "*4"
+`[line=4]The afterparty begins.@
+br
+`A fire roars in the schoolyard.@
+`That's a polka I can hear.@ They must be down there dancing in a ring around the bonfire.
+\
+`"Mm... Haaah..."@
+`I stretch, taking my time, still sitting on a desk.@
+`Nobody has to go to the afterparty. You can go down to the bonfire, or you can stay up here and look out at the yard. It's up to you.@
+`Up on the roof, the couples are probably having a moment. Down in the yard, people are still running around and shouting, with some of the heat of the festival left in them.
+\
+`"............"@
+`Maybe I have less to do than anybody here, sitting up in an empty classroom like this.@
+`I've still got some of that heat in me too. I don't do a thing with it. I just watch the fire from a distance.@
+`"That's it, then. Another year's over."@
+`I'd be lying if I said I wasn't sorry to see it end.@
+`From the moment we started getting ready, every day felt like the festival.@
+`The brighter those days were, the lonelier it is when they end.@
+`But it's because I knew they'd end that I had so much fun while they lasted.
+\
+`A dream that has to end someday.@
+`I was afraid of it. I looked forward to it. All that time, this was the day I was waiting for.@
+`The last of the heat.@
+`That's why the fire down in the yard is so beautiful. It doesn't last.@
+br
+`Things come to an end. And@
+`maybe the bright days, the times we're happy, are there so we can see the beauty in an ending that slips away.
+\
+`"...Look at it burn."@
+`The flames roar.@
+`Orange in the dark. A mirage rising into the sky.@
+`Everything we've felt that has come to an end goes into the fire. It's cremated here and vanishes into the sky, with nothing left down on earth.
+\
+br
+br
+br
+br
+br
+br
+`[line=4]Dancing in the dark.@
+`[right]The festival's last fire is as beautiful as forever.
+\
+`"[line=3]I think this'll do for this year."@
+`I could step into that circle and let the festival go on a little longer.@
+`But for now, this is enough.@
+`At the end of the festival, all I want to do is watch the fire from far away until it goes out.@
+`Maybe that's a way of holding on to the time we've had, too.
+\
+`"[line=4]Mm."@
+`Maybe it was the way the flames kept shifting. All at once I can hardly stay awake.@
+`My eyelids slowly lower.@
+`A flame, high, so high.@
+`A funeral procession, far, so far away.@
+`A line of people, pure and unbroken through the valley, laying down flowers.@
+`"[line=8]"@
+`That's the sight that comes to me, like a vision.@
+`My eyelids fall shut.@
+`In the darkness behind my eyes, an orange shadow.@
+`The flames waver on and on. Even after I sink into sleep, they'll go on rising, all the way into the sky, without end[line=3]
+\
+bg #ffffff,crossfade,1500
+playstop
+!w4000
+play "*10"
+bg "bg/ima_26",crossfade,1500
+br
+br
+br
+br
+br
+br
+`A wave of wind sweeps across the grass.@
+`A rippling brown carpet, stretching out the same as it has for years.
+\
+br
+br
+br
+br
+br
+br
+`A chair is rocking.@
+`An old man sits in it,
+`and underneath, all by herself, a black cat.
+\
+br
+br
+br
+br
+br
+`The wind carries a polka.@
+`[line=3]Not a soul to be seen on the grassland.@
+`Below this hill, in the village nestled in the valley, the winter-solstice festival has begun.
+\
+br
+br
+br
+br
+br
+br
+`Every year, it carries all the way up the hill.@
+`That's how she knew autumn was nearly over.
+\
+br
+br
+br
+br
+br
+br
+`The chair simply rocks.@
+`The old man looks into the far-off dusk,
+`and the black cat looks out across the grass.
+\
+br
+br
+br
+br
+br
+`Far below, the autumn festival in all its splendor.@
+`She doesn't remember how many times she's heard it. Dozens. She's never once looked.@
+`This year is no different.@
+`She keeps her eyes fixed upon the distance.
+\
+br
+br
+br
+br
+br
+`About the time the festival ended, that daily ritual ended too.@
+`She waits for winter in a chair that no longer rocks. There's nobody left to sit in it.
+\
+br
+br
+br
+br
+br
+br
+`And not once, in all that time,@
+`not once did she see the festival she had longed for, before she said goodbye to that first landscape.
+\
+bg #000000,crossfade,1500
+playstop
+!w3000

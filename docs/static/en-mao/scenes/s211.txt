@@ -1,0 +1,104 @@
+bg #000000,notrans,0
+playstop
+monocro off
+wavestop
+`"...It's not safe to leave the door unlocked. I guess I could stay and keep an eye on the place for her..."@
+`Ciel would be home once the school gates closed anyway. She couldn't be too angry if I waited inside for a couple of hours.@
+`"All right, it's settled! I'm going exploring!"@
+bg "bg/bg_17a",lcartain,800
+play "*14"
+`...And so I stepped inside.
+\
+`The kitchen smelled like somebody lived there.@
+`For all the hours Ciel kept, she still did her chores.@ At Arcueid's place, I was the only one who ever set foot in the kitchen.@
+`"...And the dishes in the sink just add to the charm..."@
+`Unwashed dishes were piled in the sink.@
+`She spent her days at school and her nights patrolling the city. It was hardly surprising that things ended up this way.@
+`"[line=8]"@
+`Well, what could I do? I'd just have to wash them for her.
+\
+bg #000000,tshutter,400
+`Splash, splash.
+\
+bg "bg/bg_17a",tshutter,400
+`"Ughhh. I'm more tired than I thought I'd be."@
+`I rolled my sleeves back down and took a breather.@
+`"...Honestly. Where'd she learn to hide dirty dishes in the bathroom basin?@ You keep that up and pretty soon you'll be stacking them in the tub."@
+`Then again, one person could only dirty so many dishes.
+\
+bg #000000,lcartain,800
+bg "bg/bg_18a",lcartain,800
+`Still, Ciel was a girl. Whatever else you could say about her, she kept her room tidy.@
+`"Whew."@
+`I sat on a cushion and caught my breath.@
+`I was about to find the power button on the remote and watch TV till she got home, when—@
+`"...Hm."@
+`A shirt hem was sticking out of the closet.@
+`"...Hmmm."@
+`I dropped to all fours, pattered across the room, and opened the closet.
+\
+quakey 2,250
+`Whump.@
+`Down came the towels and shirts and sheets and underwear and vestments.@
+`All of it, needless to say, was dirty.@
+`"...Hmmmmmm."@
+`I frowned as the wave of laundry swallowed me.@
+`...Sure, a third of it was underwear. Bras and panties all over the floor. Any normal high school boy would have been flustered.@
+`But even so.
+\
+`"...Hmmmmmmmmmmmmmm!"@
+`Faced with that much dirty laundry, I felt a call to duty stronger than anything else.@
+`...Ciel spent her days and nights tracking down what was left of the vampires, so some things had more than dirt on them.@ An ordinary shirt, torn and stained with blood—that was enough to kill whatever desire I might have felt.
+\
+`"..."@
+`Without a word, I stood and began packing the laundry into paper bags.@
+`Ciel did not own a washing machine.@
+`Fortunately, in a neighborhood with so many apartments, a laundromat was only a short walk away.@
+`"..."@
+`Carrying four paper bags, I left her apartment.
+\
+bg #000000,lcartain,1500
+!w1000
+bg "bg/bg_18g",lcartain,1500
+`By the time I came back, the whole sky had gone red.@
+`"Aaah. I'm more tired than anyone ought to be."@
+`Haven't I said something like that already? I thought as I sat down.@
+`And no, that's not a typo.@
+`"Whoa, it's almost six.@ ...Ciel is late."@
+`I couldn't stay forever, but one more hour would probably be fine.
+\
+`"...She's always feeding me. Maybe I should make something for her today."@
+`Wouldn't she be surprised to come home worn out and find the place clean and dinner ready?@
+bg #000000,lcartain,1500
+`So I opened the fridge to see what I had to work with.@
+`No shortage of beef or potatoes or onions, but fish and greens were apparently extinct. That told you a lot about Ciel.
+\
+`"[line=4]Stew.@ I can make stew."@
+`I pulled out potatoes, onions, carrots, and beef. Stew. I was going to make it work.@
+`"...There's no way she's got stew mix in here, is there?"@
+`Of course she didn't. I ran out to get some.
+\
+!w1000
+bg "bg/bg_17a",lcartain,1500
+`Bubble, bubble, bubble.@
+`The pot burbled over the flame while I passed the time with a paperback.@
+`"[line=9]"@
+`I'd borrowed the paperback from beside Ciel's pillow.@ The Tohno Family Con Game. It was surprisingly good.@
+`"[line=4]Hm?@ Oh, it's past seven."@
+`...I really could not stay any longer.@
+`Akiha and the others were probably delaying dinner to wait for me, and there was still no sign of Ciel.
+\
+`"...Tch. Guess I'll leave a note and go home."@
+`Too bad I wouldn't get to see the look on her face. Oh well. Maybe something good would come of it down the line.@
+`"Let's see... I made stew. It's in the pot.@ Eating curry all the time makes you irritable, so please try having fish once in a while."@
+`As a finishing blow, I stamped the note with my Tohno seal.
+\
+bg #000000,lcartain,1500
+bg "bg/bg_16b",lcartain,1500
+`"All right, time to run for it!"@
+`I braced myself and took off.@
+`Past seven.@ If I hurried, I could still get home at an hour they might forgive—
+\
+bg #000000,lcartain,1500
+playstop
+!w2000

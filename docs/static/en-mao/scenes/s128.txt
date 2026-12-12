@@ -1,0 +1,30 @@
+monocro off
+wavestop
+bg "bg/bg_69",notrans,0
+play "*10"
+`".........Huh?"@
+`I rummaged in my pocket and pulled out a key that looked like it might fit.@
+ld c,"tachi/koha_t09b",crossfade,400
+`"That's a key."@
+`"Yeah. It's a key."@
+cl a,crossfade,400
+`Kohaku and I stared at the key I had pulled out.@
+`I didn't remember how I'd gotten it. But there was no question it was one of the keys to the safe.
+\
+`"But there's only one. It doesn't look like we can open it yet."@
+`Disappointed, I let my shoulders slump.@
+`Unlike me, Kohaku smiled with delight.@
+ld c,"tachi/koha_t15",crossfade,400
+`"But you've already found one.@ I'm sure you'll find the other one too, Shiki. Then we'll get to see what's inside."@
+`"[line=8]"@
+`It wasn't that she'd talked me into it. I had a feeling she was right.
+\
+`"You're right.@ When I find it, let's open the safe together."@
+`"Yes!@ Then promise me you will.@ I think whatever's inside is what I've been looking for all these years.@
+`So please let me be there when you open it."@
+`Kohaku clapped her hands together in delight.@
+`I couldn't let Kohaku down.@ I had to find that one remaining key somewhere[line=4]
+\
+bg #000000,lcartain,1500
+playstop
+!w1000

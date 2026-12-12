@@ -2,6 +2,7 @@ import "./badges.scss"
 import { PointBadge, BadgeBaseProps, RegardBadge, FlagBadge } from "@tsukiweb/common/icons/badges"
 import { PointId } from "app/utils/types"
 import { HourglassSVGIcon } from "features/flowchart/components/badges"
+import { characterImgPath } from "translation/assets"
 
 type KtPointPadgeProps = {
 	name?: PointId|""
@@ -19,7 +20,7 @@ export const KtPointBadge = ({name = "", value = 0, transient = false, ...props}
     :
 		<RegardBadge
 			fill={`url(#${name}_grad)`}
-			img={`./res/chars/${name}.webp`}
+			img={characterImgPath(name)}
 			value={value}
 			{...props}>{hourglass}</RegardBadge>
 }

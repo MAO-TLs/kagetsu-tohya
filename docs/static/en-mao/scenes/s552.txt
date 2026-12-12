@@ -1,0 +1,51 @@
+play "*14"
+bg "bg/bg_06a",notrans,0
+ld r,"tachi/tiel_t04",notrans,0
+ld l,"tachi/ark_t30",crossfade,400
+`"Professor!@ Nanaya got his head chopped off, and I'm still not in the third stage. How come, meow?"@
+`"Oh.@ Maybe you haven't met the girl in black often enough.@ You have to get to know the black cat better as the story goes along."
+\
+`"Mrrr... But I've run into that cat plenty of times."@
+`"That's where it gets tricky.@
+`The girl in black turns up now and then, but running into her as usual isn't always enough.@ She seems to spend a lot of her days off in the park. Try going there if you need more visits.@ And don't assume you've seen everything because you met her somewhere once.@ It might go differently next time."
+\
+ld l,"tachi/ark_t31a",crossfade,400
+`"Gotcha, meow.@ So how do you get any farther after that?"@
+cl l,crossfade,400
+`"Get these three things done and you'll be close to the end.
+\
+`"First."@
+`You've probably figured out a little about how this world works by now.@
+`Now you need a proper talk about familiars.@ If it's familiars and magecraft, you know who to ask.@ On the school route, hang around in one of those rooms. Then try going back after class...
+\
+`"Second."@
+`There's one place this story won't let you go for some reason: the intersection.@ Some of you will have tried already, only to watch Tohno take the long way round on his own.@
+`Well, the curse is lifted by now.@ The thing that started it all.@ Why the intersection got cut out of this world.@ That's where you begin to find the answers.@
+`So go on! Get to that intersection you couldn't reach before!
+\
+`"Third."@
+`Once the intersection's curse is broken, ask yourself one more time: what have you really forgotten?@
+`That clears up the mystery.@ After that, spend the day the way you usually do, and wait for the night that takes you to the truth.
+\
+`"That concludes the lesson."@
+`"Well done, everyone.@ The end is already just around the corner."
+\
+bg #000000,crossfade,1500
+playstop
+play "*6"
+bg "bg/bg_88",crossfade,800
+ld c,"tachi/osiete_b",tshutter,800
+!w1500
+cl c,tshutter,800
+playstop
+bg #000000,crossfade,800
+ld c,"tachi/ark_t30",lshutter,800
+`"Mrrr.@ Look at Professor Ciel wrapping everything up so neatly. No fair, meow.@
+`But I'm doing things my way, as always. Professor Arcueid's Quick Tip!@
+`"After going into town and meeting me, return to the mansion and try to meet either your little sister or one of the maids..."@
+`You'll have to play and see, meow. Although I bet a lot of you already got that one..."
+\
+wave se_33
+quakey 3,100
+cl c,bscroll,800
+!w1500

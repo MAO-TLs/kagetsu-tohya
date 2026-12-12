@@ -1,0 +1,12 @@
+monocro off
+wavestop
+bg "bg/bg_44a",notrans,0
+`[line=4]Well, it was probably some sort of mistake.@
+`I'd lived here as a kid. If I remembered looking up at the entrance, I must've been remembering it through a kid's eyes.@
+`I couldn't even remember yesterday properly. At this rate I'd spend the whole day puzzling over every little thing.@
+`"Right. Sunshine, sunshine."@
+`Whistling, I made my way to the veranda with a child's lightness in my step.
+\
+bg #000000,lcartain,1500
+playstop
+!w1000

@@ -1,0 +1,11 @@
+monocro off
+wavestop
+bg "bg/bg_48a",notrans,0
+play "*14"
+`"I wonder what Arcueid's up to..."@
+`Then again, it was funny to go looking for Arcueid on such a nice day.@
+`With the sun out like this, I'd need to dangle something very tempting in front of her to get her outside.@ To Arcueid, nice weather meant a moonlit night. This was more like a downpour.
+\
+bg #000000,crossfade,1500
+playstop
+!w1000

@@ -1,0 +1,230 @@
+playstop
+monocro off
+wavestop
+bg "bg/bg_40d",notrans,0
+`[line=8]The day is over.@
+br
+`I lie in bed, staring blankly at the ceiling.@
+`Maybe it's the exhaustion. As soon as I lie down, the sleepiness seeps into every part of me.@
+br
+`I don't feel like sleeping, though.
+\
+bg #000000,crossfade,1500
+!w1000
+bg "bg/ima_02",crossfade,1500
+waveloop se_25
+br
+br
+br
+br
+br
+br
+`[line=4]Midnight.@
+`[center]I went outside, as though the insects were calling me.
+\
+`I wander over to the flower bed and sit on its little fence.@
+`I hold my breath and stare past the trees, trying to see through the dark.@
+`Somewhere far off, the flutter of wings.@
+`The sound's close enough, but I can't see a thing. A crow, maybe, lost in the dark.
+\
+`"[line=9]"@
+`I let out a long breath.@
+`Everything I don't need, out of my lungs.@
+`Starve my brain of oxygen.@
+`Only then does my mind get sharp enough to bear down on one thing at a time.
+\
+bg "event/yume_e06b",crossfade,800
+bg "bg/ima_02",crossfade,800
+`I have a pretty good idea what that thing is.@
+`The killer called Shiki Nanaya was a nightmare Shiki Tohno feared.@
+`Of all the nightmares Shiki Tohno carried around, Shiki Nanaya was the strongest. That's why he surfaced.@
+`That thing crushed him in one blow. It can't belong to Shiki Tohno's nightmares.
+\
+bg "bg/ima_23",crossfade,800
+bg "bg/ima_02",crossfade,800
+`The other side of the world. I can only see it with my glasses off.@
+`Death is something these eyes can see. They saw the death of the whole world, clear as a picture.@
+`And that is the only time the thing appears.@
+`Then the answer is obvious.@
+`It is death made flesh.@
+`A cancer cell eating its way through this world, and through whoever's dreaming it.@
+`Death made flesh will look like whatever death looms largest in the mind of the person who sees it.
+\
+`[line=4]Crimson Vermilion.@
+br
+`I search the bottom of Shiki Tohno's memory and find nothing but the outline of a monster.@
+`A man who went into the mountains long ago and killed the whole Nanaya clan where they thought they were hidden.@
+`Someone I mustn't remember. Someone I couldn't possibly beat.@
+`That's why death took that shape.@
+`A demon nothing can touch. In my head he's something close to a god by now.@
+`So that's what he is to Shiki Tohno. The god of death.
+\
+wavestop
+bg "bg/bg_42c",crossfade,1500
+`"[line=8]"@
+br
+`Can I win against it?@
+br
+`I picture it again. And again.@
+`What would have to happen before I could trade blows with it.@ What I could attack with.@ Some trick to survive the first hit.@ The best way to hit back.@ [line=3]Some way, any way, I could beat it.
+\
+`"[line=8]"@
+`Nothing.@
+`However many ways I set it up, I can't picture it getting so much as a scratch.@
+`And that's in my head, where I can make anything happen.@
+`Say everything goes as well as it possibly could.@
+`I come face-to-face with it, and right then a plane falls out of the sky.@ Some accident sends it straight at the thing like a missile. A direct hit. An explosion.
+\
+`I've won.@ That's got to do it. And the moment I think that, even though I don't want to see it happen, out it comes from the flames. Like nothing happened.@
+br
+`[line=3]What am I supposed to do with a monster like that?@
+br
+`Can you even kill a god of death?@
+`If that's what death looks like to Shiki Tohno, and he can't see it any other way, how could Shiki Tohno ever get past it?
+\
+`"[line=8]Tch."@
+`My fingers are trembling. I can't even hold them straight.@
+`I'm shaking all over. I have been this whole time.@
+`I hug myself to stop the shaking and glare into the dark, trying as hard as I can to look brave.@
+`If I don't, I'll lose my nerve. I'll be beaten before I even take it on.
+\
+`"...............Hm?"@
+`Without warning, the darkness between the trees stirs.@
+`The girl in the black coat, there all of a sudden. I didn't sense her coming. I never do.
+\
+play "*2"
+ld c,"tachi/ren_t01",crossfade,1500
+`"..........................................."@
+`She emerges from the grove and pads over to me.@
+`Even in the dim light, her face is pale.@
+cl a,crossfade,800
+`"Good evening.@ Want to sit here beside me?"@
+ld c,"tachi/ren_t02a",crossfade,800
+ld c,"tachi/ren_t02b",crossfade,800
+ld c,"tachi/ren_t02a",crossfade,800
+`"Right.@ Something you need to do tonight, then?"@
+ld c,"tachi/ren_t02a",crossfade,800
+ld c,"tachi/ren_t02b",crossfade,800
+ld c,"tachi/ren_t02a",crossfade,800
+`She barely has the strength to shake her head.@
+cl a,crossfade,400
+`...Maybe it's because I was so keyed up a minute ago.@ She's doing everything she can to look the way she always does, and I can see exactly how much it's costing her.
+\
+`"..........................................."@
+`She does not leave.@
+`As though she has something to say, she only stands there and stares at me.@
+`"...Well, this is no good.@ I had so much to say when I saw you, and now I've forgotten it all.@ Always been like that. The moment it matters, I forget the thing I most need to say."@
+ld c,"tachi/ren_t07",crossfade,800
+`Yeah. Always forgetting.@
+`But there was one thing I'd meant to say that I hadn't forgotten.
+\
+`"[line=3]Well. Thank you. For everything up till now.@ There's a lot more I could say, but that's what I most wanted to tell you."@
+`I smile at her.@
+ld c,"tachi/ren_t05",crossfade,800
+`I smile at her, lonely as she is. She's been pushing herself all this time, holding the dream together with the last of her strength.
+\
+`"..........................................."@
+`A shadow crosses her gaze.@
+`...There's something there she won't let pass.@
+`She must have come here to stop me.@
+`"Yeah, I'm going to fight it.@ I know I can't win the usual way.@ So come on. Go easy on me. Not that look."@
+`I put on the bravest face I can. As though it were nothing.
+\
+`"..........................................."@
+`The shadow in her gaze only deepens.@
+br
+`[line=4]Her eyes say it.@
+br
+`Why do something that will only get you killed? Why not just go on as you have? Nothing would go wrong.@
+`You could just stay here, not notice anything, and go on like this till you wake up. Why won't you?
+\
+cl a,crossfade,800
+`"...Yeah. Why, I wonder.@ I've got a lot of reasons, but none of them feels like the reason."@
+`Because[line=3]!w1000
+`because if this world goes on any longer, she will disappear; !w2000
+`because if I leave that thing alone, death will spread until I die out there in my sleep; !w2000
+`and because perhaps, somewhere deep down, part of me wants to settle things with that man.@
+br
+`But somehow all of those felt like the reason that came second.
+\
+ld c,"tachi/ren_t05",crossfade,800
+`"..........................................."@
+`Her gaze is still boring into my cheek.@
+`To answer it[line=3]
+`"...Maybe I do want to save my life. But there's something else.@ I feel like I have to beat him no matter what.@
+`[line=3]I mean.@ We can't go on dreaming this dream with him here, can we?"@
+`I say what I really mean, though I don't quite understand it myself yet.
+\
+cl a,crossfade,800
+`"[line=13]"@
+`That questioning look goes out of her eyes.@
+`She stands there stunned for a moment. Then[line=3]
+ld c,"tachi/ren_t01",crossfade,400
+`she meets my eyes more steadily than she ever has before.
+\
+cl a,crossfade,800
+`"................................................"@
+`The black coat sways.@
+`The girl lowers her head as though in a tiny bow[line=3]
+playstop
+bg "event/ren_e09",tshutter,800
+!w4000
+`and presses her lips to mine as if bidding me farewell.
+\
+`"[line=9]"@
+`I'm so taken by surprise I can't move.@
+`The feel of her fingers against my cheek.@
+`Her lips just resting against mine.@
+`Nothing behind it but the wish to do it. An animal's way of touching.@
+br
+`[line=3]She really[line=3]!w500
+`        so much it makes my heart hurt[line=3]!w500
+`        does like me.@
+br
+`It was a goodbye kiss so innocent, so dear, that even love and desire seemed silly beside it.
+\
+bg #ffffff,crossfade,1500
+bg "bg/bg_42c",crossfade,1500
+`"[line=9]"@
+`The instant our lips part, the girl disappears completely.@
+bg #ffffff,crossfade,400
+bg "bg/bg_42c",crossfade,400
+`"Wha[line=3]"@
+`If she'd run away like she usually does, I'd have done anything to catch up and stop her.@
+`But there's nowhere to follow her now.@
+bg #ffffff,crossfade,400
+bg "bg/bg_42c",crossfade,400
+`"[line=8]"@
+`That girl[line=3]@
+`Now I know the ridiculous thing she meant to do. Get to it first and beat it before I ever had the chance.
+\
+bg #ffffff,crossfade,400
+bg "bg/bg_42c",crossfade,400
+`"No[line=3]don't go. Don't."@
+`I'm fading out. It's the last thing I manage to say to her.@
+`No answer comes.@
+`She's already gone ahead to face it.@
+`...What has she done?@ She can't win against it.@
+`I might stand a chance. She can't even stand against it.@
+br
+`Because that is[line=3]
+\
+bg #ffffff,crossfade,800
+bg #000000,crossfade,1500
+!w1000
+`[line=4]My consciousness breaks off there.@
+br
+`...That thing is waiting for me in the forest.@
+`The place that put the image of a death he couldn't escape into Shiki Tohno's head.@
+`That's where the last act of this dream takes place.@
+`For me[line=3]
+`and for that girl who ran on ahead with everything her little body had.
+\
+br
+br
+br
+br
+`So I have to hurry.@
+`Even if I forget everything else, I'm going there. I carve it into my heart as if I could cut it straight into my flesh, and fall into the dark[line=5]
+\
+!w3000

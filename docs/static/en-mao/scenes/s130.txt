@@ -1,0 +1,85 @@
+monocro off
+wavestop
+bg "bg/bg_40a",notrans,0
+play "*14"
+`"All right. Afternoon plans decided."@
+`Now that I'd settled that, I might as well get going.
+\
+bg #000000,lcartain,800
+bg "bg/bg_33a",lcartain,800
+`Step step step step.@
+`Toward his destination, cheerfully across the lobby at a run, Shiki Tohno.@ I think something's wrong with that sentence, but please don't worry about it.
+\
+`"Hisui!@ She just ran toward the west wing!"
+br
+`Kohaku's@ voice came from somewhere outside the mansion.
+\
+`"Oh! She jumped out the window and dropped to the first floor.@ You'll have to jump too, Hisui,@ or she'll get away!"
+br
+`Whatever was going on out there, the stuff Kohaku was yelling didn't sound sane.@
+`"...What's going on?"@
+`Just as I poked my head out from the lobby to see outside—@
+`"Ahhh, look out!@ Out of the way, Master Shiki!"@
+`Somebody was hurtling down the east-wing hallway, screaming at me to move.
+\
+ld c,"tachi/ark_nt07",lshutter,400
+`"Buh.........!"@
+`I got such a shock I could practically taste my lunch again!@
+`"Y-y-you[line=4]"@
+`There was no way I was asking what she was doing.@ She'd put a curse on me, I was sure of it. I'd have nightmares for days.
+\
+`"Good afternoon, Master Shiki.@ How are you today?"@
+`Arcueid practically purred, lifting the hem of her skirt between two fingers.@
+`"[line=8]"@
+`"Oh?@ Don't you like me in this, Master Shiki?@ You're always so happy to see Hisui dressed this way. You little rascal."@
+`"...You.@ Weren't you... asleep in your room?"@
+`"Mmm, I woke up and came over for some fun.@ Hisui was getting changed, so I thought I'd borrow her clothes while I had the chance.@ I've always wanted to try them on."@
+`Arcueid looked down at the maid uniform in obvious delight.
+\
+!w1000
+`[line=4]And then.@
+br
+`Footsteps from the same hall she'd just thundered down. A little quieter this time.@
+`"Master Shiki, please catch her...!"@
+`"Oh, she's catching up already.@ Well, Master Shiki, do call if you need anything."@
+cl a,lshutter,400
+`Arcueid offered a neat little bow, then raced up the stairs.@
+`...Up flew that skirt. I'd never see anything like that with Hisui, I caught myself thinking.
+\
+ld c,"tachi/his_nt02",lshutter,400
+`"Master Shiki...!@ Where did she go!?"@
+`Hisui came running into the lobby, out of breath.@
+`"[line=9]"@
+`Hisui was wearing Arcueid's clothes.@
+`The white turtleneck was miles too big for her.@ And all the cuter for it.@
+`"H-Hisui, those clothes..."@
+`I called out without thinking.@
+`And then—
+\
+`"Hisui!@ I've lost sight of you! Where did you go?"
+br
+`Kohaku had a loudspeaker now.@
+`And into that—@
+br
+`"Oh, I can't stand watching this.@ I'll give the orders.@ Get inside, Kohaku!@ The two of you can corner that cat burglar!"
+br
+`Akiha, sounding ready to kill.
+\
+`"Please answer me, Master Shiki.@ Where did Arcueid go...!?"@
+`"Huh...? She went upstairs.@ More importantly, Hisui, what are you going to[line=4]"@
+`"Ah!@ My apologies, Master Shiki.@ My sister and I will be of no help until we've caught her!"@
+cl a,lshutter,400
+`Hisui shot a fierce glare at the second floor,@ then raced up the stairs.
+\
+`"What are you doing, Hisui, Kohaku!?@ The shotgun Father used is in the attic, isn't it?@ Go ahead and open fire!@ If you miss this chance,@ you'll answer to me!"
+br
+`...Somewhere in all this, Akiha had taken over from outside.@
+`Just like that, the mansion sounded like an amusement park.
+\
+!w1000
+`"So[line=3]what's going on?"@
+`I stood alone in the lobby, still trying to make sense of it.
+\
+bg #000000,crossfade,1500
+playstop
+!w1000

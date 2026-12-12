@@ -1,0 +1,78 @@
+monocro off
+wavestop
+bg "bg/bg_29a",tshutter,1500
+play "*4"
+`"Oh, right, you're meeting someone here at three.@ That's not even ten minutes from now, is it?"@
+ld c,"tachi/seo_t01",crossfade,400
+`"Yes.@ They'll be here soon. They always keep to the time they say.@ We were meant to meet here at noon, but I asked if we could make it later."@
+`"What—? Was that because I invited you to lunch?"@
+ld c,"tachi/seo_t02",crossfade,400
+`"Yes.@ We met while you were getting lunch, but they had something they needed to do too.@
+`So we agreed to do what we had to do and meet up again here."
+\
+cl a,crossfade,400
+`"...Oh, good.@ But this person you were meeting, that's not going to turn out to be Akiha, is it...?"@
+`I ventured the question nervously.@
+`Akira was in her third year of middle school at Asagami Girls' Academy.@
+`Akiha was in her second year of high school there.@
+`If it was someone older, that could mean one of the high school girls. Akiha was a pretty good bet.@
+`They were both on the student council, and apparently the middle school and high school councils met together.
+\
+`[line=5]Wait. What?@
+`Was Akiha still at Asagami Girls' Academy...?@
+`And didn't the ages seem off? No, those years were right. But in that case, what year was Shiki Tohno in...?
+\
+ld l,"tachi/seo_t01",crossfade,400
+`"No, it's not Akiha. ...@Though I guess you could say there's a connection to her[line=3]"@
+ld r,"tachi/souka_t05",crossfade,400
+`"Akira."@
+`An@ unfamiliar boy cut in and called her name.@
+ld l,"tachi/seo_t05",crossfade,400
+`"There you are.@ Have you finished your errand?"@
+`"Yeah. Something occurred to me, that's all.@ Didn't take long."@
+`He said that and gave me a glance.@
+ld r,"tachi/souka_t02",crossfade,400
+`...Wow.@ He didn't trust me one bit, did he?
+\
+`"So you're Shiki Tohno.@ I don't think much of you dragging a middle schooler all over town."@
+ld l,"tachi/seo_t04",crossfade,400
+`"W-Wait, what are you saying!?@ I'm the one who invited Shiki!"@
+ld r,"tachi/souka_t04",crossfade,400
+`"[line=3]Oh?@ Then you're declaring war on Akiha, Akira."@
+`"W-W-W-Wait...!@ Please don't say anything so terrifying, even as a joke!@ What if Akiha takes you seriously...!?"
+\
+`"You'd be dead.@ Push her off a roof and she'll be fine. Then she'll come right back and kick you in the back of the neck.@ If you were my height, she'd bring her heel down on you for good measure.@
+`Oh. Come to think of it, we're the same height, aren't we?"@
+ld l,"tachi/seo_t03",crossfade,400
+`"Why do you have to be so mean about it!?"@
+`"Believe it or not, I'm warning you for your own good."@
+`He said it like it was nothing and gave me another look out of the corner of his eye.
+\
+ld r,"tachi/souka_t02",crossfade,400
+`"That goes for you too."@
+`"What—? You mean me?"@
+`"Yeah, you.@ I get why you're fond of Akira. Just don't go overboard.@ She's that one's favorite already. You'll get the threads tangled twice over."@
+cl a,crossfade,400
+`With that, the boy took Akira by the hand.
+\
+`"Come on, we have to hurry.@ We won't get there till five at this rate.@ We've got standing room, so if we're not right by the stage, what's the point?"@
+`"—Oh, wait a moment, please."@
+`Akira pulled free and came over to me.@
+ld c,"tachi/seo_t01",crossfade,400
+`"Shiki, here's that book I was telling you about.@ It's yours to borrow. Just bring it to the festival, okay?"@
+`Akira took a book from her bag and held it out to me.@
+`...Right, we'd talked about all sorts of things for three hours. Manga had been one of them.
+\
+`"Thanks.@ Then I'll see you at the festival."@
+ld c,"tachi/seo_t02",crossfade,400
+`"Yes!@ Say hello to Akiha for me."@
+cl a,crossfade,400
+`Akira bowed, then followed the unfamiliar boy away.
+\
+`"[line=8]Now then."@
+`It was three in the afternoon.@
+`I'd take it easy a little longer, then head back to the mansion.
+\
+bg #000000,crossfade,1500
+playstop
+!w1000

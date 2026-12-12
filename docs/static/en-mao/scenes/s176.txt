@@ -1,0 +1,191 @@
+monocro off
+wavestop
+bg "bg/bg_18a",notrans,0
+play "*14"
+`"[line=9]"@
+`I had seen nothing.@
+`I hadn't seen the books on the table. And even if I had, who in their right mind would shut themselves inside to study on a day like this?@
+`You can study any old time. Forget studying. On a day off, you do the things you can only do on a day off!
+\
+`"Settled, then.@ Come on, Ciel. Let's go out."@
+ld c,"tachi/cel_t07a",crossfade,400
+`"...Well.@ Even for you, that came out of nowhere, Tohno."@
+`"It did not.@ I came over to spend the day with you. What could be more natural?"@
+`"Oh.@ I do like the idea of spending time with you, Tohno. But first there's something you need to do[line=3]"@
+`"Hmm. 'Spending time' isn't quite it, though.@ We've got the day off. I'd say this has more of a ring to it: a date."
+\
+ld c,"tachi/cel_t08",crossfade,400
+`"A d-date? You mean a date...!?"@
+`"Yep.@ I want to go shopping with you, show you one of my favorite restaurants, and walk through town together after dark."@
+ld c,"tachi/cel_t09",crossfade,400
+`"Kh... That does sound... appealing."@
+cl a,crossfade,400
+`Ciel tried to say something else, swallowed it, and stared at the study materials she'd laid out.
+\
+`"[line=8]Hmph."@
+`I had won.@
+`Ciel didn't look it, but she was a sucker for putting the right name on things.@
+`Call it spending time together and duty won. Call it a date and she'd throw duty out the window herself.@
+ld c,"tachi/cel_t09",crossfade,400
+`"Um, Tohno.@ If I say no today, does that mean I won't get another chance?"@
+`"I can't promise. But I get the feeling it'd be quite a while before the next one."
+\
+cl a,crossfade,400
+`"Nnnnnnnnnnnh."@
+`Ciel growled like a cat.@
+`At last, she hung her head, heaved a great sigh, and looked up.@
+`I knew what she'd say next, of course.@
+`She'd go pink and give in with, 'Just for today, all right?'
+\
+bg #000000,crossfade,1500
+!w1000
+bg "bg/ima_05",lcartain,1500
+`I walked through the daytime streets with Ciel.@
+`We wandered into shops we'd normally pass without a glance and spent the morning going, 'What about this?' 'What about that?'@
+`We didn't buy a thing. I was having too much fun to notice the time.@
+`Before I knew it, lunchtime had arrived.@
+`"Why don't we grab a bite somewhere easy?"@
+`She was looking at a fast-food place. I caught her arm.
+\
+`"Not today.@ Remember? I promised to take you somewhere worth knowing about."@
+`"...Oh.@ Fine by me, but are you sure you've got enough money, Tohno?"@
+`"It's fine, it's fine.@ Doesn't cost much more than a family restaurant."@
+`Taking Ciel by the arm, I set off.@
+`Our destination was the Indian restaurant Messian.
+\
+bg #000000,lcartain,800
+bg "bg/bg_25a",lcartain,800
+`Messian, an Indian restaurant.@
+`Arihiko had found the place. It was the kind you only knew if you'd been told about it, though for some reason it always seemed to be full of couples.
+\
+`The restaurant itself was slightly smaller than a convenience store.@
+`It was on the second floor of a building full of offices, bookstores, all sorts of things. The register was right there when the elevator opened. A slightly hectic place, but for the food and the atmosphere, I'd put it in the top five in town.@
+`"Here we are.@ See that entrance that looks as though it leads into the catacombs?@ The elevator is through there.@ It's the only way in; the stairs won't take you to the restaurant."@
+`I gave Ciel the spiel for a first-time visitor.@
+`—And then.
+\
+ld c,"tachi/cel_t07a",crossfade,400
+`"So this is Messian."@
+`"...Ciel?"@
+`She looked suddenly, terribly serious.@
+`"I thought it was asking for trouble, calling itself the Messiah. But now I see. That sense of danger is no small thing."@
+`"Um... No ordinary thing? It's only a restaurant..."@
+`Ciel gave no answer. Her gaze remained fixed on the second floor.@
+`The vent, maybe?@ Was that the smell of good curry coming out of it, or was I imagining it?@
+`...Uh-oh.@ I was getting a feeling we'd do something we couldn't undo if I took Ciel in there.
+\
+`"Sorry, I've changed my mind!@ There's a good Chinese place nearby. Let's go—"@
+`"We're going in.@ Now I want to see what it's got."@
+cl a,lshutter,400
+`"No, no, I said no!@ Ciel, let go of my hand! My hand!"@
+bg #000000,lcartain,400
+`Nothing I said was getting through. She grabbed my arm and dragged me straight inside.
+\
+!w500
+wave se_22
+bg "bg/bg_90",lcartain,1500
+`The elevator opened, and we were immediately shown to a table.@
+`"Welcoooome."@
+`The server brought over the menus in time with that familiar singsong greeting.@
+`"I'll have the chicken curry and a basket of the special bread.@ What about you?"
+\
+ld c,"tachi/cel_t06a",crossfade,400
+`"Vegetable curry with the rice set."@
+`"C-C-Ciel, you don't have to order as though you're declaring war...!"@
+`"Very gooood."@
+`The server didn't seem to notice the edge in Ciel's voice and went back behind the counter, business as usual.
+\
+cl a,crossfade,400
+`"Haaah........."@
+`A sigh escaped me.@
+`Ciel was so tense I didn't dare make conversation. I just kept drinking water.@
+`"—Tohno.@ Come to think of it, you ordered something peculiar."@
+`"What...? Oh, the special bread?"@
+`"Yes.@ No rice, so what is it, then? Naan?"@
+`Naan. The bread. She wasn't just wondering what I'd ordered.@
+`The flatbread people have in@ place of rice with this kind of food.
+\
+`"No,@ the curry comes with naan anyway.@ I ordered something they've just put on the menu[line=3]"@
+`"Saaaawry for the waaait."@
+`Oh, perfect timing.@
+`Thump. A basket in the middle of the table.@ No apples or anything like that inside. Just three big curry buns, fresh from the fryer.
+\
+playstop
+`"...C-C-C-C..."@
+`"That's it.@ You can order them one at a time, but the basket's a deal. Skip the naan and you get them for half price."@
+`"—What... is this, Tohno?"@
+`"Looks good, right?@ Curry bread beat melon bread by a landslide, so this has to be good.@ Oh, I can't eat all three. Help yourself."
+\
+`"—M-May I...?"@
+`"Of course.@ One costs two hundred fifty yen, but in the basket they're only one hundred fifty each."@
+`"[line=4]Well, if you insist."@
+`Still wearing her fearsome expression, Ciel bit into the piping-hot curry bread.
+\
+bg #000000,crossfade,%smooth
+wave se_35
+wait 100
+bg "event/yume_e17a",crossfade,%smooth
+quakex 3,200
+wave se_35
+wait 100
+bg "event/yume_e17b",crossfade,%smooth
+quakey 4,200
+wave se_22
+wait 100
+bg "event/yume_e17",crossfade,%smooth
+`"Mwaaaaaaaaaaaaaaaaaah!?"
+\
+play "*3"
+`Bang went the table. Up went the two remaining buns.@
+`"Wh-What is thiiiiiiiiis!?"@
+`Ciel was so moved she put her fist down hard on the table.@ Crack. The table was solid oak and it cracked. ...I hadn't seen it. Hadn't seen a thing.
+\
+`"T-T-Tohno, this curry bread...!"@
+`Was it good? Was it awful? Which was it?@
+`Though once things reached this point, I doubted it made much difference.@
+`"—Please. If you like them, you can have all of them."@
+`All yours, just please calm down, was what I didn't say. ...@She had a look in her eyes like she'd gone right over the edge.
+\
+bg #000000,tshutter,1500
+bg "bg/bg_90",tshutter,1500
+ld c,"tachi/cel_t08",crossfade,400
+`"Oh[line=3]no. You ordered them, Tohno.@ I couldn't possibly take more."@
+`"What...? Oh, right.@ Besides, if you ate all three, you wouldn't have room for your curry."@
+`...Oh, good.@ She was more in control than I'd thought.
+\
+`"Oh no, I've never been full before. You needn't worry about that."@
+`"—!"@
+`Close.@ I'd nearly spat out my water.@
+ld c,"tachi/cel_t07a",crossfade,400
+`"More importantly, Tohno, I have a request."@
+`"Um, what is it?"@
+`"Could you lend me some money?@ I didn't bring much today."@
+`...There it was.@ I'd known something bad was coming. Then again, if it made her happy, maybe it was cheap at the price.
+\
+`"Sure.@ How much do you need?"@
+`"Everything you have."@
+`"Gbbh...!"@
+`Oh. Water up my nose. Up my nose.@
+`"Um, Ciel, that's a little—"@
+ld c,"tachi/cel_t06a",crossfade,400
+`"[line=9]"@
+`Oh God. She meant it. I could see it in her eyes...!@
+`"...All right.@ But pay me back later."@
+`After removing enough for my own meal, I handed over my wallet.@
+`"[line=8]"@
+`Ciel's eyes flashed.@
+cl a,lshutter,400
+`Clutching my wallet, she charged straight toward the counter.
+\
+bg #000000,tshutter,1500
+playstop
+bg "bg/bg_90",tshutter,1500
+`"[line=5]!!"@
+`"[line=5]!?"@
+`...From the kitchen came a furious racket. Ciel and the chef, both going at it at the top of their lungs.@
+`"...Yeah. This was a mistake..."@
+`Now what?@
+`Stick around with Ciel and, worst case, I'd spend the whole day right here.@
+`Hmm. Sorry, Ciel, but maybe I'd better[line=3]!w700
+\
+playstop

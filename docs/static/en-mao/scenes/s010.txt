@@ -1,0 +1,79 @@
+monocro off
+wavestop
+play "*13"
+bg "bg/bg_33a",notrans,0
+`"I'm tired of waiting!@ I'm so tired of waiting that I'm leaving!@ I'm going on ahead, Akiha!"@
+`I called up toward the second floor.@
+`A startled "What!?"@ came first. Then—@
+`"W-wait, Brother...! I'll be there.@ I'm coming right now...!"@
+`A clatter of frantic footsteps sounded overhead.
+\
+`It had been only a few minutes since breakfast ended.@
+`While Akiha took her time over tea, I got ready to go. Then she hurried off to her room.@
+`Served her right for thinking she could put off getting dressed just because we had time. I chuckled to myself.@
+`A mere three minutes later, Akiha came down to the foyer.@
+`Impressive.@ Even in a hurry, she never ran in the house. She was made of sterner stuff than I was.
+\
+ld c,"tachi/aki_t12a",lshutter,400
+`"I'm sorry to have kept you waiting.@ Are we all right for time...?"@
+`"Time? We could still take it easy for another twenty minutes, so don't worry."@
+`Akiha's ragged breathing stopped dead.@
+ld c,"tachi/aki_t01a",crossfade,400
+`".........Brother.@ In that case, there was no need to say you were leaving without me, was there?"@
+`"There wasn't, but it's rare for you to keep someone waiting, Akiha.@ So I just..."@
+`...Wait.@ Better not finish that sentence with "felt like playing a trick on you."
+\
+ld c,"tachi/aki_t21",crossfade,400
+`"[line=4]Brother.@ So you just what?"@
+`"Nothing wrong with getting to school early.@ Right, then! Another lovely walk to school together!"@
+`I darted outside as if fleeing from Akiha's sulky stare.
+\
+bg #000000,lcartain,1500
+!w1000
+bg "bg/bg_22a",lcartain,1500
+`We made our way down the hill.@
+`Come to think of it, Akiha and I had been walking to school like this for quite a while now.@
+`Ever since Akiha transferred in, we had walked to school together whenever I managed to wake up early.@ That worked out to about twice a week[line=4]
+\
+`"[line=8]"@
+`Clack.@
+`I stumbled over a stone beside the road and stopped in my tracks.@
+ld c,"tachi/aki_t01a",crossfade,400
+`"Brother?@ What's wrong? You look as though you've seen a ghost."@
+`Akiha leaned in from beside me.@
+`Her black hair spilled over her shoulder. The smell of it did something to me.
+\
+`"Oh, nothing.@ I just had this feeling we were together yesterday too."@
+`I murmured the thought aloud, and Akiha smiled happily. "Yes."@
+ld c,"tachi/aki_t09",crossfade,400
+`"You've been waking early lately, Brother.@ I enjoy being able to walk to school with you."@
+`"U[line=5]"@
+`What was I supposed to say when she came right out with it like that?@
+`"Y-you do?@ Well, I guess every day has been fun lately."@
+`Probably my imagination.@ Still, today felt like it had a trapdoor somewhere.
+\
+`"Oh, I understand what you mean.@ Nothing is wrong at school or at the mansion, and lately everything has been so enjoyable that it's almost frightening."@
+cl a,crossfade,400
+`"[line=8]"@
+`Yes. That was exactly it.@
+`Too much happiness makes you uneasy.@ Not because you expect to pay for it, but because it could end and leave you right back in your ordinary life.@
+`The sense of loss when a festival nears its end.@
+`Just when life is as good as it gets, some part of you already fears it's only a brief flash[line=5]
+\
+ld c,"tachi/aki_t08a",crossfade,400
+`"But it will be all right.@ The school festival is nearly here, so the fun will continue for a long while yet.@ After the festival comes winter break. We can all go on a trip, and by the time we return, it will be New Year's, won't it?@
+`See, Brother?@ As long as the person you want with you stays by your side, happiness can go on forever."@
+cl a,crossfade,400
+`Akiha went on a few steps ahead of me, light on her feet.@
+`"[line=3]You win.@ You're absolutely right, Akiha."@
+`Even my habit of worrying was no match for Akiha.@
+`With Akiha, Hisui, and Kohaku there, and a home to return to, I had nothing left to fear.
+\
+bg #000000,lcartain,1500
+bg "bg/bg_03a",lcartain,1500
+ld c,"tachi/aki_t04a",crossfade,400
+`"We'll part here, then.@ I'll see you again at lunch."@
+cl a,lshutter,400
+`Akiha went off in high spirits toward the first-years' shoe lockers.
+\
+playstop

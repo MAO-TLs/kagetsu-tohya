@@ -1,0 +1,24 @@
+monocro off
+wavestop
+bg "bg/bg_06a",notrans,0
+play "*14"
+`I guess I'd try the tea room.@
+`Classes were over, so Ciel was probably there by herself, taking it easy over a cup of tea.
+\
+bg #000000,lcartain,800
+bg "bg/bg_11a",lcartain,800
+bg #000000,lcartain,800
+bg "bg/bg_09a",lcartain,1500
+`"Hope you don't mind the company."@
+`I slid the door open with a rattle and stepped into the tea room.@
+`"Huh...? Ciel's not here."@
+`The door was unlocked, but she was nowhere to be seen.@ Had she come by and then stepped out on an errand?
+\
+`"...Come to think of it, she said she'd be busy with festival preparations in the mornings and after school."@
+`I was pretty sure she'd said that a few days ago.@
+`"Sheesh.@ If I'm forgetting even that, maybe this memory-loss thing is more serious than I thought."@
+`I left the tea room, wondering how I'd managed to be that dense.
+\
+bg #000000,lcartain,1500
+playstop
+!w1000

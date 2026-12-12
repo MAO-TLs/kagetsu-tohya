@@ -1,0 +1,131 @@
+monocro off
+wavestop
+bg "bg/bg_24a",notrans,0
+play "*14"
+`"[line=9]"@
+`My foot stops just as I'm about to step out.@
+`I turn around. And there she is[line=3]!w1000
+br
+ld c,"tachi/ark_nt10",bshutter,800
+`Arcueid, waving like she's delighted to see me.
+\
+`"Hi!@ What a coincidence, running into you here!"@
+`Arcueid grins under the early-summer sun. How much of that does she actually mean?
+\
+`"........................"@
+`Honestly, this woman.@ I told her to stay away from my route to school on school days. She never listens.@
+`"...Listen, Arcueid.@ You don't go wandering around first thing in the morning by accident.@ They call that doing it on purpose, not a coincidence."@
+ld c,"tachi/ark_t01a",crossfade,400
+`"You think so?@ I felt like seeing you, so I waited here in case you came by. You did, and I got to see you.@ Sounds like a coincidence to me."@
+`...Hmm.@ If you put it like that, I guess you could call it a chance encounter of sorts.
+\
+`"[line=3]Objection.@ You already know I come this way. There's nothing accidental about it.@ What if somebody sees us?@ The teacher who handles discipline is already on my case. I told you not to come here, Arcueid."@
+`Shoo. I wave her off.@
+ld c,"tachi/ark_t06",crossfade,400
+`And there's the end of that smile. She scowls.
+\
+`"[line=3]Okay, now I'm annoyed.@ What's with that tone? You make it sound like I'm not allowed here!"@
+`"That's because you're not allowed here!"@
+cl a,crossfade,400
+`I shout back without thinking.@
+`...Amazing what you get used to. Look at me, dealing calmly with Arcueid when she's being completely unreasonable.
+\
+`"[line=3]Look. Coming here is against the rules.@ If it's important, I'll come straight over. I'm at your place all the time anyway, so you don't need to wait here.@ But if you won't keep your promise, don't expect me to keep mine."@
+ld c,"tachi/ark_t14",crossfade,400
+`"Ngh.................. That is true, but[line=3]"@
+`Arcueid's shoulders droop.@
+`For somebody who does the strangest things on impulse, Arcueid sure is easy to talk around. This line of argument is about the second best thing I've got.@
+`...First place would be taking matters into my own hands. Not something I'd do in public, let's put it that way.
+\
+ld c,"tachi/ark_t10",crossfade,400
+`"...I couldn't help it, though.@ I had a really bad feeling this morning.@ Like if I left you alone, you'd get hurt, Shiki[line=3]"@
+`"[line=5]?"@
+`She doesn't sound too sure of herself.@
+`...A bad feeling isn't exactly good news. I'm glad she came because she was worried about me, though. I mean that.
+\
+`"...Oh.@ Sorry I snapped at you.@ I appreciate it, really. But I'm not that easy to hurt.@ I've held my own against a vampire, you know."@
+ld c,"tachi/ark_t14",crossfade,400
+`"Have you?@ It's not all that convincing coming from somebody who's anemic all the time, Shiki[line=3]"@
+`...Oof.@ Forgot about that.
+\
+ld c,"tachi/ark_t11",crossfade,400
+`"Look at you. You're pale, and you haven't been yourself lately.@ Something bothering you that you haven't told me about?"@
+`...Right.@ It's not like I'm keeping it a secret. Might as well say it.@
+`"Of course I have a problem. It's you."@
+`I point straight at Arcueid.@
+`"What? Me?"@
+`"Yeah, you.@ You're not just a pain. You're where all my headaches come from.@ It wouldn't hurt you to see it from my side once in a while."@
+`...I do have fun humoring her. She'd only get carried away if I told her that, so I don't.
+\
+ld c,"tachi/ark_t12",crossfade,400
+`"R-really...?@ I've been making you wear yourself out that much...?"@
+`[line=3]Wait.@
+`She's taken that to mean something else. I don't know quite what.
+\
+`"...Arcueid.@ Wearing myself out how?"@
+ld c,"tachi/ark_nt11",crossfade,400
+`"Well... you haven't had much energy lately, have you, Shiki?@ I thought maybe I'd been making you use more than you had, or something..."@
+`She fidgets with her fingers.@
+`"[line=12]"@
+`Oh, no.@ She's acting so bashful I'm getting embarrassed, too.
+\
+`"...Ah, no, it's nothing like that.@ I'm tired because I've been studying for finals.@ If I bring home lousy grades, Akiha never lets me hear the end of it. I've been putting in the hours. That's all."@
+ld c,"tachi/ark_t03",crossfade,400
+`"Studying for finals...?@ Oh, right, your sister said something like that.@ Set foot on the grounds before exams are over and you'd better be ready for what happens next, or something."@
+`Arcueid nods thoughtfully.@
+`...She acts like she hasn't got a clue, but knowing her, she probably knows perfectly well what finals are.
+\
+`"So that's all.@ My being tired lately has nothing to do with you. Don't worry about it."@
+`"Oh.@ It's not easy being you, either, Shiki."@
+`"No.@ If I could just forget exams and start looking forward to summer vacation, I'd do it in a heartbeat."@
+`I fold my arms. It slips out before I think about it.@
+br
+`And then[line=3]@
+br
+ld c,"tachi/ark_t09",crossfade,400
+`"Ha ha! That's easy."@
+`Laughing, Arcueid raises her hand.
+\
+playstop
+wave se_10
+quakey 3,500
+bg #000000,notrans,0
+`[line=4]Thonk.@
+`Who knows what went through her head. She hits me on the back of mine with her fist.
+\
+bg "bg/bg_24a",crossfade,800
+bg #000000,crossfade,400
+`"Hold on[line=4]what are you doing, Arcue[line=3]"@
+br
+`I don't even get to finish yelling at her.@
+br
+`...I'm fading fast.@
+`As my vision flashes black and white,!w1000
+`the crow at the window when I woke up,!w1000
+`and the hearse going by in town come back to me.
+\
+`My consciousness fades.@
+`Anyway, she hit me so hard I didn't get a say in it.@
+`How hard?!w800 Hard enough that, just like Arcueid said, I could forget yesterday and tomorrow,!w1000 and anything else you care to name.
+\
+br
+br
+br
+br
+br
+br
+`[line=4]No, Arcueid.@
+`[center]Any way you look at it,!w800 that's going too far.
+\
+`I can't even say that out loud anymore.@
+bg #ffffff,crossfade,1500
+wave se_31
+br
+br
+br
+br
+br
+`...Oh, right.@ I'd had a bad feeling myself, ever since I woke up this morning[line=4]
+\
+playstop
+!w3000

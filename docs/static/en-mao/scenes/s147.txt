@@ -1,0 +1,39 @@
+monocro off
+wavestop
+bg "bg/ima_07",notrans,0
+play "*14"
+`"Curry at Messian sounds good."@
+`Curry was never served at the mansion.@
+`Because as far as Kohaku was concerned, curry didn't count as cooking.@
+`...Ah. There was another heroine for Ciel not to get along with.
+\
+`"And how much is in my wallet...? Good. This should be plenty."@
+`Two bills. Different colors, too.@ I could treat somebody and still have enough.@
+`Then I would escape the mansion before Akiha and the others found me[line=4]
+\
+bg #000000,lcartain,1500
+!w1000
+bg "bg/bg_25b",lcartain,1500
+`Messian was a proper Indian restaurant on the second floor of a building full of offices, bookstores, all sorts of things.@
+`People said the owner had trained in India. He loved Japan, and he knew how to season the food for Japanese tastes without losing what made it Indian.@
+`The prices were reasonable too. You could pay for a dinner set with a thousand-yen bill and a single five-hundred-yen coin and still get change.
+\
+bg #000000,lcartain,800
+bg "bg/bg_90",lcartain,800
+`"Wow. There really are a lot of couples here at this hour."@
+`Yes, yes. And here's me, all by my lonesome.@
+`Damn it. Next time, maybe I should invite Arcueid... No, better not. Maybe Ciel instead.@
+bg "event/yume_e17z",crossfade,400
+bg "bg/bg_90",crossfade,800
+`"................Huh?"@
+`A sudden shiver ran through me.@
+`It was like a message from on high: whatever else you do, do not bring Ciel to Messian.
+\
+`"...What was that about?@ Well, never mind. Chicken. Chicken."@
+`And so I ordered the dinner set with chicken curry.@
+`All's right with the world.@
+`For the first time in ages, it looked like I might get through dinner in peace.
+\
+bg #000000,crossfade,1500
+playstop
+!w2000

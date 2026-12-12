@@ -1,0 +1,170 @@
+playstop
+monocro off
+wavestop
+bg #000000,lcartain,1500
+bg "bg/bg_12c",lcartain,1500
+play "*13"
+`[line=4]I arrived at Arcueid's apartment building.@
+br
+`In the sunset, the apartment building looked like a monument to something.@
+`"...Come to think of it, I've never seen an evening like this before."@
+bg "bg/ima_09",crossfade,1500
+`Whenever the sun went down, I was on that hill.@
+`A sunset a long way off, seen from somewhere high up.@
+`...Maybe that was her picture of the world, not mine.
+\
+bg "bg/bg_12c",crossfade,1500
+`...The end must be drawing near.@
+`Maybe her power had started to wear through. There were longer stretches I could remember now.@
+`"[line=4]All right."@
+`If I let this chance pass, there might not be another.@
+`While I could still hold her clearly in my mind, I had to talk to somebody who knew her.
+\
+bg #000000,lcartain,1500
+playstop
+!w1000
+bg "bg/bg_15d",crossfade,1500
+play "*10"
+`"Arcueid, will you tell me about familiars?"@
+ld c,"tachi/ark_t01a",crossfade,400
+`"Familiars?@ Sure, I don't mind, but what brought this on?@ You brushed me off before and said you weren't interested."@
+`"Things changed, that's all.@ Skip the hard parts and give it to me straight... No, wait. Don't skip anything.@ Just make it as easy to follow as you can."
+\
+ld c,"tachi/ark_t03",crossfade,400
+`"Hmm, I don't know all that much about it myself.@ I only took Len in. I barely know the first thing about familiars."@
+`"That sounds about right for me.@ Just tell me what you know."@
+ld c,"tachi/ark_t09",crossfade,400
+`"All right.@ Where should I start?"@
+`Arcueid looked delighted. ...@Whatever the subject, she had always loved to talk.@
+`"Maybe start with what@ a familiar is in the first place?"
+\
+ld c,"tachi/ark_t01a",crossfade,400
+`"All right. Then let's start with the different kinds of familiar.@
+`A familiar is somebody a magus likes to work with.@ Not a servant or a follower.@ It's more like another self, or a crest that stands for the magus."@
+`"...Another self? Nrvnqsr's familiars really were parts of him. Is that how it works for other magi?@ They keep them inside their bodies?"
+\
+ld c,"tachi/ark_t02",crossfade,400
+`"Nrvnqsr was a special case.@ A familiar is tied to the one who uses it, in body and mind. But practically being the same thing, like he was with his? That's not normal.@
+`...Hmm. See, magi don't go out.@ What matters to them is taking their own magecraft all the way to Magic. They don't have time for the rest of the world.@
+`When something comes up that they'd otherwise have to do in person, they send a familiar.@ I don't mean a creature that only scouts or kills. I mean another part of the magus that can think the way they would when things change, and still act on its own.@ ...That's the best kind, anyway."
+\
+`"...Sorry, you've lost me already.@ Give me something simpler.@ That black cat of yours, for instance.@ Was she always a black cat?"@
+`"Len?@ She's a human spirit crossed with a dead cat.@ ...Right. That's where I need to start with you."
+\
+`"See,@ a familiar doesn't fit anywhere on the normal tree of life.@
+`A magus needs another self.@ But what's the use of a duplicate that reasons exactly the way you do?@ You want somebody just as smart, whose mind takes a different turn. A foolish version of yourself who can teach you, even if it's by showing you what not to do.@
+`That way, the magus can make new discoveries and notice his own mistakes more easily."
+\
+`"But it's one thing to want somebody as smart as you. Making another human being is hard work, and then you've got to keep them going. What a waste of effort.@
+`So magi usually choose a small animal.@ The mind goes somewhere else, and the cat or dog is just the terminal."
+\
+`"To make one, you start with a dead animal and what's left of a person's thoughts.@
+`The world still has a record of that dead person's personality. It's easier to make a personality when you've got one to start from.@ A soul wandering around without a body only needs a new vessel, and there you have a new life.@
+`The magus gets the body moving again and puts in a physical link to make it part of themselves."
+\
+`"...Let's see. Usually you take something from your own body where the Magic Circuits are strong. Blood, hair, an eye. Then you give it to the little animal that's going to be your familiar.@
+`That connects the familiar to the magus and gives it Magic Circuits of its own, which it never possessed before.@
+`Once it's moving again, what you've got isn't just an animal. It's a life of its own, a familiar that lasts for one generation."
+\
+`"But don't get the wrong idea. This isn't bringing someone back from the dead.@ You're putting together a new life out of pieces of the dead. It doesn't qualify as Magic.@
+`Let's see. Once you've made one, it goes out into the world and starts doing things in your place. Grows up. In time it's like a shadow that stands for the magus who made it."
+\
+`"...Some magi don't like doing it that way. They bind a creature that's already alive and make that their familiar.@ Though once you start forcing people into it, you're more like one of us monsters than a magus."
+\
+`"..."@
+`...So she might be both the black cat and the girl.@ It wasn't a matter of who came first, or which was really her.@
+`"...Pieces of the dead.@ But it still doesn't count as bringing them back?@ You put life into something that had already died."
+\
+`"It's not so much putting life into it as keeping it alive. So no.@
+`Food will keep a familiar moving for a little while, but not alive on its own.@ The Magic Circuits you put into it let it use the same magecraft as its magus.@ What it can't do is make the magical energy in the first place.@
+`It's like a flashlight, I guess.@ Without a battery, no light.@ The magus has to supply the current. Without that, the familiar can't use magecraft and won't live long either."
+\
+`"[line=4]Then a familiar that loses its master..."@
+`"It'd die pretty quickly.@ It's a kind of borrowed life, and the magus was keeping it going all along.@ That's the way of nature."@
+`"Power of nature," she added, in what I supposed was a translation.
+\
+`"That's why you get stray cats, but not stray familiars.@ Lose your master and that's the end of you.@ ...Oh, though Len's developed enough to be a kind of demon too. She can make a new contract on her own if she wants to live.@
+`She can't stay active for very long, but she was made ages ago.@ She's grown as a familiar and as an animal spirit.@ And the magus who made her was anything but ordinary. Len had a head start from the beginning."
+\
+`"[line=4]"@
+`I let out a breath of relief.@
+`I still didn't know what was happening to her. But if she was Arcueid's familiar, she'd already found herself a new master.
+\
+`"Shiki?@ You got this really gentle look on your face just now. What was that?"@
+`"...Nothing.@ Just relieved.@ If you're her master now, she'll be all right. She can live a long time."@
+playstop
+`"Why?@ I'm not Len's master."@
+`"[line=4]What?"@
+`"I took her in, that's all.@ What would I need a familiar for? Anyway, Len and I are the same kind. We're spirits with bodies. How could we make a contract?"
+\
+`"[line=4]W-Wait.@ What does that mean?"@
+`"She's still a stray, Shiki.@ A familiar like Len attracts people who'd use her for all sorts of things. I was just asked to look after her till she made another contract."@
+`[line=4]What was that supposed to mean?@
+`Then none of it made sense.
+\
+play "*5"
+`"That doesn't make sense.@ How's she still alive?@ You just told me a familiar dies if its master isn't keeping it supplied with energy!"@
+`"Normally, yes. But Len's a dream demon.@ She can get magical energy from people other than her master. She doesn't actually need a contract.@
+`...The thing is, she never does anything to help herself. I don't know why.@ By now you'd think she'd have taken somebody's blood or essence, before she disappears. But as far as I can tell, she's never drained anybody's essence on her own.@ She's too weak to get around by herself now."
+\
+`"Wh[line=3]what do you mean, she'll disappear!?@ That's cold, Arcueid! If she won't do it herself, you can tell her to!"@
+`"Now listen.@ You were the one who said not to abuse a familiar, Shiki.@ Are you telling me it's all right for Len to go around meddling with strangers' dreams just to stay alive?"@
+`"[line=8]Ngh."@
+`She was right. I had shouted that at her myself.@
+`Once, Arcueid had sent a dream demon to me as a reward, and I had one outrageous dream.@
+`And who told her not to try anything like that again? I did.
+\
+`"That was the only time I've given Len an order.@ The only time I'd do it again would be if something happened to you.@ Say you were badly hurt.@ I couldn't help, but Len might be able to.@ If your mind was going to go before your body, she'd have a good chance of saving you. Dreams are what she does.@ Though with no one giving her any magical energy, she'd probably disappear before you did."@
+`"[line=4]What are you saying? If I got hurt?"@
+ld c,"tachi/ark_t03",crossfade,400
+`"Who knows?@ I can't tell you anything more."@
+cl a,crossfade,400
+`Arcueid turned her eyes away.@
+`...She didn't answer another question after that, no matter what I asked.
+\
+bg #000000,crossfade,1500
+playstop
+!w1000
+bg "bg/bg_40d",crossfade,1500
+play "*10"
+`...I collapsed onto my bed.@
+`Night had come, and every light in the mansion was dark.@
+`Usually this was when my time started. Tonight I couldn't summon up the energy for it.
+\
+`What Arcueid had told me:@
+`the black cat had been alone all this time,!w1000
+`she'd never take the first step on her own,!w1000
+`and she was so weak she could disappear at any moment.
+\
+`"[line=8]"@
+`I couldn't even decide what to be angry at. I just clenched the sheets.@
+`...This world had begun to collapse.@
+`Simple enough.@ If this was Shiki Tohno's dream, then Shiki Tohno was dying out there in the real world.@
+`She had been running all this time to hold it all together.@
+`It wasn't that she'd wanted to trap me here. I'd have died if she let me get to the next day. So she'd been fighting to give me this same day again, and again.
+\
+`"[line=8]"@
+`But there was a limit, and she'd reached it.@
+`She had nobody giving her magical energy. She was going to die.@
+`I'd been enjoying myself without noticing a thing, and she'd been wearing her own life away to give me a little more time.
+\
+bg #000000,crossfade,1500
+`...I heard the sound of a bell.@
+br
+`"[line=9]"@
+`And then the drowsiness came.@
+`...I knew how hard she'd been trying. But did she have to get it right, every single time? It was starting to make me mad.@
+`I already knew how the trick was done.@
+`She didn't have to keep watching me like this, putting me to sleep every time I asked myself what was wrong.
+\
+`"[line=4]Fine. Do what you want.@ But I'm going to do what I can."@
+`I said it to the dark. Just like that, I was gone.@
+br
+`What I could do now.@
+`There was only one thing.@
+`If this world was dying, and you were trying so hard to patch it up,@
+br
+`then all I had to do was beat the one going around killing it. With my own hands[line=8]
+\
+playstop
+!w3000

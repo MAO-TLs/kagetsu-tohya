@@ -1,0 +1,34 @@
+monocro off
+wavestop
+bg "bg/bg_01a",notrans,0
+play "*14"
+`Yeah.@
+`It was evening. If I went now, she'd probably be awake[line=4]
+\
+bg #000000,lcartain,1500
+!w1000
+bg "bg/bg_15a",lcartain,1500
+ld c,"tachi/ark_nt04",crossfade,400
+`"Hi, Shiki.@ We were just saying you'd be along any minute."@
+`Arcueid was holding a black cat in her arms.@
+`"[line=8]"@
+`I couldn't look anywhere but at the cat.@
+`"Arcueid.@ That black cat..."@
+`I pointed at it. My mouth was hanging open.@
+cl a,crossfade,400
+`The black cat slipped silently from Arcueid's arms and went out through the window.
+\
+ld c,"tachi/ark_t01b",crossfade,400
+`"Oh, Shiki. You pointed at her. No wonder she ran.@ Cats hate being stared at or pointed at by strangers."@
+`"...Oh.@ Sorry I did that."@
+ld c,"tachi/ark_t03",crossfade,400
+`"Mm, you don't have to take it that hard.@ She's not all that fond of me either."@
+`And Arcueid left it at that. No more about the cat.
+\
+ld c,"tachi/ark_t01a",crossfade,400
+`"So?@ You came because you wanted to talk about something, didn't you, Shiki?"@
+`"Oh[line=4] No."@
+`I hadn't come to ask her anything.@
+`I hadn't, but now that she mentioned it[line=4]
+cl c,crossfade,400
+playstop

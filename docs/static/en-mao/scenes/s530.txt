@@ -1,0 +1,558 @@
+bg #000000,crossfade,800
+bg "bg/ima_30a",crossfade,1500
+br
+`[line=4]The stars are near.@
+br
+`Deep in the mountains, the sky looks high and shallow at once. So clear you could almost reach up and touch a star.@
+br
+`There can be no other place this close to the heavens.@
+`This is high country, to be sure. If height alone were the measure, dozens of places could boast as much.@
+`What brings this place close to heaven is that they come into being here.
+\
+`At times, the moon appears almost divine.@
+`The moon fills the sky like a canopy. Something about its size inspires dread.@
+`The old people used to say: what if the moon came down?@
+br
+`They called it the end of the world.@!w4000
+br
+`That fear was not as extravagant as it sounds.@
+`The primordial one appeared here because it had been called to bring precisely that: the end.
+\
+`Yet here the world is. It has not ended.@
+`The world we had made for ourselves held together far better than the one the planet had imagined.@
+br
+`[line=4]The crimson moon weeps.@
+br
+`It grieves for the long struggle ahead.@
+`Yet even if it should perish and become a new moon, it will not be over.@
+br
+`For even if every living thing on earth turns against him,@
+`there is one thing that may be called absolute. Time.
+`Time is on his side[line=3]
+\
+bg #000000,crossfade,1500
+bg "word/moon_01",crossfade,800
+!w4000
+bg #000000,crossfade,800
+waveloop se_11
+`The moon is near.@
+`It comes to me suddenly: is this land connected to that body in the sky?@
+br
+`[line=4]Was that not the heart of it?@
+br
+`They are said to have been created as the feelers of nature.@
+`But what was that first being they took for a model?
+\
+`The planet fashioned them in the likeness of man.@
+`But what came before that?@ What first moved it to make these feelers it called True Ancestors?@
+`The reason the moon holds power over them.@
+`The reason beings that ought to be perfect are imperfect.@
+br
+!w1000
+`[center]REAL OF THE WORLD
+!w1000
+br
+`Their purpose is to return the planet to its former state—to the True World.@
+`But without a mirror, what is the planet to measure itself against?@
+`Who is to judge it?@
+`Who could understand the death of a celestial body but another like it?
+\
+bg "bg/ima_30b",crossfade,1500
+br
+br
+br
+br
+br
+br
+`[center]A crimson moon overhead.@
+`[center]Near and far, an observer like an eye weeping blood.
+\
+bg #000000,crossfade,1500
+!w2000
+bg "bg/ima_19",tshutter,800
+`I woke with an odd feeling.@
+`I was myself. And I felt like someone else.@
+`As though Shiki Tohno had put on the skin of a man named Michael Roa Valdamjong.@
+br
+bg "bg/ima_20",bshutter,800
+`That slight wrongness kept me from sleep.@
+`I am myself. And I know myself to be somebody else.@
+`I am Michael Roa Valdamjong, lodged in the mind of a man named Shiki Tohno.
+\
+`If one of us is the one looking out, it can only be I.@
+`This world was made from my memories, after all.@
+`But I could never remember it with such feeling.@
+`Then this, too, is my world. Mine, in that other sense of "I."
+\
+`I am I, and I am you as well.@
+`Then this is a dream.@
+`Past and future, and a story that could only ever be an aside.@
+br
+`[line=3]I see.@ If it is a dream, so be it.@
+br
+`We shall drift in this interval for an instant at most.@
+`Brief as a flash. It will feel as if it has happened before, and at once be forgotten. A contradiction, nothing more.@
+`Superfluous time, but not so much of it as to worry me[line=3]
+\
+wavestop
+bg #000000,crossfade,800
+bg "word/moon_02",crossfade,800
+!w3000
+bg "bg/cmo_10",crossfade,800
+waveloop se_11
+`They had given me a room without windows,
+`so I could not see the moon.@
+`The castle stood utterly silent among the mountains.@
+`The castle's inhabitants and the Dead Apostles in their service stifled every sign of their presence, every trace of feeling, as though it were a virtue.@
+br
+`I found that exceedingly agreeable.
+\
+`I had come as an envoy of the Church.@
+`The Church had sought their aid in secret to punish the fallen True Ancestors. Sought it, or perhaps demanded it. They were eager enough to help all the same.@
+`More than ten fallen True Ancestors were at large already.@
+`Too many for the True Ancestors to put down themselves, and too far beyond the sort of heresy the Church could fight alone.@
+`They needed the strength of the Church as an institution. I held the title of priest, and so they welcomed me.@
+`I had also designed its instrument of inquisition. More than that, I embodied it.@
+`They trusted me without reserve. We had the same enemy, or so they believed.
+\
+`But I had already left the clergy.@
+`I had come to that castle for a purpose almost exactly opposed to theirs.@
+br
+`I meant to bring a new Demon Lord into being, and profit by it.@
+br
+`My inquiries had taken me as far as a human body could go.@
+`To go farther, I would have to become a vampire of the kind they call Dead Apostles.
+\
+`[line=4]The night had deepened.@
+br
+`Now to see this princess of whom I had heard.
+\
+bg #000000,lcartain,1500
+!w1000
+bg "bg/cmo_07",crossfade,800
+`There were rumors that a True Ancestor had been created to kill True Ancestors.@
+`Moreover, she bore the name Brunestud.@
+`She must therefore belong to their royalty.@
+`Indeed, this executioner of True Ancestors had already disposed of three Demon Lords with ease, and several witnesses had seen her.@
+`A woman in form, they said, with golden hair and eyes. A rarity among True Ancestors.@
+`The Church had yet to treat this princess as anything more than rumor.@
+`Naturally.@ The Church stands guard over the ordinary. It could hardly acknowledge a transcendent being on the scale of the Crimson Moon.
+\
+`But there was no doubting that she existed.@
+`The old king vanished, and the castle fell to ruin.@ The fact that it stood again was proof enough.@
+`A new creator had breathed life into the Millennium Castle.@
+`After six hundred years, their home was theirs again. Within walls no one could breach, they gorged themselves on peace.
+\
+`The castle is also an expression of what the new Brunestud is within.@
+`And yet[line=3]@
+`The castle I visited was not this rusted place.@
+`In that age[line=3]@
+`before I came into the Princess's life, the castle was white and clean, innocent and ignorant through and through.@
+`Flowers filled the gardens. The wind ran freely through them.@ What had happened here?@
+`Rusted walls.@
+`Deserted galleries.@
+`No wind. The gardens gone to ruin. Chains drawn through the castle in all directions.
+\
+`Something had gone terribly wrong.@
+`It had always been quiet, but only days ago they were here. The castle was full of life.@
+`Now I alone remain alive.@
+`Every True Ancestor gathered in the castle is dead.
+\
+bg #000000,lcartain,1500
+wavestop
+`>!w1000
+bg "bg/bg_65",crossfade,1500
+`Terribly cold.@
+br
+`The doors to the throne room are sealed.@
+`All the chains from the outer walls run to the throne.@
+br
+`There is a window,
+`and from it I can see the throne.@
+`The heart of the castle is on the far side of those doors.@
+`Cold wells up from its heart, freezing the castle entire.@
+`I look down upon the throne.
+\
+waveloop se_30
+bg #000000,tshutter,800
+bg "event/yume_e12",crossfade,1500,top
+bg "event/yume_e12",bscroll,15360,bottom
+`Not a throne. A prison.@
+`I could see it no other way.@
+`Heavy shackles.@
+`The guilt runs deep,!w500The guilt runs deep,!w500
+`and the chains become a crown of thorns, in honor of one princess, all alone.@
+br
+`...Once, that thing[line=3]@
+`the thing that once brought me so low was rotting alive.@
+br
+br
+br
+!w2000
+`Scarcely a trace of what she had been.
+\
+br
+br
+br
+br
+br
+br
+`[line=4]Is this what you made, Roa?
+\
+`Does it appear so to you as well?@
+`Yes.@ This is what came of it.@
+`But I have no time to trouble myself with trifles.@
+`I did not come for her. And I have no way to free that thing to begin with.
+\
+`The throne stands beneath the northern heavens.@
+`This rust-colored ending goes on. In time it will tear her away too.@
+`The grinding of chains echoes throughout the castle.@
+br
+br
+br
+!w1000
+`I cannot save her.
+\
+br
+br
+br
+br
+br
+`Fine. If that's what you think.@
+`If you can't, I'll get her out of here myself.
+\
+`So be it.@
+`Whether or not the Princess is saved from that state makes no difference to me.@
+`But there is no denying she is both where we meet and where we part.@
+`A thousand binding chains.@
+`The white princess in chains between us. My "I" and his "I," on opposite sides.
+\
+wavestop
+bg #000000,crossfade,800
+br
+br
+br
+br
+br
+br
+br
+br
+br
+br
+br
+br
+`Then, for a little while[line=3]@
+`in this instant that cannot be, let us each begin our day.
+\
+!w1000
+bg "word/moon_03",crossfade,800
+!w3000
+bg "bg/cmo_10",crossfade,800
+play "*5"
+`They had given me a room without windows,
+`so I could not see the moon.@
+`The castle stood utterly silent among the mountains.@
+`The castle's inhabitants and the Dead Apostles in their service stifled every sign of their presence, every trace of feeling, as though it were a virtue.@
+br
+`I found that exceedingly agreeable.
+\
+bg #000000,lcartain,1500
+!w1000
+bg "bg/cmo_07",crossfade,1500
+`The castle had been transformed.@
+`A building emptied of people swiftly dies.@
+`Its inhabitants had perished, and the castle had ceased to function with them.
+\
+bg #000000,lcartain,1500
+!w1000
+bg "bg/cmo_09b",crossfade,1500
+`I make my way to the courtyard.@
+`The fountain is dry.@
+br
+ld c,"tachi/hime_t02",crossfade,800
+`"[line=3]You never learn.@ To think you still remain in this castle."@
+br
+`This is not the Princess of the True Ancestors chained to the throne.@
+`She remains bound within that chamber even now.@
+`This is the presence hidden within her—the self awaiting the day it may merge with her.
+\
+`"A pleasure to meet you, Brunestud.@ I never thought I would get the chance to speak with you like this.@ In your condition, you see, I feared it might be your elder sister who inherited your legacy."@
+ld c,"tachi/hime_t01",crossfade,800
+`"You have lost none of your glibness, priest.@ Why not see if that tongue of yours can talk those chains loose?@ You made that thing drink your blood. Perhaps her chains would yield as easily."@
+`"I must respectfully decline.@ To what end would I break those chains?@ I have no means of keeping her in check."
+\
+ld c,"tachi/hime_t02",crossfade,800
+`"But she might serve as an example, might she not?@ Your method cannot preserve its purity. Sooner or later it will fail.@ A human spirit cannot stand the open air unless it is packed in flesh.@ However thoroughly a human becomes a Dead Apostle, that spirit will wear away. It cannot escape its origins.@
+`You ought to have a successor waiting, as I do.@ The Crimson Moon will possess a successor only when one arises whose body is on a par with mine.@ Should that thing fall, I shall take possession of her without fail.@ By my method there is no need for all those lives, one after another to no purpose, nor for whittling away the self as you do."
+\
+`"With respect, I mean to simplify it.@ I shall strip away such superfluities as the self and keep whatever might exert an influence to a minimum.@
+`Brunestud,@ I have no wish to leave behind a will like yours, one that encroaches upon the world even after death."
+\
+ld c,"tachi/hime_t01",crossfade,800
+`"Well said.@ Do you claim to know what I am?"@
+`"I make no such claim.@ All I know is that your factory is not particularly efficient.@ After your birth as the Ultimate One, the things it turned out were woefully incomplete.@
+`Only the first one, yourself, came out right. The other True Ancestors were all failures, were they not?@ And so you intervened.@ Until then, True Ancestors were no more than a phenomenon that occurred when the need arose. You taught them how to make their own kind.@
+`For one reason.@ You had to have a True Ancestor as pure as yourself."
+\
+`"[line=3]Very good.@ Go on."@
+`"Which is to say that your life was drawing to a close.@ True Ancestors have no notion of a natural lifespan. If they die, something outside them must have brought it about.@
+`You had too many enemies.@
+`Ordinarily, True Ancestors are accepted as a kind of nature spirit.@ Even the monster of Alaya was in no hurry to touch them, though by rights they ought to be enemies of the primates.@
+`...Before they are enemies of the primates, they are mediators with nature.@ Our unconscious rejects the monsters called True Ancestors even as it tolerates them. And so the monster of Alaya never marked them out for erasure."
+\
+`"But you, the original, were different.@
+`The Crimson Moon could be neither Gaia nor Alaya.@ You had an inkling, therefore, that either might set about correcting you. Your only recourse was to have a body waiting for the day you ceased to exist.
+\
+`Of course, you, the true progenitor, scarcely expected to be beaten by a human.@
+`By the time you learned about Magic, that rule outside the rules,@ the old man with the jewels already had the better of you.@
+`You had not counted on that. You were extinguished before your successor was ready.@
+`—What you left behind was a Reality Marble that would bring forth, in this world, a species of True Ancestor in which you could lie dormant."
+\
+ld c,"tachi/hime_t02",crossfade,800
+`"....................."@
+`"Even the Twenty-seven Ancestors are merely the tracks you left thrashing about.@ No matter what you did, no True Ancestor of your own purity would emerge. So you tried one thing after another.@
+`Altrouge Brunestud was one result. She has yet to reach the level at which she could receive the Crimson Moon. ...@No, in one sense she is a greater monster than the Crimson Moon, since she commands the monster of Gaia. But she herself is far too unstable.
+\
+`And then, ironically enough, the one you had waited for arose on her own, in the very way you had ceased to count on.@
+`Once the Crimson Moon was gone, the very True Ancestors you had written off as failures fashioned the perfect vessel you could not make yourself.@
+`Arcueid Brunestud.@
+`Though she binds herself, too. She does not yet seem to be in a state to receive you."
+\
+`"Interesting.@ Then what do you take me for?@ If that thing has not received the Crimson Moon, do you mean to say I am not the Crimson Moon?"
+\
+`"Of course.@ Every True Ancestor was made with a place within to receive the Crimson Moon.@ That is the law you established.@
+`But that is only their aspect as the Crimson Moon.@ All True Ancestors are offshoots of the Crimson Moon and yet each is an entirely separate being.@ The princess speaking with me now is no more than Arcueid Brunestud's shadow.@
+`[line=3]It is not yet settled that you are the Crimson Moon.@
+`For as long as Arcueid Brunestud is called Arcueid Brunestud, you shall never become the Crimson Moon."
+\
+`"Hm.@ If you speak the truth, then indeed it stands to reason that I should be here in this form.@
+`...I see. I am only the shadow of a possibility.@ I was the one who did not know my place.@ And to think I said I would rule her."@
+`"No, I would not be so pessimistic.@ So long as Arcueid Brunestud remains in those chains, she will give up her own name sooner or later.@
+`And then her body will stand empty for you.@ You told me to let her go, but it is quite the reverse.@ If you wish to see the Crimson Moon reincarnated, the right thing is to leave her where she is."
+\
+ld c,"tachi/hime_t03",crossfade,800
+`"I see.@ [line=2]So you cannot break those chains."@
+`"That is correct.@ I cannot set her free."
+\
+cl a,lshutter,1500
+`The Princess left.@
+`The fountain remains dry.@
+`There is nothing for me here. I decide to return to my room.
+\
+playstop
+bg #000000,crossfade,800
+!w2000
+bg "word/moon_04",crossfade,800
+!w3000
+bg "bg/cmo_10",crossfade,800
+`They had given me a room without windows,
+`so I could not see the moon.@
+`The castle stood utterly silent among the mountains.@
+`The castle's inhabitants and the Dead Apostles in their service stifled every sign of their presence, every trace of feeling, as though it were a virtue.@
+br
+`Me, I didn't feel at ease there.
+\
+bg #000000,lcartain,1500
+!w1000
+bg "bg/cmo_07",crossfade,1500
+`The castle remains unchanged.@
+`The heavy walls rear up, plastered with despair. Not a breath of wind gets through the shut gate.@
+br
+`I've had this dream before. I can't place when.@
+br
+`I walk toward the sanctuary, my footsteps ringing like screams.
+\
+bg #000000,lcartain,1500
+!w1000
+bg "bg/bg_65",crossfade,1500
+play "*2"
+`The view down to the throne.@
+`There she is, in the frozen sanctuary.
+\
+`"Hey."@
+ld c,"tachi/hime_t03",crossfade,800
+`"You again.@ I see you have not learned your lesson.@ And you brought that creature with you, no less."@
+`"Sorry if I've bothered you.@ But he's the only tie I've got to this place."@
+`"Of course.@ This castle never had anything to do with you.@ Be on your way, then.@ After all, you have no business with me, do you?"@
+`"[line=3]Well, not exactly.@ I felt like we hadn't finished talking last time.@ That's why I went to the trouble of seeing what happened next."
+\
+`"...I do not understand.@ What was left unsaid?"@
+`"What do you think it means? I came to see you this time."@
+ld c,"tachi/hime_t02",crossfade,800
+`"[line=14]"@
+!w2000
+ld c,"tachi/hime_t01",crossfade,800
+`"You and that man really have mingled, I see.@ What accomplished little songbirds humans are."@
+`"...Songbirds? Come on.@ Why do you have to be so full of yourself?@ I'm not flattering you, and I'm not lying.@ I came to see you and wipe that smug look off your face, that's all."
+\
+`"Hm. Quite so.@ Had you any such guile, that thing would have killed you.@ I knew what to expect, but now I see for myself what manner of boor she keeps company with."@
+`"[line=3]Hey.@ You're one to talk about manners.@ You hit first and talk later, and you call yourself a princess?@ Show a little restraint.@ You keep clobbering me over the head every time something happens and you'll kill me before old age gets the chance."@
+ld c,"tachi/hime_t02",crossfade,800
+`"Do not be absurd.@ You speak of that thing, not of me.@ If you have a complaint against her,@ take it up with the lady herself."
+\
+`"That's what I'm doing.@ You're Arcueid, aren't you?"@
+ld c,"tachi/hime_t01",crossfade,800
+`"[line=3]Foolish human.@ How many times must I tell you?@ I am only one aspect of Arcueid Brunestud.@ I am not the one you know."@
+`"I know.@ But you're a side of Arcueid, right?@ Same thing, then.@
+`So you're full of yourself, and your hair's longer, and—well, you don't know who I am. None of that matters.@
+`If you're part of Arcueid, then who else would you be?"
+\
+ld c,"tachi/hime_t04",crossfade,800
+`"[line=12]"@
+!w1000
+`"What?@ Did I say something weird?"@
+`"Indeed you did.@ You have astonished me."@
+`"...?"@
+`"If this form,@ too, is mine, surely that puts you in a difficult position?@ You came for that thing in chains, not for me as I am here."@
+`"Sure... I mean, you're not the Arcueid I know."@
+`"Precisely.@ Why, then, do you speak as though you accept me?@ Does that not contradict your purpose?"
+\
+`"Is it?@ Is that a contradiction?"@
+ld c,"tachi/hime_t03",crossfade,800
+`"[line=3]Of course it is.@ You are the one who holds that thing in place.@ Should you, her only ally, acknowledge me, her enemy, the Crimson Moon can only draw nearer.@
+`You might as well hand her over to me yourself."@
+`"Oh, is that how it works?@ Well, I don't see the problem.@ When it happens, it happens. I'll just take back the Arcueid I know."
+\
+`"[line=3]You mean to fight me?"@
+`"Fight you?@ I want to save Arcueid. Wouldn't fighting Arcueid be the real contradiction?"
+\
+`"Oh, you impossible creature.@ To seek that thing is to fight me.@ Or do you mean to say you can save her?@ Arcueid Brunestud, in chains since long before now?"@
+`"Yeah. I can."@
+ld c,"tachi/hime_t04",crossfade,400
+`"[line=13]"@
+br
+`Silence.@
+`And then, across the narrow but absolute rift between us, she spoke.
+\
+ld c,"tachi/hime_t02",crossfade,800
+`"[line=3]This is the past.@ It is no world for you. You are never to come here again.@
+ld c,"tachi/hime_t01",crossfade,800
+`Farewell, human.@ I hope your words do not make a clown of you."@
+cl a,crossfade,1500
+`She said it softly, as though making a wish.@
+`It sounded like a faltering wish: proud as she was, she had betrayed herself by making it.
+\
+playstop
+bg #000000,crossfade,800
+bg "word/moon_05",crossfade,800
+!w3000
+bg #000000,tshutter,800
+br
+br
+br
+br
+br
+br
+br
+br
+br
+br
+br
+br
+`Now, to return to the true memory.
+\
+bg "bg/cmo_10",rcartain,800
+`They had given me a room without windows,
+`so I could not see the moon.@
+`The castle stood utterly silent among the mountains.@
+`The castle's inhabitants and the Dead Apostles in their service stifled every sign of their presence, every trace of feeling, as though it were a virtue.@
+br
+`Something changes in the silence.@
+`The soundlessness deepens into soundlessness.@
+`[line=3]The castle's master has returned.@
+`It is not the hush that welcomes home a king. It is the hush that fears a heretic's return.
+\
+`[line=3]It appears this is where our slumber ends.@
+`Here is my last memory of this castle.@
+`You may stand there and watch.@
+br
+`...The night has deepened.@
+`Come, then. I shall seek an audience with my princess[line=4]
+\
+bg #000000,lcartain,1500
+!w1000
+bg "bg/ima_30a",crossfade,1500
+`The moon is blue, bright enough to swallow the stars.@
+`The wind runs like blood through the whole castle.@
+`We walk as though possessed.@
+`We both knew what we were going to see. Both my "I" and his.
+\
+`We know that figure.@
+`A sight seared forever onto the retina.@
+`That figure in the moonlight, never to be forgotten.@
+`The demon who made me impure.@
+br
+`There in the white moon's garden, I stared, witless, only[line=4]
+\
+bg "event/yume_e01",crossfade,1500
+br
+br
+br
+br
+br
+br
+`[line=4]only at that figure, too beautiful.
+\
+!w3000
+`Everything was there.@
+`Everything I had ever sought, and far beyond it.@
+`But I was young and stubborn,!w500
+`and could neither accept it!w500
+`nor make sense of it.@
+br
+`I armed myself with hatred alone.
+\
+`Of regret I have none.@
+`I sought it. I set my whole being against it.@
+`There could be no mistake. I got what I wanted.@
+br
+`For that, I shall defile her here.@
+`And there I'll heal her, defiled as she is.@
+br
+`I shall meet her. Of that I am certain.@
+`I'll meet her. I know I will.@
+`If that is what has been promised, what cause have I to hesitate, even knowing how it ends?
+\
+`I begin to walk.@
+`She looks at me as though I were something strange.@
+br
+br
+br
+`[line=3]The petals scattered. They heralded one ending.
+\
+bg #ffffff,crossfade,1500
+bg "bg/ima_30b",crossfade,1500
+br
+br
+br
+br
+br
+`I look to the heavens.@
+`In the spiraling sky, nothing but the moon, red as blood[line=3]
+\
+bg #000000,crossfade,1500
+!w7000
+waveloop se_30
+bg "event/yume_e12",crossfade,800,bottom
+br
+br
+br
+br
+br
+`A sinner is held captive in that ruined castle.@
+`Bound by a thousand chains, the Princess of the True Ancestors sleeps on.@
+`I look my fill at this sight I never did get to see, and decide to wake from the dream.
+\
+br
+br
+br
+br
+br
+`[line=4]Well then. Farewell, Princess.@
+`Should we meet again,!w800
+`at some unknown time in some unknown land,!w800
+`let us meet beneath the hateful sun[line=4]
+\
+bg #000000,crossfade,1500
+wavestop
+!w3000

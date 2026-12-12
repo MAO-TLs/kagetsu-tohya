@@ -1,0 +1,25 @@
+bg "bg/bg_06a",crossfade,800
+play "*14"
+wave se_03
+ld c,"tachi/osiete",tshutter,800
+wait 1500
+cl c,tshutter,800
+ld r,"tachi/tiel_t04",lshutter,800
+`"Oh?@ What's the matter?@ I'd have thought you'd finished by now. You shouldn't need another lesson."@
+ld l,"tachi/ark_t30",crossfade,400
+`"What?@ No way, meow. I can't get to the end at all.@ Is it a bug?"
+\
+`"Ha ha, careful what you say!@ There's no bug in the game. The bugs are all in your head."@
+ld l,"tachi/ark_t31a",crossfade,400
+`"Way to say something scary like it's nothing, meow.@ You violent teacher!"@
+`"...Listen.@ Think it through for a second before you call me names.@
+`If the girl has said goodbye, there's only one place left to go, isn't there?@
+`Get to the Nanaya forest. You and that place go back a long way."
+\
+ld l,"tachi/ark_t30",crossfade,400
+`"Huh?@ That place mattered, meow!?@ ...Oh. It did.@ Whoa, something really big just showed up.@ Aaaaaah! HEEELP!"@
+wave se_31
+cl l,crossfade,1500
+`"Yes, once you're there, just let it play out.@
+`Oh, and if you still aren't seeing the end credits, pick whichever of the options below you like."
+\

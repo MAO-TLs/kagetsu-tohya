@@ -243,8 +243,10 @@ export class ScriptPlayer extends ScriptPlayerBase<LabelName, PointId, {},
     }
 
     protected override preloadAssets(list: Set<string>): void {
+        // The upstream lookahead extracts every quoted argument, including
+        // music IDs and waves. Direct HTML audio owns those; warm images only.
         for (const asset of list)
-            assets.load(undefined, asset)
+            if (/^(?:bg|tachi|event|word)\//.test(asset)) assets.load("graph", asset)
     }
 
 //#endregion

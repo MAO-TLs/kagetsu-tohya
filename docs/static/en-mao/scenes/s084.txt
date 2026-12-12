@@ -1,0 +1,184 @@
+playstop
+monocro off
+wavestop
+bg "bg/bg_40d",notrans,0
+`"[line=4]Come to think of it..."@
+`I'd heard something about a ghost cat in the annex.@
+`Akiha and Kohaku said it'd been coming out late at night and getting up to all kinds of mischief.@
+`"...What kind of trouble could it possibly cause in a place like that?"@
+`Something about the whole story smelled fishy, but I wasn't about to let some yōkai tear up the annex.@
+`That place was full of childhood memories.@ If a bakeneko had moved in and decided it owned the place, it needed a lesson it wouldn't forget.
+\
+bg #000000,lcartain,1500
+waveloop se_25
+!w2000
+bg "bg/bg_44b",lcartain,800
+`I reached the annex.@
+`Set deep in the woods, it stood dark and utterly silent.@
+`"...Hmm. If something was going to come out and haunt a place, it'd be here, all right."@
+`It could be frightening even in daylight. At night it was practically a haunted house.@
+`"...Ugh.@ What's wrong with me?@ How am I supposed to hunt a yōkai if I'm scared already?"@
+`I lightly slapped both cheeks.@
+`Steeling myself, I stepped inside.
+\
+bg #000000,lcartain,800
+!w1000
+wavestop
+bg "bg/bg_45c",lcartain,800
+waveloop se_11
+`"[line=8]"@
+`I'd known this room forever. Funny how different it felt when I came looking for a ghost.@
+`"...I've got a bad feeling about this... Damn it. Why did I ever decide to come out here?"@
+`I complained aloud to no one.@
+`I'd come spoiling for a fight. Now all I wanted was to go back.
+\
+`"...Come to think of it, they said Father killed an awful lot of cats..."@
+`I did not know the exact story, but Makihisa Tohno was said to have bought small animals, killed them cruelly, and thrown them away.@
+`Cats were supposed to be his favorite. He'd killed enough of them, they said, to need a burial mound just for the heads.
+\
+`"...Can't say he'd have any right to complain about a curse."@
+`But the thought of turning back now was just as terrifying.@
+`What if I slid the door open and all I could see were cat heads? If they all looked at me and started meowing at once, I'd pass out.@
+`...Oh, no.@
+`Now I was genuinely terrified.@
+`"[line=4]Idiot. What am I trying to scare myself for...?"@
+`Except now that I'd thought of it, I couldn't unthink it.@
+`Why does your mind always come up with the worst things at exactly the wrong time? One after another?
+\
+wavestop
+`"[line=4]Sleep.@ At a time like this, just go to sleep."@
+`There should be a futon in the closet. I got up, pictured a closet packed with dead cats instead, and thought better of it.@
+`".................."@
+`...Now I couldn't look at a door without imagining a cat flying out at me.@
+`Wonderful. Now I could not even go to the bathroom.
+\
+wave se_18
+`"[line=8]!"@
+`Just now. Something—@
+wave se_18
+`There. A sound. I'd definitely heard it.@
+`"...Water...?"@
+wave se_18
+`...Yes. I could hear water.@
+`At first I thought something might be leaking, but this was[line=4]
+`"...Lapping. That's what that is."@
+`Lap. Lap.@
+`Just outside.@
+`Just on the other side of the paper door, something was lapping at what sounded like water[line=4]
+\
+wave se_01
+`"[line=4]You've got to be kidding me."@
+`My legs were trembling before I knew it.@
+wave se_27
+`I listened. Far away, a meow like something creaking.@
+br
+`[line=4]Sway.@
+br
+`Something enormous stirred beyond the paper door.@
+`It came toward the room from the garden, and there on the paper[line=3]the unmistakable shadow of a cat.
+\
+ld c,"tachi/ark_nt08b",crossfade,400
+wave se_27
+`"A b-bakeneko[line=8]!"@
+`Before I could lose my nerve completely, I ripped the door open!@
+bg #000000,lcartain,400
+`The dark forest filled my vision.@
+wave se_27
+`A chorus of cats echoed in the distance.@
+wave se_27
+`And then[line=4]
+bg "bg/bg_54c",crossfade,400
+bg "bg/bg_54c",crossfade,400
+wave se_22
+ld c,"tachi/ark_nt08",crossfade,400
+`One bakeneko.
+\
+play "*14"
+`"Unya!?"@
+`The startled bakeneko turned toward me.@
+`"[line=8]"@
+`And if you're wondering how I was feeling right then,
+br
+bg #000000,crossfade,400
+ld c,"tachi/roa_t04a",crossfade,400
+`about like this.
+\
+cl a,crossfade,400
+bg "bg/bg_54c",crossfade,400
+ld c,"tachi/ark_nt08",crossfade,400
+`"[line=4]Hey."@
+`"Meow!?"@
+`"What are you doing?"@
+`"Hm?@ ...What am I doing, nyaaa?"@
+`"You don't even know yourself?"@
+`"...Mmm. I think I had some reason at first, but now that I'm lying here like this, I kinda don't care anymore, nyaaa."@
+`"[line=6]"@
+`...@Oh, for heaven's sake. There I'd been, scared out of my mind.
+\
+`"Mrrr?@ You're not scared, Shiki?@ Your little sister and the twins sure were.@ The kitty curse is scaaary, nyo-yo!"@
+`"[line=8]"@
+`Let's see. Ah, there it was.@
+`Conveniently enough, Father's favorite shotgun was hidden beneath the tatami.@
+`I loaded it in a hurry, took casual aim one-handed, and[line=3]
+wave se_39
+bg #ffffff,notrans,0
+bg "bg/bg_54c",crossfade,400
+wave se_39
+bg #ffffff,notrans,0
+bg "bg/bg_54c",crossfade,400
+`Bang, bang. I opened fire.
+\
+`"Unyaaaaa!!!!!"@
+`The bakeneko screamed and collapsed.@
+`[line=4]No, wait. This was[line=4]
+ld c,"tachi/ark_nt09",crossfade,400
+`"Th-that was close, meow!"@
+`"Tch! A substitution jutsu[line=4]!"@
+`No, strictly speaking, it was a costume.
+\
+wave se_39
+quakex 2,100
+!w300
+wave se_39
+quakey 2,100
+!w300
+wave se_39
+quakex 2,100
+!w300
+wave se_39
+quakey 2,100
+`Bang-bang-bang! The blasts came one after another.@
+`[line=4]Trust Father to have a SPAS-12. The man knew his guns.@
+`"Whoa, time out! Time out!@ It was just a little joke!@ No more violence!"@
+wave se_39
+quakey 2,100
+`"Nyaaa!@ Retreat, retreat! For now, we retreeeat!"@
+cl c,lshutter,800
+`Arcueid slithered between the trees like a snake.@
+`"Y'hear? Don't you come makin' trouble 'round here again!"@
+`I fired two warning shots and drove the bakeneko off for good.
+\
+bg #000000,crossfade,1500
+playstop
+bg "bg/bg_40d",crossfade,1500
+play "*4"
+`"...Honestly. She's been doing whatever she wants lately."@
+`I tossed the recovered bakeneko pelt onto my bed.@
+`Flop. The pelt lay in a limp heap.@
+`A cat costume, to be exact.@ The one Arcueid had on a minute ago.@
+`".................."@
+`...There was a kind of magic to those mascot suits.@
+`Years ago some contest had offered a prize:@ "Deluxe Costume Giveaway!@ Doubles as a Futon!@ Choose from Cat or Loach!"@
+`I'd seen it on TV back when I lived with the Arimas, and thought that all-purpose suit looked pretty good. I could never tell anybody that.
+\
+`"...I knew it.@ This is the kind that turns into a futon."@
+`Basically a sleeping bag made into a costume. It put me in mind of a pitcher plant. ...@Though on second thought the resemblance wasn't all that close.@
+`"Huh.@ Just as I thought—it's hard to sleep in.@ Still, I suppose it's better than a sleeping bag."@
+`I climbed inside and tested how comfortable it was.@
+`"......................"@
+br
+`Yeah. Well...@ this wasn't so bad.
+\
+bg #000000,crossfade,1500
+playstop
+!w1000

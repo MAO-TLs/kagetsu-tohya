@@ -1,0 +1,32 @@
+monocro off
+wavestop
+bg "bg/bg_40d",notrans,0
+play "*5"
+br
+br
+br
+br
+br
+br
+`[line=4]Remember whatever I'd forgotten.
+\
+`"That's the whole point. If I could remember it, I wouldn't be lying here trying to remember it."@
+`Come to think of it, had I ever really tried all that hard?@
+`"...Well, it's not as though I've forgotten anything important. No point worrying about it."@
+`I murmured to myself without getting up.@
+`What I had forgotten was yesterday.@
+`I had lived through thousands of days already. Surely there was nothing strange about drawing a complete blank on just one of them.
+\
+bg #000000,crossfade,1500
+ld c,"tachi/ren_t12",crossfade,400
+cl a,crossfade,800
+`"[line=4]A cat."@
+`A black cat had just passed outside my window.@
+`"...Huh?"@
+`This was the second floor.@ Was there even a balcony outside for a cat to walk across?@
+`"........Well, whatever."@
+`All at once I could hardly keep my eyes open.@
+`No point lying awake over nothing. I'd get some sleep before tomorrow[line=4]
+\
+playstop
+!w1000

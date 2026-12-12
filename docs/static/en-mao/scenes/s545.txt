@@ -1,0 +1,337 @@
+bg "bg/bg_42a",notrans,0
+`"[line=4]"@
+`Do I want Hisui?@
+`...Well, why not?@ I've used her as an outlet for my desires any number of times already.@ It is far too late to start pretending I'm some moral man.@
+`"............"@
+`I let out a heavy sigh and get up from the chair.
+\
+bg #000000,crossfade,800
+play "*13"
+bg "bg/bg_33a",lcartain,800
+`Fortunately, Hisui is nowhere to be seen.@
+`If Hisui isn't here, I can't take her or violate her.@
+`A fish in a stagnant tank should know its place. Back to my room, then. I'll gorge myself on the hours as they pass—
+\
+bg #000000,crossfade,800
+bg "bg/bg_46a",lcartain,800
+ld c,"tachi/his_t01",lshutter,800
+`"Oh, Master Shiki.@ Are you on your way to your room?"@
+`"[line=4]Hisui."@
+`And of@ course I run into Hisui just before I make it there.@
+ld c,"tachi/his_t04",crossfade,400
+`"Master Shiki...?@ You're very pale. Are you feeling—"@
+`"I'm fine.@ You don't need to worry. ...@Besides, no doctor's coming if anything happens to me.@ If I collapse, I collapse. That's all there is to it."@
+ld c,"tachi/his_t05",crossfade,400
+`"That is... true, but..."@
+`Hisui lowers her eyes apologetically.
+\
+`"[line=4]"@
+`Just like that, what I was thinking a moment ago goes away.@
+`...Hisui is not like Kohaku.@
+`Kohaku's enjoying every minute of this. Sometimes Hisui seems just as bewildered as I am.@
+`Maybe that's why she's so quick to notice when I stop caring what happens. And then she gets down too.
+\
+`...How can I take any of this out on her when she's like this?@
+`What sickens me is knowing that—and knowing I will still violate her.
+\
+`"—Sorry.@ Step aside; I'm going back to my room.@ I'll sleep through the evening, so I won't need dinner."@
+ld c,"tachi/his_t23",crossfade,400
+`"...Master Shiki.@ Is there something you wanted from me...?"@
+`Hisui leans in, studying my irritated face.@
+`...If she keeps looking at me like that, the strain may become unbearable, and I may take her after all.@
+`That is how it always goes. Even now, the urge to ruin Hisui rises inside me.@ Ever since this life began, the brakes within me have steadily failed.
+\
+`"—Go back to work, Hisui.@ I told you I don't need anything from you.@ A servant who worries about things that aren't her business is a nuisance."@
+`My words are meant to end the conversation.@
+ld c,"tachi/his_t21b",crossfade,400
+`"...Yes.@ Forgive me, Master Shiki."@
+`...And that's what gets to me.@
+`"[line=5]"@
+cl c,crossfade,800
+`I bite back the words and pass her by.
+\
+bg #000000,lcartain,800
+playstop
+bg "bg/bg_40c",crossfade,1500
+waveloop se_11
+`And before I know it, it's night.@
+`I let my listless body sink onto the bed.@
+`"[line=5]"@
+`Go to sleep.@
+`I never dream anyway. When I open my eyes, morning will simply come again.@
+`What's the difference between breathing like this and lying asleep, breathing like a plant?@
+`At least if I'm asleep I get to go on living without thinking about it. That's a little better.
+\
+bg #000000,crossfade,800
+`...But I'm only putting on a brave face.@
+`Awake, I desire them without end.@
+`I'm only trying to sleep because I don't want to admit that's what I'm like.
+\
+wavestop
+!w5000
+br
+br
+br
+br
+br
+br
+`—A wet little sound.@
+`[center]Something sounds like it's dripping.
+\
+br
+`—@
+`Still half-dreaming.@
+`I'm not all the way awake yet. I shift a little in my sleep.
+\
+`...Nnh... mmm... ah...
+br
+`The muffled voice is very close.@
+`—@
+`Still half-dreaming.@
+`The consciousness that had fallen asleep...
+br
+`...Hah... nngh, fuh... ah...
+br
+`Begins to wake at the sound of her sweet, heated voice.
+\
+eroskip 27
+bg #ffffff,crossfade,400
+play "*5"
+bg "event/yume_h06",crossfade,400
+bg #000000,crossfade,400
+`With a thump, the heat in my body rises.@
+`Sticky saliva clings below my stomach, at the root of my legs.@
+`That spot alone is unbearably hot, and I nearly roll over again.@
+br
+`...Shiki... sir... nnh...
+br
+`Her breath falls over it in soft, bouncing puffs.@
+`Even in sleep, my foggy mind understands that I am erect.
+\
+`Something touches my hardened self, and the sensation tries to wake me from sleep.@
+`...My hips fidget.@
+`Even asleep, my breathing grows rough.@
+`The thing thrust out before me stands even more proudly, pulsing as though ready to spurt at any moment beneath her tongue and breath.
+\
+`—@
+`And so I remain half-dreaming.@
+`I surface a little. I can see her now.
+\
+bg "event/yume_h06",bshutter,800
+`"Nnh... nnn, ah... nnh..."@
+`At the sight of her desperate service, every last bit of reason vanishes.@
+`—@
+`I can't make a sound.@
+`Shiki Tohno is asleep.@
+`Over that sleeping body, Hisui continues her single-minded caresses, working so earnestly she seems to disappear into it.
+\
+`Her red hair sways.@
+`Whether she is ashamed to take a man’s organ into her mouth, or ashamed that I might wake at any moment, Hisui’s cheeks are colored with embarrassment.@
+`Even so, she does not stop.@
+`"...Nnh... Shiki... it’s so hot..."@
+`The words come out in a strained voice.@
+`Her fingers slide along the shaft drenched in her saliva and my glandular fluid.@
+`Each hesitant up-and-down stroke of Hisui’s fingers sends a wet splash—and I...
+\
+`—@
+br
+`I stifle my voice and endure the urge to come.@
+`The penis held back from ejaculation grows still harder, pulsing as it tries to escape Hisui’s fingers.
+\
+`"...Nnh... nnh, ah, nnh...!"@
+`Even when it jerks, Hisui does not stop caressing me.@
+`"...Hah... nnh... mmm, mmm... nnh..."@
+`Her small, lovely lips take the tip between them.@
+`To receive the glans that has been leaking glandular fluid so shamelessly, Hisui opens her mouth as wide as she can and draws it in.@
+br
+`A soft little bite.@
+`The feel of Hisui’s tongue and soft lips.
+\
+`—@
+`I cannot endure it, and a voice escapes me.@
+`"Ah..."@
+`Hisui stops moving.@
+`After staring at me awake, Hisui nevertheless resumes her eager service.
+\
+`"Stop...!@ Hisui, what are you doing...?!"@
+`I sit up and try to pull Hisui away.@
+`"No...!@ Please, Master Shiki. Let me do this for you...!"@
+`She cries the words out and bows her head to my throbbing self.
+\
+`"Wh—what do you mean, be of use?@ I never said you were useless. I didn't[line=3]"@
+`I speak while holding back the pleasure rising through me.@
+`"...But I can do nothing.@ Day by day, your spirits sink, and there is nothing I can do for you.@ Though I am always beside you, I can only watch your heart wither.@ So... so at least this way, I can bring you some comfort, Master Shiki...!"@
+`Hisui speaks with tears brimming in her eyes.
+\
+bg "bg/bg_40d",crossfade,1500
+`"[line=4]Hisui."@
+`...That is precisely why I cannot abandon myself and use Hisui carelessly.@
+`I know that one night with her could bring a moment's peace, yet I have never been able to take her lightly.@
+`But that ends now.@
+`Hisui's words, incoherent though they may be, break the last restraint inside me.@
+`No—in truth, it is already too late to calm what has risen this far.
+\
+`"...Master Shiki.@ Whatever you desire, I will obey.@ So please—"@
+`Cheer up, she must have meant to say.@
+`But I cannot hear those words.@ Whatever happens now, my frustration will not disappear.
+\
+`"Hisui.@ To be honest..."@
+`I stand up from the bed.@
+`Hisui looks up at me, her eyes uncertain.@
+`"Right now, I am desperately in the mood for that."@
+`I take Hisui’s hand.@
+`...What a ridiculous mess.@
+`If this was how it would end up, I should have stopped holding back and wanted her from the start...!
+\
+bg #000000,lshutter,800
+bg "event/yume_h07",lshutter,800
+`"Ngh...!!!"@
+`Hisui cries out.@
+`I push Hisui down and, giving her no chance to object, slam my rock-hard penis inside her.
+\
+`"Ah, nnh—!!!"@
+`Hisui loses her voice as I force myself into her from behind.@
+`The penis forced into her hidden slit cries out with a creak, but I do not care and keep pushing deeper and deeper.@
+`"Haa...!@ Ah, haa, haa...!"@
+`There is no need to pull out and push back in.@
+`Just feeding it in little by little makes Hisui’s body tremble violently.
+\
+`"Hmph. What?@ You’re soaked. ...I see.@ Hisui was getting herself off while she was licking someone else’s thing, wasn’t she?!"@
+`Thrust!@
+`I pull the flesh buried halfway inside her back out in one motion.@
+`"Fah...!"@
+`Hisui throws her chin up with a sweet cry.@
+`"Look, you’re spilling so much.@ It’s running out of you in slow streams, and it has me soaked too.@ This is all your little accident, Hisui."@
+`"...Ah... no... I didn’t... have an accident..."
+\
+`"Then what is this?@ You’ve even soaked your skirt. How shameless."@
+`I reach for Hisui’s swollen hidden slit.@
+`I deliberately make it squelch, then slide my middle finger into Hisui’s slit and hook it hard, like a fishhook...
+`"Hii...!@ Ah, nnh, please stop, don’t dig your nails in...!"@
+`I continue without mercy.@
+`I rake out the honey overflowing inside Hisui with my finger.@
+`The stimulation makes still more love juice spill out, leaving my hand and clothes even wetter with it.
+\
+`"Hah... you really did have an accident, Hisui.@ I could probably satisfy you with just my fingers, couldn’t I?"@
+`—@
+`Hisui pants for breath.@
+`I take her silence for a no, not a yes.
+\
+`"Of course it is.@ You’re filthy enough to beg for it while I’m asleep."@
+`"Ah... no, I... I didn’t..."@
+`I grip Hisui’s hips.@
+`I draw in the hesitantly offered buttocks and trace the crease between her full cheeks with a finger.@
+`"Ah, no...!"@
+`The marshmallow-soft flesh clamps down around my intruding finger.@
+`I ignore it by force and touch once more beneath her buttocks, finding the drenched hidden slit.
+\
+`"...Nnh... ah... ah..."@
+`As though she knows what is coming next, Hisui’s breath sounds almost coaxing.@
+`"See?@ Hisui’s little hole is twitching, saying it can’t take any more.@ Unlike you, your body is honest."@
+`—@
+`Hisui only lets out a yearning sigh.@
+`I take my hand away from her soft sex and, in its place, bring out the thing that had been inside her vagina a moment ago.@
+`And then...
+`"Come on. This is what you wanted, isn’t it, Hisui?!"@
+`I slam into her without mercy, reaching the back in a single thrust.
+\
+`—@
+`Hisui’s body convulses.@
+`Even so, I do not stop.@
+`I pull the penis out with the same force I used to drive it in, then thrust it in again...!@
+`"Hah...!@ Ah, aaaaaah...!"@
+`Hisui sounds as though she might cry.@
+`"Ngh, nnh, yes, that’s good, Shiki...!"@
+`Hisui’s body struggles to answer me.@
+`"Hah, ah, nnh, haa, ah...!"@
+`The inside that had only resisted begins to move.@
+`It wraps around me, loving the thing that torments Hisui.
+\
+`"Hisui, lift your butt higher..."@
+`"...Nnh... yes...!"@
+`Hisui thrusts her hips up with a strained effort.@
+`...The pounding does not stop.@
+`The repeated slapping sounds like the rhythm of some unknown tribe.@
+`Hisui’s buttocks and my pubic bone collide.@
+`Each impact makes Hisui’s body seize, and for a moment she tightens hard around me.
+\
+`"Hah... yes, that’s good, Hisui..."@
+`"Ah... yes. I’m happy, Shiki...!"@
+`Perhaps because she is unused to it, Hisui begins to move her hips awkwardly.@ My body answers, and we collide again and again in a figure eight.@
+`"Fah, nnh, nnh...!"@
+`"Damn... Hisui..."@
+`My breath grows ragged.@
+`The thing Hisui has been caressing all this time pulses, trying to expel what has built up inside it.
+\
+`"Hisui, I’m going to come...!"@
+`My hips slam down hard,@ Hisui’s buttocks pressing against the space below my navel.@
+`"Y-yes...!@ Please, just as you wish, Shiki...! Love Hisui, please...!"@
+`Hisui draws back, and I thrust my hips forward harder, driving that mass into her vagina.
+\
+playstop
+`"Nnh—ahhhhhh...!"@
+bg #ffffff,crossfade,800
+bg "event/yume_h07",crossfade,1500
+`Hisui accepts me, her body and her voice trembling alike.@
+`—Ah.@
+`I cannot help letting out a breath as well.@
+br
+`...A thick white stickiness spills out of Hisui with a heavy slosh.
+\
+bg "bg/bg_40d",crossfade,1500
+`"Nnh... ah, haa..."@
+`The semen has been expelled to my heart’s content.@
+`Hisui pants, as though enduring its heat.
+\
+`—@
+`After ejaculating, I pull out the thing that has gone limp by half.@
+`...@
+`Hisui’s body jerks.@ Truly, there is nothing left to torment her now.@
+`And yet.@
+`"...Master... Shiki."@
+`Hisui brings her face toward me, still breathing hard, and reaches for my thing.
+br
+`"...Nnh... ah..."@
+br
+`She sucks the residue left in the urethra out with her lips.
+\
+`"...Hisui."@
+`"...Yes.@ If it will ease your suffering even a little, Master Shiki, I want to do everything I can."@
+`"[line=4]Idiot.@ You didn't have to do that."@
+`I cannot bring myself to say it.@
+`Whatever Hisui does for me, if I don't wake from this dream—I'll only take it out on her again.
+\
+play "*12"
+`"...But if you really mean to do everything you can..."@
+`Maybe the two of us could just sleep here tonight.@
+`This life will still be waiting tomorrow.@
+`If I have to wake to another morning alone, then at least—if Hisui's beside me, maybe that panic won't come.@
+`"Let's stay like this tonight.@ For as long as you can, Hisui."@
+`"—Yes.@ If you wish it, Master Shiki, I'll stay by your side until morning."
+\
+`Hisui nods and briefly leaves the room to wash.@
+`I'll wash up while she's gone, and then we'll drift through the night. For no reason at all.
+\
+bg #000000,crossfade,1500
+`...Isn't this just the sort of night I used to dream about?@
+`A world where I can spend my days with Hisui, love her, and desire them both.@
+`Hisui and Kohaku.@
+`Without even knowing it, I'd wanted them both as much as each other.@
+`And here I am, living inside that wish.
+\
+`...It all began with my selfish dream.@
+`So Shiki Tohno has to go on loving them to the very end, with this self-loathing swallowing him whole.
+\
+br
+br
+br
+br
+br
+br
+`Yes.@
+`Inside this red, closed flower of Thanatos, with nobody else here.
+\
+bg #000000,crossfade,1500
+playstop
+!w3000
+mov %fin_tanatos_hisui,1

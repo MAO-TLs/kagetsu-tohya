@@ -1,0 +1,47 @@
+play "*14"
+bg "bg/bg_06a",notrans,0
+ld r,"tachi/tiel_t04",notrans,0
+`"The Beginner course, then."@
+`All right, I'll give it to you straight.
+\
+`"First, step one!"@
+`Go to the courtyard at school or at the mansion to get black-cat points.@ Here's a little extra: if you go back to your room at the mansion, you might find her asleep there.
+\
+`"Step two!"@
+`Once you've met the black cat at least once, go to school on your own, or go into town from the mansion route.@
+`And look at that. You should get 'The Girl in the Crowd.'
+\
+`"Step three!"@
+`Skip fifth period on the school route, or go out for dinner in the evening on the mansion route. Something like that.@
+`And what do you know? Something strange happened, didn't it?
+\
+`"And now for the finishing touch, step four!"@
+`Once you've done those things, spend the afternoon in town and go to the main avenue. It ought to start snowing.@
+`That night, you should see a new option you don't recognize.
+\
+`There. We just went straight through the answers in the back of the book."@
+ld l,"tachi/ark_t30",crossfade,400
+`"Mmm... You went through that so fast I didn't get a word in, meow."@
+`"Of course.@ If somebody chose Beginner, they're already at the end of their rope.@ The last thing they need is to listen to you go on and on.@
+`Good luck getting through the first stage, everyone. See you next lesson!"
+\
+bg #000000,crossfade,1500
+playstop
+play "*6"
+bg "bg/bg_88",crossfade,800
+ld c,"tachi/osiete_b",tshutter,800
+!w1500
+cl c,tshutter,800
+playstop
+bg #000000,crossfade,800
+ld c,"tachi/ark_t30",lshutter,800
+`"Heh heh heh.@ Now's my chance! Professor Ciel's gone, so here's today's quick tip.@
+`"During the mansion section, something interesting might happen if you sleep all day."@
+`The usual combo's 'Your room,' then 'Your room' again, meow.@ Check it out!"
+\
+wave se_36
+cl c,lscroll,400
+ld l,"tachi/ark_t30",rscroll,800
+!w300
+cl l,rscroll,400
+!w2500

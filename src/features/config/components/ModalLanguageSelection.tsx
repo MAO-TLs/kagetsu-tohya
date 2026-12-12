@@ -57,7 +57,11 @@ const ModalLanguageSelection = ({show, setShow}: Props) => {
 				</div>
 
 				<div className="translation-details">
-					{settings.language !== "jp" && <>
+					{settings.language === "en-mao" && <div className="game-credits">
+						<div className="line title">MAO English</div>
+						<div className="line">Translated from the original Japanese.</div>
+					</div>}
+					{settings.language !== "jp" && settings.language !== "en-mao" && <>
 						<div className="game-credits">
 							<div className="line title">
 								{strings.translation.name}

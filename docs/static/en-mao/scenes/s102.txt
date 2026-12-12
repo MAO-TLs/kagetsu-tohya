@@ -1,0 +1,132 @@
+monocro off
+wavestop
+bg "bg/bg_34a",notrans,0
+play "*13"
+`"I see. Kohaku has the morning off."@
+`Then I probably wouldn't be in her way if I stopped by for a bit.@
+`"[line=4]All right."@
+`For once I'd make the tea and bring the sweets myself. See if Kohaku wanted company.
+\
+bg #000000,lcartain,800
+!w1000
+bg "bg/bg_46a",lcartain,800
+`I went to Kohaku's room with a kettle of hot water, a teapot, and some yōkan from the sweet shop, all on a tray.@
+`Incidentally, those sweets hadn't come out of the kitchen cupboard. I'd paid for them myself. They were the best thing at a shop I'd liked ever since my days with the Arimas.
+\
+`"Kohakuuu! Tea, anyone?"@
+`Knock, knock. I rapped on the door.@
+`"Oh? Is that you, Shiki?"@
+`Her surprised voice answered, and the door clicked open.@
+ld c,"tachi/koha_t02b",crossfade,400
+`"Oh!@ That's quite a spread, Shiki. What's the occasion?"@
+`"Well,@ I've got nothing to do, and I thought you might keep me company on your morning off.@ I've brought tea and yōkan, in the hope you'll let me in."@
+`"Here you are." I presented her with my offering.
+\
+ld c,"tachi/koha_t09b",crossfade,400
+`"[line=6]"@
+`Kohaku just stood there. She must've been more surprised than I'd thought.@
+`"If you're busy, that's all right.@ Sorry to disturb you."@
+ld c,"tachi/koha_nt05",crossfade,400
+`"Oh, no! Not at all...!@ I'd love to have tea with you, Shiki. I'm just not used to being caught off guard like this, and I...!"@
+`The words came out in a rush, as if I'd lit a fuse.
+\
+`"...Um. Does that mean yes?"@
+`"Of course it does.@ ...But first, just a second?"@
+cl a,crossfade,400
+`Kohaku raised a finger to her lips for silence, then peered up and down the corridor.@
+`"Kohaku?@ What are you doing?"@
+ld c,"tachi/koha_t05b",crossfade,400
+`"Oh, nothing at all.@
+`Never mind that. Please, come inside.@ I was just as bored as you were."@
+cl a,lshutter,400
+`"Come in, come in." She got behind me and pushed me through the door.
+\
+bg #000000,lcartain,800
+playstop
+!w1000
+bg "bg/bg_39b",tshutter,1500
+play "*14"
+`...And so I spent an easy morning in Kohaku's room.@
+`It was the only room in the mansion with a TV, so of course we left it on.@
+ld c,"tachi/koha_t03b",crossfade,400
+`"Oh, may I?"@
+cl a,crossfade,400
+`Around eleven, Kohaku changed the channel.@
+`A kabuki stage appeared on the screen.@
+`...She wore a kimono to work, so I'd figured Kohaku had old-fashioned tastes. Apparently that went for her TV habits too.
+\
+`Out of the TV came that peculiar way of speaking you hear in kabuki. It sounded like somebody casting a spell.@
+`"...Wait.@ Is this a ghost story?"@
+`I could not understand the words, but the atmosphere onstage told me that much.@
+ld c,"tachi/koha_t02b",crossfade,400
+`"Yes, I think it's the Nabeshima ghost-cat story.@ The cat's master was murdered and walled up. It licks his blood, turns into a monster, and takes its revenge."@
+`"...Walled up?@ That's a gruesome way to kill somebody."
+\
+`"Oh, that's not quite it.@ Matsudaira Tango-no-kami cut down a man called Matashichirō. He hid the body in the wall to cover it up.@
+`But Matashichirō couldn't let go of his hatred. He came back as a ghost, all bloody, right out of the wall where he'd been buried.@ His cat licked up the blood and changed. It took the shape of Matsudaira Tango-no-kami's wife and started putting the whole household out of sorts, little by little."@
+`Kohaku explained all this as calmly as if it were nothing.@
+`...I'd thought it before: ghosts and monsters probably didn't faze Kohaku one bit.
+\
+`"...I see.@ A bakeneko, then.@ Is that different from a nekomata?"@
+`I voiced the question as it occurred to me.@
+`"I'd say so.@ A nekomata turns into a monster because it lives to a great age. This one changed after tasting its master's blood, didn't it?@ The cat in The Hundred Cat Chronicle is closer to what they call a byōki in China."@
+`"Byōki?@ Isn't that the word for being sick?"
+\
+`"Not that byōki. This one's written with the characters for 'cat' and 'demon.'@ In China, people used cats to lay curses. The cat itself had no power. Somebody had to make it do the cursing for them.@
+`That's where I see a resemblance between Matashichirō's cat and the cat demon.@ In both cases, something outside the cat sets the curse in motion."@
+`...Trust Kohaku to know all that.@ They didn't call her the most mysterious person in the mansion for nothing.
+\
+`"But the cat in this play and a nekomata do have much the same reason for doing what they do.@
+`A nekomata is a fearsome thing that eats people, but it's said to attack only to avenge its master.@ It doesn't go looking for people to hurt on its own."@
+`"Right.@ The bakeneko in The Hundred Cat Chronicle is avenging its master, too."@
+`A curse sounded nasty enough. Still, I supposed there was a certain devotion in that.
+\
+ld c,"tachi/koha_t05b",crossfade,400
+`"Oh, that reminds me, Shiki.@ Speaking of ghost stories, have you heard the rumor about this mansion?"@
+`Kohaku smiled all of a sudden.@ Not a nice smile.@
+`"...No.@ And I don't particularly want to."@
+`"Oh, come on, you're a boy. It's only a rumor.@ A little bit believable, that's all. Aren't you even a little curious?"@
+`"The little bit believable part is exactly why I don't want to hear it."@
+`I refused without hesitation.
+\
+`"Oh, Shiki, that's cold.@ I'll keep it short. And I'll tell it as gently as I can. Won't you listen?"@
+`Kohaku inched closer.@
+`I inched away.@
+`"Please, Shiki.@ It is a fascinating story. Won't you hear it?"@
+`"No, thank you.@ Tell Akiha or Hisui instead."@
+`"Well, I told them a story once, and after that Hisui and Lady Akiha served me notice that they'd never listen to another one."@
+`Kohaku sighed in genuine disappointment.
+\
+`...I could picture it perfectly: Kohaku telling a ghost story Hisui didn't want to hear, and Hisui trying with all her might to keep a straight face.@ The tension in that room would've been something else.
+\
+`"[line=4]Oh!@ Kohaku, it's already eleven thirty.@ Won't you be in trouble if you don't start preparing lunch?"@
+`I pointed sharply at the clock. Kohaku stopped dead.@
+ld c,"tachi/koha_t16",crossfade,400
+`"...........Tch."@
+cl a,crossfade,400
+`She got to her feet. She couldn't have looked more put out.
+\
+bg #000000,tshutter,1500
+!w1000
+bg "bg/bg_46a",bshutter,800
+ld c,"tachi/koha_t01a",crossfade,400
+`"Much as it pains me, I'd better get lunch started.@ I'll call you when it's ready, so just make yourself comfortable."@
+cl a,crossfade,400
+`Kohaku pattered off toward the kitchen.@
+`"Oh, one more thing, Kohaku.@ What happens to the bakeneko in the end?"@
+ld c,"tachi/koha_t03",crossfade,400
+`"Well, once the cat's human, it does quite a good job getting its revenge. But they find out it's a bakeneko and put an end to it.@ I suppose even back then people knew how hard it was to commit the perfect crime."@
+`............No.@ I did not think that was the lesson.
+\
+`"...So they figured out what it was.@ How'd they find out it was a bakeneko?@ Did some great monk come along and get rid of it?"@
+ld c,"tachi/koha_t18",crossfade,400
+`"No.@ The cat used to lick oil from the lamps at night. Somebody saw its shadow on the paper screen and noticed it looked like a cat. Then it was all, 'The bakeneko! We know what you are!' That's all it took."@
+cl a,lshutter,400
+`"Now, if you'll excuse me." She went off to the kitchen.
+\
+`"...........I see.@ Its shadow on the paper screen."@
+`Honestly, if it took seeing the shadow before anyone thought there was anything strange about somebody licking lamp oil, people in those days must've been very broad-minded.
+\
+bg #000000,crossfade,1500
+playstop
+!w1000

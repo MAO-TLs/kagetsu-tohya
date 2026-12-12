@@ -1,0 +1,138 @@
+monocro off
+wavestop
+bg #000000,tshutter,1500
+bg "bg/bg_33a",tshutter,1500
+`I searched all over the mansion for Hisui, but she was nowhere to be found.@
+`"...That's strange.@ I checked everywhere Hisui was likely to be."@
+`She wasn't in the guest room, the storeroom, the study, the halls, or even the attic.@
+`I was out of places to look. Unless...
+\
+`"[line=9]Ah."@
+`It hit me.@
+`Maybe she was in the one place in the mansion I'd never expect to find her[line=4]
+\
+bg #000000,lcartain,800
+!w1000
+bg "bg/bg_35",lcartain,800
+play "*4"
+`I entered the kitchen.@
+`The kitchen ought to have been empty at this hour. There was Hisui at the counter, looking very serious.@
+`"So you were here, Hisui."@
+ld c,"tachi/his_t02",crossfade,400
+`"Ah[line=4]"@
+`Embarrassed to be seen, maybe. She made a nervous grab for whatever was on the cutting board.@
+`"Master Shiki, is there something you need?"@
+`"Not especially.@ I just came to see what you were up to."
+\
+ld c,"tachi/his_t13",crossfade,400
+`"I'm on my break.@ I'm only practicing my cooking, for my own sake. If you don't need anything, please go back to your room."@
+`...Ah. She was picking up where she'd left off.@ Practicing even on her break, though. She really meant to get it right.@
+`"Mm, there's nothing to do in my room.@ Thought I'd come see you. What are you making, Hisui?@ Something for dinner tonight?"@
+`"No, this isn't for the dinner table. ...@I heard the school festival was coming up, and I[line=4]"
+\
+ld c,"tachi/his_t20",crossfade,400
+`"I know I'm not very good yet, but on a special day like that, I'd like to make your lunch myself, Master Shiki."@
+`Her cheeks went pink. I hadn't been ready for that at all.@
+`"[line=3]Hisui, can I have a little room next to you?"@
+cl a,crossfade,400
+`"What?"@ But I didn't give her time for more than that. I put on an apron and took my place beside her.@
+ld c,"tachi/his_t04",crossfade,400
+`"Master Shiki, what are you doing?"@
+`"Cooking.@ You're working hard, so I thought I'd learn a new recipe or two myself."
+\
+ld c,"tachi/his_t01",crossfade,400
+`"...Please don't.@ You are the eldest son of the Tohno family, Master Shiki. There is no need for you to do such a thing."@
+`"It's fine, really.@ These days, a guy needs three or four dishes he can make or he won't last long.@ I can't have you and Kohaku looking after me forever. I've got to learn to do a bit more for myself.@ And what's so bad about getting better together? ...@I want to try one of those lunches of yours as soon as I can."@
+ld c,"tachi/his_t02",crossfade,400
+`"[line=8]"@
+`Hisui said nothing.
+\
+`"Anyway, I'm practicing with you.@ How's it going with the knife, Hisui?"@
+`"......................"@
+`Hisui gave a tiny nod,@ but her knife work had not improved much since last time.@
+`"Don't push yourself too hard.@ Just take your time and get better without hurting yourself."@
+`She'd push herself too far if I didn't say something. Once I'd warned her, I picked up my own knife.@
+`...Let's see.@ I could try something that made good use of fruit and vegetables.
+\
+bg #000000,tshutter,1500
+playstop
+!w1000
+bg "bg/bg_35",tshutter,1500
+play "*2"
+`Chop chop chop chop chop.@
+`The rhythmic sound of knives striking cutting boards filled the kitchen.@
+`...That thing she'd said about making me lunch was still getting to me. I couldn't stop grinning long enough to speak to Hisui.@
+`Hisui looked just as far away.@ She cut into her tomato,@ one careful slice and then another.
+\
+ld c,"tachi/his_t04",crossfade,400
+`".........Um, Master Shiki."@
+`"Hm?@ Something you're having trouble with, Hisui?"@
+`"...Yes.@ I hope you'll forgive me for asking, but are you going to leave the mansion when you graduate, Master Shiki...?"@
+`Out of nowhere.@
+`I'd barely formed a picture of the future. And here she was asking me straight out.
+\
+`"[line=3]Yeah, I think I'll get my own place.@ I won't be far away like last time. I'll probably rent somewhere close by.@ And it's not that I don't like it here. ...@I don't know how to say it. I just feel like I've got to get out on my own at least once[line=3]"@
+`Maybe the whole idea was childish—just me trying to prove I was grown up—but I still felt I had to do it.
+\
+`"Sorry. I'm not explaining it very well.@ I think I'll come back once I've done what I need to do. It'd make me happy if you were still here when I do, Hisui."@
+ld c,"tachi/his_t02",crossfade,400
+`"[line=8]"@
+`Hisui drew the faintest breath and set her knife down on the cutting board.
+\
+ld c,"tachi/his_t20",crossfade,400
+`"Master Shiki.@ When you go, please take me with you.@ I may not be much help yet, but I'll do my best.@
+`...I'm sorry.@ I know you want to live on your own. But whatever you say, Master Shiki, I need you."@
+cl a,crossfade,400
+`"[line=12]"@
+`The knife fell from my hand.@
+`...Something was wrong with me.@
+`First the lunch, and now this. Hisui wasn't playing fair today. She was so[line=3]
+\
+playstop
+`"[line=4]Hisui."@
+`I took Hisui's hand, and we gazed at each other without a word.@
+`...See? Something really was wrong with me.@
+`Hisui looked down, her cheeks suddenly red. It wasn't fair, how dear she was to me.@
+`"Master... Shiki[line=4]"@
+`Our breaths met.@
+`Our fingers still entwined, we slowly[line=4]
+\
+`"Eee!@ Hisui, you bold little thing!"@
+play "*3"
+ld c,"tachi/koha_t15",notrans,0
+quakex 2,250
+`And then—@
+`With a loud skrrrrsh, Kohaku came sliding into the room.
+\
+cl a,crossfade,400
+ld l,"tachi/his_t28",crossfade,400
+`"Ah[line=4]"@
+`Hisui jumped and pulled her fingers free.@
+`I hastily pulled my hand out of sight too.@
+`"K-K-K-Kohaku, w-w-w-what do you need?"@
+ld r,"tachi/koha_t15",crossfade,400
+`"Oh, are you rapping, Shiki?@ You and Hisui must've been getting along awfully well to put you in such a good mood. Look at you!"@
+`Kohaku poked me in the side with her elbow. Poke, poke.
+\
+`"...How long have you been watching, Kohaku?"@
+ld r,"tachi/koha_t05b",crossfade,400
+`"Oh, don't be silly. I only just got here.@ I certainly didn't follow you from the lobby, where you were standing around in a daze."@
+`Wow, she was even more devious than I'd given her credit for!@
+ld l,"tachi/his_t17",crossfade,400
+`"...Sister, I don't think you should tease Master Shiki so much."@
+`"Hisui, please.@ If I were really teasing Shiki, do you think I'd stop here?"@
+`The Aproned Devil giggled.
+\
+ld r,"tachi/koha_t03b",crossfade,400
+`"Well, go on.@ The two of you were practicing your cooking, weren't you?@ I won't get in the way. Go on, go on."@
+`...She said that and didn't budge an inch.
+\
+`"...Um.@ Kohaku, what are you doing?"@
+`"I thought I'd keep an eye on your progress.@ Hisui's just a beginner, after all. And you, Shiki, might get ideas that have nothing whatsoever to do with cooking."@
+`"........."@
+`There was no going back to my room after she said it with that smile.@
+`And that's how I wound up in a very noisy cooking lesson with both sisters.
+\
+bg #000000,tcartain,800
+playstop
+!w2000

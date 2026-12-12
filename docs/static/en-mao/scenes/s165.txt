@@ -1,0 +1,101 @@
+monocro off
+wavestop
+bg "bg/bg_29a",tshutter,1500
+play "*13"
+`Time passed at an easy pace.@
+`My usual bench. Only this time Akira was sitting next to me, which made it feel different.@
+`We talked about nothing important: food we liked, manga, where we'd go on a trip, what was scary about Akiha. We laughed the whole time.@
+!w1000
+`It was just then@
+br
+`"[line=5]Oh."@
+br
+`that I saw her in the passing crowd.
+\
+`"Shiki?"@
+`I could barely hear Akira's voice.@
+`...A little girl dressed entirely in black.@
+`Always alone, with the eyes of someone who'd lost her way.@
+`"...That girl."@
+`How had I forgotten her until now?@
+`The next time I saw her, I'd meant to ask her something. This time I had to ask.@
+`"Sorry, Akira.@ Wait here for a moment."@
+`"What?"@
+`Leaving a bewildered Akira on the bench, I approached the fountain.
+\
+bg #000000,lcartain,800
+bg "bg/bg_28a",lcartain,800
+ld c,"tachi/ren_t05",crossfade,400
+`"[line=9]"@
+`There was no mistake. It was her.@
+`"Are you lost again?"@
+`"[line=9]"@
+`Nothing, when I spoke to her.@
+`The girl was as silent as ever.@
+`"Do you recognize me?@ I think we've met several times now..."@
+`"[line=9]"@
+`The girl did not answer.@
+`...Still, something felt different. She looked a little sadder than usual. Or maybe she was angry.
+\
+cl a,crossfade,400
+`"...?"@
+`I had no idea what had made her angry.@
+`She wouldn't take her eyes off me. Whatever it was, it seemed to have something to do with me[line=4]
+ld c,"tachi/seo_t01",crossfade,400
+`"Shiki? What's wrong?"@
+`"Oh, Akira.@ It's, um—"@
+`How was I supposed to explain?@
+`I'd run into her all these times and I still didn't know her name.@
+`How was I supposed to explain who she was when all I could say was that she looked lost...?
+\
+cl a,crossfade,400
+`"Um[line=3]well, never mind.@ This is Akira Seo. I know her.@ You don't have to be scared of her."@
+`I introduced Akira to the girl in black.@
+ld l,"tachi/ren_t03",crossfade,400
+`—And then.@
+`There was a look on her face I'd never seen before, and it was aimed right at Akira.@
+ld r,"tachi/seo_t05",crossfade,400
+`"Um... Shiki, is she glaring at me...?"@
+cl a,crossfade,400
+`Akira drew closer to me as though seeking protection.
+\
+`"Huh?"@
+`"[line=9]"@
+`The girl was pushing and pushing at Akira,@ trying with all her might to move her.@
+ld c,"tachi/seo_t05",crossfade,400
+`"Um... Hello?@ Did I do something wrong...?"@
+`Akira spoke to the girl pushing against her.@
+`"[line=9]"@
+`The girl didn't speak. She just kept pushing.@
+`But perhaps because of the difference in their size, Akira did not budge an inch.
+\
+`"...Um... Am I not supposed to come close to Shiki?"@
+cl a,crossfade,400
+`"[line=9]"@
+`The girl released Akira without a word and turned to face me.@
+ld c,"tachi/ren_t05",crossfade,400
+`...That expression again.@
+`Sad, or sulky, I couldn't tell. The sort of look that made it hard to leave her be.
+\
+cl a,lshutter,800
+`"Ah—wait!"@
+`"[line=10]"@
+`She ran off without a word and was lost in the crowd.@
+ld c,"tachi/seo_t05",crossfade,400
+`"Shiki...?@ Did you know that girl?"@
+`"Oh[line=3]well, we know each other, sort of.@ Not by name.@ But it's not like we're strangers."@
+`"Even though you don't know her name?"@
+`Akira tilted her head, puzzled.
+\
+cl a,crossfade,400
+`...Right. She had a point.@
+`Shiki Tohno had met her time and again. He'd realized who she was, too.@
+`So why did we keep missing each other, every time[line=4]?
+\
+bg #000000,crossfade,1500
+playstop
+`—And so, at three o'clock, Akira and I parted ways.@
+`After that I looked for the girl. I couldn't find her anywhere, and by evening I was back at the mansion.
+\
+playstop
+!w2000

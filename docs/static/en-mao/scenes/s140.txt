@@ -1,0 +1,12 @@
+playstop
+monocro off
+wavestop
+bg "bg/ima_07",crossfade,1500
+play "*14"
+`I'd spent my day off doing whatever I felt like, with no particular aim, and now it was nearly sunset.@
+`"Man, it's nice to have a day like this once in a while."@
+`I said it to nobody in particular, too relaxed to care.@
+`...Dinner wouldn't be long now. But it was my day off.@ Why not do something a little different for once?@
+`In that case[line=4]
+\
+playstop

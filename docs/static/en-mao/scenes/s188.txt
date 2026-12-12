@@ -1,0 +1,96 @@
+monocro off
+wavestop
+bg #000000,lcartain,1500
+play "*14"
+bg "bg/bg_25a",lcartain,1500
+`I made my way to the main avenue.@
+`Only just past noon. The town hadn't even really gotten busy yet.@
+`"Now, what should I do?"@
+`Plenty to do, that was the trouble. I couldn't pick anything.@
+`Well, there was always the arcade. It'd been a while since I'd[line=3]
+\
+bg #ffffff,crossfade,400
+bg "bg/bg_25a",crossfade,400
+bg #ffffff,crossfade,400
+bg "bg/bg_86",crossfade,1500
+play "*5"
+`"[line=4]Huh?"@
+`Were my eyes playing tricks on me?@
+`It was fall. So why, all of a sudden[line=3]@
+`"...Snow."@
+`Why was it snowing, here and now, right where I could see it?
+\
+`"[line=4]Cold!"@
+`A shiver ran through me.@
+`The temperature seemed to drop with the snow. Every breath I let out was white.@
+`"W-Wait. This isn't right...!"@
+`I looked around.@
+`Surely everyone else in town had noticed something was wrong.@
+`...But.@
+`Every last person who'd been on the street a second ago had vanished.
+\
+`"[line=4]"@
+`They must've all ducked into department stores or cafes at the same time. As if they'd planned it.@
+`It had become terribly cold.@ Anyone dressed for autumn would naturally flee into the nearest building.@
+`"[line=4]I see.@ Brilliant deduction."@
+`...Even I could hear how ridiculous that sounded. And yet I believed every word of it.
+\
+`"...Right. I should find a shop and get out of the cold too."@
+`Good idea.@ Hot lemon tea from the cafe down the street would taste wonderful right about now.@
+`"Settled."@
+`Decision made, I started toward the café.@
+`"...Huh?"@
+`A familiar face passed out of the corner of my eye.
+\
+bg #000000,rcartain,1500
+bg "event/ren_e06",rcartain,1500
+`A black coat danced through the snowy town.@
+`A girl ran by, her long hair streaming behind her. Where was she going in such a hurry?@
+`...No. 'Streaming' wasn't the word.@
+`She was running for all she was worth, as frantic as though something were chasing her through the snow.@
+`Not with her hair streaming behind her. With her hair all out of place, flying every which way. That was more like it.
+\
+`[line=4]It was her.@
+br
+`Violet hair. A coat of solid black.@
+`I'd know her anywhere. I nodded to myself.@
+`She belonged in this sudden winter.@
+`That black coat had been made for a cold day like this.
+\
+`The snowy town stood empty.@
+`She raced through it toward some place where the snow fell harder still.@
+`She looked so earnest running like that, I felt my heart stop.@
+`Gasping for breath, pushing herself so hard, all to protect something.@
+`And without any proof, I thought I knew.@
+`No one was after her. There'd been a mistake. She was running to put it right.
+\
+`[line=4]I have to hurry. I have to hurry.@
+`It is autumn. It is not supposed to snow.@
+`If anything goes wrong like this, he'll notice. I have to hurry and fix whatever went wrong[line=4]
+`I could almost hear her saying it to herself.
+\
+`"[line=8]"@
+`...I felt like I was beginning to see how the trick worked.@
+`She was working as hard as she could to keep this whole stage in order, contradictions and all.@
+`So it wouldn't seem strained.@
+`So it wouldn't be too much to keep going.@
+`So it would be fun.@
+`So there would be happiness.
+\
+`She ran to protect all of it.@
+`The black coat raced through the impossible autumn snow.@
+`Sweat on her forehead. Nobody to tell her she'd done well. And there she went, running as always.
+\
+playstop
+bg #000000,rcartain,1500
+wave se_20
+bg "bg/bg_25a",crossfade,1500
+`And before I knew it, the snow had stopped.@
+`People came spilling back out, as if they'd just stepped indoors for a moment.@
+`"[line=8]"@
+`I stood there alone.@
+`I wanted to tell that girl in the black coat she'd done a good job. I went on looking the way she'd gone long after I couldn't see her.
+\
+bg #000000,crossfade,1500
+wavestop
+!w2000

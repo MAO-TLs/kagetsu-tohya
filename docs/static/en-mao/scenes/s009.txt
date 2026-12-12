@@ -1,0 +1,150 @@
+monocro off
+wavestop
+bg "bg/bg_18a",notrans,0
+play "*14"
+`[line=3]No. What reason did I have to hesitate?@
+`Ciel had asked me to breakfast. What kind of man would turn down a chance like that?@
+`I'd already had Kohaku's breakfast back at the mansion. How was I going to finish Ciel's, too?@
+ld c,"tachi/cel_t07a",crossfade,400
+`"Tohno?@ You suddenly look lost in thought. Am I putting you out?"@
+`"What[line=4]? No, of course not!@ I've made up my mind.@ I'd love some."
+\
+ld c,"tachi/cel_t05",crossfade,400
+`"Good. I didn't make enough for two for nothing.@ I'll get it ready. You sit right there and wait, all right?"@
+cl a,lshutter,400
+`Apron in hand, Ciel headed for the kitchen.@
+`"................."@
+`Now, what should I do?@
+`I could sit still like she'd asked, but what was I supposed to do with myself?@
+`I wasn't full, exactly, but my stomach hadn't put in a request for more.@ I'd just eaten. Facing down one of Ciel's meals right now would be suicide.
+\
+bg #000000,tshutter,400
+`"[line=8]All right."@
+`I made up my mind, got down on the floor, and started doing push-ups.@
+`I had to move. Burn off whatever I'd just put in me.@
+!w500
+`Ten,!w500 fifteen,!w500 twenty,!w500 twenty-five,!w500 thirty,!w500 thirty-five...!w500 There.@ Hmm. Effortless.
+\
+`"Tohno, could you come to the kitchen for a moment?"@
+`Ciel's voice called from the kitchen.@
+`"Yes, yes, coming."@
+`Push-ups: canceled.@
+`I wiped away the sweat and went into the kitchen.
+\
+bg "event/yume_e03",lcartain,1500
+`"What is it, Ciel?"@
+`"I was wondering how much you eat for breakfast.@ You aren't a picky eater, but you never eat very much, do you?"@
+`"Oh, well, it's not that I don't eat much..."@
+`That question couldn't have come at a better time.@
+`I couldn't leave food she'd gone to the trouble of making. Better to ask for less now.
+\
+`"I don't think I can eat much this morning.@ About half a portion, please."@
+`"All right.@ A smaller serving for Tohno."@
+`Ciel smiled, nodded, and stirred the pot.@
+`"U[line=4]"@
+`I couldn't help grinning. There was Ciel, in an apron, making breakfast.@
+`...This must be what happiness felt like.@
+`Someone smiling as she made breakfast for me.@
+`The smell of breakfast at the table.@
+`It was a shame I wasn't hungry, but the aroma—like a solid mass of spices—was stirring my appetite[line=4]
+\
+playstop
+`[line=4]Wait.@ A solid mass of spices?
+\
+play "*14"
+`"[line=5]Hold on."@
+`I'd missed something. Something terrible.@
+`"Um, Ciel."@
+`I spoke to Ciel as she sampled a spoonful of soup from a small dish.@
+`"Hm?@ What is it, Tohno?"@
+`"Well, uh,@ I forgot to mention—I don't always feel great in the mornings."@
+`"I know.@ You seem to be doing well this morning, though."@
+`Ciel gave me a warm smile.@
+`...Ugh.@ A face like that only made this harder to say.
+\
+`"Well, I can eat a normal breakfast, same as anyone.@ It's just that I can't take anything too strong this early. Or, um, maybe Japanese food is all I can stomach."@
+`"?"@
+`She tilted her head, puzzled.@
+`"No, it doesn't have to be Japanese food, exactly. I'd prefer it, that's all.@ Spicy or greasy food in particular just doesn't agree with me."@
+`"What are you trying to say,@ Tohno?"
+\
+`"...Okay, I'll just say it.@ I don't want curry for breakfast..."@
+playstop
+wave se_12
+`"[line=13]"@
+`Crack.@
+`A silence fell, as though the air in the kitchen had fractured.
+\
+`"...Tohno.@ By that, you mean..."@
+`"I don't mean I don't like your curry!@ And I'd never disrespect curry! It's just that my stomach right now... I'd eat it and bring it straight back up[line=4]"@
+wave se_10
+!w100
+wave se_10
+`"[line=13]"@
+`Eeeeeek!@ I knew it! She's furious!
+\
+`"...Tohno."@
+`"Y-yes, I'll eat it!@ I love curry, really!@
+`In fact, I already ate curry at home this morning!"@
+`"...Please don't say such strange things.@ Having curry for breakfast would make me sound like I was from India.@ Is that really how you see me, Tohno?"@
+`Ciel sounded a little sulky.
+\
+play "*14"
+`"[line=8]What?"@
+`"Bread this morning.@ Consommé and a salad. An ordinary breakfast.@ You can see that, can't you?"@
+`"What[line=5]what!?"@
+`That made no sense.@
+`Ciel was Ciel.@
+`Ciel meant curry. Curry meant Ciel.@
+`A Ciel without curry wasn't Ciel at all. And now she was telling me we were having bread...!?
+\
+`"I-I see through you, Ciel.@ You're saying that to put me at ease, but secretly it's all curry bread!"@
+`"I'm sorry to disappoint you, but it isn't curry bread either.@ Besides, eating curry first thing in the morning would be disrespectful."@
+`"There." Ciel poured consommé soup into a bowl.@
+`"Tohno, please take the margarine and marmalade from the refrigerator.@ Everything is ready, so let's have breakfast."@
+`In no time Ciel had breakfast for two on the table.@
+`...Just as she'd said: a nice light breakfast. Even I could manage that.
+\
+`"[line=3]Wow.@ It really isn't curry."@
+`"Of course not!@ Besides, a feast always tastes best at dinner, doesn't it?@ Eating curry rice at any other meal would be sacrilege. Honestly."@
+`She was practically huffing.@
+`"[line=8]Oh. So that's why."@
+`Somehow, that convinced me.
+\
+`"So you make yourself wait for the things you like, so they'll still feel special."@
+`I took the margarine and marmalade from the refrigerator.@
+`Across the kitchen from me, Ciel dipped a ladle into the pot beside the soup.@
+`"Hmm, do you think so?@ I've never thought of myself that way."@
+`A thick stream of curry flowed from the pot onto her plate.
+\
+`"...Ciel.@ What did you just add to your plate?"@
+`"Oh, that's mine, Tohno. Don't worry.@ Bread with curry sauce that's sat overnight gets me ready to take on the day."@
+`...So that was the source of the curry smell filling the kitchen.
+\
+`"...Ciel.@ Weren't you saving curry for dinner?"@
+`I asked even though I knew exactly what answer was coming.@
+`"What?@ This is bread with curry on it. It isn't curry rice."@
+`"Right.@ I knew you'd say that."
+\
+bg #000000,tshutter,1500
+!w1000
+bg "bg/bg_18a",tshutter,1500
+`After breakfast, we decided to rest for a little while before going to school.@
+ld c,"tachi/cel_t08",crossfade,400
+`"We might still make third period.@ We rather took our time, didn't we?"@
+`"Looks that way.@ But once in a while, isn't this all right?"@
+ld c,"tachi/cel_t01a",crossfade,400
+`"Hehe. I suppose so.@ I felt so comfortable, almost as though we were family."@
+`...Ugh.@ Did she know how that sounded?
+\
+`"Let's go, then.@ We'll have to separate when we get near the school, but we can walk together until then."@
+ld c,"tachi/cel_t04",crossfade,400
+`"All right.@ Let's be on our way, Shiki."@
+cl a,crossfade,400
+`Calling me Shiki instead of Tohno, Ciel left the room ahead of me.@
+`"[line=9]"@
+`I couldn't think of a single clever thing to say. I hurried after her.
+\
+bg #000000,lcartain,1500
+playstop
+!w1000

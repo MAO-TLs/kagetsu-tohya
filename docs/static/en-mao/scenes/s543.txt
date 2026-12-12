@@ -1,0 +1,1408 @@
+play "*3"
+bg "bg/bg_24b",crossfade,1500
+`"Arihikoooooo!!"@
+ld c,"tachi/ari_t03",notrans,0
+`"You bastard, Tohnooooooo!!"@
+bg #000000,lcartain,400
+`A man's bellow ripped through the town at dusk.@
+`Arihiko had been running right beside me. One merciless hit from Arcueid sent him flying.@
+`He'd just ducked Akiha's hair. That was all the opening Arcueid needed.@
+`I watched my best friend go flying and kept right on running.
+\
+`My closest friend, who had stood beside me through battle after battle, had at last fallen.@
+br
+`"Don't go killing me off!!"@
+br
+`But your sacrifice will not be in vain, Arihiko.@
+`I brushed away a tear (or pretended to) and ran faster.@
+`I couldn't let them catch me now.@
+`We'd be right back where we started.
+\
+`Enough with the romantic comedy already!!@
+`No. I absolutely refused to accept such a fate.@
+`I'd sit quietly on the veranda, all by myself, and sip green tea. Like a perfectly normal person.@
+`No matter what!!@
+`I'd spend whole days doing absolutely nothing but pruning a bonsai!!
+\
+`All I had to do was get away from them. No matter what it cost.@
+`But my refuge at the Inui house had already fallen, and my shield was gone.@
+`Still, I ran.@
+`My resolve was unshakable.
+\
+playstop
+!w1000
+waveloop se_25
+bg "bg/bg_54c",crossfade,1500
+`"Damn it!@ Just because it's a festival disc doesn't mean you can do whatever you want!"@
+`I kept an eye out even while I was cursing them.@ Nobody in sight, at least for now.@
+`I, Shiki Tohno, let my shoulders sag in exhaustion.@
+`My body felt like lead. My heart rang like an alarm bell.@ The whole run from town caught up with me at once, like a weight dropped on my chest.@
+`It was quiet here. Or it would've been, if I could stop breathing so hard.
+\
+`I looked around once more.@
+`I'd made it onto the Tohno grounds without noticing.@
+`This was a small clearing near its outer edge.@
+`Of all places, I'd run to the clearing I remembered from when I was little.@
+`A gentle wind passed through. Early autumn.@
+`I caught my breath and looked up. A full moon, perfectly round.@ Light came down through the trees and lay in soft patches on the ground.
+\
+`Autumn had already come.@
+`That melancholy season when summer hasn't quite left and everything's getting ready for winter.@
+`For the first time, I could see the end of the festival days coming.
+\
+bg #000000,crossfade,1500
+wavestop
+bg "word/sss_01",crossfade,1500
+!w2000
+bg #000000,crossfade,1500
+waveloop se_25
+bg "bg/bg_54c",crossfade,1500
+`I checked again and let out a breath.@
+`It looked like I'd shaken all five of them.@
+`I slowly leaned back against a tree.@
+`Just a minute to rest.@
+`They'd be along any minute.@ I'd better get back what strength I could before they found me.
+\
+`What short story were they putting me in next?!@
+`I tried to remember the script. Just thinking about it made my head hurt.@
+`I had to find some way out of it.@
+`I closed my eyes with a hand against my chest and worked to calm my breathing.@
+`Right away, I could see them all again.
+\
+bg #000000,crossfade,1500
+wavestop
+play "*16"
+`Arcueid, the first to ditch her costume from the last short story, creeping closer with the cat ears still on for some reason.
+\
+`Ciel, planting herself in Arcueid's way like she meant to protect me.@
+`I thought I could relax around her. Then I saw what she was holding. Gospel According to Thomas or whatever it was, it looked dangerous.@ Was any of this a joke?@ With her, I couldn't count on it.
+\
+`Akiha made even less sense.@ She was wearing a bikini that didn't cover much of anything.@ Some kind of costume, apparently, but I couldn't place it.@ If I knew what she was supposed to be, I could at least plan for it...
+\
+`And right in the middle of it all were two ‘Hisuis.’@
+`One was the real Hisui, of course. The other had to be Kohaku. There was a time I could've told them apart.@ Not anymore.@ Kohaku had gotten better at disguises, for one thing.@ For another, Hisui was more like Kohaku these days, and Kohaku had started letting her feelings show.@ Any other time, I'd have been happy for them.@ Not then.@
+`Worse, they were cooking. Both of them.@
+`That was probably the joke.
+\
+`Dangerous.@ Much too dangerous.@
+`I shivered. Nothing that ever happened in this town had felt half this dangerous.@
+`Did you all want to be the heroine that badly?!@
+`I nearly shouted it aloud.@
+`But that would draw them straight to me.@
+`I hurriedly clapped a hand over my mouth.@
+`There are ten nights! Why not take two stories each and be done with it?!@
+`I could swear all I liked in my head. It didn't change a thing.
+\
+`Arihiko, trade places with me...@
+`I appealed to my best friend, who'd ascended to the stars in our retreat through town.@ Naturally, it didn't change a thing.@
+`"Damn him. He could've lasted a little longer as my shield."@
+`The complaint slipped out before I could stop it.@
+`Still didn't change a thing.@
+`I'd better work out where I was going next.
+\
+`Arihiko's house was no longer an option.@
+`I'd just come running out of town. Maybe the school was the last place they'd expect me to go.@
+`Then I thought how far it was, how fast they were and how little I had left in me. In this moonlight? Not a chance.@
+`What was I supposed to do?@
+`Nobody looks right under their nose. Maybe I should stay put?@
+`But more than one of them could track me like an animal. I'd better think of something.
+\
+playstop
+`Rustle.
+!w1000
+bg "bg/bg_54c",tshutter,400
+`A noise!@ Damn—!@
+play "*15"
+ld c,"tachi/ark_nt09",lshutter,400
+`"Shikiii...! Meowww♪"@
+`That instant of hesitation proved fatal.@
+`Arcueid came flying at me from the side, cat ears on and happy as could be.@
+`"Damn it!"@
+`I tried to twist out of the way. My body was too tired to do what I told it.
+\
+cl a,crossfade,400
+playstop
+wave se_13
+quakey 2,250
+wave se_13
+quakex 2,250
+`Wham!!@ Wham!!@
+`Arcueid was about to get her hands on me when a holy scripture came crashing between us.@
+`It skimmed my bangs. Something smelled burnt.@
+`A black shadow dropped in front of me and faced Arcueid.
+\
+play "*3"
+ld c,"tachi/cel_t14",lshutter,400
+`Ciel.@
+`"This won't take long, Tohno♪"@
+`She flashed me a lovely smile.@ Not the sort of smile you want to see on someone raising a weapon.@ I backed away.@
+ld c,"tachi/cel_t14b",crossfade,400
+`"Afterward, we'll take our time♪"@
+cl a,crossfade,400
+`She turned slowly back to Arcueid and ran her pink@ tongue along her upper lip.@
+`Ciel, I thought this one wasn't supposed to be R-rated...
+\
+`Still reeling, I backed away. One step. Then another.@
+`I checked both sides.@
+`Of course. Only one way out.@
+`Fine. The mansion it is.@
+`I made myself move. Just as I was about to break into a run—
+\
+bg #000000,lcartain,400
+`"Master@ Shiki!!"
+bg "bg/bg_54c",lcartain,400
+`I flinched.@
+`I'd barely started moving when every muscle locked up.@
+`Two voices. Both Hisui's. Perfect harmony.@
+`Haah.@
+`A sigh escaped me.@
+`I didn't want to look. I looked anyway.
+\
+ld l,"tachi/his_t01",lshutter,400
+ld r,"tachi/his_t01",lshutter,400
+`Just as expected, two Hisuis stood there.@
+`They each held up a plate. On each plate was something that could have been anything but food.@
+`Should I run?!@
+`But where in the world could I go?!@
+cl a,crossfade,400
+wave se_10
+quakey 2,250
+wave se_13
+quakex 2,250
+wave se_12
+quakey 2,250
+br
+`KABOOM!@ BANG!@ KRRRRAAAASH!!@
+br
+`Things were going off behind me. It sounded a lot like what was going on inside my head.
+\
+ld l,"tachi/his_t01",crossfade,400
+`The Hisuis took another step toward me.@
+ld r,"tachi/his_t01",crossfade,400
+`Inching nearer.@
+`I couldn't stand my ground in the face of that. I kept backing up.@
+`Thud.@
+`My back hit the tree.@ Nowhere left to go.@
+`Hisui,@ stop!@ Not that look!@ Please, not both of you at once!!@
+`Was I simply going to have to eat it?!@
+`I eat it and this is over, right?!@ Right?!
+\
+`I gave in.@
+`Funny how much better I felt once I'd decided.@
+`No more running. I'd get some sleep at last...@ Probably... (I'd be unconscious, anyway.)@
+`The thought drifted through my mind.@
+bg #000000,crossfade,1500
+`But then—
+\
+bg "bg/bg_54c",crossfade,400
+`"What are you doing to my big brother, datcha?!"@
+quakey 4,375
+`Akiha's voice came from overhead.@
+`Then.@ Lightning.@
+br
+!w1000
+`Lightning?!@
+br
+ld c,"tachi/aki_nt08",lshutter,400
+`"You idiot, Big Brotherrrrrrrr!!"@
+br
+bg #ffffff,crossfade,1500
+wave se_13
+quakey 6,500
+bg #000000,crossfade,1500
+`As consciousness faded, the last thing I saw was an oni girl in a tiger-striped bikini.
+\
+`"S-so that was the gag..."@
+`I coughed up a puff of black smoke and fell over.
+\
+playstop
+!w3000
+waveloop se_25
+bg "bg/bg_53b",crossfade,1500
+`Huh?@
+`That was when I woke.@
+`A dream?@
+`Wait, was this one of those ‘it was all a dream’ endings?!@
+`Me, of all people. And what a cliché.@
+`I sat there alone, stunned.@
+`I looked around. Nobody. Just me, sitting in the clearing among the trees.@
+`I must've nodded off while I was resting.
+\
+`I had to run.@
+`I knew that. But I was tired clear through, and moving at all felt like too much work.
+\
+bg "bg/ima_02",crossfade,1500
+`The moon shone as beautifully as ever.@
+`A cool breeze brushed my cheek and stirred the leaves.@
+`I hadn't expected to feel quite so calm.@
+`It had been a month since the festivities began in mid-August.@
+`I couldn't remember the last time I'd felt this much at ease.
+\
+`One uproar after another.@
+`In this quiet, all that seemed a long way off.@
+`Not that I'd minded the noise.@
+`Arcueid's innocence.@
+`Akiha's jealousy.@
+`Ciel's kindness.@
+`Kohaku's smile.@
+`Hisui's devotion.@
+`I cared about all of them. I think they cared about me, too.
+\
+`It's just...@
+`Just for a little while............
+\
+bg #000000,crossfade,1500
+wavestop
+!w1000
+`"Hey, Shiki.@ What are you doing out here?@ Aren't you with the others today?"@
+br
+`A friendly voice reached me.@
+`I opened my eyes and looked around.@
+`Directly ahead.@
+`At the edge of the clearing.@
+`There—@
+`the murderer I'd met before was standing there.@
+`He stood at ease, his long hair and old, kimono-like clothes fluttering in the wind.
+\
+bg "bg/ima_02",crossfade,1500
+play "*12"
+`"Oh, it's you...@ Guess the moon called me out here.@ Thought I'd make an evening of it, just me and the moon."@
+`That wasn't why I was here, of course. But I rather liked the sound of it.@
+`"Yeah,@ it's a good moon.@ Shame to spend a night like this cooped up in your den."@
+`He looked up at the sky and@ narrowed his eyes.
+\
+`"You don't smell of blood tonight."@
+`I studied him as I spoke.@
+`"Idiot.@ I don't go around killing people every night."@
+`He chuckled.@
+`Then he approached slowly, his robes swaying around him.@
+`I should've been on my guard around him.@
+`Yet for some reason, I felt no need.
+\
+`"And quit with the ‘it's you.’@ I came all the way out here to see you."@
+`He finally stopped.@ By then he was right in front of me.@
+`Something about him was different from before.@ I could feel it.@
+`"Sorry.@ I'm glad to see you..."@
+`"Same here. I'm glad you're well, Shiki."@
+`That done, he plunked himself down.
+\
+!w1000
+`"What's with the long face?"@
+`He leaned in to look at my face with a soft smile.@
+`"Want some?"@
+`He held out a big bottle of sake and two cups,@ grinning from ear to ear.@
+`"Sure.@ Sake in the moonlight sounds pretty good right now."@
+`I couldn't hold my liquor all that well, but tonight I felt like keeping him company.@
+`"Now you're talking."@
+`He pressed a cup into my hand and began to pour.
+\
+`Glug, glug, glug.@
+br
+`"Thanks.@ Here, let me."@
+`I took the bottle from him and filled the cup in his hand.@
+`"Don't spill any."@
+`Awfully stingy about it, wasn't he?@ Had he always been like that?@
+`I could not help smiling.@
+`"What are you grinning about, creep?@ Ah, that's enough.@ You're really going to spill it."@
+`I capped the bottle and stood it beside us.@ Then I picked up my cup.
+\
+`"How about a toast?"@
+`He said it like a kid, his eyes dancing.@
+`"Sounds good.@ What are we drinking to?"@
+`"To you and me."@
+`His eyes crinkled.@ It was such a gentle smile.@ Was I smiling like that, too?
+\
+`"To childhood friends..."@
+`"To best friends..."@
+!w1000
+br
+`"Cheers!"@
+br
+`Clink.@
+`We touched cups.
+\
+`A reunion.@
+`Yes.@ This was a reunion.@
+`Two boys who'd parted eight years ago and never met again. This was their ritual.@
+br
+`"I'm glad I got to see you, SHIKI..."
+\
+bg #000000,crossfade,1500
+!w1000
+playstop
+waveloop se_25
+!w1000
+bg "bg/ima_02",crossfade,1500
+`"Come to think of it..."@
+`He spoke quietly.@
+`"This used to be our playground."@
+`He squinted around the clearing, taking it in like someone coming home.@
+`Memories everywhere he looked.@
+`The cherry blossoms of spring.@
+`The heat of summer.@
+`The fallen leaves of autumn.@
+`The snow of winter.@
+`All of it filled with memories of the four of us. Him, Akiha, Hisui, and me.
+\
+`His narrowed eyes opened wide, and he turned to me.@
+`"Hey."@
+`"What?"@
+`"How is everyone?"@
+`Everyone.@
+`Me, Akiha, Hisui,@ and probably Kohaku.@
+`I smiled softly before answering.
+\
+`"Akiha's... happier now."@
+`"Oh?"@
+`"For better or worse, she's got a friend her own age now.@ They yell at each other all the time.@ I don't think she's ever had anything like that before."@
+`"She has, huh... She's made a friend.@ Attaboy, Shiki!"@
+`He reached over and clapped me on the shoulder. More than once.
+\
+`"Ow, ow.@ Hisui's... No, Hisui's happier too."@
+`"Good.@ I'm glad.@ I always wanted her to be able to smile like that..."@
+`He smiled in satisfaction.@
+`Then he tossed back the sake in his cup.@
+`"Her smile is adorable when she's embarrassed."@
+`"Oh-ho?"@
+`He gave me a look.@
+`He made like he was going to nudge me with his elbow.
+\
+`"Ahem.@ As for Kohaku..."@
+`I cleared my throat as conspicuously as I could.@
+`"...What about Kohaku?"@
+`His eyes went serious at once.@
+`"...She's started smiling. Really smiling."@
+`His face went slack.@ He gave a deep nod, put a hand to his forehead, and let out a long breath.@
+`"She has! She has, has she!"@
+`He kept nodding, sounding happier and louder each time.
+\
+`"Worried about her, were you?"@
+`He opened one eye to look at me.@ He was starting to smile.@
+`"Me?@ Concerned about Kohaku?"@
+`"Yes.@ That's how it looks."@
+`"...Yeah.@ Maybe I was.@ Between me and my father, we put her through hell.@ Of course I worry about her."@
+`A low chuckle rose in his throat.
+\
+`"Say, who are the one in white and the one in black? The two who keep coming by the house."@
+`White and black...?@
+`I considered the question for a moment.@
+br
+`White, white, white...@ Cat ears.@
+`Black, black, black...@ An alarmingly big weapon.
+\
+`"Do you mean Arcueid and Ciel?"@
+`"Yeah, I think those were their names."@
+`So that was it.@
+`"They're..."@
+`I stopped to think.@
+`What exactly did he want to know?@
+`A vampire?@ A vampire hunter?@
+`No. That could not have been what he meant.
+\
+`"Good friends.@ Mine and Akiha's.@ I told you about them just now, remember?"@
+`He kept nodding. That seemed to answer his question.@
+`"Got it.@ Friends and rivals both, huh?"@
+`"Rivals?@ Why?"@
+`"...Of course you'd ask that, Shiki."@
+`He let out a great theatrical sigh.
+\
+`"Anyway, you're all doing well. Enjoying your lives."@
+`"...Yes. I suppose we are."@
+`It hurt to think about him.@
+`He didn't have a word of reproach for me, though.@
+`"I'm glad.@ I really am."@
+`That was all he said as he nodded.
+\
+`"Listen..."@
+`"Hm?"@
+`"I'm sorry."@
+`"For what?"@
+`He tossed back another drink.@
+`"Remember that story I told@ you before?@ About an old friend?@ You remember."@
+`"Oh. That..."@
+`I could see him telling me that story over coffee, right there in the man in front of me.@
+`Right.@ I did remember something like that.
+\
+bg #000000,crossfade,1500
+wavestop
+`"He had nothing, I guess you'd say.@ Maybe that's why he looked like he wanted nothing.@ He held himself apart, with a sort of pride.@ But isn't that just another name for being lonely?@ I couldn't stop thinking about him."
+`Or at least, that's how I remembered it.
+\
+waveloop se_25
+bg "bg/ima_02",crossfade,1500
+`"I got that@ wrong.@ Sorry."@
+`He smiled with embarrassment.@
+`Now I wanted to know.@ What part had he gotten wrong?@
+`"Why?"@
+`"Idiot.@ You're supposed to figure that sort of thing out for yourself."@
+`He chuckled deep in his throat.@
+`Right. He'd always been like this.@
+`He never gave me all the answers.@
+`That's what I'd liked about him.
+\
+`Glug, glug, glug.@
+br
+`Somehow my cup was under the bottle again.@
+`I poured him some, too.@
+`"At least give me a hint."@
+`Mm. This stuff went down easy.@
+`"Hmm...@ All right. Me."@
+`"What?"@
+`"Work out the rest yourself."@
+`He laughed, put his cup down,@ and rolled onto his back.
+\
+`I drained my own cup and lay down as well.@
+`The ground was damp. It felt good against my warm skin.@
+`The first fallen leaves of the season rustled under my back.@
+`"Haaaaah..."@
+`I hadn't meant to sigh so loudly.@
+`Above me stretched a sky filled with stars.@
+`"Why so@ gloomy?"@
+`He was laughing.@
+`"Heh... Hahahahaha."@
+`I caught it and started laughing too.@
+`For no reason I could name, everything was suddenly funny.
+\
+`"Bwahahahahahahaha!!"@
+`Still lying side by side, we both roared with laughter.@
+`Neither of us could make it stop.@
+`"Ahaha! What are you laughing at, you—hehehehe!"@
+`"Hahahahaha! Y-you're laughing too—hehehe, hahahahaha!!"@
+`We went on that way for some time.
+\
+bg #000000,crossfade,1500
+!w1000
+bg "bg/ima_02",crossfade,1500
+`I could not say how long had passed.@
+`Even our laughter had finally run its course.@
+`A good kind of tired. I felt as if something inside me had let go.@
+`"Hey."@
+`His voice.@
+`He'd never sounded this serious.@
+`"What is it?"@
+`My voice tightened, too.@
+`What was he about to tell me?
+\
+bg #000000,crossfade,800
+wavestop
+!w1000
+`"............You can stop!w500 worrying about it now."@
+br
+!w1000
+`Those were!w1000 the last words I wanted to hear.
+\
+wave se_01
+`"Stop."
+\
+br
+br
+br
+br
+br
+br
+br
+`Because this place—
+\
+wave se_01
+`"Don't say another word."@
+`"Why not?"
+\
+br
+br
+br
+br
+br
+br
+br
+`No. Because he—
+\
+!w1000
+br
+br
+br
+br
+br
+br
+br
+`"This is!w1000 my dream,!w1000 isn't it?"
+\
+bg "bg/ima_02",crossfade,1500
+play "*10"
+`A dream.@ My dream.@
+`A wish of mine dressed up as something real.@
+`A past that was gone and couldn't come back.@
+`A present that never moved.@
+`And a future that would never come.@
+!w1000
+`I'd shut off that future myself. With my own hands.
+\
+`"What makes you think so?"@
+`He continued to chuckle deep in his throat.@
+br
+`Why?@
+`Because...
+\
+`"Because you're trying to make me feel better."@
+br
+`Yes.@ Which meant—
+\
+`"Because I don't think you're the person I knew."@
+br
+`The boy I'd known over eight years ago might have.@
+`The man he was now wouldn't say such kind things.@
+`He was a killer, through and through.
+\
+`"So what bothers you is I don't sound enough like a killer?"@
+br
+`That about covered it.
+\
+`"You can't even grant I might be the real thing? A real ghost who came to his senses after he died?"@
+br
+`He smiled wryly.@
+`He covered his eyes with his right hand. The left moved vaguely in the air. He was still laughing.
+\
+`"You sure don't have much imagination for someone your age."@
+`"...I think it's a normal thing to think..."@
+br
+`Normal.@
+`It had to be normal.@
+`It had been self-defense, but we'd still shut off his future with our own hands. And here he was telling me to stop worrying about it.@
+`If that wasn't a dream giving me exactly what I wanted, what was it?
+\
+`"...All right. Then how about this?"@
+`He sat up and looked down at me.@
+`"What do you make of the world?"@
+br
+`The world?@
+br
+`"Yeah.@ You think reality's wonderful?@ Or..."@
+`"Or what?"@
+`"Or do you think there's no telling whether any of this really exists?"
+\
+`Reality.@
+`The world I live in every day.@
+`Could I prove that it truly existed?@
+`What if all of it were an illusion?@
+`Maybe everything I took for real was a fantasy my mind had made up, nothing like reality in the first place.@
+`Was what I saw truly real?@
+`Was what I heard truly real?@
+`Or was it something else?
+\
+`"No one can prove that reality is real."@
+`"Well done.@ So the world is inside us.@ You with me so far?"@
+`I nodded.@
+`I still hadn't taken my eyes off the stars.@
+`"By the way, do you dislike Buddhism?"@
+`"Not particularly..."@
+`I didn't dislike it. I didn't like it, either.@
+`Do people in Japan these days give religion any thought unless it turns against them?@
+`It hardly mattered.
+\
+`"There's an idea in Buddhism:@ ‘All things begin in the mind, rest on the mind, and are made by the mind.’ Meaning every world is made of mind alone."@
+br
+`The world was made of mind alone...?@
+br
+`"The world, the people in it, everything else. It's all inside the mind."@
+`"So everything I see and hear is something my own mind creates?"
+\
+`"Right.@ Helps that you're quick.@ There's eye-consciousness, ear-consciousness, nose-consciousness, tongue-consciousness, and body-consciousness. Those five govern the senses.@ Then there's consciousness at the surface, and deeper down, manas and ālaya.@ The idea is that those eight make up the whole world."@
+`I hadn't heard those last two before.@
+`So I asked.@
+`"Manas?@ Ālaya?"@
+`"Yeah. Those are what you'd call the deeper layers of the mind.@ Manas is the one that affects your surface awareness.@ The current of your mind, you might say.@ And ālaya... Well, that's the Root."
+\
+`"The Root?"@
+`"Right.@ All the things you've done.@ The things you've seen and heard.@ They pile up there,@ and that's where the other seven get started.@ Put simply, it's karma."@
+`"Karma..."@
+`"None of the eight keeps the same shape, by the way.@ They affect one another. One state gives way to the next."@
+br
+`Something clicked.@
+`If that was how the mind was formed—
+`The inversion impulse.@
+`What had inverted in him was his own...
+\
+`"Right, Shiki.@ My ālaya-consciousness was probably what inverted."@
+`An inverted ālaya-consciousness.@
+`Inverted karma.@
+`The other seven started out unchanged. Only what set them in motion had inverted.@
+`Then it dragged the other seven with it.@
+`And all eight made the next karma.@
+`And that karma—@
+`wouldn't let him go back.
+\
+`"...I see."@
+`"Do you understand now?"@
+`"I get what you're saying about the world.@ And about yourself.@ I still don't see why that means you might be real."@
+br
+`I understood that everything might be a dream.@
+`I understood his condition.@
+`But I still did not understand why he appeared as he did now.@
+`Even if that was really him, shouldn't I be looking at the killer he'd become?
+\
+`"God, you're slow sometimes."@
+`He raked a hand roughly through his hair.@
+`He let out a breath.@
+`"You're forgetting your own eyes, aren't you?"@
+br
+`My eyes.@
+`The Mystic Eyes of Death Perception.@
+`Eyes that could see fate. The fate of death in particular.@
+`The power to make just the outcome real.
+\
+`"What's seeing death going to do for us here?"@
+`"...If all your eyes really did was see death, sure."@
+`He looked at me with one eye closed.@
+`"...Have you never thought of it this way?@ You must have."@
+`He opened the closed eye, threw out both hands, and rose to his feet.@
+`"That with eyes like yours, Shiki, and all that time spent close to death, you came to grasp what it takes to make death real."@
+`Was it being so close to death that let me see it for what it was? With eyes like mine?
+\
+`"So they're not strictly the Mystic Eyes of Death Perception?"@
+`"Exactly.@ You could see Akiha's hair, couldn't you?"@
+br
+`Akiha's hair.@
+`Hair that plundered everything.@
+`Crimson hair, redder than red.@
+br
+`"...Yes.@ I saw it."@
+`"Your eyes were always like that. ...@Of course, you're the one who said it first."
+\
+`He slowly turned back to me.@
+`His face went still. There was a clear, steady light in his eyes.@
+`I could only stare at him like a fool.@
+`"...You're awfully talkative tonight."@
+`That was all I managed to say.@
+`He answered with a rueful smile.@
+`He threw up his hands as if I'd forced him to surrender.
+\
+`"Come on. If this dream's supposed to give you what you want,@ let me have a little fun too."@
+`"Fair enough."@
+`I couldn't help smiling.@
+`Here I was arguing with my own@ dream.@
+`"Anyway, if that's how your eyes work...@ they might be able to grasp the concept of me."@
+br
+`I was beginning to understand.
+\
+`"So when you think of me, I wonder which me you've got in mind."@
+br
+`I could feel the knot starting to come loose.@
+`So that was it.@
+`I found myself smiling at him.
+\
+`"You, eight years ago. Probably."@
+`"Right,@ Shiki.@ And you started with the ‘me’ you met the other day..."@
+br
+`I already knew the answer.@
+br
+`"And worked out who you would be? Put that version of you together in my mind?"@
+`"Exactly.@ I'm SHIKI.@ I'm SHIKI Tohno, all right, Shiki.@ I'm the SHIKI your ‘shiki’ brought forth. The SHIKI that Shiki knows."@
+br
+`A person called forth by Shiki Tohno's ‘shiki.’ His consciousness.@
+`That was who@ he said he was.
+\
+`"And so, Shiki—"@
+`He closed both eyes.@
+`Then he planted his hands on his hips and turned his face toward the sky.@
+`He drew a deep breath.@
+`And smiled.@
+`What a smile.@
+`It brought those days back to me.
+\
+`"Now, if there's one part of this that's just what you wanted... it's probably..."@
+`His eyes opened slowly.@
+`There was no wavering in them.@
+`"...that I haven't inverted."@
+`"Right.@ Assuming this is more than a dream."@
+`"...You really know how to spoil a moment."@
+`For all he said, he was grinning as if he couldn't be happier.
+\
+`What expression was I wearing as I looked at him?@
+`I sat up as well.@
+`I rested my back against the tree beside me.@
+`"You'll never know which it is. Ever think of going with the one you'd rather believe?"@
+`............@
+`"Just like you, isn't it?@ But, listen..."@
+`He broke off.@
+`For a while, he said nothing.@
+`Should he say it, or should he not?@
+`That was what the silence felt like, anyway.
+\
+`"I'm probably the only SHIKI who'd go looking for you, you know."@
+`He gave a slightly sheepish smile.@
+`You couldn't help liking him when he smiled like that.@
+`That was the smile I remembered. From a long, long time ago.@
+`Seeing him smile like that,@
+`I hadn't meant to, but I—
+\
+!w1000
+`"Hey, don't cry.!w500 Come on."@
+!w1000
+br
+br
+br
+br
+br
+br
+`was crying.
+\
+bg #000000,crossfade,1500
+!w1000
+`Was I sad?
+\
+br
+br
+br
+br
+br
+br
+br
+`[line=3]Of course.
+\
+`Was I happy?
+\
+br
+br
+br
+br
+br
+br
+br
+`[line=3]Of course.
+\
+`Why?
+\
+br
+br
+br
+br
+br
+br
+br
+`[line=3]Because I'd wanted this.
+\
+`Even if it was a dream?
+\
+br
+br
+br
+br
+br
+br
+br
+`[line=3]Of course.
+\
+!w1000
+br
+br
+br
+br
+br
+br
+br
+`[line=3]Because I couldn't cry when I lost him.
+\
+!w1000
+bg "bg/ima_02",crossfade,1500
+`"Why are you crying?"@
+`"Ahahaha."@
+br
+`I think I was laughing and crying at the same time.@
+`I couldn't rein in what I was feeling.@
+`The tears just kept coming.@
+`I raised my face and wiped them away with one hand.@
+`That was when I saw his head was down.
+\
+`"You're crying too."@
+br
+`He kept his head down and didn't answer.@
+`His long hair moved a little.@
+`His shoulders were shaking, too.@
+`A drop fell.@
+`One drop caught the moonlight as it fell.@
+`He too wiped his eyes, then looked at me.
+\
+`"Hehehehehe."@
+`"Hahahahahahaha."@
+`"Ah—hahahahahahahaha!"@
+br
+`We laughed.@
+`We laughed and laughed.@
+`And cried the whole time.@
+`There was probably only one reason for the tears.@
+`Tears we should have cried for each other long ago.@
+`His, when he killed me.@
+`Mine, when he died.
+\
+`And somehow here we were, face to face. The two of us, after death had parted us.@
+`Just laughing, and crying, and then, and then...@
+`It all came over me at once. I couldn't make sense of what I was feeling anymore.@
+`One reason for the tears. More feelings than I could count.@
+`Maybe this was what I'd been looking for, all that time. Something that could save me.@
+`We must've looked ridiculous to anyone who saw us.
+\
+`I didn't care.@
+`There's not much dignity in the truth about people sometimes.@
+`Call it an illusion, a dream, something ridiculous.@
+`It was still the truth I'd finally reached.
+\
+bg #000000,crossfade,1500
+!w1000
+br
+br
+br
+br
+br
+br
+br
+`And so,!w1000 at last, I cried for him.
+\
+playstop
+!w1000
+bg "bg/bg_54c",crossfade,1500
+`Somehow the moon was already on the verge of disappearing.@
+`We must've been talking for a long time.@
+`"The moon..."@
+`"Yeah."@
+`Together, we looked up at it.@
+`"I'd better get going soon."@
+`He said it under his breath and came over to me.@
+`On the way, he picked up the bottle and peered inside.@
+`Empty, apparently. He lost interest and set it down at his feet.
+\
+`"Can I ask you one last thing?"@
+`He didn't usually ask anything that carefully.@
+`I had no reason to refuse.@
+`"Of course.@ What is it?"@
+`"When we met before, you said murderers like us weren't the ones out of step—that the rest of the world was."@
+`"Yes."@
+`That had happened.@ Though at the time, I felt I had been pulled along by the Nanaya within me and by SHIKI's will, which had been joined to mine...@
+`The boxer. I'd used a boxer to explain how the world could be the one out of step.
+\
+`"And what does Shiki Tohno think?@ What do you think?"@
+`The question surprised me.@
+`I'd never thought he'd know to ask me that...@
+`No. Perhaps it was only natural that he would.@
+`He was my best friend.@
+`"I..."@
+`I already knew my answer.@
+`"I think we were the ones out of step after all. The way we were then."@
+`"Why?"@
+`"Because now we really are the boxers."
+\
+bg #000000,crossfade,1500
+bg "bg/ima_02",crossfade,1500
+play "*2"
+`People won't accept the strong feeding on the weak.@ I believe that.@
+`They believe every life is equal, and that merely by existing, each has the right to live.@
+`But the real world, sadly, is one where the strong feed on the weak.@
+`People banded together to get away from that.@
+`Naturally, that was not their only reason.@
+`Nobody wants to be alone.@
+`Take a flock of sheep.@
+`A wolf wished to become one of them.@
+`To do that it would have to live by the flock's rules.
+\
+`If it lived among the sheep by the laws of wolves—@
+`There wouldn't be a flock left for it to belong to.@
+`It would still have fangs, of course. Even among sheep.@
+`It'd be nonsense to go on pretending it didn't.@
+`The sheep had let a wolf in.@
+`So it would go on being a wolf, and live by the sheep's rules.@
+`Would it sharpen its fangs?@
+`Or would it leave them as they were?@
+`Would it forbid itself to fight other wolves?@
+`But the sheep get to decide that.@
+`In the end—
+\
+`There was a boxer.@
+`And that boxer wanted to live among the sheep.@
+`That was all.@
+`The sheep did not thereby become boxers.@
+`Because—@
+`Most of the time, liking a fight is something you're born with. So is not liking one.@
+`And I was born with these eyes.@
+`Fangs, like the wolf's.@
+`The flock I wanted...@
+`What flock did we want to belong to?
+\
+`There was no need to ask.@
+`My family, waiting for me at the Tohno mansion.@
+`The noisy, innocent princess in white.@
+`The upperclassman with the gentle smile.@
+`And an ordinary life full of noise.@ The people who made up that life.@
+`I'd fought a vampire. Would they turn me away for that?@
+`No.@ Surely they wouldn't.@
+`That was the flock I wanted to belong to.@
+`That was the world I wanted to live in.@
+`And therefore I...
+\
+bg #000000,crossfade,1500
+!w1000
+`"I see[line=3]so you really won't come with me, Tohno."
+!w1000
+br
+br
+br
+br
+br
+`That was right,@ wasn't it, Yumizuka...?
+\
+!w1000
+bg "bg/ima_02",crossfade,1500
+`"Yes! That's the right answer."@
+`He clapped me on the shoulder.@
+`"You stay on that side, all right?@ Don't come over here where we are!"@
+br
+`He couldn't have looked happier.@
+`How could he smile that way?@
+`Why did he care so much about me?@
+`He meant it so completely that I almost couldn't believe it.
+\
+`"Stay on that side and keep everybody safe.@ Do it for me. I can't."@
+br
+`Yes.@
+`There was no question now. I had to do it.@
+`For everyone.@
+`For him.@
+`And so I could live.
+\
+`"He had nothing, I guess you'd say.@ Maybe that's why he looked like he wanted nothing.@ He held himself apart, with a sort of pride.@ But isn't that just another name for being lonely?@ I couldn't stop thinking about him."
+br
+`No.@ Maybe that had been true once. It wasn't true anymore.@
+`That much I could say for sure now.
+\
+`"Do you understand?"@
+`"I do. I do, SHIKI..."@
+`I nodded at his words.@
+`Maybe it wasn't the answer he'd had in mind.@
+`If you tried to follow it as a conversation, it probably made no sense.@
+`But the answer wasn't wrong.@
+`It was the sort of answer he'd wanted me to find.@
+`It wasn't a conclusion you could reason your way to.@
+`It was what we want, being human.@
+`It's why we live.
+\
+`"Then that's enough."@
+`He gently wiped my face with the sleeve of his robe.@
+`"Don't make me do all the work, Shiki..."@
+`His expression was serene.
+\
+bg #000000,crossfade,1500
+playstop
+!w1000
+bg "bg/bg_54c",crossfade,1500
+`"It's time... I have to go now."@
+`He sounded as though he didn't want to go.@
+`He drew himself up and straightened his clothes.@
+`"Can't you stay a little longer?"@
+`I wanted to talk with him just a little more.
+\
+`"Can't.@ Don't you hear it?@ Someone's trying to wake you."@
+`He put a hand behind his ear to show me.@
+`No.@ I couldn't hear a thing.@
+`When I told him so, he gave me a wry smile.@
+`But then, in the end...
+\
+`"So it really was a dream?"@
+`"You just can't let that go, can you?"@
+`He was enjoying himself.@
+`"But I'm the only one who can hear them. I could be lying, couldn't I?"@
+`A low chuckle.@
+`He really didn't play fair.
+\
+`"Well, I'm off.@ See you."@
+`Just like that, he walked out of the clearing. Slowly.@
+`Maybe I should've gone after him. I stayed where I was.@
+`For some reason I was so, so tired. I couldn't get my body to move.
+\
+bg #000000,crossfade,400
+bg "bg/bg_54c",crossfade,400
+`"Won't I see you again?"@
+`I could just about get the words out.@
+`"Who knows?@ I don't see why not."@
+`He did not look back.@
+`"...If it's a dream, we'll see each other again soon enough.@ If I'm real, though... I guess you'll have to wait till you're dead."@
+bg #000000,crossfade,400
+bg "bg/bg_54c",crossfade,400
+`I grew sleepier and sleepier.@
+`"Yes... I suppose... that may be true..."
+\
+bg #000000,crossfade,1500
+`"Oh, all right. I'll give you a big hint."@
+`"...A... hint...?"@
+`I couldn't keep my eyes open anymore.@ I could feel myself sinking, deeper and deeper.@
+`His voice was getting farther and farther away.
+\
+`"Yeah.@ Remember what I told you about Buddhism?@ It's called ‘Consciousness-Only.’ Yuishiki. Nothing but shiki.@ Did you know that?"@
+br
+`....................
+\
+`"...Can't answer, huh?@ That's all right.@ One last thing.@ Someone asked me to tell you:@ ‘Bye, Tohno.@ Thank you[line=3]and see you again someday, okay?’"@
+br
+`........................
+\
+`"I'm glad we got to have a drink together.@ ............Well, here's hoping we meet again."@
+br
+`............
+\
+!w1000
+br
+br
+br
+br
+br
+br
+br
+`....................
+\
+br
+br
+br
+br
+br
+br
+br
+`............
+\
+br
+br
+br
+br
+br
+br
+br
+`......
+\
+playstop
+!w3000
+bg #ffffff,crossfade,1500
+`"Brother! Brother!"@
+`"He's all right, Lady Akiha.@ I believe he's only sleeping."@
+`"My Shiki would never die."@
+`"'My'?!@ Tohno does not belong to you!"@
+`"...Ah. He's about to wake up..."@
+`"And how would you knowwww? (Hmph.)"@
+`Even half asleep, I could hear the desperation in Akiha's voice.
+\
+`Five people making that much noise could wake even a big shot like me.@
+bg "bg/bg_54a",crossfade,800
+bg #ffffff,crossfade,400
+bg "bg/bg_54a",crossfade,1500
+play "*13"
+`I opened my eyes in a daze.@
+`Everything around me was still a blur.@
+`"I'm all right, Akiha.@ Nothing's wrong.@ Hwaaaaaaaaaah."@
+`I yawned fit to split my jaw and stretched.@
+`Apparently I'd fallen asleep leaning against the tree.@
+`Five women stood in a circle around me.
+\
+ld c,"tachi/aki_t17b",crossfade,400
+`Akiha had her arms folded, all but fidgeting with worry.@ Her light-colored clothes stirred in the early autumn wind.
+\
+cl a,crossfade,400
+ld c,"tachi/ark_t16",crossfade,400
+`Arcueid was squirming to get to me.@ As noisy as ever.
+\
+cl a,crossfade,400
+ld c,"tachi/cel_t10a",crossfade,400
+`Ciel was still trying to hold her back.@ She always did get stuck with the hard jobs.
+\
+cl a,crossfade,400
+ld c,"tachi/his_t07",crossfade,400
+`Hisui knelt beside me, watching to see if I was all right.@ I was glad of her care.
+\
+cl a,crossfade,400
+ld c,"tachi/koha_t05b",crossfade,400
+`Kohaku smiled at me, whisked up her sleeves, and started clearing away the sake bottle and two cups lying nearby.@ She never missed a thing.
+\
+cl a,crossfade,400
+`By then I couldn't be bothered to run anymore.@
+!w1000
+br
+`"That's not it,@ is it?"
+br
+!w1000
+`No. It wasn't that I couldn't be bothered.@
+`It was because this was where I belonged.
+\
+!w1000
+br
+br
+br
+br
+br
+br
+br
+`"Akiha..."
+\
+!w1000
+`That was what I'd seen in her face. She'd been worried about me.@
+`Any other time, I'd have missed that little shift in her expression.@
+`I quietly rose to my feet.
+\
+`"Akiha."@
+`I went over and put a hand on her head.@
+ld c,"tachi/aki_t24",crossfade,400
+`"Brother?!"@
+`She looked up at me, completely thrown.@
+`"Sorry I worried you.@ I'm all right.@ Pretty as you are, why go and spoil it with a face like that?"@
+ld c,"tachi/aki_t25",crossfade,400
+`"I-I was not worried about you, Brother!!"@
+`She puffed out her cheeks in a sulk.@
+`"No, of course not."@
+`I stroked her hair as I spoke.@
+ld c,"tachi/aki_t24",crossfade,400
+`"Ah..."@
+`Akiha just stared.
+\
+cl a,crossfade,400
+!w1000
+br
+br
+br
+br
+br
+br
+br
+`"The others, too..."
+\
+!w1000
+`She wasn't the only one I'd put through trouble.@
+`I smiled at Akiha, then turned to Hisui.@
+`"Sorry I put you through all that again, Hisui."@
+ld c,"tachi/his_t02",crossfade,400
+`"............No. It was nothing of the kind..."@
+`"You're always there to help me. Thank you, Hisui.@ I mean it."@
+`"...What?"@
+ld c,"tachi/his_t20",crossfade,400
+`Hisui turned away, embarrassed.@
+`Had I said something strange?
+\
+cl a,crossfade,400
+ld c,"tachi/koha_t02b",crossfade,400
+`"Now, now, Shiki. You're embarrassing Hisui."@
+`Kohaku stepped in as though to rescue her.@
+`"I am?"@
+ld c,"tachi/koha_t04b",crossfade,400
+`"Yes.@ Are you still half asleep?"@
+`Kohaku's brows came together.@
+`That didn't seem to be going quite as I'd expected...@
+`"Come on. I'm wide awake."@
+`"Did you have a strange dream, then?"@
+`"A dream...?"
+\
+cl a,crossfade,400
+`A dream.@ I felt as if I'd dreamed something important, now that she mentioned it...@
+`I couldn't remember.@
+`Hmmmmmm.@
+`Something... like...@
+`I might've met someone in it. I think...@
+`"I think... I probably did."@
+ld c,"tachi/koha_t05b",crossfade,400
+`"Was it a good dream?"@
+`Kohaku gave me a bright smile.@
+`All I had left of the dream was a feeling as warm as that smile.@
+`"Yes. It was a good dream."@
+`That much I could say for sure.
+\
+cl a,crossfade,400
+br
+br
+br
+br
+br
+br
+br
+`"Thank her..."
+\
+!w1000
+`"Thank you, Kohaku."@
+`Huh?@
+`Why was I thanking Kohaku?@
+`"Oh?"@
+`This time it was Kohaku.@
+`A single tear shone on her cheek.@
+ld c,"tachi/koha_t12",crossfade,400
+`She was smiling like she always did.@
+`Not the one she used to have to put on.
+\
+`"What has come over me?"@
+`Kohaku took out a handkerchief and wiped the tear away.@
+`Then she put a hand to her chest, thinking.@
+`"I feel like I almost remembered something..."@
+`She tilted her head.@ It didn't look as if anything had come back to her.@
+`And yet she was smiling...
+\
+!w1000
+br
+br
+br
+br
+br
+br
+br
+`"No. She's crying because she can smile like that."
+\
+!w1000
+`That was how it felt.@
+`Tears still glimmered at the corners of her eyes.
+\
+cl a,crossfade,400
+`"Shiki, you're acting strange."@
+`"You certainly are."@
+`That was Arcueid and Ciel, chiming in together.
+\
+`"Where'd that come from, Arcueid?@ You too, Ciel?!"@
+`I tried sounding put out.@
+`I wasn't, really.@
+`Instead, I began to chuckle.@
+ld l,"tachi/ark_t11",crossfade,400
+`"See?"@
+ld r,"tachi/cel_t08",crossfade,400
+`"Indeed."@
+`Arcueid pointed right at me. Ciel put a hand to her cheek, looking as if she didn't know what to do with me.
+\
+!w1000
+br
+br
+br
+br
+br
+br
+br
+`"And say hello to those two."
+\
+!w1000
+`"So what if I'm strange?@ Here's to more of this, you two."@
+cl a,crossfade,400
+`By then I was starting to get it, too.@
+`There was something in me. Something that wanted me to do things.@
+`But the presence was not unpleasant.@
+`It felt warm, the same way that dream had.@
+`But it was coming apart fast.@
+`Another minute and it'd be buried in my ordinary self.
+\
+playstop
+!w1000
+ld l,"tachi/ark_t09",crossfade,400
+`"Well, then..."@
+ld r,"tachi/cel_t02",crossfade,400
+`"First of all..."@
+`Grin.@
+`The two women smiled.@
+`"Shall we start with the rite of consecration?"@
+`"Or we could hit him with your holy scripture and see what happens."@
+`"Wait!@ What are you two planning to do to me?!"@
+`............@
+`"What are we doing? Well, you know..."@
+`"You know."
+\
+cl a,crossfade,400
+play "*14"
+`No!!@ No, this absolutely wasn't going to work!!@
+`I take it all back!!@
+`I decided to run.@
+`Arcueid and Ciel were still going back and forth about something.@
+`This was my only chance.
+\
+bg #000000,lcartain,400
+bg "bg/ima_05",lcartain,1500
+`I bolted like a rabbit.@
+`Without looking back, I ran with all my strength.@
+`Something kicked up behind me. I didn't care.
+\
+`If you've got time to worry about that, you've got time to move your legs, Shiki Tohno!!@
+`I ran, shouting at the top of my lungs.@
+`God, the autumn wind felt good against my face.
+\
+`My shoulders cut through the air.@
+`Leaves streamed past.@
+`Through the leaves, the stars flickered. Dawn wasn't far off now.
+\
+`I wasn't going to get away, of course.@
+`Maybe there was no point in running.@
+`But if this was what it meant to live in my world,@
+`nothing grand about it or anything,@
+`then I was happy.@ I really was.
+\
+!w1000
+br
+br
+br
+br
+br
+br
+`"Didn't I tell@ you?"
+\
+!w1000
+`Yeah.@ I meant it with all my heart.@
+`I said it quietly to whoever was there inside me.
+\
+bg #000000,crossfade,1500
+playstop
+!w3000
+play "*5"
+bg #ffffff,crossfade,1500
+br
+br
+br
+br
+br
+br
+br
+`Somewhere that isn't here,!w1000 some time that isn't now.
+\
+!w2000
+`Two people were looking out at a scene far, far away.@
+`One was a young man in something resembling a kimono.@
+`The other was a girl in a uniform from some high school or other.
+\
+`"Was that all right, what I told him?"@
+`"Yes.@ Thank you, Tohno."@
+`They looked down on their young friend. The chase was still going on.@
+`"Don't mention it!@ ...That idiot still decided I was a dream, though."@
+`The young man smiled wryly, looking faintly displeased.
+\
+`"Well, at least he found you.@ I didn't even get that..."@
+`There was a note of reproach in her voice.@
+`She puffed out her cheeks and gave him a sulky look.
+\
+`"Right.@ There wasn't enough of you in Shiki's consciousness for him to find you, was there?"@
+`To see someone who shouldn't have been there, the first thing you needed was information.@
+`What the five sensory consciousnesses should have supplied had to come from the other layers of consciousness instead.
+\
+`"Yes... We only had two days together..."@
+`She put a hand to her chest as if a memory had come back to her.@
+`What was going through her heart?@
+`Bitterness?@
+`Regret?@
+`Sorrow for what she'd lost?
+\
+`"After all the work we've put in since Obon... A ghost, huh.@ Makes things hard, doesn't it..."@
+`The young man sounded as if he knew that all too well.@
+`"It's all right, though.@ I'll stay right here and wait."@
+`But when she looked up again, her face was unexpectedly bright.@
+`Her smile was so full of life you couldn't think otherwise.
+\
+`"Is that so?@ Being a ghost has its uses after all..."@
+`The young man smiled in satisfaction.@
+`His last worry had been laid to rest.@
+`"...Is this the part where you're supposed to laugh?"@
+`Her face was perfectly serious.@
+`"...I heard you were such a ladylike girl..."@
+`The young man looked uncomfortable as he said it.@
+`At that, she laughed outright.
+\
+`"Where'd it all go wrong?@ ...Haaaaah."@
+`The young man sighed like a man defeated.@
+`"Probably at the very beginning."@
+`She gave a little laugh and looked down at the world again.@
+`The young man nodded and did the same.@
+`They both looked so happy. For whatever reason.
+\
+`"...I see.@ Then we'll have to get it right next time."@
+`"...Yes. Next time, surely..."
+\
+bg #000000,crossfade,1500
+playstop
+!w2000

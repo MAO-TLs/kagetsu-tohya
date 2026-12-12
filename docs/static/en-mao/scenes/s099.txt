@@ -1,0 +1,15 @@
+monocro off
+wavestop
+bg "bg/bg_36a",notrans,0
+`So.@ What exactly did I get out of waking Akiha up?@
+`"..........."@
+`Ooh. I couldn't see this ending well. Not for me, anyway.@
+`"...Come to think of it, there's not a single upside here."@
+`Once I'd thought it through, I realized what a terrible thing I'd almost done.
+\
+`"...@Honestly, what am I doing, trying to pull a stunt like that? How old am I?"@
+`All these lapses in memory probably weren't doing me any favors.@ Best to behave myself and take the morning off.
+\
+playstop
+bg #000000,lcartain,1500
+!w1000

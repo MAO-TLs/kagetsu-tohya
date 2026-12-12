@@ -1,0 +1,88 @@
+monocro off
+wavestop
+bg "bg/bg_40a",notrans,0
+play "*12"
+`...My old man's room, huh?@
+`It did seem like the right choice.@ Something was off with Shiki Tohno today, after all.@
+`Yesterday wouldn't come into focus, and I kept getting that feeling I'd done all this before.@
+`Whenever something like this happened, it was usually that bastard's fault.
+\
+`"...Right. I bet his journal has another report called 'On Shiki's Sudden Memory Impairment,' or something like that."@
+`Ooh. That sounded pretty good!@
+`The way this was going, the key to the whole mystery had to be in my old man's room!
+\
+bg #000000,lcartain,800
+bg "bg/bg_46a",lcartain,800
+`I was at his door in a flash.@
+`Unlocked.@ My luck was holding.@ If it'd been locked, that would've been it. I didn't have the key.@
+`"...Huh?"@
+`Why would've that been it?@
+`Didn't I have some trick for emergencies like that?@
+`"Well, whatever.@ If it's open, I just have to go inside."@
+`I turned the knob and stepped into my old man's room, a room I almost never went into.
+\
+bg #000000,lcartain,800
+playstop
+bg "bg/bg_41",lcartain,800
+`Fwee-ong. Fwee-ong. Fwee-ong.@
+br
+quakey 2,250
+quakex 2,250
+bg #000000,bshutter,400
+`A goofy siren went off, and my old man's room turned into some kind of shady pocket dimension.@
+`"Wh-what the hell[line=4]!?"@
+`I reached for the door. Forget getting out. There wasn't even a door anymore.
+\
+wave se_33
+ld c,"tachi/koha_nt01",rscroll,400
+`"Thanks for waiting!"@
+br
+cl a,rscroll,400
+`...Ah.@
+br
+play "*3"
+ld c,"tachi/koha_nt02",crossfade,400
+ld c,"tachi/koha_nt03",crossfade,400
+`"Tsukihime!?@ Whys-and-Whats Question Time!"@
+br
+`...Death. I could practically feel it coming.
+\
+ld c,"tachi/koha_nt02",crossfade,400
+`"Drumroll and fanfare!@ Welcome, Shiki!@ After six long months on the air, you are our very first guest!"@
+`Not-Kohaku came flying in, practically bouncing with delight.@
+`...Obviously she was happy if she was jumping around like that. But she looked so happy I felt like saying it twice.
+\
+`"But no, no, no!@ You can't go snooping in Lord Makihisa's room without permission. If you want past me, you'll have to beat me first!"@
+`Not-Kohaku whipped out a microphone with an almost audible hooray.@
+`"Here you go, Shiki. Hat on, button in hand.@ Push the button and the hat raises its hand. Ping!"@
+`While I was still standing there dumbstruck, Not-Kohaku put the hat on my head and pressed the button into my hand.
+\
+ld c,"tachi/koha_nt03",crossfade,400
+`"And now, the first ever 'Thanks for Waiting!@ Tsukihime!?@ Whys-and-Whats Question Time!'@ begins!@ Answer every question correctly and you, Shiki, will receive a fabulous prize!@ Miss even one question and you, Shiki, will receive a fabulous prize!"@
+`"....................."@
+`First off, if this was a quiz, surely there was something wrong with calling it Whys-and-Whats Question Time.@
+ld c,"tachi/koha_nt02",crossfade,400
+`"Are you ready, Shiki?"@
+`Ready? I hadn't even decided which bit of this to be shocked by. Not that she'd wait for my answer.
+\
+`"You look like you're having fun, Not-Kohaku."@
+`A heavy sigh, and that's all I said.@
+ld c,"tachi/koha_nt03",crossfade,400
+`"I am!@ I've been stuck playing nothing but parts like this, so I've decided I just don't care anymore!"@
+`Not-Kohaku puffed her chest out proudly.@
+`...I see. That grin did look a little more manic than happy.
+\
+`"But don't feel sorry for me!@ I belong in the shadows anyway. Once was plenty for being a heroine in the main story.@ This time I'm back where I belong, pulling strings and making your life as complicated as I please, Shiki!@ I can't even make the top three in the popularity poll!"@
+`"[line=9]"@
+`...Oh, it's enough to make you cry.
+\
+ld c,"tachi/koha_nt02",crossfade,400
+`"Then let the contest begin!@
+`We'll be choosing your category for you, at random: General Knowledge, The Tsukihime Main Story, or Tsukihime Summer Festival!"@
+`"............So there's no way out, then."@
+`"That's right!@ But don't worry.@ It's just a little quiz. Nothing to do with the main story at all.@ Nothing will happen if you don't get the answers!"@
+`...She could say that all she liked. I was sure there'd be nothing funny about what happened if I missed even one.@
+`Failure was not an option.@
+cl c,crossfade,400
+`And the category this time was[line=4]
+\

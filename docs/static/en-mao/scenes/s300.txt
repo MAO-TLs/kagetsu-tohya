@@ -1,0 +1,166 @@
+playstop
+monocro off
+wavestop
+bg "bg/bg_06a",notrans,0
+`...No. No point letting a whim get the better of me.@
+`I'll be good. Bread for lunch, out in the courtyard.
+\
+`"I've decided. I'm having bread too."@
+ld c,"tachi/ari_t02",crossfade,400
+`"Hey, great minds.@ Let's get something before it's all gone and eat!"@
+cl a,lshutter,400
+`Arihiko sets off for the hall like there's not a moment to lose.@
+`"What's gotten him so excited...?"@
+`I tilt my head, puzzled, and follow him out.
+\
+bg #000000,lcartain,1500
+!w1000
+bg "bg/bg_04",lcartain,800
+play "*14"
+`"Akiha! Sorry to keep you waiting!"@
+`We've barely reached the courtyard when the guy next to me lets out this ridiculous yell.@
+`Away he goes, waving his arms, headed for the lawn inside the fence.@ Straight for a girl who's standing there.
+\
+ld l,"tachi/aki_t09",crossfade,400
+`"Oh.@ You're with Inui today, Brother."@
+`Akiha bows to us as we approach.@
+`...Just seeing her like that, I feel something scratch at my chest. Can't say why.@
+ld r,"tachi/ari_t02",crossfade,400
+`"That's right! I brought you your brother, who goes wherever the wind takes him.@ Leave him to it and who knows where he'll end up!"@
+ld l,"tachi/aki_t04a",crossfade,400
+`"Yes, thank you for bringing my hopeless brother.@ I trust I can count on you at lunch from now on, Inui?"@
+ld r,"tachi/ari_t05",crossfade,400
+`"Oh, you can count on me anyt—did you hear that, Tohno!?@ She said she can count on me. Count on me!"
+\
+cl a,crossfade,400
+`"................................"@
+`Who knows why, but now Arihiko's running around on the grass like a happy idiot.@
+ld c,"tachi/aki_t01a",crossfade,400
+`"Brother?@ Is something wrong? You have barely said a word since you arrived."@
+`"...No, it's nothing.@ Somehow, I was surprised to find you here."
+\
+ld c,"tachi/aki_t12a",crossfade,400
+`"[line=3]Are you saying there is something strange about my being here?"@
+`"What? Of course not.@ We said we'd meet again at lunch when we parted this morning.@ You've been at our school for a year now, Akiha. This is practically routine."@
+`The moment I say it out loud, the itch in my chest goes away.@
+`Yes. This has become an ordinary sight.@
+`Lunch with Akiha, Arihiko and Ciel often joining us. That's just what we do these days.
+\
+ld c,"tachi/aki_t08a",crossfade,400
+`"Oh, now that's surprising, Brother. You kept your promise from this morning.@ I was only saying goodbye. I didn't expect you to go out of your way to keep it."@
+`"If I had other business, I'd put that first.@ But today, coming here was the most important thing I had to do. That's all."@
+ld c,"tachi/aki_t09",crossfade,400
+`"I am glad to hear you say so.@ Lunch with you and Inui matters to me as well."@
+`Akiha speaks with a gentle smile.@
+cl a,crossfade,400
+`...Maybe it's the bright sun.@ At lunch like this, the three of us together, Akiha looks a lot more her age than she does at home.
+\
+ld c,"tachi/ari_t02",crossfade,400
+`"All right! Let's eat, let's eat!"@
+`And here@ comes the guy who couldn't stop running around.@
+ld c,"tachi/ari_t04",crossfade,400
+`"Hey,@ what's with you two?@ Why'd it go all quiet over here?"@
+cl a,crossfade,400
+`"Idiot. Never mind me. How's Akiha supposed to keep up with you?@ We're not like you and your sister. This is normal for us."@
+ld l,"tachi/ari_t03",crossfade,400
+`"Really?@ Does he act all sweet as a kitten at home, too, Akiha?"
+\
+ld r,"tachi/aki_t04a",crossfade,400
+`"Oh, yes. He's very good at keeping himself in check.@ He does let his guard down more than he does at school, though, and sometimes he surprises me.@ He climbs the tree outside his room, for instance, or goes out in the middle of the night.@ Compared to that, he's a model student here."@
+ld l,"tachi/ari_t02",crossfade,400
+`"What, you're still getting up to no good? The nerve of you.@ You've got Akiha and a house full of pretty maids, and that's not enough for you?"@
+`For reasons known only to him, Arihiko roars with laughter.
+\
+cl a,crossfade,400
+`"...Well, sure.@ Usually Akiha tells me off after I do something stupid, and let me tell you, it's terrifying.@ Between us, Arihiko, I'm not the one pretending to be a sweet little kitten."@
+ld c,"tachi/aki_t04a",crossfade,400
+`"Really, talking about me like that over something so minor.@ I've never lost my composure in front of you, Brother. Not once."@
+`"[line=8]Seriously?"@
+`"Yes. Quite serious."@
+`Akiha smiles sweetly.@
+`...If that's her doing sweet little kitten, I'd better never make her really angry.
+\
+cl a,crossfade,400
+ld c,"tachi/ari_t02",crossfade,400
+`"Ahahaha!@ So the Tohno house isn't much different from mine!@ We're practically brothers, you and me!"@
+`Arihiko gleefully pounds me on the back.@
+`He's not wrong. There is one big difference between us, though.@
+`"...Listen.@ You've got it a little easier than I do."@
+`"Huh? You think so?"@
+`"I know so.@ You've got an older sister. I've got a younger one."
+\
+ld c,"tachi/ari_t03",crossfade,400
+`"Ah[line=8]"@
+`Arihiko's laughter stops dead. His face twists into a grimace.
+`"...Oh.@ Yeah, that's rough."@
+`His voice is filled with heartfelt sympathy.
+\
+bg #000000,tshutter,1500
+!w2000
+bg "bg/bg_04",tshutter,1500
+`"Yeah, that story sounds pretty credible.@ Other people have heard a cat meowing in the tea room too."@
+`"They have...? How dreadful.@ I thought the monster cat in the tea room was only a rumor among the first-years."@
+`Akiha makes herself look very small and scared.@ Oh, honestly. As if she's scared at all.@ How dreadful, my ass.@
+`There's a monster cat sitting right here, if you ask me.
+\
+ld l,"tachi/aki_t18a",crossfade,400
+`"Brother?@ What's all that muttering?@ If there's something you'd like to say, why not say it out loud?"@
+`"Oh,@ I was just thinking that I know a thing or two about monster cats myself."@
+ld l,"tachi/aki_t03a",crossfade,400
+`"Hmm... Are you talking about the monster cat in the annex?"@
+`"Huh?@ What monster cat in the annex?"@
+ld r,"tachi/ari_t01",crossfade,400
+`"Oh! What's this? A ghost story?!"@
+`Somebody said ghost story, and in comes Arihiko. He loves this stuff.
+\
+ld l,"tachi/aki_t12a",crossfade,400
+`"Oh... No, if you haven't heard it, never mind.@ It's a silly story. I'd rather not tell Tohno family ghost stories in front of Inui.@ It's like airing the family laundry, don't you think?"@
+ld r,"tachi/ari_t05",crossfade,400
+`"Who cares about that?@ It's not like we're strangers anymore, Akiha."@
+`"Perhaps, but... The story frightens me too. I would rather not tell it."@
+cl a,crossfade,400
+`There goes Akiha, trembling with fear again.@
+`...She's putting it on.@ Though I can't imagine anybody being dumb enough to fall for it...
+ld c,"tachi/ari_t09",crossfade,400
+`"Mmm!@ You're adorable when you're scared, Akiha!@ I could just kiss you! Mwah!"@
+`"ARE YOU OUT OF YOUR MIND?!"
+\
+ld c,"tachi/ari_t08",notrans,0
+quakey 4,375
+cl a,crossfade,1500
+playstop
+ld c,"tachi/aki_t15a",crossfade,400
+`"B-Brother[line=4]that was, um, a bit much, don't you think?"@
+cl a,crossfade,400
+`Arihiko nearly knocked her over, but here she is worrying more about the idiot on the ground than herself.@
+`...Huh.@ Did I get him somewhere I really shouldn't have with that kick...?
+\
+`"...Hey, Arihiko.@ Joke's over.@ I don't feel sorry for you, and Akiha's not going to nurse you just because you're playing dead."@
+`"[line=17]"@
+`Arihiko does not answer.@
+`His fingers twitch a little. I'll give him this: it looks like he really went down.
+\
+ld c,"tachi/aki_t13a",crossfade,400
+`"Brother...@ Do you think Inui might actually be out cold?"@
+`"...Yeah.@ I was just starting to think the same thing."@
+`"......................................"@
+`"......................................"@
+`We stare silently at each other.@
+`...Neither of us says a word. We've both come to the same conclusion.
+\
+play "*14"
+ld c,"tachi/aki_t04a",crossfade,400
+`"W-well, I should be getting back.@ You two ought to return to your classroom soon as well."@
+cl a,crossfade,400
+`Akiha beats a hasty retreat. No, she flat-out flees.@
+`"...She managed to leave me holding the bag without saying a word about it..."@
+`That leaves me only one possible course of action.
+\
+`"Oh, taking a nap, Arihiko?@ That's fine! I'll let the nurse know later. You sleep as long as you like!"@
+`I say it loud enough for the people walking by to hear. Then I do exactly what Akiha did and make myself scarce.@
+`Forgive me, Arihiko.@
+`I'll at least tell the nurse there's an Inui out cold in the courtyard. Promise.
+\
+bg #000000,lcartain,1500
+playstop
+!w1000

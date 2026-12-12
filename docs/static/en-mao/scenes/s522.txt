@@ -1,0 +1,51 @@
+monocro off
+wavestop
+bg "bg/bg_24a",notrans,0
+br
+`[line=4]My feet keep going anyway.@
+br
+`The awful shriek of brakes.@
+`The dump truck skids down the road.@
+`And in its path[line=3]@
+`a little kitten, frozen where it stands.
+\
+bg #000000,lcartain,400
+`"[line=6]!"@
+br
+`I run straight through, as hard as I can.@
+`I scoop up the kitten. The truck's right there. An instant before it hits us[line=3]
+br
+bg "bg/ima_05",lcartain,400
+`I push off from the asphalt with everything I've got.
+\
+`One clean spring. Honestly, it was a jump to be proud of.@
+`Kitten in my arms, I dive for the side of the road like I'm scoring a try.@
+wave se_13
+quakey 4,375
+`My whole field of vision starts wobbling.@
+`...Turns out you don't need to give absolutely everything your all.@
+`A jump to be proud of, sure. It carried me all the way into a concrete-block wall.@
+`Headfirst. I didn't even break the fall.
+\
+bg #ffffff,notrans,0
+bg "bg/ima_05",crossfade,400
+bg #000000,notrans,0
+bg "bg/ima_05",crossfade,400
+bg #ffffff,crossfade,1500
+`"Shiki! What were you thinking...?"@
+`Arcueid sounds angry. Or scared. Both, maybe.@
+`And my mind starts to go, just as hard and fast.@
+`Blood, sliding down my forehead.@
+`"................................"@
+`This'll take a few stitches, I think, quite calmly. And that's where the curtain comes down.
+\
+br
+br
+br
+br
+br
+`Oh, yes. One more thing.@
+`Of course, I couldn't break my fall. I was still holding the kitten[line=4]
+\
+bg #000000,crossfade,1500
+!w2000

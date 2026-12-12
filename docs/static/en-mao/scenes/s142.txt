@@ -1,0 +1,91 @@
+playstop
+monocro off
+wavestop
+bg "bg/bg_33c",crossfade,1500
+play "*12"
+`After dinner.@
+`I got out of the bath and stuck my head into the sitting room. Akiha and the others were still there.@
+`"[line=5]Huh. They're still here."@
+`I opened the door and stepped into the room.
+\
+bg #000000,lcartain,800
+bg "bg/bg_34b",lcartain,800
+ld l,"tachi/aki_t24",notrans,0
+`"Wh[line=8]What...!?"@
+ld c,"tachi/his_t25",notrans,0
+`"M-Master Shiki[line=8]!"@
+ld r,"tachi/koha_t09",notrans,0
+`"[line=13]"@
+`...?@ The three of them went quite still. Had I interrupted some private conversation?
+\
+cl a,crossfade,400
+`"Oh, tea's still going?@ Nice to see you all getting along, but it's almost ten.@ Aren't you going to be late for bedtime if you don't get back to your rooms?"@
+`I offered that warning while rubbing my hair dry with a towel.@
+`You weren't supposed to come out of your room after ten. If they meant to keep to that, they'd better get back soon.
+\
+ld c,"tachi/aki_t15b",crossfade,400
+`"Wh[line=8]Wh-wh-wh-what..."@
+`Akiha's shoulders trembled.@
+`"Wh-wh-wh-what?@ What's wrong, Akiha? Did you eat curry bread so spicy it numbed your tongue?"@
+`I looked over at Hisui and Kohaku. Well?@
+cl a,crossfade,400
+`[line=4]And then.@
+ld l,"tachi/his_t21",crossfade,400
+`"................................"@
+ld r,"tachi/koha_t09",crossfade,400
+`"[line=8]"@
+`They both looked somewhere far away, as if they'd agreed to do it.
+\
+cl a,crossfade,400
+`"Hm. Sounds like I wasn't supposed to hear whatever you were talking about.@ ...You've been acting like you're hiding something all day. You three aren't up to something, are you?"@
+`I gave Akiha, the likeliest ringleader, a long look.@
+ld c,"tachi/aki_t15b",crossfade,400
+`"N-no. More importantly, right now... Brother."@
+`Akiha forced the words out in fragments.@
+`...The scary part was, she hadn't actually said they weren't plotting something.
+\
+`"Hold on.@ What do you mean, 'more importantly'? You really were scheming something!"@
+ld c,"tachi/aki_t25",crossfade,400
+`"We were not...!@ What I'm trying to say, Brother, is...do you realize you haven't got a shirt on!?"@
+`That came out with enough feeling for all three of them.
+\
+cl a,crossfade,400
+`"[line=6]What?"@
+`At last, I realized.@
+`...Right. I'd meant to put my shirt on in my room. I'd left the changing room in just my pants.@
+`"[line=8]"@
+`I felt a little embarrassed.@
+`Last time I'd walked around in pajamas, she'd just called me a slob. Now she looked so embarrassed saying it that I started to feel embarrassed myself.
+\
+`"Come on. You have to tell me something like that sooner, Akiha."@
+ld c,"tachi/aki_t24",crossfade,400
+`"Ah[line=3]yes. I'm sorry I didn't tell you sooner, Brother."@
+`Still too bewildered to recover, Akiha answered meekly.@
+`"That's all I ask.@ Now, all three of you, back to your rooms."@
+bg #000000,lcartain,400
+playstop
+`Speaking with as much composure as I could muster, I gently closed the door.@
+`My bare feet padded into the lobby.
+\
+bg "bg/bg_33c",lcartain,800
+`"[line=8]Yikes. Messed that up."@
+`Once in the lobby, I hurriedly retrieved the shirt I had left draped over the stairs.@
+`...I'd really gotten away with one there.@
+`No idea what had come over Akiha, but normally I'd have gotten the full hour-long lecture for that.
+\
+`"[line=4]Wait a minute.@ Why was I the one apologizing!?"@
+`Akiha's voice rang out from the sitting room.@
+`"Ah. Crap."@
+`Water still dripping from my hair, I raced for the stairs.@
+bg #000000,lcartain,400
+`Akiha appeared behind me.@
+`"Brother, we need to talk!@ Come back here!"@
+`Her voice rang through the lobby, along with her pounding feet.
+\
+`But I was already at the top of the stairs.@ Even Akiha couldn't catch me if I made a run for my room now.@
+`"I refuse.@ It's nighttime. If I remember tomorrow, I'll listen then."@
+`I hurled that parting shot from the second floor and ran.@
+`"Ah...!@ I'll remember, all right. You'd better be ready!"@
+`Sighing at Akiha's voice ringing up from the lobby, I made for my room.
+\
+!w4000

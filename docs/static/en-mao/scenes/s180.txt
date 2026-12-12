@@ -1,0 +1,7 @@
+monocro off
+wavestop
+bg "bg/ima_05",crossfade,1500
+`Almost noon.@
+`After this, I would—
+br
+!w1000

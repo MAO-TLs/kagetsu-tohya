@@ -1,0 +1,35 @@
+monocro off
+wavestop
+bg "bg/bg_40a",notrans,0
+play "*14"
+`Maybe I'd see what Akiha was up to.@
+`If she had nothing to do, we could pick up that game from the other day. Besides, it was about time I had it out with her over the ban on part-time work.
+\
+`"Still, there's something about Akiha's room that puts me on edge..."@
+`Game or argument, I'd never once won anything in that room.@
+`"...Come to think of it, whenever we have a talk in there, I'm the one who ends up sorry[line=3]"@
+`That was how it felt, but I couldn't bring any of it to mind now.@
+`So I still couldn't remember anything from before today.
+\
+bg #000000,lcartain,800
+bg "bg/bg_46a",lcartain,800
+wave se_04
+`"Akiha."@
+`Knock, knock. I rapped on the door.@
+`"Akiha?@ It's me. Are you there?"@
+wave se_04
+`Another knock.@
+`Still no answer. I couldn't sense anybody on the other side.@
+`"Huh.@ Maybe she went to one of her lessons."@
+`Or maybe she was somewhere else in the mansion, reading.@
+`Either way, one thing was certain: no one was in Akiha's room.
+\
+`"[line=8]"@
+`So... no one was inside.@
+`".........Chaaaaance."@
+`A wicked revelation flashed through my mind.@
+`Akiha was gone. The victory was mine.@
+`I'd been back at the mansion all this time, and I still didn't know the full extent of what lay inside Akiha's room.@
+`Was I about to solve that mystery at last!?
+\
+playstop

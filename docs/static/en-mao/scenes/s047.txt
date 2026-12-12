@@ -1,0 +1,89 @@
+monocro off
+wavestop
+bg "bg/bg_06a",notrans,0
+play "*4"
+`...Why not? I was in no hurry. There were worse ways to spend the afternoon than lazing in the sun.@
+`I'd call it the Sunbathing Club. Beats the Go-Straight-Home Club.
+\
+bg #000000,crossfade,1500
+!w1000
+bg "bg/bg_06b",crossfade,1500
+`Sunbathing session: over.@
+`The red sun dropped toward the horizon as if it meant to set the town in the distance on fire.@
+`"[line=3]Right. Time to head home."@
+`I picked up my bag and left the classroom.@
+`...@Come to think of it, if this was how easy my life was, no wonder I couldn't remember yesterday.
+\
+bg #000000,lcartain,800
+play "*14"
+bg "bg/bg_01b",lcartain,800
+bg #000000,lcartain,800
+bg "bg/bg_23b",lcartain,800
+`Just beyond the intersection at the center of town, I ran straight into Arihiko.@
+ld c,"tachi/ari_t04",crossfade,400
+`"Huh?@ What are you doing here?"@
+`"That's the first thing you say when you see me, Arihiko?"@
+`I glared at him.@
+`But Arihiko seemed to have suspicions of his own. He glared back, studying me.
+\
+`"...What's with you?@ You look like you've got something to say, Arihiko."@
+`"........................"@
+`Arihiko studied me for a long moment. Then, very deliberately—@
+br
+`"Hup."@
+br
+bg #000000,tcartain,400
+`He grabbed me by the cheek, then—as if that weren't enough—took off at a dead sprint without letting go.
+\
+`"[line=9]!!!!!!!!"@
+`Ow ow ow ow ow ow ow!
+\
+bg "bg/bg_23b",lcartain,400
+`"Wh-what're you doin' all of a thudden...!?"@
+ld c,"tachi/ari_t03",crossfade,400
+ld c,"tachi/ari_t05",crossfade,400
+`"[line=3]Hm. Confirmed genuine.@ Yeah, no fox or tanuki spirit would pull a trick in the middle of town!"@
+`Apparently that settled it. Arihiko shook his hand up and down, delighted.@ With my cheek still in it, of course.@
+`"Y-yoo[line=2]!"@
+wave se_19
+ld c,"tachi/ari_t08",notrans,0
+quakey 4,375
+cl a,crossfade,1500
+`A lightning-fast straight right.@
+`The idiot went down with a dying cry of "Gwaaah!"@
+`No experience points, no money. As monsters went, he was more trouble than he was worth.
+\
+bg #000000,tshutter,1500
+bg "bg/bg_23b",tshutter,1500
+`"Now.@ What exactly was that supposed to be?"@
+ld c,"tachi/ari_t01",crossfade,400
+`"Oh, nothing. I thought maybe a tanuki in town had played a trick on me. That's all."@
+`"Why the hell are tanuki involved?@ Just tell me why you had to stretch my cheek all over the place."@
+ld c,"tachi/ari_t04",crossfade,400
+`"Well, I saw you near the main avenue a little while ago.@ You were standing off in the shadows where nobody would notice, so I called out to you.@ You said you were looking for someone and told me not to worry about it."@
+`"Near the main avenue...? I just came from school."
+\
+`"I can tell that just by looking at you.@ Besides, I took the shortest route here. There's no way you could've passed me.@
+`So I figured either the Tohno I saw back there or the one standing here now had to be some shape-shifting beast."@
+`"...Arihiko.@ It never occurred to you that the person in town might simply look like me?"@
+`"Yeah, actually, I did. But things have been a little weird lately.@ The occult—you know?@ I keep running into things that don't leave me much choice but to believe in it."@
+`Arihiko scratched his head.@ Sounded like he had plenty going on himself.
+\
+`"Well, I guess everyone has a double somewhere.@ Oh, did I ever tell you about this guy who used to roam the streets at night? He gave off the same kind of vibe as you."@
+`"[line=3]No.@ You've never told me that."@
+`"Huh.@ It was so long ago, I forgot.@ That guy just had the same dangerous vibe as you. The one I saw today, though? He was your spitting image.@ ...Actually, he looked more like you did as a kid."@
+`Arihiko muttered to himself.@
+`...Looking closer, I noticed the plastic bag in his hand was stuffed to bursting with carrots.
+\
+`"Arihiko.@ Are you making carrot cake?"@
+`"Don't be stupid. I'm eating these raw."@
+`"[line=13]"@
+`Well, I wasn't about to tell another man what he could and couldn't like. I let it go.@
+ld c,"tachi/ari_t01",crossfade,400
+`"See you. Come by the house sometime.@ My sister's been wanting to see you."@
+cl a,lshutter,400
+`I watched my idiot friend walk away, seeming to melt into the sunset, then headed home myself.
+\
+bg #000000,lcartain,1500
+playstop
+!w1000

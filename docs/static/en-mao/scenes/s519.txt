@@ -1,0 +1,356 @@
+monocro off
+wavestop
+bg #ffffff,crossfade,1500
+bg "bg/bg_40a",crossfade,1500
+play "*13"
+`I open my eyes a crack. Morning already.@
+`Mmm. I put both hands out in front of me and yawn.@
+`I rub the back of one hand over my mouth and whiskers. Right, then. Out of bed in one jump.@
+br
+`Tap. Right on the carpet.@
+br
+`Wow, look at me move!@ I've never felt this light first thing in the morning, I think, giving my tail a swish.
+\
+`[line=9]?@
+br
+`Huh?@ Why is the bed so big?@
+`Come to think of it, the floor goes on forever too. Did the room get bigger?@
+`"Meow?"@
+`I@ meant to say 'Huh?'@
+`"Meow meow?"@
+`'What's going on?'@ I said. I said it quite clearly.@
+`"Meow meow meow meow meow!?"@
+`'What the hell is happening!?'@ That's what I'm saying!
+\
+`"Hssssssssssss!"@
+`The hair on my back stands up. I make myself look as threatening as I can.@
+`...Well, I know exactly what's happened. I just refuse to believe it, so I tear around the room.@
+`A cat!?@
+`Is it some kind of cat curse, meow!?@
+`Did I do this to myself by going to sleep in the costume last night, meooooow!?
+\
+`"Meeeeooooow!"@
+`I race around and around the room.@
+`I go round enough times I could turn into butter. Then I give up and flop onto the carpet.@
+`Flop.
+\
+`"[line=9]"@
+`Right. Let's think about this calmly.@
+`Shiki Tohno has become a cat.@
+`That's it. The end.@
+`"Hssssssss!"@
+`What kind of explanation is that!?@ I lie there on my side and stick all four feet straight out.@
+`...Wow. Can't get any more cat than that.
+\
+wave se_04
+`[line=3]!@
+`Right. It's almost time for Hisui to come in.@
+`No real reason to hide. Still, this could get pretty awkward, so I scoot under the bed.
+\
+ld c,"tachi/his_t16",crossfade,400
+`"Excuse me."@
+ld c,"tachi/his_t01",crossfade,400
+`"Master Shiki, it is time to wake[line=3]"@
+`Hisui stops mid-sentence.@
+`Of course she does. I'm not in bed and the room looks empty.
+\
+ld c,"tachi/his_t07",crossfade,400
+`"Master Shiki...?@ Are you hiding somewhere?"@
+`Hisui's worried enough to check the corners, the curtains, everywhere.@
+`Shiki Tohno is not in any of those places, of course.@
+`...I feel bad watching her look, so I walk out and stand in front of her.@
+`"Meow."@
+`Pat, pat. I tap her foot.@
+ld c,"tachi/his_t23",crossfade,400
+`"What...?"@
+`Startled, Hisui looks down.@
+`I look up. Mrrrow. Our eyes meet.
+\
+ld c,"tachi/his_t01",crossfade,400
+`"[line=9]"@
+`Hisui looks quietly at this cat she's never seen before,
+ld c,"tachi/his_t16",crossfade,400
+`Then, for some reason, she bows.@
+ld c,"tachi/his_t19",crossfade,400
+`"Hello.@ Are you a friend of the cat in the courtyard?"@
+`"Meow.@ Meow meow meow."@
+`No.@ But my identity must remain a secret.@
+`That's what I try to tell her, anyway. She smiles softly, like she knew it all along.
+\
+ld c,"tachi/his_t23",crossfade,400
+`"Have you been in here the whole time, Mr.@ Cat?"@
+`"........."@
+`I nod.@
+`"Then, do you know where the person who slept in here went?@ He has hair that sticks up like yours, and he wears glasses."@
+`Hisui looks at my glasses, still lying beside the bed.@
+ld c,"tachi/his_t01",crossfade,400
+`"I stand corrected. He isn't wearing his glasses.@ Our only clue is the hair. Just like yours, Mr. Cat."@
+`"........................"
+\
+`Hmm. How do I put this?@
+`'I'm right here' would only make things worse. I don't think she'd get it in the first place.@
+`Better make it look like I went out the window. That ought to put her mind at ease.
+\
+`"..........................."@
+`Only@ Hisui's suddenly looking very hard at me.@
+`"?"@
+`I tilt my head.@
+`"...You look a little like Master Shiki, Mr. Cat..."@
+`That's what she mutters. And then,@
+`"...I wonder whether you are male or female."@
+`she goes and picks me right up.
+\
+cl a,crossfade,400
+playstop
+`"[line=8]!"@
+`Meeeeow!@ I thrash, but in a cat's body I am helpless.@
+`"Please excuse me."@
+`Excuse me, she says, and then very rudely grabs my hind legs to take a closer look.
+\
+ld c,"tachi/his_t19",crossfade,400
+`"You are a boy.@ You truly do resemble Master Shiki."@
+`Hisui smiles happily.@
+cl a,crossfade,400
+`"Me... me[line=4]"@
+`Hi... Hi[line=3]
+`"Meow meow meow meow[line=5]!"@
+`Hisui, you idiot[line=8]!
+\
+bg #000000,lcartain,400
+!w1000
+play "*14"
+bg "bg/bg_46a",lcartain,400
+`I race down the hall at full speed before skidding to a halt.@
+`...Ugh. I know she didn't mean anything by it. Still. What an ordeal.@
+`I'll get you for that, meow, I think, tail up. And then I look around.@
+br
+`Oh.@ Akiha's door.@
+br
+`And it's open a crack.@
+`"........................"@
+`Inspiration strikes.
+\
+`Sure, I could spend my time working out why I'm a cat and how to fix it. But what about the perks of being a cat?@
+`For instance, I could find out what Akiha gets up to when nobody's watching.
+\
+`"Meow.@ Meow meow meow."@
+`Heh.@ Heh heh heh heh.@
+`I push it a little farther open with my head.@
+`Then I slip into Akiha's room.
+\
+bg #000000,lcartain,800
+bg "bg/bg_36a",lcartain,800
+ld c,"tachi/aki_t13b",crossfade,400
+`"........................"@
+cl a,crossfade,400
+`Akiha is studying at her desk.@
+`Notebook open, reference book out, face as serious as can be. Her pencil is flying.@
+`"...Meow."@
+`Meh. Boring, meow.@
+`My little sister or not, what fun is she if she never lets her guard down?
+\
+ld c,"tachi/aki_t16b",crossfade,400
+`"................................"@
+cl a,crossfade,400
+`Must be a hard problem. She looks away every so often, then puts her pencil to work again.@
+`"............Meow."@
+`...What kind of problem is she solving?@
+`Now I'm curious. I slip round behind her and look down at the open notebook.
+\
+`At the top of the page[line=3]
+br
+`"The sun sinks.@ In my ears, nothing but the waves."
+br
+`What on earth is she scribbling?@
+`"...?"@
+`Japanese lit?@ I tilt my head and read on.
+\
+bg #000000,crossfade,1500
+play "*04"
+bg "bg/ima_15",crossfade,1500
+`[line=3]And then, upon the shore at sunset, Brother gently placed his hand upon my shoulder.@
+`"Silly Akiha.@ You are the only one who matters to me."@
+`Eyes drawing closer and closer.@
+`But I slip free of his hand.@
+`"[line=3]That is a lie.@ You have Arcueid, don't you? She is beautiful.@ And her body is...@ well... extremely attractive."@
+`"Silly Akiha.@ All that is just fat.@ She cannot compare to your long black hair and modest chest."@
+`Brother's five fingers close around me as I try to pull away.@
+`And without another word, the two of us slowly[line=3]
+\
+bg #000000,crossfade,1500
+play "*14"
+bg "bg/bg_36a",crossfade,1500
+`"Oh, as if!@ Ha ha. What am I doing?"@
+`Maybe she's embarrassed by her own writing.@ Akiha Tohno goes at the page like she's trying to erase the whole thing at once.@
+`"...Seriously.@ We're under one roof at last, and here I am writing this. Doesn't exactly bode well for my chances, does it[line=3]"@
+ld c,"tachi/aki_t19b",crossfade,400
+`Oh.@ She's looking right at me.
+\
+playstop
+play "*15"
+ld c,"tachi/aki_t11b",crossfade,400
+`Shoulders trembling, Akiha glares at me.@
+`"You saw it, didn't you?"@
+`"Meow...!"@
+`No, no, saw nothing. I shake my head for all I'm worth.@
+`Akiha's not hearing any of it.@
+`"[line=3]So you did see.@ What a nuisance. Why are cats always so rude?"@
+`She starts collecting things with points. A box cutter, a fountain pen...
+\
+ld c,"tachi/aki_t04b",crossfade,400
+`"And that hair sticking up. You remind me of Brother.@ Maybe he finally got so lazy he turned into a cat."@
+`She laughs softly, gathering her ammunition all the while. ...@She means it as a joke. That's what makes it so terrifying that she's right.@
+`"[line=3]Oh, don't be scared.@ There isn't a girl in the world who doesn't like cats, is there?"@
+`She smiles and creeps closer.@
+`This is bad.@
+`She means it. I back away without taking my eyes off her, then make a dash for the door!
+\
+bg #000000,lcartain,400
+`"You are not getting away[line=3]!"@
+wave se_14
+bg "bg/ima_14",notrans,0
+bg #000000,crossfade,400
+`Thunk. A box cutter in the carpet. Right where I was a second ago.@
+`"Meow, meow meow meow meow...!"@
+`"Hmph. You're wrong if you think every girl my age likes cats...!@ Come back here, you little sneak. I'll teach you to spy on me, and you'll never come near this house again!"@
+wave se_23
+bg "bg/ima_14",crossfade,%smooth
+wave se_15
+wait 100
+bg "bg/ima_25a",crossfade,%smooth
+wave se_14
+wait 100
+bg "bg/ima_24",crossfade,%smooth
+`Thwip thwip thwip thwip!@
+`Box cutters and fountain pens. She's got a whole machine gun's worth of them!
+\
+`"Meeeeooooow!"@
+`I kick off the carpet with my back feet and throw myself through the gap in the door!@
+bg "bg/bg_46a",lcartain,400
+`"Tch. Insolent little[line=3]!"@
+`Stomp, stomp, stomp. Here comes my demon sister.@
+`"Meow!"@
+`I tear down the hall at full speed, meow!
+\
+playstop
+bg #000000,lcartain,400
+!w1000
+play "*14"
+bg "bg/bg_33a",lcartain,1500
+`"Hff, hff, hff...!"@
+`I make it to the lobby, gulping down air.@
+`...Ugh. That was horrible.@
+`She chased me into the attic, for God's sake. I've got nothing left after shaking her.@
+`"...Hff... hff..."@
+`I plop down on the carpet.@
+`All I want to do is curl up into a little bun and stay right here.
+\
+ld c,"tachi/koha_t03b",crossfade,400
+`"Oh?@ Another new cat."@
+`"Meow...!?"@
+`Oh no. There's still a third person in this house, and she's the worst of the lot...!@
+`"Meeeeow!"@
+`I use what little strength I've got left to run.@
+`"There!@ Got you!"@
+`And she catches me, just like that.@
+ld c,"tachi/koha_t15",crossfade,400
+`"Oh, running the moment you see my face? What a shy little thing.@ A cat like you is coming straight to my room."@
+cl a,crossfade,400
+`Meow-what!?
+\
+bg #000000,lcartain,1500
+!w1000
+bg "bg/bg_39b",lcartain,1500
+ld c,"tachi/koha_t12",crossfade,400
+`"Hee hee. How about right here?"@
+`Still holding me securely, Kohaku begins scratching beneath my chin.@
+`"[line=8]"@
+ld c,"tachi/koha_t16",crossfade,400
+`"Oh?@ Does that not feel nice?"@
+`"[line=8]"@
+`Hmph. I refuse to give her the satisfaction.@ Everyone I meet thinks my being a cat gives them permission to do whatever they like. Very well[line=3]I will play the most stubbornly unlovable cat she has ever seen!
+\
+ld c,"tachi/koha_t12",crossfade,400
+`"Hmm. Then let us try over here."@
+`Kohaku's hand travels from beneath my chin to the back of my neck.@
+`She starts scratching me at the base of the neck.@
+`...Hmph. As if that would... would... Huh...? This feels... really...
+ld c,"tachi/koha_t03b",crossfade,400
+`"I knew it.@ Cats love being touched in places they cannot scratch for themselves."@
+`Her fingers continue to stroke me.@
+`No, um[line=3]that feels incredible, but ah, touching me all the way there is a little[line=3]
+\
+`"[line=5]Mrrrow!"@
+`I flail all four limbs in the fiercest resistance I can muster.@
+ld c,"tachi/koha_t15",crossfade,400
+`"Oh, does it feel that good?@ Then I will give you the full treatment!"@
+cl a,crossfade,400
+`Having reached a spectacular misunderstanding, Kohaku redoubles her efforts.@
+`The back of my neck, down my spine, and then[line=3]for the finishing blow[line=3]every inch around the base of my tail!
+\
+`"Oh.@ You are a boy.@ While we are at it, I may as well give you a bath."@
+`Kohaku scoops up the struggling cat and carries him toward the bath.@
+`"Have you had a bath before, little cat?@ You may not like it the first time, but it feels wonderful once you get used to it.@ Do not worry. I will wash every last inch of you!"@
+`"Mrrrroooooow!"@
+`Stoooop! I'll never be able to get married now, meooooow...!!
+\
+bg #000000,crossfade,1500
+!w3000
+play "*4"
+bg "bg/bg_54a",crossfade,1500
+`"................................"@
+`...Ugh. That was horrible.@
+`I put on a cat costume on a whim and turned into a cat. Isn't that bad enough? Why does every person I meet have to make it worse?@
+`No wonder cats hate people, meow. Thus do I philosophize, trudging through the woods.@
+`There's only one place for me to go. The annex, sanctuary of Shiki Tohno's soul.@
+`Nobody there to do me any harm, for one thing.
+\
+bg #000000,lcartain,1500
+!w1000
+bg "bg/bg_44a",lcartain,1500
+`"Meow."@
+`Arrived.@
+`Seen from a cat's perspective, even the annex looks remarkably large.@
+`"...?"@
+`...Huh?@ How come that one bit of wall is a completely different color?@
+`"Meow?"@
+`I go up to it and put a paw on it. Clunk. The wall slides aside.@
+`[line=3]Whoa. Hidden treasure!@
+`Not much I can do about it. Being a cat and all.
+\
+bg #000000,lcartain,800
+`"...Meow."@
+`Hmph. I leave the hidden shelf alone and go round to the veranda.@
+`...A hidden shelf right down by the ground, though.@
+`I could've gone my whole life without finding it if I hadn't turned into a cat...
+\
+bg "bg/ima_05",crossfade,1500
+`And so I stretch out on the veranda.@
+`Curled up in the sun like this, I have to admit there's something to being a cat.@
+br
+`"...............Mrrrow."@
+br
+`Oh, this feels wonderful.@
+`Maybe the bath Kohaku gave me has something to do with it. Lying here like this, I can barely keep my eyes open.@
+`Zzz... zzz...@
+`Oh, forget it. I'm going to sleep.@
+`I'll figure it all out when I wake up!
+\
+bg #000000,crossfade,1500
+playstop
+!w2000
+bg "bg/bg_40d",crossfade,1500
+`"[line=10]"@
+`I sit up in bed.@
+`I look around, slowly. Definitely my own room.@
+`Human, of course.@ Not a millimeter of cat. Nothing that ridiculous.@
+`"[line=4]So it was a dream after all."@
+`Well, it made a change.@
+`"Good night, then."@
+`I fall back onto the bed and close my eyes.
+\
+bg #000000,crossfade,1500
+`[line=3]Now then.@
+`At least that ought to be the end of the cat curse[line=3]
+\
+!w1000

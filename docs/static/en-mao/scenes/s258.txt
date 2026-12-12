@@ -1,0 +1,30 @@
+playstop
+monocro off
+wavestop
+bg "bg/bg_40d",notrans,0
+br
+`[line=4]Hisui and Kohaku?@
+br
+`"...That's sick."@
+`I give myself a headache just thinking how far down the rabbit hole I've gone.@
+`Hisui isn't the sort to come here of her own accord. And Kohaku isn't the sort to come here with Hisui.@
+`...They seem so close. They're not.@
+`They're twins.@ Each is practically the other's other half. How am I supposed to know what either of them feels about that?
+\
+`"...But maybe..."@
+`Perhaps something like that really could happen.@
+`Say there was nobody left in the world but the three of us. Whatever kept them from going that far might break.@
+`"...Well, that would be..."@
+`A world with nobody in it but us. Now that would be a dream that suited me a little too well.
+\
+bg #000000,crossfade,1500
+br
+br
+br
+br
+br
+`I close my eyes.@
+`...My sleep is deeper than usual.@
+`And there, Shiki Tohno dreams a dream that can't happen[line=3]
+\
+!w2000

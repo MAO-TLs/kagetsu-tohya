@@ -1,0 +1,47 @@
+monocro off
+wavestop
+playstop
+wave se_10
+wave se_14
+wave se_23
+bg #ffffff,crossfade,%smooth
+wait 100
+bg #000000,crossfade,%smooth
+wait 100
+bg #ffffff,crossfade,%smooth
+wait 100
+bg #000000,crossfade,%smooth
+`"How's thaaaaat!?"@
+`Out came my last answer, like a finishing move.@
+`Not-Kohaku spun in circles, eyes going round and round.@
+`"Ughhh. You got me."@
+ld c,"tachi/koha_nt01",lscroll,400
+`Round and round and round. Pop! Not-Kohaku switched to flight mode.@
+`"Victory is yours this time, Shiki.@ Until next week—TIIIIIME SHOCK!"
+\
+cl a,bscroll,400
+bg #ffffff,crossfade,1500
+play "*13"
+bg "bg/bg_41",crossfade,1500
+`"Ah. Everything's back to normal."@
+`Right. I'd forget all about the last few minutes and get on with looking around.
+\
+bg #000000,tshutter,1500
+!w1000
+bg "bg/bg_41",tshutter,1500
+`...I searched until dinnertime. Nothing in the journals caught my eye.@
+`All I did find was this:
+`"This is an awfully tiny jewelry box."@
+`A box that fit in my palm. I'd found it up above the ceiling.@
+`"And it isn't even locked."@
+`Without hesitation, I opened the box.@
+`Inside was a single weathered key.@
+`"................................"@
+`It wasn't what I'd come looking for, but I'd be damned if I let half a day's work go to waste.
+\
+`"...Well, it might come in handy for something."@
+`I slipped the old key into my pocket and called off the search.
+\
+bg #000000,crossfade,1500
+playstop
+!w1000

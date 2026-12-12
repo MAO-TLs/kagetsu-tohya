@@ -1,0 +1,72 @@
+monocro off
+wavestop
+bg "bg/bg_40d",notrans,0
+play "*5"
+br
+br
+br
+br
+br
+br
+`[line=4]A few things didn't add up.
+\
+br
+br
+br
+br
+`Yesterday, which I couldn't remember.@
+`Actions I had no memory of.@
+`Somehow life went on around those gaps, and nobody but me thought to question it.
+\
+`The killer who had appeared in town.@
+`He was only a rumor. He didn't feel real at all.@
+`He was Shiki Tohno's nightmare.@
+`A bad dream I'd been afraid of somewhere deep down, telling myself over and over: Don't look. Don't look.@
+`Then[line=4]what was this place?@
+`If a nightmare could take shape and walk into this world, it couldn't be the real one.@
+`Only in a dream could a dream take shape.
+\
+`A bad DREAM.@
+`A BAD dream.@
+`A bad dream, a stain on this perfect dream.@
+br
+`[line=4]Of course. He'd said so himself.@
+br
+`Host or guest, once you'd been drawn here, you'd have bad dreams.
+\
+playstop
+`"[line=4]I... remember now."@
+`Yes. I remembered!@
+`Why had I forgotten?@ Why did I always forget?@
+`This is a dream.@
+`A dream I'm having.@
+`I'd probably realized it as soon as the days started repeating.@
+br
+`"[line=4]But why?"@
+`Why did I keep having this dream? I couldn't understand it.@
+`Why, every morning, did I forget the truth I'd finally got hold of?
+\
+`[line=4]I heard a bell ring.@
+br
+`Because that girl was trying with everything she had to keep the world turning.
+\
+bg #000000,crossfade,400
+bg "bg/bg_40d",crossfade,400
+bg #000000,crossfade,1500
+`"[line=4]!"@
+`Drowsiness crashed over me.@
+`It wasn't even a matter of how sleepy I was. Click.@ Like somebody flicking Shiki Tohno's power switch with a finger. That easy. Nothing I could do to stop it.@
+`"[line=4]"@
+`And yet I wasn't afraid. There wasn't anything malicious about the way sleep took me.@
+`...I did not know why that girl was doing any of this.@
+`But I couldn't believe she was doing anything wrong.
+\
+`...Even so, the end was near.@
+`Tomorrow he might forget. All the same, Shiki Tohno had seen clearly how the trick worked.@
+`He'd lived through it now. No matter how completely he forgot, that couldn't be undone.@
+`...And so the end was near.@
+`The trick was full of holes.@
+`One little press of a button and he'd wake up from the dream[line=4]
+\
+playstop
+!w1000

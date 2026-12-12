@@ -1,0 +1,65 @@
+play "*14"
+bg "bg/bg_06a",notrans,0
+ld r,"tachi/tiel_t04",notrans,0
+`"The Expert course, correct?"@
+`Here's what you need to reach the third stage:@
+br
+`"1. Remember what you have forgotten."@
+`"2. Take an interest in 'The Killer' and 'The End of the World,' too."@
+`3. Go on a data with that cute upperclassman. (No arguments.)@
+`"4. When you think of a murder scene...?"@
+br
+`"That should cover it."
+\
+ld l,"tachi/neko_t01a",crossfade,400
+ld l,"tachi/neko_t01b",crossfade,400
+`"Ah-ha-ha-ha...!@ Professor Ciel, there's a typo on your blackboard, meow!"@
+`"What...?@ Oh. Aaaaaaah!@ There he goes, slipping in another typo like it's nothing."@
+`"Yep.@ It's funny, so let's leave it that way."@
+`"Agreed.@ Perhaps this will teach him a lesson."@
+`...Anyway, those are the key points. Yes, you, the monster cat.@ Any questions?"
+\
+ld l,"tachi/ark_t30",crossfade,400
+`"Mmm.@ I've been picking all sorts of things at night, but the options never change."@
+`"You're short on points.@ Once you've gone through the day a few more times, try picking one of the same options again.@
+`The night options change a lot, so they're a good way to tell how far you've gotten."
+\
+`"...Mrrr... So, number three. The part that says to date the cute, wonderful, undefeated heroine in pure white?"@
+`"It doesn't say a word of that. But yes, date the cute upperclassman.@ And see that date through to the end.@ You should get to see somebody else's nightmare."
+\
+ld l,"tachi/ark_t31a",crossfade,400
+`"Yeah, yeah, who cares about Professor Ciel's dark past?@ You get an extra Ten Nights story with me, so I'm the better deal, meow."@
+`"Ghk... I-I had an illustration just for me right up till near the end of development..."@
+ld l,"tachi/neko_t01b",crossfade,400
+`"And now all you get is two Dark Ciel sprites.@ I've got four of my own and three illustrations.@ Not even close, meow.@ Then again, we had two popularity polls to settle that. Maybe it's a little mean to compare us."@
+`"............@Take that. (Thk.)"@
+wave se_34
+bg "bg/ima_12",crossfade,%smooth
+wait 100
+bg "bg/bg_06a",crossfade,%smooth
+ld r,"tachi/tiel_t04",notrans,0
+br
+`"[line=3]And that concludes today's lesson!"@
+`"We will see you all in the next one!"
+\
+bg #000000,crossfade,1500
+playstop
+play "*6"
+bg "bg/bg_88",crossfade,800
+ld c,"tachi/osiete_b",tshutter,800
+!w1500
+playstop
+bg #000000,crossfade,800
+ld c,"tachi/ark_t30",lshutter,800
+`"...Oww. A Black Key in the back of the head really hurts, meow.@ Wait, when did it turn into my segment?"
+\
+`"Mrow. It takes strength of heart not to think too hard!@
+`Time for today's quick tip!@ Talk to Akiha or Kohaku at school and you'll get points for the Tohno family's ghost stories, meow. Then at night... heh, mnyanyanyanyaa.@ You'll have to play and see!"
+\
+ld l,"tachi/neko_t01a",crossfade,400
+ld r,"tachi/neko_t01b",crossfade,400
+!w1000
+wave se_33
+quakey 3,100
+bg #000000,bscroll,400
+!w1500

@@ -1,0 +1,46 @@
+monocro off
+wavestop
+bg "bg/bg_34a",crossfade,1500
+play "*13"
+`Tea after breakfast.@
+`On days off, the four of us would sit around here from eight to nine after breakfast.
+\
+`"...So that's why I don't much care to travel south.@ I don't have a single good memory of Okinawa."@
+ld c,"tachi/koha_t03b",crossfade,400
+`"Oh?@ Shiki, did your junior high take its class trip to Okinawa?"@
+`"Of course not. It wasn't that rich a school.@ We went to the usual place, Kyoto.@ Though I heard they changed it to Okuhida the year after."@
+ld c,"tachi/koha_t05b",crossfade,400
+`"From Kyoto to Okuhida?@ I wonder what brought that on."@
+`Kohaku gave a sly little giggle.
+\
+cl a,crossfade,400
+ld c,"tachi/aki_t01b",crossfade,400
+`"Inui told me about that.@ Apparently two boys, Students A and B, snuck out of the hotel in the middle of the night and damaged a cultural artifact. And now that school isn't welcome in Kyoto anymore."@
+`"[line=4]Pff!"@
+`Close.@ I'd nearly spat out my plum-kelp tea.
+\
+`"R-really?@ That's the first I've heard of it."@
+ld c,"tachi/aki_t18b",crossfade,400
+`"Oh, then maybe you haven't heard this part.@ Student B broke an arm off a Buddhist statue by accident. Student A took one look, said, 'Let's take it apart,' and did just that.@ Then he dumped the pieces in a basket of wooden swords. I couldn't say if he was hiding the evidence or just fooling around."@
+`"...I see.@ Maybe the guy was having a bad day."@
+cl a,crossfade,400
+`I figured I'd try to put in a good word for him. Casually.@
+`Incidentally, even Arihiko doesn't know I went back the next day and pretended to buy a wooden sword. I got that arm for 513 yen.
+\
+ld l,"tachi/koha_t02b",crossfade,400
+`"Oh, that's awful.@ That boy is either going to grow into a real big shot or become a heartbreaker."@
+ld r,"tachi/aki_t04b",crossfade,400
+`"I agree.@ Student A is normally so quiet, yet for some reason he becomes remarkably devious whenever Student B is around.@
+`"[line=4]Unless, and I could be quite wrong, that's just what the boy's really like. What do you think, Brother?"@
+`Why did she have to make me squirm like this instead of just coming out with it?
+\
+`"Ah, no[line=4]I don't think that's necessarily true."@
+`I wished I could make myself smaller. I tried to sound casual anyway.@
+ld r,"tachi/aki_t08b",crossfade,400
+`"Is that so?@ If that is how another man sees it, Brother, then let us leave it at that."@
+cl a,crossfade,400
+`Akiha raised her teacup elegantly to her lips.@
+`The look on her face said, This morning goes to me.@ I couldn't say I liked it.
+\
+playstop
+bg #000000,crossfade,1500

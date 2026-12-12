@@ -1,0 +1,53 @@
+monocro off
+wavestop
+bg "bg/bg_69",notrans,0
+play "*14"
+bg "event/yume_e09a",crossfade,1500
+`"[line=8]Ah."@
+`I hear myself say it.@
+`It's me and Akiha in that faded picture. No mistaking us, even that young.@
+`...How many years ago was this taken?@
+`The courtyard, bathed in dappled sunlight.@
+`A boy and a girl who ran through it every day.@
+`Something we did back when we weren't anything special to each other. It was almost like casting a little spell.
+\
+`"[line=9]"@
+`Still. Kind of embarrassing.@
+`We were kids, sure, but I never imagined I'd kissed Akiha like that. Or that anyone had got it on camera.@
+`"[line=9]Still..."@
+`I get the feeling this is something I ought to hold on to.@
+`...I'd about die before I showed it to Akiha. It matters all the same.
+\
+bg "bg/bg_69",crossfade,1500
+`"Kohaku.@ This was the only thing inside, but..."@
+`I can't bring myself to add, "We didn't find it after all."@
+`I'm happy enough with this little surprise. But what Kohaku's been looking for[line=3]
+ld c,"tachi/koha_t03b",crossfade,400
+`"No, this was the right place after all.@ That's the photograph I was looking for."@
+`"[line=5]Huh?"@
+`"It's not the picture I had in mind, but one from back then really was still there.@ That's all I needed to know."@
+`Kohaku says this with her usual smile.
+\
+ld c,"tachi/koha_t15",crossfade,400
+`"Then it's yours, Shiki!@ It wouldn't do for me to keep it, and you'd be embarrassed to show Lady Akiha, wouldn't you?@ Please, hold on to it."@
+`"Oh...@ Sure, I'd like it. But are you sure, Kohaku?@ You've been looking all this time."@
+ld c,"tachi/koha_t03b",crossfade,400
+`"Yes.@ All I wanted to know was whether there was a photograph.@ It was like looking for a scene I'd only ever dreamed of. I don't think that gives me the right to keep it.@
+`It belongs with you, Shiki."
+\
+`"[line=3]I see.@ Then I'll gladly take it."@
+`"Yes.@ Well, I'd better go.@ It's nearly time to start dinner."@
+`"Okay.@ I'll look forward to it, like always."@
+ld c,"tachi/koha_t05b",crossfade,400
+`"Well, we do have something to celebrate. I'll make us a feast tonight."@
+cl a,lshutter,400
+`Kohaku hurries out of the room.@
+`Just me and a single photograph from when we were children.
+\
+`"But why was Kohaku looking for this...?"@
+`I don't suppose I'll ever find out.@
+`I tuck that bit of childhood into my pocket and leave the room.
+\
+bg #000000,lcartain,1500
+playstop
+!w1000

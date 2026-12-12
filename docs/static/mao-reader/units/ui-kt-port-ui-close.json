@@ -1,0 +1,1 @@
+{"schema":"mao-kagetsu-reader-unit/1","id":"ui-kt-port-ui-close","unit_id":"ui:kt:port:ui:/close","label":null,"display_label":"kt:port:ui:/close","kind":"ui","order":951,"line_count":1,"bound_count":1,"pending_count":0,"rows":[{"ordinal":23069,"ref":"kt:port:ui:/close","kind":"ui","japanese":"閉じる","mao_english":"Close","english_status":"bound"}]}

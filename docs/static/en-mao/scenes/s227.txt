@@ -1,0 +1,48 @@
+playstop
+monocro off
+wavestop
+bg #000000,tshutter,1500
+!w1000
+`All together now. Rock, paper, scissors[line=4]!w1000
+br
+`Shoot!@
+br
+play "*14"
+bg "bg/bg_06a",tshutter,1500
+`A whole forest of open palms shoots forward at once.@
+`I am the only one throwing scissors.@
+`"Huh?"@
+`I stare at my own two fingers. Somehow they're all it took to win.
+\
+`"What the hell? Tohno wins all by himself!?"@
+`"Well, that was quick.@ What was that, five seconds for the whole group?"@
+`"Well, there was your first mistake. Who lets rock-paper-scissors decide who gets time off?@ I said from the start, the boys get assigned shifts and the girls do as they please!"@
+`"Whoa! The only girl in our group and she just slips that in like it's nothing!"@
+`"Honestly.@ Why are all the girls in our class so violent?"@
+`"Cheapskate! Be a man. Give me a big smile and a cool 'I'll watch the shop all day!'@ How about that?"
+\
+`"................"@
+`Oh, look. They're at it again.@
+`Today the festival is open to the public, so students are generally tied up running their own class attractions.@
+`That said, cram all forty of us into the classroom and the customers can't get in. So half work behind the scenes, and half of those get time off.@
+`Once the festival committee members are excluded, each class is divided into six groups of six.@
+`Only one person in each group gets to pick when to take a break. And it sure didn't take long to pick ours.
+\
+`"All right, all right. What's done is done.@ So what are you going to do, Tohno?"@
+`"Let's see. I'll take the morning to look around.@ Things won't get busy until the afternoon, right?@ I'll come help then, so hold down the fort till I get back."@
+`"Listen to Mr. Selfless.@ If only a certain idiot girl were listening."@
+`"What!? I was planning the same thing!@ Hey, quit copying me, Tohno!"@
+`Grrr!@ That's Maishima Shoko, number nine on the class roll.@ They made her our group leader on the strength of exactly the sort of aggression you see here.
+\
+`"Anyway, I'm off to see what the other classes are doing.@ Might come straight back. Depends how I feel."@
+`"Yeah, go on.@ Stick around much longer and that idiot girl will bolt first."@
+`I nod in agreement and head for the hall.@
+`"Hey, wait, Tohno!@ If all you want to do is 'see what the other classes are doing,'@ trade with me!@ I've been living for today!"@
+`I give her a little wave over my shoulder. Too bad. Out I go.
+\
+bg #000000,lcartain,800
+playstop
+bg "bg/bg_10a",lcartain,800
+`[line=5]Now, then.@
+`And that's how I won a free morning. Now where do I go...?
+\

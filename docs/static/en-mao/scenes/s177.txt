@@ -1,0 +1,22 @@
+monocro off
+wavestop
+bg "bg/bg_90",notrans,0
+play "*14"
+`No. If anybody was to blame, it was Ciel.@
+`Put it to a vote and everybody would agree I was the victim here. Well, nearly everybody!
+\
+`"Excuse me! Could I have a moment?"@
+`I called over the server, who was looking helplessly toward the war in the kitchen.@
+`"Yes, what is it?"@
+`"Could I pay for the chicken curry and the basket?@ And when my friend gets back to the table, could you tell her I felt faint and went home?"@
+`"Very gooood."@
+`Good. Mission accomplished.@
+`I'd better make a run for it before she came back to the table.
+\
+bg #000000,lcartain,800
+bg "bg/bg_25a",lcartain,800
+`Sorry, everyone at Messian. I put my palms together in apology and got out of there.
+\
+bg #000000,lcartain,1500
+playstop
+!w2000

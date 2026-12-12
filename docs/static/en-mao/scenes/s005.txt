@@ -1,0 +1,137 @@
+playstop
+monocro off
+wavestop
+bg "bg/bg_33a",notrans,0
+`...Why not?@ It was a slight detour, but I had enough time to stop by and walk to school with her.@
+`If Akiha or Arihiko caught us together, that would probably be the opening bell. I'd worry about it then.
+\
+bg #000000,lcartain,800
+play "*14"
+bg "bg/bg_32a",lcartain,800
+`I left the mansion just ahead of Akiha.@
+ld c,"tachi/his_t01",crossfade,400
+`"Master Shiki, have you forgotten anything?"@
+`Hisui had come to see me off. That was an unusual question for her.@
+`"Forgotten anything...?@ No, I think I've got everything."@
+`I opened my bag and checked inside, just to be sure.@
+`Pens, my student ID, the notebooks I needed that day—and a knife slipped in among them. Just like me.
+\
+`"Looks like I have everything.@ I'm off, then.@ I might be home late, so don't worry if I am."@
+ld c,"tachi/his_t19",crossfade,400
+`"Yes, the school festival preparations.@ If you'll be staying overnight, I'd appreciate a call."@
+`"Okay.@ I'm off...!"@
+ld c,"tachi/his_t16",crossfade,400
+`Hisui saw me off with her usual courtesy. I turned and ran for the familiar road down the hill.
+\
+bg #000000,lcartain,1500
+!w1000
+bg "bg/bg_16c",lcartain,800
+`I reached Ciel's apartment with time to spare.@
+`"Ciel's probably just having breakfast."@
+bg #000000,tshutter,800
+wave se_04
+`Knock, knock.@
+`"Yes, who is it?"@
+`A cheerful, polite voice called back at once.@
+`"It's Tohno.@ Mind if I come in for a moment?"@
+`"Not at all.@ My hands are full, so just let yourself in."@
+`She must have been cooking; Ciel's voice came from the kitchen.@
+`"All right, coming in."
+\
+bg "bg/bg_18a",bshutter,800
+`Ciel was in the kitchen preparing breakfast.@
+`Apparently she'd been up late and slept in.
+\
+`The door slid open, and Ciel emerged.
+\
+bg "event/yume_e03",tshutter,1500
+`"Good morning, Tohno.@ I thought we'd be late together today, but look at you, up bright and early."@
+`"Huh?@ Oh, right. I woke up early for some reason. I've got time today."@
+`"Is that so?@ Amazing. I'm so sleepy I was just thinking I might skip school today."@
+`Ciel put a hand to her mouth and let out the cutest little yawn.
+\
+`...Ciel was still patrolling the city at night.@
+`Once vampires had tainted a city, it could take three months to a year to purify it. Apparently this whole city was Ciel's to look after, alone.
+\
+`"If you're that tired, why not get some rest?@ You're doing something that matters, unlike me. I think you can miss a little school without the heavens falling."@
+`"That was the plan, but I've decided to push a little longer.@ We have festival preparations, and seeing your face perked me right up.@ ...Yes: one Tohno gives me enough energy to run about five kilometers."@
+`Ciel smiled brightly enough to rival the morning sun.@
+`...Ugh. That was cheating this early in the morning.
+\
+bg "bg/bg_18a",lshutter,800
+`"...Well, if this face gives you energy, it's all yours.@ Just say the word and I'll come by as often as you want. Yes."@
+`I scratched my cheek and studied the ceiling.@ Looking her in the eye was out of the question.
+\
+`"Oh, but aren't you helping the student council?@ I heard they made you the festival committee chair. Is that true?"@
+ld c,"tachi/cel_t02",crossfade,400
+`"Right.@ I'm not really supposed to be on the council, but you have to be an officer to help with its festival event.@ They put me down as one whether I liked it or not."@
+`...Only student council officers could take part in its event...?
+\
+`"[line=3]Oh, I get it.@ Some mystery girl who blows in and out like the wind can't just turn up and help run the council's event.@ If you're only a volunteer, no one will see you as part of the council.@
+`The president is Maki, right?@ I hear he relies on you quite a lot."@
+ld c,"tachi/cel_t09",crossfade,400
+`Huh?@ Ciel suddenly looked glum.
+\
+`"Ciel, did something happen with Maki?"@
+ld c,"tachi/cel_t08",crossfade,400
+`"What...?@ No, nothing's happened with President Maki.@ He's just asked me out. Several times."@
+`[line=8]Nya?@
+`"[line=3]Asked... who asked who out?"@
+`"Well,@ apparently President Maki wants to go out with me."@
+`"Wh[line=4]Whaaaaaaaat!?"@
+`I shot to my feet.
+\
+`"C-C-Ciel...!@ Wh-what did you tell Maki...!?"@
+ld c,"tachi/cel_t12",crossfade,400
+`"What do you think?@ I don't have time to date anybody, so I turn him down flat."@
+`"[line=9]"@
+`I sighed and let the tension drain from my chest.@
+`Right. She turns him down.@
+`Good, then... Wait. Why 'I turn him down' and not 'I turned him down'?
+\
+`"Um, Ciel."@
+`"Every time he asks, I turn him down flat.@ It doesn't seem to bother him.@ Now he asks me out every morning instead of saying hello."@
+`"E-every morning? You don't feel that way about him, right!?@ Then isn't Maki being a little too persistent...!?"
+\
+`"He is, but after a while you have to admire his optimism.@ I'm only human, you know.@ Between someone I like who won't tell me how he feels and someone who actually comes out and says he likes me, I might start to warm to the second one."@
+`"[line=9]!"@
+`Ciel delivered that bombshell as though it were nothing at all.
+\
+`"............@Ciel. Um, I..."@
+`"Yes?@ What is it, Tohno?"@
+`"............Let's go out somewhere.@ Pick wherever you want, and I'll take you if I can."@
+`God, my face was burning.@
+`Ciel looked up at me with an insufferably knowing smile.
+\
+ld c,"tachi/cel_t04",crossfade,400
+`"Yes, I'd love to.@ Though now I feel a little guilty, as if I'd pressured you into asking."@
+`"........................................Meanie."@
+`I muttered it under my breath.@ Ciel pretended not to hear and kept right on smiling.@
+`...Well, there it was.@ I'd have to find another day's work without Akiha finding out.
+\
+bg #000000,tshutter,1500
+!w1000
+bg "bg/bg_18a",tshutter,800
+`[line=3]While we talked, time had gotten away from us.@
+`"Ciel, if we don't leave soon, we won't make it to school."@
+`I picked up my bag and called to her.@
+ld c,"tachi/cel_t08",crossfade,400
+`"Hmm. That's a problem.@ I haven't eaten breakfast yet."@
+`"[line=8]"@
+`Now that she mentioned it, she was right.@
+`...Wait. Had my arrival kept her from eating?
+\
+`"Sorry, Ciel. I guess I did get in your way.@ ...What now?@ Are you going to skip breakfast?"@
+ld c,"tachi/cel_t07a",crossfade,400
+`"I can't do that.@ I'll collapse if I don't eat breakfast."@
+`...@She could at least not say it with a straight face.@
+ld c,"tachi/cel_t01a",crossfade,400
+`"Oh, I know.@ Since you're here, why don't you eat with me?@ I made a little too much breakfast."@
+`"...Ciel.@ Are you asking me to be late too?"@
+ld c,"tachi/cel_t02",crossfade,400
+`"Yes. Let's be late together."
+\
+playstop
+`...Ugh. That sidelong glance was cheating too.@
+`Damn it. Was I just going to let her talk me into this...?@
+cl a,crossfade,400

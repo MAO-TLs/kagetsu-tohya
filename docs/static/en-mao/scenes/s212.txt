@@ -1,0 +1,100 @@
+playstop
+monocro off
+wavestop
+bg #000000,notrans,0
+`Ah, so it's the contents of the dresser you're after.@
+`And of course you haven't come for some innocent little payoff like finding Ciel's secret stash of cash. No, your interest lies rather closer to the very essence of a dresser.
+\
+!w1000
+bg "bg/bg_18a",lcartain,800
+play "*4"
+`"[line=4]Hmph. Possessed by a serpent, am I?"@
+`Standing before the dresser, my mouth moved of its own accord.@
+`The merest whiff of wickedness and this poison would worm its way between the folds of the brain, changing a perfectly normal person into someone else.@
+`To the ancients: revelation.@
+`To the rational mind: impulse.@
+`In certain circles: a message over the airwaves. A counterfeit self.@
+`Once it got into you, you'd go about as somebody else, if only for a little while.
+\
+`"...And so, if you'll excuse me."@
+`I clapped my hands twice, then pulled open a drawer.@
+bg #ffffff,crossfade,1500
+`"Ooooooh!?"@
+bg "bg/bg_18a",crossfade,400
+`The drawer was such a sight I was surprised it didn't go ping and light up.@
+`I had to hand it to Ciel. This was no ordinary collection.@
+`It started with classic white, then moved through subtle variations in shade and design. Over a hundred in a single drawer!@
+`Extra points for using dividers.@ It looked like one of those fancy boxes of chocolates.
+\
+`"[line=4]Oh, man."@
+`My head swam. I fought to keep it together.@
+`Heaven.@ The manga was right! There really was a heaven inside a drawer!@ Thank you, thank you, science of the future!
+\
+bg #000000,tshutter,1500
+!w1000
+playstop
+bg "bg/bg_18b",tshutter,1500
+`"Whoa, this one's nothing but string!@ String! ...Oh, I see. So instead of panties, she wears something like this under her vestments.@ I always thought it might just be a strip of cloth, but who knew? Ciel really is a girl after all."@
+`Mm-hmm. I opened the drawer below.@
+`Mostly bras down here. Nothing that made my head swim at first sight like the drawer above.
+\
+`"...That's surprising.@ She doesn't own many sports bras."@
+`"I see.@ And why is that surprising, Tohno?"@
+`"Well, you're always on the move.@ I'd have thought you'd want something you could fight in."@
+`"I see.@ And why would I want something I could fight in, Tohno?"@
+`"Be-cause, Ciel, you've got big breasts.@ If you don't strap them down, they'll get in the way in a fight and you'll get taken out."@
+`"Ha ha ha. That's a whole lot of none of your business."@
+`"Right. A whole lot of none of my business."@
+`I laughed along with her.
+\
+`[line=4]Now, then.@
+`If I didn't find a way out of this pretty soon, I was going to die.@
+`"..."@
+`Creak, creak, creak. I turned my head. Just my head.
+\
+play "*6"
+ld c,"tachi/ciel_nt02",crossfade,1500
+`"[line=4]Well?@ Are you about finished, Tohno?"@
+`Ciel,@ did that mean, Are you about ready to die?@
+`"Now, hold on.@ It's not as if I meant any... harm."@
+`Very slowly, I placed both hands inside the drawer.@
+`"He was not evil. He was not a devil. He was not a sinner.@ But he was not forgiven.@ Hmm. Not bad for an epitaph."@
+`"Wow, Ciel really means it!@ Ciel's so short-tempered! Ciel's so immature!"@
+ld c,"tachi/cel_t10a",crossfade,400
+`"You—!@ Now you're acting like that idiot woman!"@
+`Ciel breathed fire.@
+`My chance!
+\
+playstop
+bg #ffffff,notrans,0
+quakey 2,250
+`"Hyaa!"@
+`I spread my hands as wide as they'd go inside the drawer, then flung them both up.@
+`A great cloud of underwear burst across the room.@
+`"[line=4]!"@
+`"Gotcha[line=3]♪"@
+bg #000000,lcartain,400
+`I slipped past Ciel, tore through the kitchen and practically rolled down the stairs and out the door.
+\
+bg "bg/bg_16b",lcartain,400
+play "*14"
+`"Get back here, Tohno[line=8]!"@
+`Ciel stormed from the apartment with murder in her eyes.@
+`But no way was I giving up my head start.@
+`"Ah ha ha! No!@ I'll see you after you've had time to cool off!"@
+`"You little...!@ Don't think you're walking out of school in one piece tomorrow!"@
+`I ran out of the building with her insults flying after me.
+\
+bg #000000,lcartain,400
+`...I stopped when I was sure she wasn't coming after me.@
+`"Haaah... haaah... haaah..."@
+`I struggled to calm my ragged breathing.@
+`"I'm in trouble... How'd a little prank turn into all that...?"@
+`Maybe it was good timing. Maybe the devil got into me. Maybe it was the witching hour doing what it does.@
+`Well, there was no point brooding over what was done.
+\
+`"I won't be able to see Ciel for a while."@
+`I'd have to keep an eye on her tomorrow, I told myself as I headed back to the mansion.
+\
+playstop
+!w1000

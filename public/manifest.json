@@ -1,7 +1,7 @@
 {
   "id": "tsukiweb-kt",
-  "name": "Kagetsu Tohya",
-  "description": "Enjoy the fandisc story from 2001 in your browser.",
+  "name": "Kagetsu Tohya — MAO Translations",
+  "description": "A complete English browser edition of Kagetsu Tohya by MAO Translations.",
   "short_name": "Kagetsu Tohya",
   "start_url": "./",
   "scope": "./",
@@ -35,7 +35,7 @@
   },
   "file_handlers": [
     {
-      "action": "/config?tab=advanced",
+      "action": "./config?tab=advanced",
       "accept": {
         "application/ktfull+json": [
           ".ktfull"
@@ -43,7 +43,7 @@
       }
     },
     {
-      "action": "/load",
+      "action": "./load",
       "accept": {
         "application/ktweb+json": [
           ".ktweb"

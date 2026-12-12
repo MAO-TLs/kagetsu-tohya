@@ -1,0 +1,15 @@
+monocro off
+wavestop
+bg "bg/bg_34a",notrans,0
+play "*14"
+`It was my day off; I might as well go into town for once.@
+`The weather was good. Even walking around with nothing in mind sounded fun.
+\
+bg #000000,lcartain,800
+bg "bg/bg_48a",lcartain,800
+`"I'm heading out!"@
+`I shouted into the lobby and headed outside.@
+`Now then, where should I go first[line=4]?
+br
+playstop
+!w1000

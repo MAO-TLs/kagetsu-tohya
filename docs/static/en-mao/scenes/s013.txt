@@ -1,0 +1,108 @@
+playstop
+monocro off
+wavestop
+bg "bg/bg_33a",notrans,0
+`"Arihiko's house[line=5]Wait, why?"@
+`What possessed me to go over to Arihiko's for no reason?@
+`After school, dropping by to kill time would make sense. But why the Inui house first thing in the morning?@
+`"...Well, why not once in a while?"@
+`Life's more interesting when ideas like that come out of nowhere.
+\
+bg #000000,lcartain,1500
+play "*14"
+!w1000
+bg "bg/bg_84",lcartain,1500
+`And here we are: the home of young Arihiko Inui. How exciting. How embarrassing.
+\
+wave se_22
+`I pressed the doorbell. Ding-dong.@
+`I waited several minutes.@ There was no sign of anyone coming to the door.@
+`"...Maybe no one's home.@ Is Arihiko staying over somewhere again?[line=4]"@
+`I'd more or less expected that. Better be good and just go to school[line=4]
+playstop
+wave se_24
+!w200
+wave se_19
+quakey 2,250
+wave se_19
+`"Wh-what was that[line=4]!?"@
+`That was definitely a crash from upstairs.@
+`Something falling off the wardrobe. Or a burglar getting clumsy in the middle of a job. That kind of noise.
+\
+`"...Come on. Is this house all right?"@
+`I tried the doorknob.@
+`"...Oh, you've got to be kidding. It's open..."@
+`Oh, great. I put a hand to my head and opened the door.@
+`Yes, yes, this was terribly improper. But I could hardly pretend I hadn't heard anything now.@
+`If a burglar got in while Arihiko was out and made off with Ichiko's beloved Fender, Arihiko was a dead man.@
+`I'd just have to look around in his place.@ That's what best friends do!
+\
+`"...Yeah, that doesn't sound like me at all..."@
+`"Pardon the intrusion," I called as I opened the door.@
+`I'd let myself in while nobody was home plenty of times. I wasn't shy about it.@
+`Now, then. Time to see what had made that noise upstairs[line=4]
+\
+bg #000000,lcartain,800
+play "*16"
+`The stairs creaked beneath me as I climbed to the second floor.@
+`...There were only two rooms up here: Arihiko's and a storeroom.@
+`Rustle, rummage. Rustle, rummage.@
+`And those suspicious noises were coming from Arihiko's room.@
+`"...Oh, man. There really is something in there..."@
+`I didn't like this.@ From the noise, it could be a cockroach two meters long.@ Then again, this was Arihiko's room. A hellhole like that ought to have two-meter cockroaches.
+\
+`Rustle-rustle.@ Rustle-rustle.@ Rummage-rummage.@ Rummage-rummage.@ Crash!@ ...@Rustle.@ Rustle-rustle.@ Rummage-rummage.@ Crunch, crunch.@ Crunch, crunch.@ Munch, munch.@ Gulp. Oh no—water, water.@ Rustle-rustle.@ Crunch, crunch.@ Gulp.
+\
+`"[line=3]Hang on. Did I just hear it talk!?"@
+`C-could it be a talking cockroach!?@ Hey, even Nrvnqsr didn't have anything that incredible!@
+`"...Oh, I hate this. It won't eat me the moment I open the door, will it...?"@
+`I gathered my courage and put a hand to the sliding door.@
+br
+`All right, then. Ready, set—go!
+\
+playstop
+bg "event/yume_e13",crossfade,400
+bg #000000,crossfade,400
+`................................ I was speechless for a moment.
+\
+!w1000
+`"Awawawawawawawawawawawawawawawawawawawawawawawawawawawawawawawawawawa!!!!"@
+`"Aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa!!!!"
+\
+bg "bg/bg_84",lcartain,400
+`"Aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa!!"@
+`I got out of that hellhole at Mach speed.@
+ld c,"tachi/ichi_t01",crossfade,400
+`"What are you doing, Arima?"@
+`"Aaaaaah! Another monster[line=4]!@ ...Wait, Ichigo...?"@
+`"That's right.@ At the very least, I'm not a monster."@
+`"Ah... haha, ha... No. I suppose not."@
+`I let out a breath. All right. Calm down.
+\
+play "*14"
+`"So, what were you doing?@ Did our idiot pull something again?"@
+`...Ichigo looked like she'd just come in. From work, maybe.@
+`"Oh, no[line=4] It's just, I think I might've seen something.@ A daydream, maybe. Has Arihiko had any accidents lately?@ Unlicensed motorcycle, unlicensed tractor. Run over any horses or cows?"@
+`"Oh, I asked him about that too, but apparently he's innocent.@
+ld c,"tachi/ichi_t02",crossfade,400
+`...Huh. If you saw it too, Arima, it must be real.@ That's a pain."@
+cl a,crossfade,400
+`Ichigo walked right up to the front door as she said it.
+\
+`"Ichigo!?@ Y-you're going inside!?"@
+ld c,"tachi/ichi_t01",crossfade,400
+`"It's my house. I can't sleep unless I go inside.@ Oh, don't worry about that thing. It won't hurt you.@ Seems to go after Arihiko more than anyone else."@
+`"[line=4]I see.@ Only Arihiko."@
+`...Hmm.@ I didn't understand the circumstances and didn't want to, but Arihiko was, well[line=4]
+ld c,"tachi/ichi_t02",crossfade,400
+`"His tastes have changed, haven't they?@ If he's taken to that sort of thing too, I've got to wonder what his future looks like. I'm family, after all."@
+cl a,lshutter,400
+`With a casual goodbye, Ichigo disappeared into the Inui house.
+\
+`"................................................"@
+`Well, then.@
+`I'd forget the whole mess. Much more convenient that way. Now to hurry to school.
+\
+bg #000000,lcartain,1500
+playstop
+!w1000

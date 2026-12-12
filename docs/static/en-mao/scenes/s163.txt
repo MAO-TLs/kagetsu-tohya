@@ -1,0 +1,72 @@
+monocro off
+wavestop
+bg "bg/bg_27a",notrans,0
+play "*14"
+`Akira had plans after noon, but maybe she had time for lunch.
+\
+`"Do you still have time, Akira?"@
+ld c,"tachi/seo_t01",crossfade,400
+`"Yes. I have nothing planned until around three."@
+`"Want to get lunch together, then?@ I'm free too, and it'd be nice if you could keep me company for a little whi[line=3]"@
+ld c,"tachi/seo_t02",crossfade,400
+`"Yes! I'd love to join you!"@
+`Akira answered at once, beaming.@
+`"[line=3]Oh, thanks.@ W-well, let's walk a little farther."
+\
+ld c,"tachi/seo_t01",crossfade,400
+`"Shiki?@ You seem flustered. Is something wrong?"@
+`"Oh, a little.@ You answered so fast I thought you might've known what I was about to say."@
+ld c,"tachi/seo_t06",crossfade,400
+`"Ah... The thing is, I did see a little of it."@
+cl a,crossfade,400
+`"Oh[line=3]right. I forgot you could do that."
+\
+`Akira had a little talent. Or a power, really.@
+`Future sight, I guess you'd call it.@
+`I only knew what she'd told me. Something about seeing a picture of what was about to happen before it did.@
+`It wasn't something she could do on purpose. Every now and then she'd see what might be the future, completely at random.
+\
+bg #000000,lcartain,1500
+!w1000
+bg "bg/bg_29a",lcartain,1500
+`We got two burger meals to go from a place that made a point of doing things by hand. We ate in the park.@
+`It was a nice day, and Akira said she'd rather sit and talk than go into town. So we stayed.@
+`Bright, warm sun. Couldn't ask for better weather to sit in it.
+\
+`"I didn't know you were born up north, Akira.@ Does that mean you're good with the cold?"@
+ld c,"tachi/seo_t06",crossfade,400
+`"Hehe, not really.@ On cold mornings I could hardly get out of bed. Dad used to ask me how I could face the workers with an attitude like that."@
+`"The craftsmen?@ What does your family do again?"@
+ld c,"tachi/seo_t01",crossfade,400
+`"Oh, we make sake.@ A good brewer is worth their weight in gold. At our place, they outrank my dad, or so I'm told."
+\
+`She sounded happy talking about it. I think she was proud of what her family did.@
+`There was something sweet about that unguarded honesty. I hoped she wouldn't grow out of it.
+\
+ld c,"tachi/seo_t02",crossfade,400
+`"So I can't take the cold, but I can hold my liquor.@ I know I wasn't supposed to, but at home they'd let me have the first taste of every new batch."@
+`"Oh.@ So you like sake, Akira."@
+ld c,"tachi/seo_t06",crossfade,400
+`"Ah... Um, is it all right if I like drinks from other countries too?"@
+`She fidgeted with her fingers, as if there was somebody she didn't want to disappoint.
+\
+`"Why not? If you like both, you like both.@ A drink's a drink."@
+ld c,"tachi/seo_t01",crossfade,400
+`"R-right!@ There's no such thing as a drink that doesn't taste good, so why be picky!?"@
+`...Right.@ Her dad must be against drinking anything but sake.@
+`I could sympathize with a father determined to train his successor properly, but this time, I was taking Akira's side.
+\
+`"Oh, but stay away from beer.@ Now, that stuff is bad news."@
+ld c,"tachi/seo_t05",crossfade,400
+`"What...?@ Beer. That's the one they make from barley, right?@ I don't really know much about it. Don't you like it, Shiki?"@
+`"It's not the taste.@ It makes you fat."@
+ld c,"tachi/seo_t04",crossfade,400
+`"—F-Fat?"@
+`"Yep.@ Chub-chub."@
+`"—Ch-Chub-chub...!?"@
+`Tears sprang to Akira's eyes as she floundered in panic.@
+`...I see.@ Too late, in that case...
+\
+bg #000000,tshutter,1500
+playstop
+!w1000

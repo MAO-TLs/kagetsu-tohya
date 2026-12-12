@@ -1,0 +1,34 @@
+playstop
+monocro off
+wavestop
+bg "bg/bg_01a",notrans,0
+`...I'll try the back alley.
+\
+bg #000000,lcartain,1500
+!w1000
+wave se_20
+bg "bg/bg_31c",lcartain,1500
+`[line=4]I reached the back alley.@
+`...I haven't been here in a long time.@
+`Ever since that incident, Tohno Shiki has avoided this place.@
+`Too much lingers here.@
+`Blood and darkness. Death and pain.@
+`More lives than I can count, gone. Memories so thoroughly lost I can't even spare them a thought.@
+`[line=4]And one thing more.@
+`Here, too, sleeps a promise I once made, a promise I should have kept with these hands.
+\
+`"[line=8]"@
+`I have a bouquet in my hands.@
+`Flowers for the dead, red as camellias.@
+`Why did I bring them? Who are they for?@
+`I still don't know what any of it means, or even what I feel. I lay the flowers down quietly.
+\
+bg #000000,lcartain,1500
+`I leave the back alley.@
+`...Maybe it was the sunset.@
+br
+`Behind my closed eyelids.@
+`A red, red slope, and—!w800A blurred profile, and—!w800A promise to a classmate, one I'd failed to keep. I remembered.
+\
+playstop
+!w3000

@@ -1,0 +1,24 @@
+monocro off
+wavestop
+bg "bg/bg_44a",notrans,0
+play "*4"
+`[line=4]Come to think of it, I might've had a strange dream.@
+br
+`A dream where I'd been cursed by a cat and gone exploring around the mansion.@
+`"............Ugh."@
+`I'd had a pretty terrible time, thinking back on it. But hadn't I found something here in the annex at the very end?@
+`"...It was somewhere around this wall..."@
+`Some kind of hidden shelf[line=4]
+\
+bg #000000,tshutter,800
+bg "bg/bg_44a",bshutter,800
+`"Oh. It really was here."@
+`Right down by the floor. You'd about have to be a cat to spot it.@
+`A panel in the wooden wall slid open like a drawer. There was a single key inside.@
+`"...A key.@ What does it open...?"@
+`Well, no harm in hanging on to it for now.@
+`I pocketed the old key and went to sit in the sun on the veranda, just as I'd planned.
+\
+bg #000000,lcartain,1500
+playstop
+!w1000

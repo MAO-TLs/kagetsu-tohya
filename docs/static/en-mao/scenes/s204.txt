@@ -1,0 +1,60 @@
+monocro off
+wavestop
+bg "bg/bg_15a",notrans,0
+play "*14"
+`What did I want to ask?@ There was only one thing I wanted somebody to tell me.
+\
+`"[line=4]Arcueid.@ Can I ask you something kind of silly?"@
+ld c,"tachi/ark_t09",crossfade,400
+`"Sure. What is it?"@
+`"Could you tell me what I was doing yesterday?"@
+ld c,"tachi/ark_t12",crossfade,400
+`"[line=8]What!?"@
+`Her cheerful smile vanished in an instant.@
+`...Every time I asked that, people seemed to look at me the same way.
+\
+`"Wait, Shiki. You don't remember yesterday!?"@
+`"I'm embarrassed to say I don't.@ So I thought I'd ask you, seeing as you'd probably know what I got up to."@
+ld c,"tachi/ark_t04",crossfade,400
+`"...I see.@ You really are serious, Shiki."@
+`"W-what's with that look?@ You look like you've got something to say to me."@
+ld c,"tachi/ark_t05b",crossfade,400
+`"Of course I do.@ We went walking together last night. You shoved Ciel aside when she showed up. You even promised me something when we said goodbye. And you don't remember?"@
+`"[line=4]Ngh."
+\
+`Arcueid was genuinely angry.@
+`...Forget the promise. I couldn't even remember if I'd seen her yesterday.@
+`"It's not that you don't matter to me.@ I can't remember yesterday or the day before. Believe me, I'd like to know what's going on too!"@
+ld c,"tachi/ark_t07",crossfade,400
+`"You don't remember two days ago either...?"@
+`"Oh[line=4]"@
+`...Oops.@ I'd just made it worse.@
+ld c,"tachi/ark_t09",crossfade,400
+`And just like that, Arcueid smiled.@ Where had that edge gone?@
+`"...Good.@ You see what kind of trouble I'm in, then."
+\
+ld c,"tachi/ark_t03",crossfade,400
+`"...Sigh.@ I'm a little surprised. I really have become much more patient."@
+`Ah. She had not listened to a word I said.@
+ld c,"tachi/ark_t05a",crossfade,400
+`"But there's a limit to how patient I'm going to be.@ Go outside and cool your head, Shiki."@
+`Ouch.@
+`Never thought I'd hear Arcueid tell me to get out.
+\
+bg #000000,lcartain,400
+bg "bg/bg_14a",lcartain,400
+`Off I went, all the way to the kitchen. I could've sworn all she'd done was glare.@
+`...No, she'd grabbed hold of me with Marble Phantasm.@
+ld c,"tachi/ark_t09",crossfade,400
+`"See you, then.@ And listen.@ Don't come back until you remember yesterday.@ If you can't keep this promise either, I really will be mad at you, Shiki."@
+bg #000000,crossfade,400
+bg "bg/bg_13a",notrans,0
+quakey 2,250
+`The door@ slammed shut.@
+`"...Damn her.@ If I could remember it by myself, I wouldn't have asked."@
+`I sighed and started walking.@
+`If I stayed outside Arcueid's apartment, there was no telling what she might do. I decided to return to the mansion for now[line=4]
+\
+bg #000000,lcartain,1500
+playstop
+!w2000

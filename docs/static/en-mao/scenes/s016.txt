@@ -1,0 +1,20 @@
+playstop
+monocro off
+wavestop
+bg "bg/bg_03a",notrans,0
+`Maybe I should visit the tea room.@
+`Maybe Ciel had gotten here early and was taking her time over a cup of tea.
+\
+bg #000000,lcartain,800
+play "*13"
+bg "bg/bg_11a",lcartain,800
+`"Cieeel! Hi there!"@
+`...Hi, terrier. Terrier, dog. Doggone it—no one's here.@
+`"Oh, I remember.@ She said she'd be helping with the school festival, so the tea room would be empty before and after school."@
+`I was pretty sure she'd said that a few days ago.@
+`"...Wow. Forgetting even that? I'm really slipping."@
+`I left the tea room, wondering how I'd managed to be that dense.
+\
+bg #000000,lcartain,1500
+playstop
+!w1000

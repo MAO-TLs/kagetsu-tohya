@@ -1,0 +1,66 @@
+playstop
+monocro off
+wavestop
+bg "bg/bg_10a",lcartain,1500
+play "*4"
+`I walked through the bustling corridor.@
+`Lunch break was almost over.@
+`They were probably from different classes, standing around to talk until the last second before fifth period.@
+`Their laughter never stopped. Just walking through it all was enough to make me relax.@
+`Bright sunlight and a peaceful view.@
+`All I'd have to do was look around and there'd be someone I knew, someone I could laugh with.
+\
+`Everyday life kept turning, almost unchanged.@
+`Half of it fun, a little of it sad, the rest the usual boredom.@
+`The cycle spun and spun, so perfectly it seemed not to know how to stop.@
+`And yet, now and then, something felt just a little wrong.
+\
+`"[line=3]Lately, I feel like..."@
+br
+`The balance of ordinary life was somehow off.@
+`The sad things stayed quiet. It was the good things I kept noticing.@
+`As though there were a mold for the best day of my life, and I kept choosing nothing else.@
+`"Talk about making myself miserable. Everything's going right, and here I am waiting for it to swing the other way.@ Why can't I just enjoy the day?"@
+`That was right.@
+`If it was only the bad things that might happen next that scared me, why not enjoy the good things that were happening today?
+\
+playstop
+br
+br
+br
+br
+br
+br
+`Even if it was someone's happy dream—an almost perfect vision of everything they longed for.
+\
+play "*5"
+bg #ffffff,crossfade,400
+bg "bg/bg_10a",crossfade,400
+br
+br
+br
+`[line=4]Suddenly.@
+br
+`"...A d-dream...?"@
+br
+`[line=3]I thought I'd almost remembered something important.
+\
+bg #ffffff,crossfade,1500
+`I could not remember yesterday.@
+`That was what I had thought at first. Had it been yesterday when I realized I was wrong?@
+br
+`But I could not remember yesterday.@
+br
+`But there was no memory that I could not remember.@
+br
+`I always noticed the contradiction when it was ending.@
+`I ought to know it by now.@
+`All that worrying, waking up, and then forgetting what happened. What that really meant was[line=3]
+\
+bg "bg/bg_10a",crossfade,1500
+playstop
+`"[line=8]"@
+`A little dizzy.@
+`The kind of dizziness you get when you've watched TV for hours and your eyes are tired.
+\
+!w1000

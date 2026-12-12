@@ -1,0 +1,66 @@
+monocro off
+wavestop
+play "*14"
+bg "bg/bg_06a",notrans,0
+`[line=3]For once, I would show him what it meant to live large.
+\
+`"I've decided.@ Today, I'm going to splurge at the cafeteria."@
+ld c,"tachi/ari_t04",crossfade,400
+`"Seriously?@ I don't believe it! You're going to add an egg to your kitsune udon!?"@
+`...Kitsune udon: ¥250.@ Egg: ¥50.@
+`"Arihiko.@ That. Is not. Splurging."@
+`"What!?@ You're getting the large!?@ Don't do it, man. Nothing good comes of showing off!"@
+`...A large cost another ¥100.@
+`"Katsudon.@ Pickles and soup. I'm doing it."@
+`The katsudon set: the princely sum of ¥650.
+\
+ld c,"tachi/ari_t03",crossfade,400
+`"H-have you lost your mind, Tohno!?@ If you have that kind of money, why not order kitsune udon and treat me to one too!?"@
+`"...Shut up.@ And don't follow me."@
+bg #000000,lcartain,800
+`I turned sharply away and marched out of the classroom like a robot.
+\
+play "*4"
+bg "bg/bg_50",lcartain,800
+`[line=3]In our next story...@
+`Sakae City in ○ Prefecture has been hit by a series of lightning strikes. A seventh strike was reported before dawn this morning.@
+`Damage was again limited. The area lost power for about an hour, and work to restore service began promptly[line=3]
+\
+`The television monitor was playing this morning's news.@
+`As part of our character education, the principal recorded the morning news for broadcast in the school cafeteria.@
+br
+`Slurp. Slurp.@
+br
+`One student sat alone, listening as he ate curry udon with an egg.@
+`"...You spineless coward."@
+`Needless to say, the boy eating that lonely lunch was none other than Shiki Tohno.
+\
+`"Damn it. Why does this feel like such a crushing defeat?"@
+`Not even facing a vampire had ever made me feel this pathetic.@
+br
+`Slurp, slurp, slurp.@
+br
+`"...I got as far as 'ka,' too... Maybe keeping your head when it counts isn't always a good thing. Heh heh heh."@
+`Hmph. Fine. This was fine.@
+`What mattered was putting a little away at a time, not blowing it on a whim. Then I'd have it when it counted.
+\
+`Slurp, slurp, slurp.@
+br
+`Still, this cafeteria's curry udon was viciously spicy.@ Ciel called it just right, but eating curry every day had probably numbed her tongue.
+\
+br
+`[line=3]In our next story...@
+`Another victim has been found in the string of random street murders that began × days ago.@
+`A large amount of blood, believed to be human, was found in Misaki Town's industrial district[line=3]
+br
+`"[line=5]"@
+`The bad news kept coming.@
+`As far as I knew, the vampire had been gone for ages, yet the street killings in this city still had not stopped.
+\
+`Slurp, slurp, slurp, slurp.@
+`I finished the noodles and rose from my seat.@
+`The news turned my stomach. I couldn't finish the broth.@
+`Ciel would probably lay me out with one punch if she saw the waste, I thought as I left the cafeteria.
+\
+bg #000000,lcartain,1500
+playstop

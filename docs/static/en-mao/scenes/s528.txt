@@ -1,0 +1,853 @@
+bg #000000,crossfade,1500
+bg "word/ganba_02",crossfade,800
+!w2000
+bg #000000,crossfade,400
+bg "bg/bg_10a",crossfade,1500
+play "*14"
+`"Ah, Professor Ciel.@ Do you have a moment?"@
+`Spring in full bloom.@
+`It's April. The entrance ceremony has just let out when the principal stops me for a word.
+\
+`"Yes? What can I do for you?"@
+ld c,"tachi/kuga_t01",lshutter,800
+`"Well,@ there is something I'd like to discuss with you in private, Professor Ciel."@
+`"Ho, ho, ho," laughs the principal, his cheeks and belly both shaking.@
+`"[line=9]"@
+`I have a bad feeling about this. But what's a lowly teacher to do? I can't go around kicking or punching the principal.
+\
+`"Well, you see, we're not quite done sorting the new students into classes.@ This year we've got rather a lot of, shall we say, unusual young people."@
+`"Oh.@ Unusual young people?"@
+`"Yes.@ Good grades, but no end of trouble otherwise.@ It seems simplest to put the whole lot in one special class and be done with it."@
+`Seems simplest, does it? What kind of principal brings this up after the entrance ceremony?
+\
+`"For now, let's call it Class Q.@ I thought you might teach them a lesson and see what sort of students we have on our hands."@
+`"I see.@ I'd like to say no. Do I get to do that?"@
+ld c,"tachi/kuga_t02",crossfade,400
+`"Ho, ho, ho. Now, now.@ I wouldn't dream of dumping a problem on you.@ I'll give you whichever student gets the best score in Class Q.@ You can put them in your class, give them lessons yourself, or, if you don't take to them, put them on a tuna boat and take a cut of their pay. Up to you."@
+`"[line=3]All right.@ In that case, I'll do it.@ There's no point saying no, is there?"
+\
+ld c,"tachi/kuga_t01",crossfade,400
+`"Ah, Professor, you do make things easy."@
+`The principal gives another ho, ho, ho."@
+bg #000000,lcartain,1500
+`Off to the special classroom, with the principal leading the way.@
+`...Oh, I couldn't be looking forward to this less...
+\
+!w1000
+bg "bg/bg_06a",crossfade,1500
+ld c,"tachi/kuga_t01",crossfade,400
+`"Now, then. This is Professor Ciel. She'll be your homeroom teacher for the day."@
+`The principal addresses the students gathered in the classroom.@
+`...When did we stop making them wear uniforms?@ There's quite an assortment in here. This just gets worse and worse.
+\
+`"All right, everyone. Say hello to your teacher."@
+cl a,crossfade,400
+`The students stand and greet me.@
+`Every student in Class Q looks like a handful. One look at them and I[line=3]
+br
+playstop
+ld c,"tachi/siki_t04",crossfade,400
+br
+br
+br
+`[line=6]fall head over heels at first sight.
+\
+bg #000000,crossfade,1500
+bg "bg/bg_10a",lcartain,400
+play "*3"
+`"Sir! Sir! Principal...!"@
+ld c,"tachi/kuga_t01",crossfade,400
+`"Yes? What is it, Professor Ciel?"@
+`"Don't you "what is it" me!@ Who's that boy by the window, the one staring out into space?!"@
+`"Ah, yes. That's Shiki Tohno.@ Nothing the matter with him that I can see. The only normal student in Class Q, I should think."@
+`"...Shiki... Yes, Shiki Tohno!@
+`Then, um, does that mean I can do whatever I like with him...!?"@
+`"If he gets the top score, yes.@ I'll leave the lesson up to you, Professor Ciel. Do make sure he works hard."
+\
+cl a,crossfade,400
+!w1000
+playstop
+waveloop se_28
+ld c,"tachi/frame_t01",crossfade,400
+ld c,"tachi/frame_t03",crossfade,400
+ld c,"tachi/frame_t02",crossfade,400
+`"Heh[line=4]hahaha! Ahahahahahahaha!"@
+`Here it comes.@
+`The biggest wave of the year...!@
+`He fits my ideal perfectly: the way he seems to live in defiance of every fashion, the glasses, the strong will paired with that air of being a pushover, the sense that he would be utterly beyond control when angry, that slender waist with its faint trace of sex appeal, the smooth black hair, the fluffy-puppy quality... Every last detail hits my buttons. Critical hit, strike, final answer...!
+\
+`"Oh, what am I going to do...!?@ I would be happy just to have a boy like that in my class, but now I can give him private lessons after school, have him make tea for me in the faculty preparation room, and ultimately confine him in my room and teach him all sorts of things!"@
+wavestop
+cl a,crossfade,400
+play "*3"
+ld c,"tachi/kuga_t01",crossfade,400
+`"Ho, ho, ho.@ As long as the police needn't get involved and you don't give the school a bad name, I see no reason why not."@
+`"You wonderful man...!@ I'll follow you for the rest of my life!"@
+`"Ho, ho, ho. That sounds rather alarming. No, thank you.@ Now then, shall we start the special lesson?"
+\
+cl a,lshutter,400
+playstop
+!w1000
+waveloop se_28
+`Hehe.@ Ehehehe.@ Ehehehehehehehe...!@
+ld c,"tachi/frame_t02",crossfade,400
+`Ooh, I feel the moe coming on.@
+`Twenty-five years in a supporting role. Time to settle every score!@
+`Just wait, Tohno. I'm not losing to that airheaded vampire this time!
+\
+bg #000000,crossfade,1500
+!w3000
+wavestop
+wave se_33
+bg "word/ganba_01",tscroll,400
+quakey 4,375
+!w2000
+bg #000000,crossfade,800
+playstop
+bg "bg/bg_06a",crossfade,1500
+play "*4"
+ld c,"tachi/kuga_t01",crossfade,400
+`"Now then, I shall explain the rules.@
+`Professor Ciel, your job today is to see how much common sense the class has.@ Go about the lesson as usual, but ask them questions along the way.@
+`Ask them whatever you like.@ Whoever has the most right answers at the end of the day represents Class Q.@
+`And it's three strikes:@ anyone who gets three answers wrong can be sent out of the classroom."
+\
+`"Right!@ And these questions should be on contemporary society, is that right?"@
+`"Oh, no. What would textbook knowledge tell us about their character?@ No, common sense and nothing else."@
+`"Common sense?@ But how do you decide which answer is right?@ Everyone has their own idea of common sense[line=3]"@
+`"Not to worry.@ I'll decide what's right and wrong.@ I'll be watching from the back, so ask me if you're in doubt.@ I've also made one of the students a proctor to keep a record of the lesson.@
+`Just teach the way you usually do, Professor Ciel."
+\
+`"[line=3]I see.@ So one of the students is a proctor."@
+`I glance around the room. One student looks just the part.@
+`Everyone else is making a racket. One girl has a smile that says she knows exactly what's going on.@
+`The one in the kimono[line=3]Kohaku, number six on the roll.@ I'd better not try to get her thrown out. ...@Something tells me I'd lose if it came down to who knows what.
+\
+`"...Principal.@ There seem to be a great many girls here for a class of problem students."@
+`"Ho, ho, ho.@ These things do happen."@
+`The trouble with our principal is that he thinks that gets him out of explaining anything.@
+`...But never mind.@
+`Every other girl in the room is my enemy.@
+`Call it woman's intuition. I'm sure of it.@
+`I'll have to watch the long-haired one next to Tohno, acting like she's family. The maid outfit next to him, acting all devoted. And the bit player farther away who hasn't taken her eyes off him.
+\
+`"I leave the rest to you, then.@ I shall be observing from the back."@
+cl a,lshutter,400
+`For such a big man, the principal is awfully light on his feet.@
+`All right!@
+`First, introductions. Time to show them who's the teacher here.
+\
+bg #000000,crossfade,1500
+playstop
+bg "word/ganba_03",crossfade,800
+!w2000
+bg "bg/bg_06a",crossfade,1500
+play "*14"
+ld c,"tachi/tiel_t02",crossfade,400
+`"Now then, let us begin.@ I am Ciel, normally the homeroom teacher for Class A, but I will be teaching all of you for today."
+\
+cl a,crossfade,400
+`[line=3]And so the young social studies teacher, Professor Ciel, introduces herself with impeccable manners.
+\
+`Then the customary round of student introductions begins.@
+ld l,"tachi/aki_t01a",crossfade,400
+`"I am Akiha Tohno.@ I transferred here from the junior division of Asagami Girls Academy."@
+ld r,"tachi/tiel_t01",crossfade,400
+`"My, Asagami Girls Academy. They don't come much more prestigious than that.@ What on earth did you do to end up at a second-rate college-prep school like this one, Akiha?"
+\
+ld l,"tachi/aki_t04a",crossfade,400
+`"Nothing of the sort, Professor.@ I chose this dump of a school especially to keep the pests away from my brother.@ And just this second, I became quite sure I'd made the right choice."@
+ld r,"tachi/tiel_t02",crossfade,400
+`"I see. I couldn't care less, so who's next?"
+\
+cl a,crossfade,400
+`...And so the introductions go on, more like a series of duels than a roll call.
+\
+bg #000000,crossfade,400
+bg "bg/bg_06h",crossfade,400
+ld c,"tachi/roa_t04c",notrans,0
+`"A woman teacher.@ Nice."@
+quakey 2,250
+`"[line=8]!"@
+`Clatter!@ I shoot backward, chair and all.@
+`"Wh— I thought some flasher had got in. It's you, Roasuke!@ You got into this school too?"@
+ld c,"tachi/roa_t01a",crossfade,400
+`"Heh. Of course.@ I lead Team Kyoboros. We say brains are a form of violence.@ How would I face the guys if I couldn't even get into this school?"@
+`Roasuke laughs, "Gih, gih, gih."
+\
+`He is one of the friends I met out in the city at night.@
+`He's the leader of the Kyoboros biker gang. If you're out after dark, he's one of the top three people to steer clear of.@
+`The all-night convenience stores have him blacklisted.@ Apparently the fiend once paid for over ten thousand yen's worth of stuff in one-yen coins and made the cashier count it all night.@
+`And since it's not a crime, the cops can't touch him. A fearsome man.
+\
+cl a,crossfade,400
+`...Perhaps he overhears my conversation with Roasuke, because the person in the seat ahead turns around.
+\
+ld l,"tachi/nero_t02a",lshutter,400
+`"[line=3]I see.@ It seems we all had the same idea."@
+`"[line=8]"@
+`...I thought he might be here, but he really did come.
+\
+ld r,"tachi/roa_t04a",crossfade,400
+`"I thought that gloomy coat looked familiar. Nerozo! Ha!@ So all that about becoming an apprentice at the Kingdom of Whatever up in Hokkaido was a load of crap?"@
+ld l,"tachi/nero_t02c",crossfade,400
+`"No. The kingdom had already shut down.@ Even if it were still open, I could not abide that cold. I chose this school because it has the largest animal enclosure in the prefecture.@
+`So be it.@ For a new beginning, despair is indispensable."@
+cl a,crossfade,400
+`Nerozo speaks in a flat voice.
+\
+`He is another of the friends I met out in the city at night.@
+`He loves animals to a fault and lets all kinds of them roam free.@ Apparently he's heir to some fortune or other and has every sort of rare beast shipped in from all over the world.
+\
+bg "bg/bg_06a",crossfade,400
+ld c,"tachi/tiel_t01",crossfade,400
+`"Next, please.@ Roll number seventeen, Shiki Tohno."@
+`"Oh. Yes."@
+cl a,crossfade,400
+`I ignore Roasuke and Nerozo, who have begun playing tic-tac-toe in a notebook, and stand.@
+playstop
+ld c,"tachi/aki_t21",crossfade,400
+cl a,crossfade,400
+ld c,"tachi/his_t01",crossfade,400
+cl a,crossfade,400
+ld c,"tachi/koha_t08",crossfade,400
+cl a,crossfade,400
+ld c,"tachi/stk_t13",crossfade,400
+cl a,crossfade,400
+`[line=3]And then.@
+`Am I imagining things, or is everybody staring at me?
+\
+play "*13"
+ld c,"tachi/tiel_t01",crossfade,400
+`"Shiki Tohno, correct?@ Entrance exam, average score seventy. Interview, A. Height, 173 centimeters. Weight, 60 kilos. Blood type A. Eyesight 2.0 in both eyes. Mild-mannered, gets along with others..."@
+cl a,crossfade,400
+`"Um, Professor..."@
+`Professor Ciel rattles off my personal details.@
+`She gets all the way from my chest measurement to my shoe size before asking,
+ld c,"tachi/tiel_t02",crossfade,400
+`"Is all of that correct?"@
+`All with a smile.
+\
+`"Oh[line=3]yes.@ Most of it, I think. But..."@
+`"Excellent.@ Then that's quite enough introductions. Let's get on with the lesson."@
+cl a,crossfade,400
+play "*3"
+ld l,"tachi/roa_t03a",crossfade,400
+`"Why!?@ I haven't finished introducing myself yet!"@
+ld r,"tachi/stk_t11",crossfade,400
+`"Yes, yes, yes!@ Professor! You haven't got to me yet, either!"
+\
+cl a,crossfade,400
+ld c,"tachi/tiel_t02",crossfade,400
+`"We haven't time for either of you, that's why.@ Right, on with the lesson.@ One hint of trouble and out you go!"@
+cl a,crossfade,400
+ld c,"tachi/roa_t03a",crossfade,400
+`"[line=3]Tch. Now this is getting interesting...!"@
+`Whatever's so much fun about it, Roasuke's over there filling up his meter all on his own.
+\
+bg #000000,tshutter,1500
+playstop
+bg "bg/bg_06a",tshutter,1500
+ld l,"tachi/tiel_t04",crossfade,400
+`"First, we'll hand out these books on ethics.@ Not textbooks, so you can relax.@ Now, Hisui, this looks just like the sort of thing you'd be good at. Would you give everyone a copy?"@
+ld r,"tachi/his_t01",crossfade,400
+`"................................"@
+cl a,crossfade,400
+`The girl silently takes the books from the lectern and begins distributing them.@
+`"[line=3]Wait, isn't that girl...?"@
+`I am sure she works at our mansion.
+\
+play "*5"
+ld c,"tachi/his_t01",crossfade,400
+`"...Here you are, Tohno."@
+`The book is B5-sized with a blue cover.@
+`Hisui's carrying a copy for every student all by herself.@ Isn't that awfully heavy for a girl?@
+`"Thanks.@ Leave half of them here.@ I'll help you pass them out."@
+ld c,"tachi/his_t02",crossfade,400
+`"...Yes. Thank you very much."@
+cl a,crossfade,400
+`Hisui carefully sets the books on my desk.
+\
+play "*6"
+ld l,"tachi/tiel_t03",crossfade,400
+`"Hisui, no talking in class.@ Don't pretend you can't manage just to hold up the lesson!"@
+`Professor Ciel's rebuke cracks across the room.@
+ld r,"tachi/his_t08",crossfade,400
+`"...Tch."@
+cl a,crossfade,400
+`Hisui briskly distributes the remaining books to the class.
+\
+bg #000000,tshutter,1500
+bg "bg/bg_06a",tshutter,1500
+play "*14"
+ld l,"tachi/tiel_t04",crossfade,400
+`"All right, everyone, have a look through the book.@ It's a collection of stories about the sort of thing most people would call common sense.@ I'll be asking questions about it, but if anything puzzles you, please ask."@
+ld r,"tachi/roa_t03a",crossfade,400
+`"Professor, I have a question!"@
+ld l,"tachi/tiel_t03",crossfade,400
+`"Already?@ Very well, what is it, Roasuke?"@
+playstop
+ld r,"tachi/roa_t02a",crossfade,400
+`"Heh heh heh. What does my d○ck taste like?"
+\
+bg "bg/ima_24c",notrans,0
+wave se_34
+!w400
+wave se_35
+!w400
+wave se_37
+!w400
+wave se_36
+!w600
+bg #ffffff,crossfade,400
+bg "bg/bg_06a",crossfade,1500
+quakey 4,375
+`Roasuke goes flying.@
+`He doesn't even get his three strikes. Out the window he goes.@
+`...Check, check.@ One down already.@
+play "*14"
+ld c,"tachi/tiel_t04",crossfade,400
+`"Everyone, open your books to page 106.@
+`Let us consider the protagonist's mental state on the second day, during Inversion Impulse II."@
+`Professor Ciel begins the lesson as though nothing had happened.
+\
+bg #000000,tshutter,1500
+!w1000
+bg "bg/bg_06a",tshutter,1500
+play "*4"
+`Maybe it was seeing Roasuke go out the window. In any case, the lesson goes on in perfect peace.@
+ld l,"tachi/aki_t01a",crossfade,400
+`"Professor Ciel, one of the heroines disappears in chapter twelve, The Stone Without End. What happened there?@ For that matter, the book never quite explains how vampires got to Japan, does it?"
+\
+ld r,"tachi/tiel_t04",crossfade,400
+`"An excellent observation.@
+`Generally, vampires can't cross the sea, and they don't do well in sunlight. You can imagine what might happen if one took a boat or caught a plane without thinking it through.@ So in a case like this[line=3]yes, Nerozo?"@
+cl a,crossfade,400
+ld l,"tachi/nero_t02a",crossfade,400
+`"Why not avail oneself of modern technology?@ A vampire like the one in this story, where even the Black Beast puts in an appearance, would take a boat or a plane."
+\
+ld r,"tachi/stk_t09",crossfade,400
+`"Really...?@ But they might come out into the sun at any moment.@ Planes go above the clouds, don't they? Wouldn't that kill them?"@
+`"There is no need to worry.@ A vampire who cannot bear sunlight has no business leaving its territory.@ If you mean to cross the sea, you ought to have conquered the sun already."
+\
+cl a,crossfade,400
+ld l,"tachi/koha_t02b",crossfade,400
+`"I see. In that case it makes sense.@ But what about the blond vampire, Nerozo?@ I can't imagine her having the common sense to get on a plane."@
+ld r,"tachi/tiel_t01",crossfade,400
+`"I couldn't agree more.@ What do you say, Nerozo?"@
+cl a,crossfade,400
+ld l,"tachi/nero_t01b",crossfade,400
+`"...Hmph. You have the wrong idea about the Princess.@ She understands how human society works.@ She rents an apartment and uses it as a base, does she not? That ought to settle the question of common sense."
+\
+ld r,"tachi/stk_t13",crossfade,400
+`"Oh, that's true.@ So did she come to Japan by airplane too?"@
+`"Most likely.@ But Akiha's question concerned how she 'disappeared' from before the protagonist, and that would be the Princess's own means of travel.@
+`The Princess is a nature spirit in a physical body. If she wishes, she can move to any point on Earth.@ Think of it as a radio signal.@ There's an enormous amount of information in the Princess. Sending it takes no time, but appearing again takes quite a while.@ And if there are too few spiritual particles where she arrives, taking physical form is difficult."
+\
+cl a,crossfade,400
+`The class lets out a long "Oooh" and breaks into applause.@
+`That's nine answers from Nerozo now.@
+`Without question, he has achieved the best score in the class.@
+ld c,"tachi/tiel_t02b",crossfade,400
+`"Very well done, Nerozo."@
+`Professor Ciel lavishes him with praise.@
+`...Though that smile does look a little strained.
+\
+ld c,"tachi/tiel_t04",crossfade,400
+`"All right, everyone.@ You've had time to read through the book. From now on I'll be the only one asking the questions.@
+`Put your hand up to answer. I may call on you anyway, so don't let your mind wander!"@
+`The students of Class Q nod and chorus, "Yes, Professor."@
+br
+`Right.@ Now it starts for real.
+\
+bg #000000,tshutter,1500
+playstop
+!w1000
+`The battle is ferocious.@
+`There were twenty of us to begin with. Now it's just Nerozo, me, and a handful of girls.@
+`The Professor's questions are aimed right at people's sore spots. Even the students still in the running are taking mental damage.@
+`At present, Kohaku and I are the only students without a wrong answer.@
+`That's because for some reason the Professor hasn't set her sights on me, and Kohaku only takes part when the Professor calls on her.
+\
+bg "bg/bg_06a",tshutter,1500
+play "*14"
+ld c,"tachi/tiel_t01",crossfade,400
+`"[line=3]That leaves Akiha, Hisui, Kohaku, Yumizuka, Nerozo, and Shiki.@ Fifty questions in all, and only seven left.@
+`Honestly, you've surprised me.@ I thought most of the obstacles[line=3]I mean, most of the students[line=3]would be out by now."@
+cl a,crossfade,400
+ld l,"tachi/aki_t02",crossfade,400
+`"Hmph. Don't sell us short, Professor.@ You've been playing favorites in front of everyone, but we're not about to roll over for you.@ We'll answer all seven and put an end to this.@ Won't we, Hisui?"
+\
+ld r,"tachi/his_t01",crossfade,400
+`"Yes.@ Tohno has yet to answer a single question.@ Lady Akiha, Yumizuka, and I have put in more than five answers apiece.@ ...With only seven left, I doubt Tohno could catch up."@
+`"[line=8]"@
+cl a,crossfade,400
+`...Hm. They both know exactly what everybody's scored.
+\
+`"[line=3]Right.@
+`I'm at minus zero, plus zero.
+`Akiha and Hisui are at minus one, plus five.
+`Yumizuka is at minus one, plus three.
+`Kohaku is at minus zero, plus two.
+`And Nerozo is at minus two, plus fifteen.@
+`Yeah, there's no way to come back from that."@
+`I read the scores from the notebook where I have been keeping my tally.
+\
+ld l,"tachi/tiel_t03",crossfade,400
+`"That's right.@ At this rate nobody can touch Nerozo.@ Roasuke's a BOSS too, and he had the decency to leave the stage. Isn't it a bit childish of you to stick around?"@
+ld r,"tachi/nero_t02a",crossfade,400
+`"I cannot help doing my best.@ Those two marks against me, however, are rather galling.@ Might your questions be just a little lacking in objectivity, Professor Ciel?"@
+ld l,"tachi/tiel_t02",crossfade,400
+`"Oh, thank you for the advice.@ Question forty-four is for you, Nerozo!@
+`On page 2,800, in Twilight Glass Moon, the protagonist visits his father's room. The Room Guarder appears and gives him a quiz. What's the answer to general knowledge question five?"
+\
+cl a,crossfade,400
+`...Wow.@
+`Professor Ciel, there's no possible way anybody could know the answer to that[line=3]
+\
+play "*15"
+ld c,"tachi/nero_t03",crossfade,400
+`"1323524224."@
+`"[line=8]What?"@
+`"Alternatively, 3323131521.@ Or 3414534512."@
+`"Um...?@ Nerozo, what exactly are those?"@
+`"My answers to that absurd question.@ Is something wrong?"@
+`Nerozo leans grandly back in his chair.
+\
+cl a,crossfade,400
+play "*4"
+`"....................."@
+`At a loss, Professor Ciel looks to the august figure enthroned at the back of the room.@
+`"Principal, your ruling."@
+ld c,"tachi/kuga_t01",crossfade,400
+`"Ho, ho, ho.@ Terribly close, but I'm afraid that isn't the answer. You there in front of the television!@ If you're stuck on the quiz, you might want to write those numbers down anyway."@
+cl a,crossfade,400
+ld c,"tachi/nero_t02c",crossfade,400
+`"[line=3]Hm.@ Perhaps I went a little too digital."@
+cl a,crossfade,400
+`Nerozo rises from his seat without protest.
+\
+ld l,"tachi/nero_t01b",crossfade,400
+`"Farewell.@ I have no quarrel with your taste for younger boys, but making it quite so obvious is another matter, Teacher."@
+ld r,"tachi/tiel_t03",crossfade,400
+`"N-none of your business!@ You lost, now get out!"@
+wave se_35
+bg #ffffff,notrans,0
+bg "bg/bg_06a",crossfade,400
+`The Professor puts a spin on the chalk and lets fly like she's throwing Black Keys.@
+`Nerozo walks out, soaking up the machine-gun fire under his coat.
+\
+bg #000000,tshutter,1500
+playstop
+bg "bg/bg_06a",tshutter,1500
+play "*14"
+ld l,"tachi/tiel_t04",crossfade,400
+`"[line=3]Right. Deep breath. On to the next question!@
+`Now, let's give this one to Yumizuka.@
+`In Inversion Impulse III, one of the protagonist's classmates becomes a vampire, does she not?"@
+ld r,"tachi/stk_t09",crossfade,400
+`"Urk... Yes, she does, but..."@
+ld l,"tachi/tiel_t01",crossfade,400
+`"Here's the question.@ People were saying this supporting character had ideas above her station. She might even take a bite out of the heroines in the popularity poll, they said.@
+`With all the fuss over her, some people even started the ridiculous rumor that she'd get a heroine route in the main game.@ What actually happened?"
+\
+cl a,crossfade,400
+playstop
+`...Incredible.@
+`Professor Ciel's brought out her secret weapon. This one was made for Yumizuka.
+\
+ld c,"tachi/stk_t04",crossfade,400
+`"................isn't one."@
+cl a,crossfade,400
+`Yumizuka tries to say the right answer. The words just won't come.@
+`Naturally.@ Her own existence hangs upon this question.@
+ld l,"tachi/tiel_t01",crossfade,400
+`"Pardon?@ I cannot hear you, Yumizuka."@
+`Professor Ciel presses the attack.@
+`"Ghh[line=9]"@
+`Sacchin groans in frustration.@
+`And then[line=4]
+play "*3"
+ld r,"tachi/stk_t12",crossfade,400
+`"Um, I don't know!"@
+`Sacchin goes with pride.
+\
+cl a,crossfade,400
+ld c,"tachi/kuga_t01",crossfade,400
+`"Oh?@ Well, with nothing in the answer box, I'm afraid I have to take a point off."@
+cl a,crossfade,400
+ld c,"tachi/stk_t11",crossfade,400
+`"Fine!@ My screen time matters more to me than getting a question like that right!"@
+`Oh.@ Now she's not backing down.@
+`"I have a question, Professor!@ This is a fan disc, right?@ I heard a certain tragic girl who makes a way better heroine than some drab upperclassman was getting the lead. So where's her story?!"@
+cl a,crossfade,400
+`Oh.@ Yes, that is certainly interesting.
+\
+ld l,"tachi/tiel_t02",crossfade,400
+`"It was canned."@
+`Professor Ciel says it flatly.
+\
+ld r,"tachi/stk_t09",crossfade,400
+`"What[line=3]canned? Like tuna?"@
+ld l,"tachi/tiel_t01",crossfade,400
+`"Thank you for that halfhearted joke.@ But that bit player's route was cut, beginning to end.@ It didn't fit what we were doing this time, so we buried it.@ I hear the script was done before the fan disc, so with luck it might yet see the light of day.@ About as much luck as it'd take to win the lottery."
+\
+ld r,"tachi/stk_t08",crossfade,400
+`"Wow.@ Grown-ups are liars."@
+cl a,crossfade,400
+`...More accurately, TYPE-M○ON is the liar. To everyone who was looking forward to it, we are sorry.@ Cutting it broke our hearts too.
+\
+ld c,"tachi/stk_t11",crossfade,400
+`"Wait, that's not good enough...!@ You're awful, Principal! If you can make seven stupid side stories, the least you could do is put mine first...!"@
+cl a,crossfade,400
+`Sacchin rushes toward the principal stationed at the rear of the room.@
+ld c,"tachi/kuga_t01",crossfade,400
+`"[line=9]"@
+`The principal gives her a kindly smile. And then:
+\
+ld c,"tachi/kuga_t03",crossfade,400
+wave se_33
+quakex 4,375
+`"[line=9]What gets canned stays canned!"@
+`That's his word on the matter.
+\
+cl a,crossfade,400
+`"You're so meeean!@ After everything I said on Geccha about getting my revenge!"@
+`Sacchin flees the classroom in tears.@
+`So much for revenge.@
+ld c,"tachi/kuga_t02",crossfade,400
+`"Hmph. Even my side story got canned. Why would I let somebody else star in one?"@
+`Principal Kugamine laughs, "Ho, ho, ho."@
+cl a,crossfade,400
+`According to one rumor, there may once have been an amusing tale in which the eldest Kugamine son exploited his position as Akiha's fiancé to play endless pranks on Akiha and Hisui.
+\
+playstop
+ld l,"tachi/his_t23",crossfade,400
+`"...Poor Yumizuka."@
+ld r,"tachi/aki_t01a",crossfade,400
+`"True.@ Might be just as well for us, though.@ Her route's a proper vampire story and a boy-meets-girl story. She might really have taken a bite out of the other heroines.@
+`Especially the plain one over[line=3]"@
+cl a,crossfade,400
+ld c,"tachi/tiel_t02b",crossfade,400
+`"Akiha, let's not chatter about things that don't matter.@ Class isn't over yet."@
+wave se_34
+bg #ffffff,notrans,0
+bg "bg/bg_06a",crossfade,400
+`A stick of chalk shoots through the air with the whine of a bullet.@
+`Akiha evades it merely by tilting her head.@
+`Teacher and student glare at one another with matching smiles.@
+`...Seems like these two have been doing this all game.
+\
+play "*13"
+ld c,"tachi/kuga_t01",crossfade,400
+`"Uh, Professor Ciel?@ We're running out of time. Could you get on with the next question?"@
+cl a,crossfade,400
+ld c,"tachi/tiel_t04",crossfade,400
+`"...Very well. Here is the next question.@
+`On page eighty-nine, the protagonist remembers a certain girl.@ Suppose this girl he played with as a child was his first love. Does that love work out?"@
+`"[line=8]"@
+cl a,crossfade,400
+`And just like that, the air in the room grows heavy.@
+`Akiha, Hisui, and Kohaku eye one another. Nobody wants to give the others an opening.
+\
+`It's a trap. The Professor's set them up.@
+`A lovely story about a first love coming true? Whatever anyone else might say, the principal isn't going to let that stand.
+\
+ld c,"tachi/his_t12",crossfade,400
+`Hisui rises from her seat.@
+`"[line=3]I-I believe..."@
+`She knows what she's getting into, and still[line=3]
+play "*10"
+ld c,"tachi/his_t13",crossfade,400
+`"Of course her first love comes true! It has to!"@
+`Hisui gives her answer.
+\
+cl a,crossfade,400
+play "*15"
+ld c,"tachi/kuga_t03",crossfade,400
+quakex 4,375
+`"Raaaaagh!@ But then there wouldn't be any rape!"@
+`The principal flies into a towering rage.@
+cl a,crossfade,400
+playstop
+ld c,"tachi/his_t05",crossfade,400
+`"................Tch. Figures."@
+cl a,crossfade,400
+`Hisui meekly returns to her chair.
+\
+play "*13"
+ld l,"tachi/tiel_t01",crossfade,400
+`"That's a shame, Hisui.@ I was rather touched, myself. But I can't overrule the principal.@ One more wrong answer and you're out."@
+ld r,"tachi/his_t21b",crossfade,400
+`"................Yes. I understand."@
+cl a,crossfade,400
+ld c,"tachi/tiel_t04",crossfade,400
+`"Another question about our protagonist and the girls, then.@
+`Our protagonist is a bit of a neat freak.@ He has two maids: A is a good cook and B is good at cleaning.@ Now then, which one is a better match for him?"
+\
+cl a,crossfade,400
+ld c,"tachi/his_t25",crossfade,400
+`"[line=8]!"@
+`Hisui catches her breath.@
+`All she has to do is not answer. Instead, she takes a deep breath and[line=3]
+ld c,"tachi/his_t04",crossfade,400
+`"I think... B would suit him better."@
+`And just like that, she's fallen for it again.
+\
+cl a,crossfade,400
+play "*15"
+ld c,"tachi/kuga_t02",crossfade,400
+`"Oh, no, that won't do.@ If he's a neat freak,@ a good cook suits him better than someone who's good at cleaning.@ A married couple ought to make up for what the other lacks, you see."@
+cl a,crossfade,400
+playstop
+ld c,"tachi/his_t05",crossfade,400
+`Hisui's head drops.@
+cl a,crossfade,400
+br
+`That leaves three of us in the classroom.@
+`Akiha, Kohaku, and me.
+\
+bg #000000,tshutter,1500
+playstop
+bg "bg/bg_06a",tshutter,1500
+play "*4"
+ld l,"tachi/tiel_t04",crossfade,400
+`"Now then, this question is for Kohaku.@
+`Two servants work at the protagonist's mansion. How much do they get paid, exactly?"@
+ld r,"tachi/aki_t15a",crossfade,400
+`"Wh[line=4]"@
+`Akiha starts in surprise.@
+cl l,crossfade,400
+ld l,"tachi/koha_t09b",crossfade,400
+`"Oh dear. That's a tricky one.@ The main story never gives a straight answer."@
+ld r,"tachi/aki_t21",crossfade,400
+`"Of course it doesn't. I couldn't tell Brother there's no set wage.@ He'd think I was some kind of ogre. Or a devil."@
+cl a,crossfade,400
+`Akiha mutters to herself.
+\
+ld c,"tachi/koha_t08",crossfade,400
+`"Still, if you're asking, I'll answer.@
+`Lady Akiha was never told, but Lord Makihisa has already put their wages aside for them.@ They won't be free to use the money until they leave the mansion.@
+`The sum is ○○○.@ Once the two of them leave the mansion, they'll open an old-fashioned café somewhere."@
+`"Whaaaaaat!?@ They both get ○○○!?"@
+`Akiha, Professor Ciel, and I all cry out in surprise.@
+ld c,"tachi/koha_t03b",crossfade,400
+`"Yes.@ Please keep it a secret from Hisui."@
+cl a,crossfade,400
+`...Wow. Never underestimate Kohaku.@ She didn't even blink at a question the Professor didn't know the answer to.
+\
+bg #000000,tshutter,1500
+playstop
+bg "bg/bg_06a",tshutter,1500
+ld c,"tachi/koha_t02b",crossfade,400
+`"Well, Professor, two to go.@ The day's almost over. Shall we get them out of the way?"@
+cl a,crossfade,400
+`Kohaku gives Professor Ciel a meaningful look.@
+`The Professor nods. "All right, then." She turns back to the board.
+\
+play "*14"
+ld c,"tachi/tiel_t04",crossfade,400
+`"Common sense.@ Everyone says bigger is better these days, and the same goes for women's bust measurements."@
+cl a,crossfade,400
+ld c,"tachi/aki_t21",crossfade,400
+cl a,crossfade,400
+`"[line=9]"@
+`Akiha's eyebrow twitches.@
+ld l,"tachi/tiel_t01",crossfade,400
+`"Now, would 73 be the average bust measurement for an adult woman?"@
+ld r,"tachi/aki_t06",crossfade,400
+`"Of course it is!"@
+`Crash! Akiha's out of her seat.
+\
+`"Well, well.@ You did answer, didn't you, Akiha?"@
+ld r,"tachi/aki_t15a",crossfade,400
+`"Ah[line=9]"@
+`"Let us ask the principal.@ Principal, is a bust of 73 average?"@
+cl a,crossfade,400
+`Professor Ciel and Akiha turn their eyes upon him.@
+ld c,"tachi/kuga_t01",crossfade,400
+`"[line=9]"@
+`The principal looks like his usual self. And then[line=3]@
+playstop
+ld c,"tachi/kuga_t02",crossfade,400
+`"[line=8]Hah."@
+`He looks away, as if he can't believe she even asked.
+\
+cl a,crossfade,400
+play "*14"
+ld r,"tachi/aki_t10",crossfade,400
+`"...Kugamine. What precisely was that supposed to mean?"@
+ld l,"tachi/tiel_t02",crossfade,400
+`"Now, now, Akiha. Threatening the principal won't help.@ What's there is there and what isn't, isn't.@ Nobody said anything about your measurements. No need to get so touchy."@
+`Akiha grits her teeth and sits back down.
+\
+cl a,crossfade,400
+bg #000000,tshutter,1500
+playstop
+bg "bg/bg_06a",tshutter,1500
+play "*4"
+`And now for the very last question.@
+`This long day is finally drawing to an end.
+\
+ld l,"tachi/tiel_t04",crossfade,400
+`"[line=3]Right.@ We've asked quite enough questions about the protagonist. Our last one concerns him and his little sister.@ They're brother and sister, but it turns out they aren't related by blood.@
+`In that case, can the two of them marry?"@
+ld r,"tachi/aki_t10",crossfade,400
+`"There's nothing to discuss!@ Of course they will[line=3]I mean, they can!"@
+`Akiha's on her feet again,@ practically breathing fire.
+\
+cl l,crossfade,400
+ld l,"tachi/koha_t14",crossfade,400
+`"Lady Akiha, that is... I am afraid it may be impossible."@
+`"Why!?@ They share no blood, so there should be no legal obstacle to their marriage!"@
+ld l,"tachi/koha_t13",crossfade,400
+`"Well, suppose the protagonist finds out he was adopted.@ His original family register has been wiped out, so he has to live under the one he's on now.@ His little sister is the one person he can't marry."@
+cl l,crossfade,400
+ld l,"tachi/tiel_t01",crossfade,400
+`"That's right. Adopted or not, he's an earnest sort. I imagine he'd think twice about marrying a close relative."
+\
+ld r,"tachi/aki_t06",crossfade,400
+`"Even if Brother refused, I would put a rope around his neck and drag him to the wedding hall...!@ No matter what anyone says, I will not let them stand between two people in love!@ If their love is true, even God must grant them forgiveness...!"@
+cl l,crossfade,400
+ld l,"tachi/koha_t17",crossfade,400
+`"Of course I understand how you feel, Lady Akiha. But God isn't the one who decides whether you're right this time[line=3]"@
+cl a,crossfade,400
+`Kohaku points toward the back of the classroom.
+\
+`There[line=4]
+br
+playstop
+ld c,"tachi/kuga_t03",crossfade,400
+quakex 4,375
+`"[line=3]You can't break the law!!"@
+br
+`the principal erupts like an active volcano.
+\
+bg #000000,crossfade,400
+!w3000
+wave se_33
+bg "word/ganba_04",tshutter,800
+!w4000
+bg #000000,bshutter,800
+wave se_03
+bg "bg/bg_06b",tcartain,800
+`"That concludes today's lesson."@
+`"Stand. Bow." Tohno bows.@
+`Kohaku's right beside him and in my way, but that's only for the moment. I'll let it slide!
+\
+`"Well done, everyone.@ The best student today was Shiki Tohno.@ He'll be joining Class A tomorrow, and there are a few preparations to get out of the way first[line=3]"@
+`Hee hee. Off to the social studies workroom for a thorough interrogation.@
+`He's only just started high school, so he probably doesn't have a girlfriend. Better give him his shots now, before some bothersome little pest gets to him!
+\
+ld c,"tachi/siki_t04",crossfade,400
+`"Um, Professor Ciel..."@
+`"Yes?@ What is it, Tohno?"@
+`"Kohaku answered more than I did.@ I hardly took part at all, remember?"@
+`Kohaku nods in agreement.@
+`"Oh, no, Kohaku doesn't count.@ One student was a proctor all along, you see. That was Kohaku.@ You can't count her score."@
+cl a,crossfade,400
+`"[line=9]"@
+`Tohno stares in surprise.@
+`...That look on his face, like he's just found out he's been had. I kind of like that, too.
+\
+ld l,"tachi/siki_t02",crossfade,400
+`"No, Professor,@ the thing is[line=3]"@
+ld r,"tachi/koha_t14",crossfade,400
+`"I don't know anything about being a proctor."@
+`They say it at almost exactly the same time.@
+cl a,crossfade,400
+br
+`"[line=8]Pardon?"@
+br
+`Which means... Well.
+\
+play "*3"
+`"P-Principal...?"@
+ld c,"tachi/kuga_t01",crossfade,400
+`"Ho, ho, ho.@ I did tell you I'd rather not have you following me for the rest of your life.@ Besides, did you really think a boy like Shiki Tohno, with no problems whatsoever, would be put in Class Q?"@
+`Ho, ho, ho goes the swollen blowhard, his belly shaking."@
+`"Th-then it's not Tohno I'm getting, it's[line=3]"@
+cl a,crossfade,400
+ld c,"tachi/koha_t15",crossfade,400
+`"Yes. It's me, Professor Ciel."@
+`"Ghh[line=3]"
+\
+cl a,crossfade,400
+`My knees buckle. I just about manage to stay upright.@
+`So I don't get Shiki in my class. Yes, that's a shame.@ But the school year has barely started!@
+`I'll take this meeting as a sign. From here on, nothing but growing affection between teacher and pupil[line=3]!
+\
+`"T-Tohno, listen[line=3]"@
+`"Hey, Principal! Is Class Q's test over?"@
+br
+`[line=3]And then.@
+`And for some reason, here comes the voice of somebody who hasn't been in this story once.
+\
+ld l,"tachi/siki_t04",crossfade,400
+`"P-Professor Arcueid!"@
+`Tohno's face lights up.@
+ld r,"tachi/ark_nt10",crossfade,400
+`"Hiii!@ Nice work as proctor, Shiki!"@
+cl a,crossfade,400
+quakex 2,250
+`"Id—!@ Quit it, we're at school!@ You can't hang all over me here!"@
+`And so Arcueid, English teacher and Class B homeroom teacher, throws her arms around Shiki.@
+`He says stop, stop, but he looks delighted.
+\
+`"Wh-wh-wh[line=5]what are the two of you doing?"@
+ld l,"tachi/siki_t04",crossfade,400
+`"Oh, no, Professor.@ Arcueid and I know each other, is all. We're friends, or..."@
+ld r,"tachi/ark_nt11",crossfade,400
+`"Oh, come on. Not after all we've done together.@ The principal's already given us his approval. What's there to hide?"@
+`"H-he's approved it?! The principal?!"@
+ld r,"tachi/ark_t09",crossfade,400
+`"Yep.@ So Shiki's mine, and we're going out to have some fun.@ Don't get in the way, Ciel."@
+cl a,lshutter,400
+`"Off we go!" Arcueid takes Shiki by the collar.@
+`"H-hey, quit it!@ Oh, fine, fine. I get it!@ [line=3]Oh, and thank you for the lesson today, Professor Ciel!"
+\
+playstop
+`Arcueid (colleague,@ rival since our days as student teachers) has carried off my one true love, the very man I fell for at first sight.@
+`What's left? Kohaku, smiling because she feels sorry for me, and the swollen blowhard, smiling because he doesn't.@
+ld c,"tachi/kuga_t01",crossfade,400
+`"Ho, ho, ho.@ You really are made for a supporting role, Professor Ciel."@
+`"Punch-kick!"@
+bg "bg/ima_24c",notrans,0
+wave se_35
+quakey 4,375
+wave se_19
+quakex 4,375
+bg #ffffff,crossfade,400
+bg "bg/bg_06b",crossfade,1500
+`The principal goes flying.@
+`...If I was going to do that anyway, I should've done it back on page two!
+\
+`"...Ugh, it's not fair.@ Every time I think I get to be the lead for once, it's this kind of story.@ Was I born under a star that won't ever let me come in first...?"@
+`I slump onto the desk.@
+play "*10"
+ld c,"tachi/koha_t03b",crossfade,400
+`"What are you talking about?@ You're plenty charming, Professor Ciel.@ Look how many sprites they made just for you."@
+`""They do love you," Kohaku says with a smile.@
+cl a,crossfade,400
+`...I like this girl.@
+`Of all the heroines, I feel as though she and I would get along best.@
+`She did place fifth in the second popularity poll, after all.
+\
+`"...Thank you, Kohaku.@ Would you join me for a drink?"@
+ld c,"tachi/koha_t15",crossfade,400
+`"Gladly, if you do not mind my company."@
+`With Kohaku to console me, I totter off.@
+bg #000000,lcartain,1500
+bg "bg/bg_10b",lcartain,1500
+`"[line=3]The workroom. Let's go there.@ There's plenty to drink in there."@
+`Yes. Today I'm drowning my sorrows.@
+`"I am underage, you know."@
+`"Come on.@ If you go by the age of my body, so am I."
+\
+bg #000000,crossfade,1500
+playstop
+`The two losers totter down the corridor in the evening light.@
+`...Ugh. Just you wait, you airheaded vampire!@
+`With a pair of schemers like me and Kohaku on the same side, we've got nothing to be afraid of!
+\
+!w2000

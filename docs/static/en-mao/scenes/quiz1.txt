@@ -1,0 +1,49 @@
+bg #000000,notrans,0
+play "*3"
+mov %answer_point,0
+ld c,"tachi/koha_nt02",notrans,0
+`"This round is all about the summer festival!@ Heh heh heh. Unless you've played the main story to death, none of these questions will make a lick of sense."@
+`The Kohaku lookalike is delighted.@ ...She's not exactly making sense herself, but I doubt she wants to hear that.
+\
+`"Here we go!"
+\
+play "*6"
+prompt %answer,`[line=5]What question are we on!?`,`1. The first question!`,1,`2. The second question!`,0,`3. The third question!`,0,`4. The fourth question!`,0,`5. The fifth question?`,0
+add %answer_point,%answer
+`"On to question two!"
+\
+prompt %answer,`"What do you get when you combine a Yakan-zuru and a Monster Mushroom?"`,`1. A kamaitachi.`,0,`2. A wanyudo.`,0,`3. Bunbuku Chagama.`,1,`4. Mashitadder.`,0,`5. Nothing at all.`,0
+add %answer_point,%answer
+`"Question three is a math problem."@
+`"Shiki and Akira went to Ahnenerbe.@ Shiki had 1,000 yen and put 200 yen into the capsule machine three times. Akira had 10,000 yen and bought three books at 700 yen each, two at 1,100 yen each, and the 3,000-yen book in the display case."
+\
+prompt %answer,`"Now then, how many slices of pie were left?"`,`1. One slice.`,0,`2. Two slices.`,1,`3. Three slices.`,0,`4. Four slices.`,0,`5. Five slices.`,0
+add %answer_point,%answer
+`"On to question four."
+\
+prompt %answer,`[line=4]When you hear 'delica,' what comes next!?`,`1. Foods.`,0,`2. cy.`,0,`3. Tessen.`,1,`4. Te.`,0
+add %answer_point,%answer
+`"Question five, the halfway mark!"
+\
+prompt %answer,`"What's Eto the talking deer's special move?"`,`1. Three-Dimensional Ninja Action Edict.`,0,`2. Action Drama, Three-Dimensional Ninja.`,0,`3. Ninja Action Drama, Three-Dimensional.`,0,`4. Ninja Body, Three, Action Drama, Person.`,0,`5. Three-Dimensional Ninja Action Drama.`,1
+add %answer_point,%answer
+`"Let's keep this moving—question six!"
+\
+prompt %answer,`"Word is, Mr. Kugamine's the most colorful character this time around! How many times does he show up in the main story?"`,`1. Once...?`,0,`2. Twice...?`,1,`3. Three times...?`,1,`4. Four times...?`,0,`5. Five times...?`,0
+add %answer_point,%answer
+`"And now question seven!"
+\
+prompt %answer,`"Ciel's had quite a part to play this time around. But what exactly is her style!?"`,`1. From the top: 85, 56, 88.`,0,`2. Childbearing hips.`,0,`3. Mass-production model.`,0,`4. Hitman style.`,1,`5. Greco-Roman style.`,0
+add %answer_point,%answer
+`"At last, the end is coming into sight."
+\
+prompt %answer,`"Question eight: which of these is right?"`,`1. Magical Girl Magical Bamboo.`,0,`2. Broom Girl Magical Amber.`,1,`3. Kohaku Girl Magical Drug.`,0,`4. Medicine Girl Magical Trip.`,0
+add %answer_point,%answer
+`"You did it! The finish is almost within reach, Shiki!"
+\
+prompt %answer,`"I'll throw you an easy one. The man who's both your doctor and my teacher is[line=3]"`,`1. Ashinba.`,0,`2. Sogen Jinan.`,1,`3. Toba Kugamine.`,0,`4. Makihisa Tohno.`,0,`5. Hanei Misawa.`,0
+add %answer_point,%answer
+`"And now for the final question!"
+\
+prompt %answer,`"What country is the manager of Messian, the Indian restaurant, from?"`,`1. Japan.`,0,`2. India.`,0,`3. China.`,0,`4. Canada.`,1,`5. France.`,0
+add %answer_point,%answer

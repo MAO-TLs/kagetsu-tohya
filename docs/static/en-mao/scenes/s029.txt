@@ -1,0 +1,10 @@
+playstop
+monocro off
+wavestop
+bg "bg/bg_06a",notrans,0
+`Lunch in the courtyard it was!@
+`Now all I needed was the moral fiber not to take Arihiko's bait.@
+`"[line=8]"@
+`Ah, but before that...
+br
+!w1000

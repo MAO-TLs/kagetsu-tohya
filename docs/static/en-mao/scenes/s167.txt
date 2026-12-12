@@ -1,0 +1,125 @@
+monocro off
+wavestop
+bg #000000,lcartain,1500
+bg "bg/bg_27a",lcartain,1500
+play "*13"
+`For a walk, the park seemed like the place to go.@
+`Past ten.@ The town was getting properly busy, and so was the park.@
+`Happy couples with their kids. The ice cream stand still going strong even though it was fall. Lovebirds snuggled up like winter was already here. And, to top it all off, an entire parade of striped cats, marching past in single file and meowing their heads off.
+\
+`"...No, that last one was a little strange."@
+`It was odd, sure, but on a day this good for a walk, you couldn't put it past the cats.@
+`On a day like this, nothing could beat basking in the sun on my favorite bench.@
+`"Maybe I should have brought a paperback."@
+`A pretty aimless thought, even for me. Off I went to my usual bench.
+\
+bg #000000,lcartain,800
+bg "bg/bg_29a",lcartain,800
+`Not many people back here yet, not like on the main path by the fountain.@
+`"Well, it'll liven up around lunchtime."@
+`I'd get something from the machine and spend a while in the best seat in the park.@
+bg #000000,tshutter,1500
+bg "event/ren_e02a",tshutter,1500
+`[line=5]Oh.@
+`Of all things, somebody had beaten me to the bench.
+\
+`"[line=9]"@
+`"[line=9]"@
+`Our eyes met. For a second I couldn't think of a thing to say.@
+`"[line=8]H—"@
+`Hi, I meant to say. I opened my mouth.@
+`"..........................."@
+`She just looked up at me. Somehow that made it hard even to say hello.
+\
+`"Um... Hello."@
+`"...........................?"@
+`The girl merely tilted her head a fraction. No answer came.@
+`"We've met before, right?@ ...I'm a little embarrassed to say I don't remember when."@
+`"..........................."@
+`...Still not a word.@
+`She kept looking at me as if she meant something by it. I couldn't tell if it was yes or no.
+\
+`—Still.@
+`We've met before, right? Listen to me, saying it like I knew.@
+`I couldn't even remember yesterday. If I had met her, how would I remember that?
+\
+`"...Well. Sorry I bothered you.@ Maybe I'll see you around."@
+`I raised a hand. See you, and I'd be on my way.@
+`"..........................."@
+`There were those eyes again.@
+`Maybe she wanted to be left alone. Maybe she wanted to talk.@
+`"...What am I going to do with you?"@
+`Honestly, when she looked at me like that, what was I supposed to do?@
+`I didn't even know her name, yet I could no longer bring myself to leave her alone.
+\
+`"—Listen.@ If you don't mind, could I stay here for a while?"@
+`"....................."@
+`She lifted her chin a little.@ I took that to mean yes.
+\
+`"Good. Then excuse me."@
+`I sat on the next bench over, not hers.@
+`"Maybe I'll talk for a bit.@ It's nothing interesting, so you don't have to humor me.@ Just cut in whenever you feel like it."@
+`"..........................."@
+`The girl continued to stare at me.
+\
+`...Not easy to talk to, was she?@
+`Not easy at all, but I didn't mind the company. I started telling her all the dull little things I could think of.
+\
+bg #000000,crossfade,1500
+!w1000
+bg "bg/bg_29a",tshutter,1500
+`"—What? Is it noon already?"@
+`How long had I been talking? Both hands on the clock were nearly straight up.@
+`"..........................."@
+`The girl had not spoken a single word.@
+`She'd nodded along every now and then, though. I got so pleased whenever she did that I think I talked her ear off.
+\
+ld c,"tachi/ren_t01",crossfade,400
+`"..........................."@
+`The girl stood.@
+`She wasn't looking at the time or anything. She just seemed to feel like getting up.@
+`"..........................."@
+`Then she stared straight at me.@
+`I'd gotten used to her by then.@ I looked back as gently as I could. What is it?
+\
+`"What is it? Going somewhere?"@
+ld c,"tachi/ren_t02a",crossfade,400
+ld c,"tachi/ren_t02b",crossfade,400
+`Apparently not.@
+ld c,"tachi/ren_t01",crossfade,400
+`"Then is it the bathr[line=3]no, I guess not."@
+`I shouldn't say anything too rude.@
+`...She seemed to want to go somewhere. She just didn't seem to know where.@
+`"Wait—are you lost?"
+\
+ld c,"tachi/ren_t07",crossfade,400
+`"By lost, I mean... Well, maybe you've gotten separated from your mother?"@
+`"..........................."@
+`The girl kept her head tilted in puzzlement.@
+`...Hmm. It wasn't that she didn't understand me. At least, I didn't think so.
+\
+`"I mean[line=3]you don't know where to go back to."@
+`"[line=8]"@
+`Ah. That seemed to be it.@
+`"Really?@ ...I see. Then you can't stay here forever.@ All right, in that case—"@
+`I was about to ask whether she wanted me to help look for her home when[line=3]@
+ld c,"tachi/ren_t08",crossfade,400
+`the girl smiled. She looked happy.
+\
+wave se_01
+`"[line=4]!"@
+`She'd barely changed expression all morning, and now that smile hit me out of nowhere.@ A surprise attack.@ Instant death.@ ...My heart was thumping. God knows what Akiha would've said if she'd seen me.@
+`"Ah—no, I mean..."@
+`I couldn't think what to say next. I fumbled for words.@
+cl a,lshutter,800
+`—And then.@
+`Still smiling, the girl simply walked away.
+\
+`The back of her coat, getting smaller.@
+`"Will she be all right on her own?"@
+`I murmured absently, still sitting on the bench.@
+`I watched the black coat disappear. Somehow it didn't occur to me to go after her.
+\
+bg #000000,crossfade,1500
+playstop
+!w1000

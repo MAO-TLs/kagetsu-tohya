@@ -1,0 +1,64 @@
+playstop
+monocro off
+wavestop
+bg "bg/bg_06a",notrans,0
+`...In that case, I would go to the tea room and ask Ciel to share her lunch.@
+`Two sweet buns from the school store, then a share of Ciel's lunch, and I'd be full. The lunch-budget equivalent of a tax loophole.
+\
+`"...That's settled.@ I'm off to the tea room for some tea."@
+ld c,"tachi/ari_t05",crossfade,400
+`"Got it.@ Guess I'll sit here and eat my bread all alone, then!"@
+cl a,lshutter,400
+`"...?"@
+`Arihiko took off like@ he'd been waiting for his chance.@
+`"...What's with him?@ I was sure he'd come along."@
+`Well, the fewer people angling for a share, the better. I'd get to the tea room before he changed his mind.
+\
+bg #000000,lcartain,800
+play "*14"
+bg "bg/bg_11a",lcartain,800
+`"Huh[line=4]? It's locked."@
+`If the door was locked, then Ciel had not arrived yet.@
+`Ciel had talked the school into letting her start a tea ceremony club that didn't really exist.@ She was the only member, so she was the only one with a key.@
+`"...That's strange. She always eats lunch in the tea room."@
+`Had her plans changed?
+\
+br
+br
+br
+br
+br
+br
+br
+br
+br
+br
+br
+br
+br
+`[line=4]Rattle, rattle.
+\
+`"Hm...?@ What was that? I thought I heard something."
+\
+br
+br
+br
+br
+br
+br
+br
+br
+br
+br
+br
+br
+br
+`[line=4]Mmm! Mmm!
+\
+`"...?@ Maybe everyone is making noise because it's lunch break."@
+`The school was full of noises at lunchtime.@ I'd probably just caught one at random.@
+`"Ciel isn't here. I guess I'll go to the cafeteria."@
+`Carrying the two buns I'd bought from the school store, I walked away from the tea room.
+\
+bg #000000,lcartain,1500
+playstop

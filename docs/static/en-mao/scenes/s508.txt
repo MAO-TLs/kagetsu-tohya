@@ -1,0 +1,50 @@
+monocro off
+wavestop
+bg "bg/bg_81a",notrans,0
+playstop
+`[line=3]The tree collapses.@
+br
+`One of those branches, one good chunk of wood hitting just wrong, and I'm done.@
+`But[line=3]the same is true for him.
+\
+`"[line=5]Go!"@
+`I tell myself to go, and step into the falling debris.
+\
+bg #000000,tcartain,400
+`Death rains down.@
+`Splinters stab me in the back. One after another.@
+`Nothing that'll kill me.@
+`If these cuts are all it'll cost to kill him, then[line=4]
+wave se_01
+play "*16"
+ld c,"tachi/kouma_t03",notrans,0
+`"What[line=5]"@
+`I can't believe what I'm seeing.@
+`Beneath the falling tree,!w700
+`with debris crashing down all around him, he's looking right at my throat. Doesn't even seem to notice what's falling[line=4]
+\
+bg "bg/ima_24d",notrans,0
+bg #ffffff,crossfade,400
+`"Ghhhaaaaaa...!"@
+`I thrust with the knife by reflex. It's so slow it's depressing.@
+`Runaway trains meeting in a shower of sparks. That's how hard it hits when
+br
+bg #9c0120,notrans,0
+`that hand of his
+br
+playstop
+wave se_19
+`crushes my face.
+\
+bg "bg/ima_13b",crossfade,800
+`Not a crack.@
+`Not a crunch.@
+`I don't think there was anything so gentle. Nothing close to a funeral sound.
+\
+`Everything happened in an instant.@
+`As if Shiki Tohno's body had never had anything solid in it,!w1000
+br
+`his fingers crushed the life out of me[line=4]
+\
+bg #000000,crossfade,1500
+!w2000

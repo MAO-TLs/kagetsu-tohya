@@ -1,0 +1,786 @@
+playstop
+monocro off
+wavestop
+bg "bg/bg_40c",crossfade,1500
+play "*12"
+`And so I return to my room.@
+`Dinner, tea with Akiha and the others, a bath to wash off the sweat. All done.@
+`Nothing much happened. Another quiet day, I suppose.@
+`"Well, time for bed."@
+`I crawl beneath the covers and remove my glasses.@
+`Now I just have to close my eyes. That's all.@
+`Today will disappear, clean away. The next day will start all over from zero[line=3]
+\
+bg #000000,crossfade,1500
+playstop
+!w5000
+play "*5"
+`Can a dream have a nightmare, !w1500
+br
+br
+br
+br
+br
+br
+br
+br
+br
+br
+br
+br
+textcolor #ff0000
+`[right]or does it see a nightmare because it's a dream? @!w1500
+\
+textcolor #ffffff
+br
+br
+br
+br
+`A nightmare gives shape to the sin you fear most. That's what the nightmare said.@
+`What is he, a professor of demons?@
+`Let a demon you called up kill you and all you've done is go to a lot of trouble to kill yourself.
+\
+br
+br
+br
+br
+br
+br
+textcolor #ff0000
+`[line=5]And so, night after night, I hunt for prey.
+\
+textcolor #ffffff
+br
+br
+br
+`A knife in my hand.@
+`Portable. Silent.@
+`With practice, it takes a body apart easily enough. As weapons go, it's the one that suits me best.@
+`I don't know how to use anything else, of course.@
+`There must be easier weapons if all you want to do is kill. It doesn't occur to me to use them.@
+`This was how I was made.
+\
+br
+br
+br
+br
+`Someone imagined me as a killer.@
+`I don't know how to be anything else.@
+`And yet, what a contradiction.@
+`The only person this killer can hunt is Shiki Tohno.
+\
+playstop
+!w1000
+`I can kill only myself.@
+`That's his nightmare.@
+`The fear that he might have ended up a killer. The relief that he didn't.@
+`He knows the worst is over. There's a part of him that still can't forget the fear.@
+`If he came so close to becoming a killer once, one little slip could wipe out the person he is now. That's what he's afraid of.@
+br
+`That is what I am.@
+`And that is why this murderer can kill only himself.
+\
+`It isn't some lunatic running around killing people that Shiki Tohno can't stand to think of.@
+`What he fears is me. The killer who would kill the person he is.@
+`And so I killed.@
+`I killed. Again and again.@
+`Sometimes I let myself get killed, too.@
+`If the nightmare he wanted was to kill himself, I thought giving it a shape would make him disappear.
+\
+`"[line=5]And yet..."@
+`And yet he won't disappear.@
+`The killer in his nightmare devours him over and over. Every time he comes back.@
+`"[line=5]There can be only one reason."@
+`He's probably got somebody helping him.@
+`Something lets me go on existing. There must be somebody bringing him back after I kill him, too.
+\
+monocro #ff0000
+play "*16"
+bg "bg/bg_27b",crossfade,1500
+`"[line=8]"@
+`Then I must kill that one first.@
+`So much for the rule that a killer like me only kills himself. Who cares?@
+`The rules stopped making sense the moment I tried to become myself.@
+`This world can't hold out much longer, either.@
+`If I don't wake before that 'black presence' fills the world, I'll go down with myself.
+\
+ld c,"tachi/ren_t04b",crossfade,400
+cl a,crossfade,400
+`"[line=8]Found you."@
+`There it is.@
+`That's the one who's been helping me.@
+br
+`The power that brings Shiki Tohno back.@
+`The power that brings Shiki Nanaya back.@
+br
+`[line=4]That's the one who's been helping us both.@
+`Get rid of that, and we can go back to a good old-fashioned process of elimination.
+\
+br
+`[line=5]Kill the dream, and kill me.@
+br
+`Which of us wakes up, I don't know.@
+`Not that it matters much.@
+`Whoever survives, it'll be a man named Shiki who opens his eyes.
+\
+bg #000000,crossfade,1500
+playstop
+ld c,"tachi/ren_t07",crossfade,1500
+br
+br
+br
+`The prey did not run.@
+`It didn't even seem to occur to her to run.@
+bg #000000,crossfade,400
+monocro off
+bg "bg/ima_13b",tshutter,400
+`After she was killed—
+`she tilted her head in puzzlement and collapsed to the ground.@
+br
+`A dull killing, if ever there was one.
+\
+bg #000000,crossfade,800
+br
+br
+br
+br
+br
+br
+`[line=4]In that instant—@
+`[right]I heard the girl's scream tear the world apart.
+\
+!w1000
+play "*16"
+bg "bg/bg_40d",crossfade,1500
+`"[line=5]!"@
+`I'm awake all at once.@
+`I jump out of bed, grab the glasses and knife off my desk and tear out of the room.
+\
+bg #000000,lcartain,400
+bg "bg/bg_47",lcartain,400
+`I run.@
+`I've already got the knife out, gripped in one hand.@
+`The night's at a standstill. I could run into him and have to fight for my life at any moment.@
+bg #000000,lcartain,400
+bg "bg/bg_22c",lcartain,400
+`I'm wide awake now.@
+`Yes. Completely awake.@
+`I can remember yesterday now. I couldn't before. And there are things that happened to me that I never got to carry away as memories. I remember those, too.
+\
+`Is it the sun that has some power over this? Or the moonlight?@
+`Only now, when I'm about to dream inside the dream, does the fog clear out of my head.@
+`Turn the wrong side over twice and you're back on the right side. Is that it?@
+`No. I don't care about the irony right now.@
+`Figuring out how this world works can wait.@
+`More importantly, right now[line=3]
+\
+bg #000000,lcartain,400
+bg "bg/bg_27b",lcartain,400
+`I run through the city I know, the city of shadows on a screen.@
+`But tonight I'm going somewhere else.@
+`I'm not running to face him[line=4]the killer.@
+`That would never make me run this fast.
+\
+bg #000000,lcartain,400
+bg "bg/bg_28b",lcartain,400
+`I run.@
+`Blood spattered on the ground.@
+`A black coat in tatters.@
+`And right in front of me, the nightmare made flesh, about to become real[line=4]
+\
+bg #000000,lcartain,400
+monocro #ff0000
+ld c,"tachi/ren_t02a",crossfade,400
+bg #9c0120,notrans,0
+bg #000000,crossfade,1500
+monocro off
+playstop
+bg "bg/bg_29b",crossfade,1500
+`The familiar park.@
+`There shouldn't be anybody here. But there he is, with the girl pinned to the ground.@
+`She looks up at him like she always does. It doesn't look like she's putting up a fight at all.@
+`He looks a little disappointed. He gets his knife ready, about to cut her throat.@
+br
+`[line=3]I know what comes next.@
+`So I go for him. I don't hesitate.
+\
+playstop
+bg #000000,lcartain,400
+`"STOP[line=8]!"@
+bg "bg/ima_14",notrans,0
+bg #000000,crossfade,400
+`I close the distance and swing my knife without warning.@
+`"[line=12]"@
+`He evades the knife on instinct.@
+`Given the choice, he saves his own life and leaves hers alone.@
+`The instant I lunged, he stopped the knife descending toward her neck and sprang backward.@
+br
+`[line=4]So cool about it, I could almost admire him.@
+br
+`Just now, there's nothing that could make me angrier.
+\
+play "*15"
+`"You[line=3]!"@
+`Snap. A tendon in my leg tears.@
+`I know what I've done. I go through with it anyway, twisting myself all out of shape to kick him in the gut as hard as I can.@
+`No finesse, no thought for what'll work. Just a gangster's kick, take it or leave it[line=3]!
+\
+`"What...?"@
+`Incredibly, he takes the kick cleanly.@
+`...I can't say I don't understand.@
+`A kick like that does me no good whatsoever.@
+`I hurt myself worse than I hurt him. Not exactly a smart move when we're about to fight to the death.@
+`Shiki Tohno's hurt his leg, and he's even less of a match now for Shiki Nanaya, who knows how to kill.
+\
+`I didn't care. I had to hit him once.@
+`Maybe anger just did something he hadn't counted on. Anyway, he took a kick he could've dodged with his eyes shut. Now he's staggering.
+\
+bg "bg/bg_29b",crossfade,400
+`"Get up[line=3]!"@
+`Frantic, I seize the girl's hand.@
+`And he[line=3]he's still holding his stomach.@
+`The girl is still lying on the ground.@
+`She was about to be killed a second ago. She's looking up at me like nothing happened.@
+`...Actually, she's looking from me to the guy holding his stomach, like she can't make sense of the two of us.
+\
+`"Oh, for God's sake, what are you doing?@ Run!@ That isn't me!"@
+`"................................................?"@
+`"[line=3]Damn it, save your complaints for later...!"@
+`I grab her hand and pull her to me.@
+`Then I scoop her legs up and lift her into my arms.@
+`"................................................?!"@
+`"Just hold still!@ Getting away from him comes first!"
+\
+bg #000000,lcartain,400
+bg "bg/bg_28b",lcartain,400
+`And then I run.@
+`...Honestly, I don't think I can outrun him carrying her.@
+`But I've got to put some distance between him and her.@
+`Once I do, she can flee on her own.@
+`Shiki Tohno might get killed, but that ought to give her time to get somewhere safe[line=3]
+\
+bg #000000,lcartain,400
+playstop
+bg "bg/bg_31b",notrans,0
+`Except[line=3]@
+`I was headed for the fountain. Ten steps and here I am.
+\
+`"[line=9]What?"@
+`My brain's gone to tofu trying to make sense of it.@
+`I stare around, forgetting I've still got her in my arms.
+\
+play "*2"
+ld c,"tachi/ren_t04b",crossfade,800
+`Maybe I loosened my grip, maybe she climbed down on her own. Once she's on the ground, she takes a step back and looks at me.@
+`...Well.@
+`It's a little late to ask. It's going to bother me if I don't, though.
+\
+`"[line=4]Um, was that...?"@
+`"................................................"@
+`"Us turning up here all of a sudden. Was that you?"@
+ld c,"tachi/ren_t04b",crossfade,800
+ld c,"tachi/ren_t04a",crossfade,800
+ld c,"tachi/ren_t04b",crossfade,800
+`"................................................"@
+`She gives a tiny nod.@
+cl a,crossfade,400
+`"[line=10]Haaah."@
+`I look up at the sky and take a deep breath before I know it.@
+`A shortcut from the park to the back alley.@
+`If she can do a thing like that, there's no mistaking her. It's her.@
+`All the times I've seen her, and it took me till now to get it. What an idiot.
+\
+`"How did I miss it?@ A moment's thought and it would've been obvious. And anyway[line=3]you and I met a long time ago, didn't we?@ ...Well, not like this. In a dream."@
+ld c,"tachi/ren_t09",crossfade,400
+`"................................................"@
+`...What an odd way to put it.@
+`This is a dream too. Saying 'in a dream' makes it sound like what's happening now is real.
+\
+`"At least that's cleared up.@ You're the one making me dream all this, right?@ ...So why?"@
+ld c,"tachi/ren_t10",crossfade,400
+`"................................................"@
+`"No, no, I'm not mad. I've had fun.@ If anything, I'm grateful.@ But it's hard to feel right about it when I don't know why.@ Can you tell me why you're doing it? And how I'm supposed to wake up...?"@
+ld c,"tachi/ren_t11",crossfade,400
+`"................................................"@
+cl a,crossfade,400
+`...Hmm.@ Her eyes go to the ground. She doesn't know what to do.@
+`She's never been one to talk much. But this doesn't look like she won't tell me. It looks like she can't.
+\
+`"...So it's a secret.@ Wait, did Arcueid put you up to this!?"@
+`Actually, that must be it.@
+`Knowing her, she'd put the girl to work over something spectacularly unimportant.@
+`Maybe she gave me a little whack on the head, ended up hurting me pretty badly and is making me dream all this to cover it up.
+\
+`"[line=3]Ugh.@ That sounds entirely possible."@
+`Wow. I've practically cracked the whole case.@
+ld c,"tachi/ren_t02a",crossfade,400
+ld c,"tachi/ren_t02b",crossfade,400
+ld c,"tachi/ren_t02a",crossfade,400
+cl a,crossfade,400
+`"What?@ No? That's not it?"@
+`"................................................"@
+`She looks me straight in the eye and nods.@
+`"Then why on earth would you[line=3]"@
+`I was about to say it.
+\
+playstop
+wave se_08
+bg #9c0120,notrans,0
+bg "bg/bg_31b",crossfade,400
+`Click.@
+`Footsteps sound in the distance.
+\
+`"That man[line=3]"@
+`...Fine.@ If he's that set on settling it tonight, let him come.@
+`I'm sick of getting killed just because something happens to set him off.@
+`"...I must be losing my mind.@ There's something I have to take care of before I start asking you questions."@
+`I check the knife in my pocket.@
+`Good. The knife's as solid as it's ever been. My breathing settles the moment I grip it.@
+`...My left leg is still numb.@ I can endure the pain, but it will slow my reactions.
+\
+`"[line=8]"@
+`Trying to kill each other, night after night.@
+`I remember how he moves. Like an animal, that man with the name Nanaya.@
+`"Haaah.@ As if he didn't have enough of an edge on me already."@
+`No point complaining about it.@
+`There is little time left.@
+`He'll come down this alley without a second thought.@
+`And in a place this narrow, walls all around, he's got me beat.
+\
+`If I've got a chance, it's on dead-flat ground.@
+`And there is one more thing.@
+`I need something I can use that he can't.@
+`I can't move the way he does. Like a spider, using every direction at once.@
+`I've got to have one thing he doesn't, something I can hold back till I need it. Otherwise I've got no chance.
+\
+`"[line=9]Tch."@
+`But no convenient answer presents itself.@
+`I grind my teeth. I know exactly how bad this looks for me.@
+`[line=5]Then—@
+play "*10"
+ld c,"tachi/ren_t05",crossfade,400
+`"................................................"@
+`I must look pretty sorry for myself. Now she looks sad, too.
+\
+`"Ah[line=3]no. Don't worry.@ Hide here.@ When he turns up, I'll go out and draw him away somehow.@ Then you get somewhere safe. ...@Even he couldn't take Arcueid, and I doubt he wants to see Akiha.@ Get to Arcueid's apartment or the mansion and you'll be fine."@
+`"................................................"@
+cl a,crossfade,400
+`Silence.@
+`Not even a nod. She's just looking at me, worried.
+\
+`"...Wait. Are you worried about me?"@
+`"................................................"@
+`The faintest nod.@
+`"I'll be fine.@ This may surprise you, but I know how this goes.@ I'll get away when I can. You don't have to worry about me."@
+ld c,"tachi/ren_t02a",crossfade,400
+ld c,"tachi/ren_t02b",crossfade,400
+ld c,"tachi/ren_t02a",crossfade,400
+cl a,crossfade,400
+`...The girl sadly shakes her head.@
+`It's as if she knows I'm going to die.@
+`Do not go outside.@
+`Go out there and you'll die for real this time. That's the look she gives me.
+\
+`"...@Even so, I can't stay hidden here."@
+ld c,"tachi/ren_t05",crossfade,400
+`"................................................"@
+`Her gaze asks:@ Why?@
+`Isn't dying frightening? That's what I think she's asking. I nod before I think better of it.
+\
+`"Yeah, I'm scared.@ Doesn't matter how many times it happens. You don't get used to getting killed.@ To tell you the truth, I'm hoping I'll wake up soon."@
+ld c,"tachi/ren_t01",crossfade,800
+`"................................................"@
+`Her eyes ask again:@ Then why?@
+br
+`...Well. How can I put it?@
+br
+`"But sometimes a guy's got to put on a brave face, you know?@ Say there's a girl next to you who isn't as strong as you are."@
+`What a stupid thing to say. And it turns out I mean every word.
+\
+cl a,crossfade,400
+`Out on the main street, he's getting closer, little by little. I can feel it.
+\
+`"We split up here, then. I'll go first.@ Give it a little while before you come out."@
+`"................................................"@
+`She still seems unconvinced.@
+`"[line=3]Honestly.@ You worry too much."@
+`I say it like I'm exasperated, and set my palm on her head. Just like that.
+\
+bg #000000,tshutter,1500
+bg "event/ren_e03",bshutter,1500
+`"But thanks.@ It makes me happy, really, that you'd try to stop me."@
+`"................................................"@
+`Her eyes do not change.@
+`She just looks at the hand on her head, puzzled. Really, deeply puzzled.@
+`"So, yeah. I have to be the one who deals with him.@ He's my nightmare, isn't he?@ And my nightmare is trying to kill you. I can't let that go on."@
+`If it's a nightmare of mine, I've got to settle it with my own hands.
+\
+`"Sorry I scared you.@ I'll see you when I've dealt with him. ...@Oh. If it's daylight by then, I might not remember, huh?"@
+`Hmm. That is a problem.@
+`Even if I find a way to beat him, I might forget all about it tomorrow.
+\
+`"[line=4]Nothing for it, then.@ We'll finish this talk the next time I feel like going for a walk at night."@
+`Pat, pat. I stroke her head.@
+`"................................................"@
+`A little ah, barely there.@
+`My hand lifts for just an instant between pats. All at once, she looks at me like she wants it back.@
+`"Hm?"@
+`That, too, lasts only an instant.@
+`I touch her head again and she's looking puzzled, just like before.
+\
+`"................................................"@
+`She doesn't move. She just watches my arm.@
+br
+`"[line=12]"@
+`...Taking my hand away isn't so easy anymore.@
+`What if she gives me that look again the second I lift my hand? How am I supposed to leave then?@
+`"................................................"@
+`Is she unhappy? Is she not?@
+`She doesn't say whether she's happy or unhappy. She just looks off, as if she'd stay like this forever.
+\
+`But we cannot.@
+`I can feel him so close now. There's no more time.
+\
+bg #000000,crossfade,1500
+bg "bg/bg_31b",crossfade,1500
+`"[line=3]Well, I'm going.@ See you when night comes."@
+`"................................................"@
+`Slowly, I draw my hand away and turn toward the main avenue.@
+`Gripping my knife tightly, I head outside.@
+`Along the way[line=3]@
+ld c,"tachi/ren_t05",crossfade,800
+`I catch sight of her standing there, looking like she could cry.
+\
+bg #000000,lcartain,1500
+playstop
+!w3000
+`...Outside, everything's gone dark.@
+`Even the moonlight over the city isn't the same.@
+`The air's wound so tight I can hardly breathe. The moon's this bright, and there isn't a hint of anything alive.
+\
+`...This is the reverse of the usual arrangement.@
+`Just the alley's warm, where everything awful keeps happening. The rest of the city is frozen solid.@
+`And the cause of it all is[line=3]
+play "*15"
+bg "event/yume_e06a",bshutter,800
+br
+`"[line=5]There you are, Tohno."@
+br
+`this man.
+\
+`"...Hmph.@ You've become remarkably talkative."@
+`"Give it this long and even a self wakes up.@ Add the end of the world and even a chick fresh out of the egg will try to fly."@
+`That's what Shiki Tohno's nightmare says, his mouth twisting.
+\
+`"...Right.@ If you're supposed to be my reflection, I owe my old self an apology.@ The Shiki Nanaya I remember wasn't nearly as inhuman as you."@
+`"Oh?@ How like the man I'm made from.@ Inhuman. You couldn't have said it better."@
+br
+`The man—Nanaya—draws his knife.
+\
+`Cold, clear moonlight.@
+`The long shadows, the light off the knife sharp enough to prick my skin.@
+`"[line=5]Ha."@
+`I let my disgust out in a breath.@
+`Every last thing is the same as all the other times we've tried to kill each other. I'm sick of it.
+\
+`"So we're doing this again tonight.@ I'll tell you now, beating me over and over won't change a thing.@ Kill me and this dream ends.@ And the moment it does, the city goes. You with it.@
+`We're killing each other for nothing."@
+`"...Is that so?@ If it were that simple, I would never have twisted this far out of shape.@ The nightmare called Nanaya can kill Shiki Tohno, and still the world doesn't wake.@ Taking your place is the only way I can disappear."
+\
+`"[line=3]I don't get it.@ Why take my place? You've got a chance to be Shiki Nanaya.@ Why do you have to go and make yourself Shiki Tohno?"
+\
+`"Don't mock me. If anyone has cause to complain, it's me.@ I'm a killer. I exist as your nightmare.@ If I could go on being a nightmare, I wouldn't ask for anything more.@
+`But I've gone and developed a self, and now the world's coming to an end as well.@ I can't stay a nightmare, and the only place I can exist is disappearing.@
+`[line=3]So tell me. With my back to the wall, why wouldn't I try to take your place? Why wouldn't I try to kill that girl?"
+\
+`"...There it is again.@ Every time I see you it's the world this, the world that.@ What are you talking about? If the city's fading, doesn't that just mean I'm about to wake up?"
+\
+`"[line=3]Dreams don't disappear.@ While the thing making a dream is alive, it can change. It cannot disappear.@
+`And yet this world is coming apart at the edges. ...@You're only watching it. You wouldn't know. I am a nightmare. I can feel it happening.@
+br
+`[line=3]Make no mistake.@ This world is about to collapse."
+\
+`Nanaya lowers his stance.@
+`...Killing intent, pressed right against the back of my neck.
+\
+`"Wait. Does that mean[line=3]"@
+`"There's only one reason a dream comes apart.@ When the person dreaming it dies, the dream goes too."@
+`"Hold on!@ Are you saying[line=3]"@
+`"Yes.@ Shiki Tohno out there, on the 'outside,' will soon breathe his last.@ Nothing else could explain it[line=4]!"
+\
+playstop
+bg #000000,tcartain,400
+wave se_12
+bg "bg/ima_14",notrans,0
+bg #000000,crossfade,400
+`"[line=5]!"@
+`Nanaya closes the distance in a single step and swings his knife.@
+`I knock it aside with my own blade and instantly mark out an escape route.
+\
+`"You[line=3]then why do you keep coming after me?@ You know there's no point doing it...!"@
+`"You really are selfish to the end[line=3]!@ You make me a killer, and then tell me the only person I can kill is you!?@ You expect me to make do with half a life like that...!?"
+\
+wave se_12
+bg #ffffff,notrans,0
+bg #000000,crossfade,400
+`Another blow.@
+`This time it feels as if Nanaya's putting everything he feels into the blade.@
+`He used to go for nothing but blind spots. He could be a different man now.
+\
+`"Oh, is that it? All that showing off, and in the end you're just[line=4]"@
+`"Yes, I can't stand you...!@ If you can give a nightmare a shape, dream me up something worth the trouble, you useless bastard...!@ One self, made just to kill the other. Who do you think can go on playing that part over and over, you idiot...!?"
+\
+wave se_12
+bg #ffffff,notrans,0
+bg #000000,crossfade,400
+`"[line=5]!"@
+`My blocking arm goes numb.@
+`A jab of pain. I sink a little on my left foot.
+\
+`"You[line=4]don't give me that! Try being the guy who keeps getting his head cut off, you bastard!"@
+`"Don't take it out on me because you're useless!@ Same childish tricks and you fall for them every time. Are you really what I turn into!?@ That's it. I'm not letting this world end until I've killed you properly...!"
+\
+wave se_12
+bg #ffffff,notrans,0
+bg #000000,crossfade,400
+`"Ah—gh...!"@
+`A third strike.@
+`My glasses slip under the force of it. My left foot sinks a little farther.
+\
+`"You... you[line=4]my glasses! You're going to knock my glasses off!"@
+`So that's what he's after. No wonder he's hammering away at me instead of fighting the way he used to.@
+`After what happened in the park, I can't run flat out on this leg.@
+`He knew that going in. He can stand right there and wear me down.@
+`Four more exchanges, maybe, and my left leg's done.
+\
+`"[line=9]"@
+`That's bad.@
+`I can't let him finish me here, at least.@
+`The girl is still in the alley.@
+`So even if it costs me the leg, I have to draw him away[line=3]
+\
+bg "bg/ima_14",notrans,0
+bg #000000,crossfade,400
+`"[line=8]"@
+`Down comes the fourth blow.@
+`Easy enough to knock it away.@ But then comes the fifth.@
+`"You[line=3]!"@
+`A hair's breadth.@
+`I let the knife go by my face, ready to lose an eye if that's what it takes.
+\
+br
+br
+br
+br
+br
+br
+`[center]Clink.@
+`[center]My glasses hitting the asphalt.
+\
+play "*5"
+bg "bg/bg_52",crossfade,1500
+`"Hah[line=3]ah...!"@
+`Cold sweat blurs my vision.@
+`But I did it.@ One step wrong and that knife would've been in my brain. It missed by a hair.
+\
+`"[line=5]Hah... ah...!"@
+`The harder he swings, the longer he's open if he misses.@
+`I run while I've got the chance.@
+`I haven't got a plan, but I have to run.@
+`I have to draw him far enough away for the girl to escape[line=3]
+bg #000000,crossfade,400
+bg "bg/ima_23",notrans,0
+bg "bg/bg_52",crossfade,400
+`"What...?"@
+`My feet stop anyway.@
+`The ground melts like sludge.@
+`A presence that makes my skin crawl.@ Something black, wavering like a mirage.
+\
+bg "bg/ima_23",crossfade,400
+`"Do not look away[line=3]!"@
+`Nanaya yells at me from behind.@
+`"Wait, this is more important[line=3]"@
+`I turn and deflect his knife.@
+`Even the bright ring of steel is gray now.
+\
+`"So this is[line=3]"@
+`the world coming apart, like Nanaya said.@
+`I'd always thought I was looking at the edge of the world.@
+`But I see.@
+`Once I stop and really look, I can see it. Something's killing this whole part of town.@
+`"[line=9]What?"@
+`A trick of the eye.@
+`I wanted it to be a trick of the eye.@
+`What's that thing doing here, in this city of shadows on a screen?
+\
+playstop
+bg #000000,crossfade,1500
+bg "event/yume_e06b",crossfade,1500
+waveloop se_02
+br
+br
+br
+br
+br
+br
+br
+`[line=9]That man[line=3]
+\
+br
+br
+br
+br
+br
+br
+br
+`[center]stands at the center of death, just as he looked at the bottom of my memory.
+\
+`"[line=248]This can't be."@
+br
+`It's all I can say.
+\
+`"[line=2]What are you looking at...?"@
+`I must be white as a sheet.@
+`Nanaya forgets about finishing me off. He turns to see what I'm looking at.@
+`"...Have you gone daft?@ There's nothing there."@
+`"[line=12]"@
+`He can't see it.@
+`He can't see that thing at all.@
+`...No, more than that. He hasn't even noticed the ground corroding as we stand here.
+\
+`"[line=8]Glasses."@
+`Oh. Of course. How did I forget?@
+`Now that it's too late to do a thing about it, I remember.@
+`The difference between us.@
+`What Shiki Tohno has that Shiki Nanaya doesn't.@
+`That is[line=3]@
+`Shiki Nanaya doesn't have those special eyes yet. The eyes that see death.
+\
+bg #000000,crossfade,400
+bg "event/yume_e06b",crossfade,400
+`And then[line=3]@
+`that thing wavers.
+\
+`"[line=4]JUMP!"@
+bg #000000,bcartain,400
+`I jump without thinking, so hard it feels like I'll tear my leg off.@
+`The distance is roughly ten meters.@
+`Ridiculous, even to me. Maybe you just get an extra fifty percent when you jump in a dream.@
+br
+`Right. A thing like this[line=3]@
+`what am I supposed to call it but a nightmare?
+\
+wavestop
+play "*15"
+bg "bg/ima_13b",notrans,0
+`He does not make it in time.@
+`He couldn't see it. I guess that made him just a fraction slower than me.@
+`Crimson blood scatters.@
+bg #000000,crossfade,1500
+bg "event/yume_e20",crossfade,1500
+`Just like Shiki Tohno once did[line=3]
+`Shiki Nanaya, a head on its own, staring into nothing.
+\
+`Chatter.@ Chatter.@
+`I can't get my teeth to meet. My spine's shaking so hard it feels like it could come apart.@
+br
+`[line=4]What a bad dream.@
+br
+`It came in with a gust of wind, and just like that Nanaya was dead.
+\
+`Chatter.@ Chatter.@
+br
+`"[line=10]Ha.@ Hahaha..."@
+`I laugh.@
+`I had to laugh.@
+`What the hell else could I do?
+\
+`Chatter.@ Chatter.@ Chatter.@
+br
+`It happened in a blink.@
+`Like a typhoon.@
+`It swept in and that was that. In the instant it arrived, it tore Nanaya's head off.@
+`With one arm.@ Tore it off, and somehow the cut was flat.@ A wound like that doesn't happen.
+\
+br
+`[line=3]Ha. Come on.@ This doesn't make any sense.@
+br
+`Even if he couldn't see it, that's Shiki Nanaya. How does he end up like that without even getting a chance to react?
+\
+`Chatter.@ Chatter.@ Chatter.@
+br
+`"You[line=3]"@
+br
+`Chatter.@ Chatter.@ Chatter.@
+br
+`"Why are you[line=3]"@
+br
+`Chatter.@ Chatter.@ Chatter-chatter-chatter...!
+\
+`...God, what a sight I must be.@
+`I cannot stop shaking. I cannot even look at him directly.@
+`That one eye.@ I can only look back at that red I saw, just once, so long ago.
+\
+playstop
+bg #000000,crossfade,1500
+wave se_13
+bg "bg/ima_13b",notrans,0
+`It gives without a fight.@
+`Like grabbing a tomato and squeezing. Looked exactly the same, I think.@
+br
+`[line=4]Ah. He's dead.@
+br
+`There is no doubt.@
+`This may be a dream, and that man may have been a nightmare, but he is dead.@
+`Coming back? Not a chance.@ The monster in front of me goes around killing the world itself, by the look of it.@ He was just my nightmare. There's no way he'd last in those hands.
+\
+bg #000000,crossfade,1500
+play "*6"
+bg "bg/ima_23",crossfade,1500
+`"[line=8]"@
+`By the time I notice, I have sunk to the waist.@
+`The usual ending.@
+`The world comes apart, takes me with it, and the day ends.@
+`...I'm only just starting to see how lucky I've been.@
+`Getting swallowed by all this rot and disappearing is getting off lightly.@ I'd still be back to normal in the morning.@
+`But if that thing got hold of me[line=3]I'd disappear just like Nanaya.
+\
+`[line=3]Only this time, I don't get off that easy.@
+br
+`The thing that crushed Nanaya comes slowly toward me. I'm still sinking.@
+`An arm comes out like the Reaper's scythe, reaching for my head.
+\
+bg #000000,bshutter,400
+`"................................!"@
+`A black wall gets in its way.@
+`It's the girl in the black coat, standing between it and me while I sink.@
+br
+`It doesn't hesitate.@
+`It grabs her and crushes her. Just like that. Horribly easy.
+\
+`[line=4]A scream tears the world apart.@
+br
+`The black coat drifts down, fluttering.@
+`No blood. No guts spilling out.@
+`The coat lands and a black cat leaps out.
+\
+`"[line=9]"@
+`The black cat, running away.@
+`The monster has vanished as well.@
+`Nobody left. Nothing but the world coming apart.
+\
+playstop
+`...All at once, I can hardly stay awake.@
+br
+`I'm still alive. The relief makes it harder to keep my eyes open.@
+`I sink, body and mind both.
+\
+br
+`Only when the dark swallows me do I think to say it.
+br
+`"...Oh.@ So she really was a cat."@
+br
+`What a clever thing to say.
+\
+bg #ffffff,crossfade,1500
+!w2000

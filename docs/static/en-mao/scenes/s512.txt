@@ -1,0 +1,67 @@
+monocro off
+bg "bg/bg_61",notrans,0
+play "*13"
+`Once more, I offer her my finger.@
+`After the slightest hesitation[line=3]
+`"Eek...!"@
+`she gives my blood a quick lick.@
+`Startled, I snatch my finger back.@
+`"W-wait. That was so cold...!"@
+`"........................................"@
+`She nods. Then she patters away.
+\
+`Once she's a few steps away,
+ld c,"tachi/ren_t08",crossfade,800
+`she lifts the hem of her skirt and gives me a little curtsy.
+\
+`"Oh... Is that it? We've made the contract?"@
+`"........................................"@
+`The girl nods again with a smile.@
+`"Right. So you're not on the verge of dying anymore?"@
+`"........................................"@
+cl a,crossfade,800
+`Yes, says her nod. She looks up at the sky.
+\
+bg #ffffff,crossfade,1500
+bg "bg/ima_05",crossfade,1500
+`I follow her gaze and look up.@
+`The sky couldn't be any bluer.@
+`It's so blue I feel like I could fall into it. Maybe that's what she's feeling inside, reflected up there.@
+br
+`[line=8]And then[line=3]@
+bg "bg/bg_51",crossfade,800
+bg "bg/ima_05",crossfade,800
+`that familiar dizziness comes back.
+\
+`"Ah[line=4]hold on...!@ I'm not waking up already, am I!?"@
+`No answer comes.@
+`I just get dizzier.
+\
+`"[line=3]Well, that's fine. It's just..."@
+`If I am going to wake, sooner is probably better.@
+`But first[line=3]
+br
+`"I still haven't heard your name."@
+br
+`Yes.@
+`I want her to tell me herself, in her own voice. Nobody else.@
+`So I'll know for sure this dream happened.@
+`Her name. The name of someone who's going to be family.
+\
+bg #ffffff,crossfade,800
+bg "bg/ima_05",crossfade,800
+bg #ffffff,crossfade,1500
+playstop
+`[line=4]And then, white.@
+br
+`I can't see anymore. This time I fall into real sleep.@
+`But just before I do[line=3]@
+`I see her stick out her tongue, that little tease, and leave me with two little sounds.
+\
+`[line=4]It all happened. And it was as if none of it ever had.@
+br
+`Then this is not where it ends.@
+`Back to the beginning, then. This time, let's really wake up.@
+`All the people I met in the dream will be waiting, I'm sure. And there at the end will be the girl I got to know here[line=3]
+\
+!w3000

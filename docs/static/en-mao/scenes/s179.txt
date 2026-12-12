@@ -1,0 +1,55 @@
+monocro off
+wavestop
+bg #000000,lcartain,1500
+playstop
+wave se_20
+!w1000
+bg "bg/bg_25a",notrans,0
+`[line=4]I felt those eyes on me where the crowd was thickest.
+\
+`Even on a day off the streets were packed. Everyone had somewhere to be, and nobody looked up.@
+`People, people, people, spilling over everywhere.@
+`The crowd flowed past.@
+`I'd seen this a thousand times. It wasn't worth stopping for.@
+`And yet, amid it all,
+playstop
+wave se_01
+bg #000000,crossfade,400
+bg "event/ren_e01",crossfade,1500
+`there were eyes on me, so keen they shut out all the noise of the street.
+\
+wave se_01
+`"[line=3]Is she looking at me?"@
+`In the middle of all those people going by, a girl I didn't know stood staring at me.
+\
+`A girl I didn't know...?@
+`Don't be stupid. Shiki Tohno knew that girl. He had to.@
+`He'd just forgotten. That was why she looked like a stranger.
+\
+wave se_01
+`...The girl I didn't know kept staring.@
+`Why could I not tear my eyes away?@
+`Because she alone had stopped amid the flowing crowd?@
+`Or because her clothing, all in black, stood out so sharply?@
+br
+`[line=4]I did not know.@
+`All she had to do was look at me, and I felt so[line=4]
+br
+wave se_01
+`My heart pounded. Something was wrong. It wouldn't let me ignore it.
+\
+`"[line=4]Hey."@
+`I called out.@ Too far away.@
+`I had to go closer and speak to her, yet my feet would not move.@
+bg #ffffff,crossfade,800
+wave se_20
+bg "bg/bg_25a",crossfade,1500
+`"[line=8]"@
+`The girl was gone.@
+`Perhaps she had melted into the crowd. I could no longer feel her gaze.@
+`[line=4]I had missed her again.@
+`It made no sense. I was so frustrated I wanted to claw my chest open[line=4]
+\
+bg #000000,crossfade,1500
+wavestop
+!w1000

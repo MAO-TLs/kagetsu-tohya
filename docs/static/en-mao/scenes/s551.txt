@@ -1,0 +1,70 @@
+play "*14"
+bg "bg/bg_06a",notrans,0
+ld r,"tachi/tiel_t04",notrans,0
+`"The Beginner course, then."@
+ld l,"tachi/ark_t30",crossfade,400
+`"You there! Where's your sense of fun? Where's your spirit, meow?"@
+`"...Well, say what you like. It's a hard game.@ We asked the playtesters what they thought, and the verdict was 'Hard.'@ I hear the writer took to his bed for a whole day after that."@
+`"I meow-see.@ Za Warudo."
+\
+cl l,crossfade,400
+`And that's why you're getting another lesson.@
+`"Now, let us begin."@
+`Here's how to get from the second stage to the third.
+\
+`"First, point one!"@
+`At night, choose to remember 'What I Have Forgotten.'@ Getting a little closer to the heart of it, aren't you?
+\
+`"Point two!"@
+`Once you start seeing the twilight field in the morning, choose 'About the Killer' or 'About the Visions at the End of the World' at night.@
+`Either one will do. Though it couldn't hurt to see both, could it?
+\
+`"Point three!"@
+`Go to the yakiniku restaurant in the next town at least once.@ Already been? Then you're done with this one.@
+`If not, choose 'Go out for dinner' on the mansion route.
+\
+`"Point four!"@
+`On the town route, go to the airheaded vampire's room, or your extremely wonderful upperclassman's. Give her the whole day.@ You'll see somebody other than Tohno have a nightmare take shape.
+\
+`"And finally, point five!"@
+`Let that wild, cool Shiki in the back alley explain what a dream is.@
+`To get to the alley, pick the school day and visit Arcueid's or Ciel's room. After school you'll get the option 'Go into town.'
+\
+`Do all that and things go very differently at night.@
+`The two Noble Killers face off at last!@ But just as they're about to settle things, a third enemy appears! Who could it possibly be!?"
+\
+ld l,"tachi/ark_t31a",crossfade,400
+`"Professor Ciel again, I bet.@ Seems like every time somebody starts a fight, there you are on top of a streetlight."@
+`"Ha ha. Hilarious. Except it isn't."@
+wave se_37
+bg #ffffff,crossfade,%smooth
+wait 100
+bg "bg/bg_06a",crossfade,%smooth
+ld r,"tachi/tiel_t04",notrans,0
+`"[line=2]Now that you have come this far, there is not much left to go."@
+`Twilight Glass Moon has a surprise in store for you.@ If you get stuck, don't forget there's Help!"
+\
+bg #000000,crossfade,1500
+playstop
+play "*6"
+bg "bg/bg_88",crossfade,800
+ld c,"tachi/osiete_b",tshutter,800
+!w1500
+cl c,tshutter,800
+playstop
+bg #000000,crossfade,800
+ld c,"tachi/ark_t30",lshutter,800
+`"Meow, just because you're losing an argument doesn't mean you get to start hitting people.@
+`"And now for today's quick tip!"@
+`Here's a secret about the daily messages: seems there are special ones you only get on particular dates, meow.@
+`"Ready, set[line=2]ooh, cat!"
+\
+wave se_38
+cl c,lshutter,400
+ld c,"tachi/ark_t30",lshutter,400
+cl c,tshutter,400
+ld c,"tachi/ark_t30",bshutter,400
+cl c,rshutter,400
+ld c,"tachi/ark_t30",lshutter,400
+cl c,crossfade,1500
+!w1500

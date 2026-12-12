@@ -1,0 +1,124 @@
+playstop
+monocro off
+wavestop
+bg "bg/bg_40b",notrans,0
+`Come to think of it, Akiha was already home.@
+`No point sitting in my room staring at nothing. I'd go pester Akiha for a while.
+\
+bg #000000,lcartain,800
+play "*14"
+!w1000
+bg "bg/bg_36b",crossfade,1500
+`"I'm telling you, avoid the cafés near the main avenue.@ You pay a fortune for the location, and neither the food nor the uniforms are anything special."@
+ld c,"tachi/aki_t01b",crossfade,400
+`"...@I can see why the location affects the price, Brother. But why are you judging the uniforms?"@
+`"Oh[line=3]well, I meant whether they're clean. That sort of thing."@
+cl a,crossfade,400
+`I fudged the answer as best I could and changed the subject.@
+`Akiha had gotten awfully worldly over the past year. Now she pounced on every little slip I made.
+\
+`[line=3]An hour had passed since I came to Akiha's room.@
+`We went on talking about nothing in particular. Maybe that was why we'd both let our guard down.@
+`"........................"@
+`Right.@ Just about time to have some fun with Akiha.
+\
+`"Oh, by the way, Akiha."@
+ld c,"tachi/aki_t01b",crossfade,400
+`"What is it, Brother?"@
+`"Nothing much.@ You know the festival? I bet I know what your class is doing."@
+ld c,"tachi/aki_t04b",crossfade,400
+`"Yes, we're planning a haunted house.@ Only one first-year class gets to put one on. Apparently we got lucky in the draw."@
+`She must've let her guard down, because she walked right into it.
+\
+`"[line=3]Pfft."@
+`I had set the trap myself, but seeing her fall into it so perfectly was still a delight.@
+`"Class 1-A, haunted house.@ Well, that was some useful information."@
+ld c,"tachi/aki_t15b",crossfade,400
+`"Wh[line=3] You tricked me, Brother!"@
+`"You make it sound so bad. You're the one who told me.@ ...Though I didn't think you'd take the bait quite that easily."
+\
+ld c,"tachi/aki_t21b",crossfade,400
+`"...Hmph. As if I cared.@ Everyone will know tomorrow anyway. It doesn't bother me one bit."@
+`Akiha puffed out her cheeks and sulked.@
+`The more she pretended not to care, the more I wanted to torment her. Her big brother wasn't done yet.
+\
+`"Right.@ I bet your class is keeping who's playing what a secret, though.@ Half the fun of a school haunted house is dressing up, not scaring people."@
+ld c,"tachi/aki_t02b",crossfade,400
+`"Hm.@ You sound like you know all about it, Brother. Have you ever done one?"@
+`"Sure.@ My class did one my first year.@ Arihiko got so into it we@ were shut down before noon."@
+`It went down in history as the Inui-shroom Child-Abduction Incident, a shining entry in the student council's disciplinary files. But that's another story, or something.
+\
+`"Never mind that.@ Naturally, you'll be playing a ghost yourself.@ What sort did you choose?"@
+`...If it were up to me, Akiha as a kid would've made a fine zashiki-warashi.@
+ld c,"tachi/aki_t06b",crossfade,400
+`"You don't seriously expect me to answer that.@ I'm not falling for another of your tricks, Brother. From now on, I invoke my right to remain silent."@
+`Akiha turned away with a huff.@
+`...Never mind.@ The Akiha in front of me would never pass for an adorable little zashiki-warashi.@
+`Which meant[line=3]
+\
+`"I've got it. The snake woman."@
+ld c,"tachi/aki_t07b",notrans,0
+`"How rude! I'm a nekomata!"@
+`Akiha fired back without hesitation.@
+ld c,"tachi/aki_t15b",crossfade,400
+`"Oh."@
+`Akiha froze solid.@
+`Oh, this was fun.@ She needled me all the time. Her big brother was thoroughly enjoying getting his own back.
+\
+ld c,"tachi/aki_t17b",crossfade,400
+`"N-no, you misunderstand.@ I don't want to be a nekomata at all.@ I was thinking I might ask them to give me a different role tomorrow..."@
+`Did she hate playing a nekomata, or had she merely wanted to keep it secret until tomorrow?@
+`She looked so crestfallen I was starting to feel sorry for her.@
+`...Perhaps I had gone a little too far.
+\
+`"...Well, look[line=3]try not to worry about it.@ Even if they know what's coming, people will be happy just to see you dressed up.@ That's how it went for me."@
+`...Though in my case, they mostly laughed at me.
+\
+`"You played a ghost too, Brother?"@
+`"Yep."@ I nodded.@
+ld c,"tachi/aki_t09b",crossfade,400
+`"Wh-what sort of ghost were you...!?"@
+`Akiha leaned eagerly toward me.@
+`...Except I'd been trying to forget that first-year business. It didn't help that she was suddenly dying to hear about it.@
+`"Forget it. That was ages ago.@ Even if I told you, you'd only be bored."@
+ld c,"tachi/aki_t03b",crossfade,400
+`"I'll decide whether it's boring.@ You got me to tell you my secret and now you won't tell me yours. Don't you think that's playing dirty?"@
+`Akiha leaned closer still.
+\
+`"...You don't give up, do you?@ Why are you so keen to hear this?@ Girls can pull off dressing up as ghosts. Guys are pretty much guaranteed to look hideous.@ Or is that it? You want to laugh at me?"@
+`I glared at her.@
+ld c,"tachi/aki_t16b",crossfade,400
+`"What? No, I would never.@ I only wondered what you looked like..."@
+`Akiha's voice fell to a mumble.@
+`...Honestly. How was I supposed to keep it to myself when she looked at me like that?
+\
+`"Yakanzuru."@
+ld c,"tachi/aki_t01b",crossfade,400
+`"I'm sorry?@ What did you say, Brother?"@
+`"I said Yakanzuru."@
+`"Yakan... zuru...?"@
+ld c,"tachi/aki_t13b",crossfade,400
+`Of course she did not understand.@
+`"Forgive me,@ Brother, but what sort of ghost is that?"@
+`"Just what it sounds like.@ It's a yōkai that's nothing but a huge kettle, about two meters tall, hanging from a tree deep in the woods.@ It's in Shigeru Mizuki's yōkai encyclopedia. Look it up."@
+`"A k-kettle... A kettle hanging from a tree?"@
+`Oh, good. Now she was even more confused.
+\
+`"Yeah.@ In some places, every last tree has a giant kettle hanging from it. Apparently it's creepy as anything. ...@Maybe not today, but back then nobody went around making giant kettles for the fun of it. Even one might've scared you plenty."@
+ld c,"tachi/aki_t12b",crossfade,400
+`"...Brother. Was that even a costume?"@
+`"Of course not.@ I put on an enormous stuffed-kettle suit, hung from a pulley rigged to a freestanding pull-up station, and went whooshing down the hall.@ When Arihiko and I joined forces, the Yakanzuru DNA Digivolved into Bunbuku Chagama—but that is another story."
+\
+ld c,"tachi/aki_t11b",crossfade,400
+`"First a kettle, now a tea cauldron.@ Brother, are you making fun of me?"@
+`"I swear.@ If you don't believe me, look at the student council's festival rules.@ It says classes putting on haunted houses must not use Yakanzuru, Ghost Mushrooms, or any Bunbuku Chagama made by combining the two."@
+ld c,"tachi/aki_t13b",crossfade,400
+`"........................................"@
+`Oh. Apparently she remembered that warning.@
+`Akiha had the strangest look on her face. She believed me now, but part of her clearly still couldn't.@
+`Silence followed.@
+`We drifted in that strange little daze until, before either of us quite noticed, it was time for dinner.
+\
+bg #000000,crossfade,1500
+playstop
+!w1000

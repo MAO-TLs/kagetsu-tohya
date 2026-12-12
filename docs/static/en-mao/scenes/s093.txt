@@ -1,0 +1,21 @@
+monocro off
+wavestop
+bg "bg/bg_34a",notrans,0
+`Everyone had their own things to do. I'd go back to my room and take a breather.
+\
+bg #000000,lcartain,800
+play "*5"
+bg "bg/bg_40a",lcartain,1500
+`The door clicked open, and I stepped inside.@
+`I'd lived in this room long enough to know it by heart. Nothing had changed. Nothing at all.@
+`".........No."@
+`I'd had it wrong.@
+`Usually I'd come in here and there she'd be.@
+`But she had already vanished from Shiki Tohno's world.@
+`"..........."@
+`A place apart from Shiki Tohno's world.@
+`I had to go to that one place I wasn't supposed to be able to get to from this town.
+\
+bg #000000,crossfade,1500
+playstop
+!w1000

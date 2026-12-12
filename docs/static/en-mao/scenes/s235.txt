@@ -1,0 +1,71 @@
+playstop
+monocro off
+wavestop
+bg #000000,lcartain,1500
+play "*3"
+bg "bg/bg_06a",crossfade,1500
+`...So that's how I ended up waiting tables at Low Kick, the dine-and-dash café.@
+`We have twenty kinds of cake and a steady stream of customers. Whatever else you can say about it, our booth is a hit.@
+`The problem is our advertised challenge:
+`CONFIDENT IN YOUR SKILLS? DINE-AND-DASHING WELCOME. MAKE IT TO THE STAIRS AND YOU'RE OFF THE HOOK.
+`That's the problem. We had eight takers this morning alone, apparently.
+\
+`Most were students—third-years who came for the fun of it—and boy, did they eat and eat, then run and run.@
+`The former judo captain charged all the way to the stairs on his own. Three first-years nobody recognized pulled off a coordinated escape attempt. For opponents, they were pretty impressive, from what I hear.@
+`We're only supposed to tackle people. But try tackling a guy who's really running for it.@ For every challenger we get, we lose one of our own to the nurse's office. Not the most productive kind of subtraction.
+\
+`I guess the stories get better every time somebody tells them. Now the customers are hanging around waiting for the next runner.@
+`The festival committee's given us a stern warning: NO INJURIES!@ But they approved the booth in the first place, so they haven't told us to shut it down. Yet.@
+`...To be fair, the committee probably never imagined we would actually do this—or that anyone would be brazen enough to make a serious run for it.
+\
+`"Well, next year's regulations will definitely include a rule banning dine-and-dash cafés."@
+`I remark idly.@
+`We're down to three waiters.@ Nobody at the tables looks like they're here to make a run for it, so we're taking it easy in the back.@
+`"Yeah.@ Lots of ways to get hurt this year.@ I hear the first-years got a warning too."@
+`"Oh yeah,@ 1-A?@ Something about somebody nearly going over the fourth-floor balcony and a baby having a fit."
+\
+`"...1-A. That class."@
+`"Hey, don't look so grim, Tohno.@ Oh, right. That's your sister's class."@
+`"Bet they're still better off than we are.@ I heard our first runner was some absolute unit from college who plays football for fun."@
+`"What!?@ A guy like that has no business visiting a cake café!"@
+`"We didn't think it through.@ We figured if we only served cake, it'd keep the guys away.@ Any runners we got would be girls. And then we'd just happen to have to tackle them."
+\
+`"Yeah.@ When Inui suggested it, I thought, what a genius.@ This guy's the real deal.@ And here we are..."@
+`"What are you talking about? It was Tohno's idea.@ He fed it to Inui when we were brainstorming and played him like a fiddle."@
+`"Oh, I don't remember anything like that."@
+`".................."@
+`".................."@
+`The two fall silent.@
+`So what else am I supposed to do? I go quiet too.
+\
+`...@
+`......@
+`.............@
+`.....................@
+`.............................
+\
+`"[line=4]By the way."@
+`"Hm? What?"@
+`"Why did we only do cake, anyway?@ Even if we wanted more girls coming in, we're handing the lunch crowd to everybody else.@ Couldn't we have done a special, put out something besides cake at noon and at three?"@
+`"I agree!@ We should have had classic dishes like ramen or pork cutlet bowls.@ Oh, but Tohno opposed every single one, didn't he?@ Why?"@
+`"............Why? Obviously—"@
+`...They all know.@ Somehow they all manage to forget. That's what gets me.
+\
+`"Okay, say we put curry on the menu.@ You know who'd show up. She'd eat her way through the whole menu, demolish our cakes for dessert and make a break for it.@
+`And then every one of us would end up in the hospital."@
+`"[line=5]Oh."@
+`I think they get it. Both their shoulders drop and they go quiet again.
+\
+`"...How peaceful."@
+`"Yeah. Peaceful."@
+`I answer their murmurs while looking out over the classroom.@
+`...Oh no. Two guys just walked in who look like a tag team on the underground wrestling circuit.@
+`"Boys, you're up."@
+`One of the girls behind the counter calls softly.@
+`"...Man. Think we'll make it to the afterparty alive?"@
+`We heave a long sigh and get to our feet.@
+`Right. I should at least do a few squats to warm up. This is about to stop being funny[line=3]
+\
+bg #000000,crossfade,1500
+playstop
+!w2000

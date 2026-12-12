@@ -1,0 +1,44 @@
+monocro off
+wavestop
+bg "bg/bg_40d",notrans,0
+play "*10"
+`A vision of the world's end.@
+`What I'd really been seeing was an image of death trying to kill this world.@
+`Why does such a thing exist?@
+`Why is something trying to kill this world?@
+`...I've known the answer for a while now.@
+`This one day is a dream Shiki Tohno is having.@
+`Shiki Tohno's world in sleep. The girl—the black cat who can control dreams—has been keeping it going.@
+`Only one thing could have put an end to a world like this.
+\
+`In other words[line=3]@
+`the dreamer's dying out in the real world. That's why this world is falling apart.@
+`That man I'd pictured for myself was death in the clearest form I knew. He went around killing the world.@
+`Or rather, he wasn't killing it at all. Death was spreading through the world. Shiki Tohno had simply given it a shape.
+\
+`"[line=3]Then why...?"@
+`Right.@ I'd settled things with death in the flesh.@
+`Shiki Tohno beat him. The world ought to have stopped falling apart.@
+`And still the image of death won't go away.
+\
+br
+br
+br
+br
+`The world is dying.@
+`Shiki Tohno isn't dying.@
+`That's what the nightmare with a body told me.@
+`Even the main character, Shiki Tohno, was just somebody's image.@
+`An actor, no more than that. Somebody invited him in.
+\
+bg #000000,crossfade,1500
+br
+br
+br
+br
+br
+`Then[line=3]@
+`whose happy dream is this, anyway...?
+\
+playstop
+!w1000

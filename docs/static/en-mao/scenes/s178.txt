@@ -1,0 +1,396 @@
+monocro off
+wavestop
+bg "bg/bg_90",notrans,0
+`...Well.@ I'd asked her on a date. I could at least stick around and see how this ended.
+\
+`"[line=4]!"@
+`"[line=4]!?"@
+`"[line=4]!!!!"@
+`"[line=4]!!!???!"@
+`...Things were getting heated in the kitchen. Any second now I expected to hear somebody take a swing.
+\
+`"Saaaawry for the waaait."@
+`The server brought my chicken curry and the vegetable curry and rice, looking for all the world like nothing was wrong.@
+`"Thanks."@
+`I gave the server a little bow and started eating my chicken curry.@
+`I had time. At least one of us could act like a normal customer and enjoy the food.
+\
+bg #000000,crossfade,1500
+!w2000
+bg "bg/bg_26a",lcartain,1500
+play "*14"
+`It was nearly evening by the time we got out of Messian.@
+`Whatever she'd asked the owner for, it hadn't gone well. I had to drag Ciel out, still muttering, to get our date going again.
+\
+`We walked around while Ciel muttered, Really, would it have killed him to give me the recipe? By the time she was herself again, it was after ten.@
+`The moment she looked at the time, Ciel said—
+`"Oh no, is it time for my patrol already!?"@
+`Just like that, the spell broke. She was herself again.
+\
+`"What, you're making the rounds again tonight?"@
+`I wasn't ready to say goodbye. The question just came out.@
+ld c,"tachi/cel_t09b",crossfade,400
+`"Yes, it's part of the job.@ But I'll just do my normal route. If nothing comes up, it'll take about two hours.@ ...Um, if you're staying over, Tohno, you can go ahead and wait for me at my place."@
+`She lowered her head a little. Maybe she'd been thinking the same thing I had.@ ...Her face went pink. So did mine.
+\
+cl a,crossfade,400
+`"Oh, then I'll come along.@ I said I'd spend the whole day with you, didn't I?@ I'll do my best not to get in the way. I'd like to help you for once, Ciel."@
+`Ciel. I'd said it like that on purpose.@
+`I couldn't tell if she was pleased or at a loss. She said, "I'd be glad to have you," and took my hand.
+\
+bg #000000,lcartain,1500
+!w1000
+play "*4"
+bg "bg/bg_52",lcartain,1500
+`[line=4]I walked the nighttime streets beside Ciel.@
+br
+`Not many people went out late anymore. Maybe it was because of the random killings last year.@
+`"...Oh, right."@
+`Now there was supposed to be another killer in town.@
+`Maybe that was why the town was dead quiet, and it wasn't even midnight.
+\
+ld c,"tachi/cel_t07b",crossfade,400
+`"Tohno?@ Did you say something?"@
+`"Huh[line=4]? No, nothing. Just talking to myself.@ I guess I spaced out for a second."@
+ld c,"tachi/cel_t10b",crossfade,400
+`"I see.@ You don't have to be on edge all the time, but do watch what's around you.@ The Dead are already on guard because I'm here.@
+`Even the faint scent off these vestments hurts them now that they've lost their master.@ If any are hiding among us, they may lash out when they can't stand it anymore."@
+`"To get rid of the source of the smell?"
+\
+ld c,"tachi/cel_t01b",crossfade,400
+`"Right.@ Just being with me at night, dressed like this, means you have to be careful.@ ...No need to take your glasses off now. But if you feel something's wrong, you have to take them off.@ Your nose for danger is uncanny, Tohno. That much I know I can trust."@
+cl a,crossfade,400
+`Ciel went on explaining things as we walked down the main avenue in the dark.@
+br
+`Something she'd said wouldn't let go of me.
+\
+`"[line=4]Why would I take off my glasses?"@
+`I murmured the question to myself.@
+`What good would that do?@
+`Nothing would happen if I took them off. I'd always gotten by without any help from anything like that[line=4]
+bg #ffffff,crossfade,400
+bg "bg/bg_52",crossfade,400
+`"...Ngh."@
+`Pain stabbed through my head.@
+`If I tried to think what she'd meant by taking my glasses off, I got so dizzy I thought I'd fall over.
+\
+`"[line=8]"@
+`I looked away from Ciel and drew a deep breath.@
+`...I should rest for a while.@
+`No thinking for now. Just stay with Ciel. That was enough.@
+`"...Hm?"@
+`I looked away from her, toward the shadow of a building. Something like a person was standing there.@
+`"..."@
+`Without thinking, I looked closer.@
+`It was
+bg #000000,crossfade,400
+playstop
+ld c,"tachi/yami_t01",crossfade,1500
+`Ciel, with red eyes.
+\
+cl a,crossfade,400
+bg "bg/bg_52",crossfade,400
+play "*5"
+`"C-Ciel[line=4]!?"@
+ld c,"tachi/cel_t01b",crossfade,400
+`"Yes?@ Is something wrong, Tohno?"@
+`Ciel, walking ahead of me, turned around.@
+`"Huh[line=4]?@ Oh. Right. You're here, so[line=4]"@
+`????@
+`Then who had I just seen?@
+`She'd looked right at me and smiled. Or so it had seemed. But I'd definitely seen[line=4]
+`"Um, Ciel."@
+`"Yes?@ What is it, Tohno?"@
+`"Do you have a sister who looks just like you?"@
+ld c,"tachi/cel_t07b",crossfade,400
+`"[line=9]"@
+`Ciel's face froze.
+\
+`"Tohno.@ Where did you see that?"@
+`Suddenly all the strain was in her eyes.@
+`...I could not tell her.@
+`I didn't know why, but I knew better than to tell her about the "someone" I'd just seen.@
+`"[line=4]I see. Over there."@
+`I'd given her the direction with my eyes anyway.@
+cl a,lshutter,400
+`"Stay here, Tohno."@
+`Her voice was empty of emotion.@
+`"Wai[line=4] No! Don't go, Ciel...!"@
+`A terrible feeling got hold of my heart. I ran after her as fast as I could.
+\
+bg #000000,lcartain,800
+playstop
+!w1000
+bg "bg/bg_30b",lcartain,800
+play "*16"
+`Ciel vanished into the alley without hesitation.@
+`I followed her through the passage and nearly threw up the moment I got through.@
+`"What[line=4]"@
+`Blood. The smell of it was terrible.@
+`The smell was coming from farther in, from the alley I knew. So much blood.@
+`"Ugh[line=4]"@
+`Without thinking, I wiped my cheek.@
+`The smell was so thick I could almost feel blood sticking to my skin.@
+`It was like there was a whole swimming pool up ahead full of blood, and it hadn't even had time to cool.
+\
+`"[line=4]No.@ You mustn't see her, Ciel...!"@
+`The words escaped me before I knew it.@
+`...I knew this feeling.@
+`The feeling of a reflection I wasn't supposed to come face to face with. I'd felt it so many times.@
+`A nightmare I forgot in the morning. Couldn't remember even now.
+\
+`"Damn it[line=4]!"@
+`I pulled the knife from my pocket and plunged into the alley, praying I was not too late.
+\
+bg #000000,lcartain,800
+bg "bg/bg_31b",lcartain,800
+`I reached the back alley.@
+`There stood
+ld c,"tachi/cel_t06b",crossfade,400
+`Ciel, staring into empty space, her eyes full of hate,!w700
+cl a,crossfade,400
+ld c,"tachi/yami_t01",crossfade,400
+`and the "someone" looking back at her, eerily calm.
+\
+`"Oh.@ She told you to stay, and you followed her anyway. ...@Hee hee. How nice it must be to have someone love you, Ciel."@
+cl a,crossfade,400
+ld c,"tachi/cel_t06b",crossfade,400
+`"[line=4]Be quiet.@ You've no right to call me Ciel.@ I don't know what one of the Dead thinks it's doing, but[line=4]"@
+cl a,crossfade,400
+ld c,"tachi/yami_t01",crossfade,400
+`"You want me to stop looking like this?@ That's rich.@ I've always looked like this.@ You know that better than anybody, don't you?"
+\
+cl a,crossfade,400
+`The "someone" smiled in delight.@
+`With every smile, Ciel's hatred seemed to deepen.@
+`And then I saw her hand.@
+`She was gripping the black sword so hard blood was running from her fingers.
+\
+ld c,"tachi/cel_t06b",crossfade,400
+`"Very well.@ If you refuse to stop[line=4]"@
+cl a,crossfade,400
+ld c,"tachi/yami_t01",crossfade,400
+`"You'll kill me?@ Impossible. You cannot kill me.@ After all, I am[line=4]"@
+`"Be silent[line=8]!"@
+bg #000000,lcartain,400
+wave se_12
+bg "bg/ima_14",notrans,0
+`Ciel exploded.@
+`[line=4]There was no other word for how fast she moved.@
+`Like a shower of sparks,
+`Ciel struck at the "someone" without a hint of warning.
+\
+`The sound of iron being cut.@
+`A stroke from the shoulder, hard enough to bring down a great tree. The "someone" brushed it aside with one finger. Her index finger.
+\
+bg #000000,crossfade,400
+bg "bg/bg_31b",lcartain,400
+`"[line=4]!"@
+`Ciel put some distance between them at once.@
+`The "someone" hadn't budged. Only her black cape moved.@
+ld c,"tachi/yami_t02",crossfade,400
+`"See? You can't.@ The Church trained that body of yours. I'm sure you're better at fighting than I am.@ But I still have the thing you lost.@
+`You couldn't fight, so you had to train what you had. I've had it from the beginning. Our strength isn't the same.@
+`Those fangs of yours are false.@ Somebody tried very hard to make them look like the real thing."
+\
+`"[line=4]"@
+`Ciel stared at the "someone" without a word.@
+`...A hard, grinding sound.@
+`Her teeth looked about to crack, she was clenching them so hard. Was she that furious?@
+`"You're trembling, Ciel."@
+`No.@
+`That was fear.@
+`She was shaking. She was only clenching her teeth to keep them from chattering.
+\
+`"Do you understand yet?@ I've told you over and over. You can't kill me.@
+`I'm you. The nightmare that frightens you now.@ The past you don't even want to remember.@ That's why you can never kill me."@
+`The "someone" laughed.@
+`"[line=4]No..."@
+`The words came out like a child pleading not to be left behind.
+\
+`"[line=4]Remember, Ciel.@ I'm you.@ I'm the shadow you made,@ the memory you hate and can never wipe away.@
+`[line=4]That's right.@ This is what your sin looks like. The one that can never be forgiven. Isn't it?"@
+cl a,crossfade,400
+`"[line=8]!"@
+`Ciel crumpled to the ground.@
+`She clutched her head and shook it as though she had gone mad.
+\
+`"Ciel...!"@
+`I couldn't stand it. I rushed over to her.@
+`She was struggling, shaking so hard her teeth rattled. I held on to her with both arms.@
+`"Ciel. Ciel...!@ Damn it, what are you doing!?@ You've got to pull yourself together...!"@
+`I fought to hold her convulsing body still.@
+`"But[line=4] But, but[line=4]!"@
+`Ciel couldn't see any of it. Not me, not anything around her.@
+`She was shaking so hard I thought she'd bite her tongue any second.
+\
+`"For God's sake[line=3]where's the Ciel who keeps her head...!?@ I don't know what that thing is, but you don't freeze up in front of an enemy!@ If you can't take her down, I will!"@
+`"[line=4]Ah."@
+`She looked up.@ Her eyes blurred with tears as they found mine, and she shook her head sadly.
+\
+`"You can't.@ Not you, Tohno."@
+`"...!?@ Why not!?"@
+`"Because that's[line=4]my sin."@
+`It was a whispered confession.@
+br
+`In that instant,@ my mind and hers melted together like candy over a flame.
+\
+playstop
+bg #ffffff,crossfade,400
+bg "bg/bg_31b",crossfade,400
+bg #ffffff,crossfade,1500
+bg "bg/ima_13",crossfade,1500
+bg "bg/ima_13b",crossfade,1500
+br
+br
+br
+br
+br
+br
+br
+`[line=8]Red. As far as I could see.
+\
+`How many bodies would you have to pile into a mountain to make a river of blood like this?@
+`Everyone in that little country town had been proud of the church. A fine building, almost too fine for the place. Now it was red from end to end.
+\
+`Something writhed in the river. A few insects.@
+`Things still alive, slithering and splashing.@
+br
+`She laughed and said they looked like maggots.@
+br
+`With their limbs torn off, the creatures looked like sticks. They crawled about looking for a way out.@
+`She did nothing to stop them.
+\
+`Splash, splash. They crawled on backs and hips alone.@
+`The exit was right beside them.@
+`It was only a little higher than they were. Anybody who could stand would have reached it.@
+br
+`They crawled about hurling curses.@
+`A whole day and night went by. By the next night, they'd stopped cursing and started begging.
+\
+br
+textcolor #ff0000
+`[line=4]I CAN'T TAKE ANY MORE.@
+br
+textcolor #ffffff
+`Splash, splash.@
+br
+textcolor #ff0000
+`[line=4]I CAN'T SEE ANYTHING.@
+br
+textcolor #ffffff
+`Slither, slither.@
+br
+textcolor #ff0000
+`[line=4]MY ARMS AND LEGS. MY ARMS AND LEGS. MY ARMS AND LEGS!@
+br
+textcolor #ffffff
+`Roll, roll.
+\
+textcolor #ff0000
+`[line=4]I'M SUFFERING.@
+br
+textcolor #ffffff
+`Squelch.@
+br
+textcolor #ff0000
+`[line=4]IT HURTS. IT HURTS.@
+br
+textcolor #ffffff
+`Twitch, twitch.@
+br
+textcolor #ff0000
+`[line=4]PLEASE.
+br
+textcolor #ffffff
+`Slither, slither.@
+br
+textcolor #ff0000
+`[line=4]NO MORE
+br
+textcolor #ffffff
+`Splash, splash.
+\
+br
+br
+br
+br
+br
+br
+br
+textcolor #ff0000
+`[line=9]PLEASE KILL ME
+\
+textcolor #ffffff
+bg #9c0120,crossfade,800
+`Of course she ignored their begging.@
+`She hadn't been listening to begin with.@
+`Keeping insects in a tank of blood turned out to be boring.@
+`It would be a long time yet before the thing she was waiting for arrived.@
+`How she chose to pass the hours until then was entirely up to her.@
+`She put the cover on the tank and let her thoughts wander.@
+`When she dropped the slab of iron over it, something made a sound like it was being crushed. Naturally, she didn't hear that either.
+\
+bg #000000,crossfade,1500
+br
+br
+br
+br
+br
+`A moment out of an ordinary day.@
+`I didn't want to see another moment of it.@ Sick and shaking with fear, I tore myself out of the dream.
+\
+bg "bg/bg_31b",crossfade,1500
+play "*6"
+`"Hah[line=4] Haaah, haaah[line=4]!"@
+`I pulled away from Ciel.@
+`I could see normally again.@
+`Ciel had no such way out.@
+`She was still on the ground, being made to watch.@
+`"[line=4]Get up!@ We can't stay here, Ciel...!"@
+`She'd broken down sobbing. I grabbed her arm and ran, pulling her with me.
+\
+bg #000000,lcartain,800
+bg "bg/bg_30b",lcartain,800
+`"Hah[line=4] Hah, hah[line=4]!"@
+`I ran, gasping for breath.@
+`Ciel came with me, limp as a rag. She was only moving because I was pulling her.
+\
+bg #000000,lcartain,800
+!w1000
+bg "bg/bg_52",lcartain,800
+`"All right, this should be far enough[line=4]"@
+`Safe, I was going to say. Then I turned around.@
+`"C-Ciel[line=4]"@
+`She was nowhere to be seen.@
+`I knew I'd been holding her arm a moment ago. Now there was nothing in my hand. Like it had never been there.
+\
+ld c,"tachi/yami_t01",crossfade,1500
+`"It's no use.@ Come face to face with your own nightmare and you can't get away.@ Ciel will stay there and suffer until she wakes."@
+`"You[line=4]!"@
+`When had she gotten here? The "someone" was smiling as she spoke. A nasty little smile.
+\
+`"Same goes for you.@ You've got a nightmare of your own. Leave ours alone.@
+`With you here, I take a shape I don't need.@
+`So do disappear, please."
+\
+wave se_13
+bg #000000,crossfade,800
+`"What[line=4]"@
+`Thud. My knees hit the ground.@
+`It felt like an enormous fork had gone through my neck.@
+br
+`"[line=4]Good night.@ See you tomorrow, Tohno."@
+br
+`That was the last voice I heard that night.
+\
+br
+br
+br
+br
+br
+`...How could I put it?@
+`The "someone" sounded cheerful to the end. I knew the sound of it. Like Ciel laughing when she was happy[line=4]
+\
+playstop
+!w3000

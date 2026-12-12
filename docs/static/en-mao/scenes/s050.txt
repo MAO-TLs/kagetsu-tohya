@@ -1,0 +1,58 @@
+playstop
+monocro off
+wavestop
+bg "bg/bg_06a",notrans,0
+`Akiha was still here. I might as well go straight home with her.@ "Wonder if she's still in her classroom..."@
+`Bag in hand, I made my way to the first-year classrooms.
+\
+bg #000000,lcartain,800
+play "*14"
+bg "bg/bg_10a",lcartain,800
+`The first-year corridor was packed with students too.@
+`The festival was almost here. This was their first big event in high school. No wonder the first-years were going all out.
+\
+`"Hey, got a second?"@
+`Outside the classroom, I approached a boy who appeared to be one of Akiha's classmates.@
+`Akiha's classroom was closed up tight, with a sign declaring it off-limits to students from other classes.@
+`"Sorry, but could you get Tohno[line=3]"@
+`"Oh, you're Akiha Tohno's brother!@ One moment, please. I'll get your sister!"@
+`The close-cropped boy snapped off something like a salute and ducked into the classroom.
+\
+`"Lady Akiha! Your brother has arrived!"@
+`His energetic cry rang out into the hallway.@
+`"........................"@
+`What was that supposed to mean?@ Did Akiha have some unusual role in their festival event, or did that boy always address her that way?@
+`"........................"@
+`...What scared me was that either explanation sounded right. Maybe both were.
+\
+ld c,"tachi/aki_t04a",lshutter,400
+`"Sorry to keep you waiting, Brother.@ Are you here to walk home with me?"@
+`"Yeah, but I'll go on ahead if you're busy.@ The curtains are drawn and everything. What are you guys plotting in there?"@
+ld c,"tachi/aki_t13a",crossfade,400
+`"Ah[line=3]well, we're not plotting, exactly. It's just that most of it has to stay a secret until the festival."@
+`As she spoke, Akiha quickly closed the door to hide the classroom behind her.
+\
+ld c,"tachi/aki_t12a",crossfade,400
+`"Um, Brother...@ I'm glad you came to get me. It's just that we're a little behind, and I think I'll be here a while longer, so..."@
+`Akiha faltered, struggling to get the words out.@
+`...Good. Akiha was having fun with the festival, too.@ The day of the festival was the main event, sure. But for a student, these afternoons spent getting ready were the real thing.@
+`Akiha was still a sheltered young lady, whatever else you might say about her. I'd worried she might never feel at home at my school. Not anymore.
+\
+`"...I'm sorry.@ You came all this way for me, but today I[line=3]"@
+`"Don't be silly.@ Of course you care about your class. ...@I guess I'll go help mine before I go home, too.@ Let's both give it a shot, Akiha."@
+ld c,"tachi/aki_t09",crossfade,400
+`"[line=3]Yes.@ And please be sure to visit the first-year classrooms on the day of the festival."@
+`Akiha gave me a smile that she meant. I nodded and left the first-year rooms.
+\
+bg #000000,lcartain,1500
+!w1000
+bg "bg/bg_01a",lcartain,1500
+`Following Akiha's example, I decided to help my own class with its festival preparations.
+`I worked until the last minute, then set out for home.@
+`Too much hammering and sawing. My shoulders were stiff as boards.@ I tried to loosen them up on my way out the front gate.@
+`"Oh, come to think of it, the festival is..."@
+`"Was it tomorrow?"@ I walked out asking myself that, of all things. How could I forget?
+\
+bg #000000,lcartain,1500
+playstop
+!w1000

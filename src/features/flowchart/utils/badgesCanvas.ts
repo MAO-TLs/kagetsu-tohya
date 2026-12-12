@@ -6,6 +6,7 @@ import { PointId } from "app/utils/types"
 import { BADGE_PATHS, HOURGLASS, QUIZ_ICON, QUIZ_NUMBER_X, flagPersists, pointPersists } from "../components/badges"
 import { getNodeBadges } from "./badges"
 import { FcNode, GameFlowchart } from "./flowchart"
+import { characterImgPath } from "translation/assets"
 
 
 type BadgeFill = 'background' | PointId | (string & {})
@@ -40,7 +41,7 @@ const POINT_SPACING = 7
 const COND_HEAD = { y: 0.3, radius: 2.7 }
 const COND_HEAD_CLIP = headClip(disc(COND_HEAD.radius), COND_HEAD.radius)
 
-const headSrc = (char: string) => `./res/chars/${char}.webp`
+const headSrc = (char: string) => characterImgPath(char)
 
 
 //##############################################################################
@@ -138,10 +139,8 @@ function fillStyle(ctx: CanvasRenderingContext2D, fill: BadgeFill, style: StyleR
 		return fill
 	if (fill.startsWith('var('))
 		return style.color(fill)
-
 	let cache = gradientCache.get(style)
-	if (!cache)
-		gradientCache.set(style, cache = new Map())
+	if (!cache) gradientCache.set(style, cache = new Map())
 	const key = `${fill}|${bbox.join()}`
 	let gradient = cache.get(key)
 	if (!gradient) {

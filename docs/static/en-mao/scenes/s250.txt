@@ -1,0 +1,9 @@
+playstop
+monocro off
+wavestop
+bg "bg/bg_40d",notrans,0
+`"...Hm?"@
+`What put that thought in my head all of a sudden?@
+`Nobody's going to come by this late. But if anybody would, it'd be[line=4]
+br
+!w1000

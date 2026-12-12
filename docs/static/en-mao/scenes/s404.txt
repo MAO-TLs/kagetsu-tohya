@@ -1,0 +1,293 @@
+monocro off
+wavestop
+bg #000000,crossfade,800
+br
+br
+br
+br
+br
+br
+`[line=8]First, a name.@
+`[center]Then I will teach you how you are to exist.@!w1500
+\
+br
+br
+br
+br
+br
+br
+`Those were the only words she ever heard from the magus.@!w2000
+\
+play "*10"
+bg "bg/ima_26",crossfade,1500
+br
+br
+br
+br
+`The windmill was turning.@
+`The brick tower had three blades, and with them it wove the wind.@
+`The grass all streamed one way. The sunset was terribly far off.@
+`The wind swept past like a dragon, swift and vast.
+\
+br
+br
+`The chair rocks with the magus in it.@
+`Every day she watched the sunset with him from beneath the chair.@
+br
+`Of course, it was not that she liked sunsets.@
+`She didn't know what it was to like something yet, or to dislike it.@
+`Still, she never got tired of looking at it. Some animal impulse told her to do as her master did.
+\
+br
+br
+`Autumn ended that day.@
+`From tomorrow on, the grassland would lose its rusted gold, little by little, and turn into a steel-gray waste.@
+br
+`The wind was cold, the windmill turned faster than usual, and the sunset was redder than any she had seen.@
+br
+`And so[line=3]@
+`if you asked whether she'd sensed something coming, the answer was yes. She had.
+\
+bg "event/ren_e05",crossfade,1500
+br
+`The magus had always lived alone, and as far as she could tell, he was alone to the very end.@
+`How could she have known what he was studying?@
+`A magus sought Magic, apparently. One life, then another, the bloodline carrying on though each knew neither they nor the one after them would reach it.@
+`And no matter how far they carried it, through more lives than she could count, none of them would get there.@
+`No magus would ever reach Magic. None would ever be rewarded.
+\
+br
+br
+br
+br
+`The first thing a magus learned, it seemed, was to be ready for it all to come to nothing.@
+`Still they honed their craft, generation after generation, and passed it on. Her second master had told her that once.
+\
+br
+br
+br
+`But then what was she to make of this magus?@
+br
+`He took no apprentice, nor was he seeking Magic.@
+`He cared nothing for glory.@
+br
+`A long life. In all that time, he probably hadn't been satisfied once.
+\
+br
+br
+br
+br
+br
+br
+`[line=8]It was a life that left nothing behind.
+\
+br
+br
+`He couldn't spare the time to get to know anyone. He gave it all to his research, and he was never rewarded.@
+`No. Even wanting a reward would have been beside the point to him.@
+`What mattered to the old man was the work itself.@
+`Results were nothing to him.@
+`He just wanted to go on learning. Without end.@
+`That was all there was to the magus.@
+`Naturally, such a life could not have been enjoyable.
+\
+br
+br
+br
+br
+br
+br
+`...Because, after all[line=3]@
+`even pleasure would have had no place in his work.
+\
+bg #000000,crossfade,1500
+br
+br
+br
+br
+br
+br
+`[line=8]I will teach you how you are to exist.
+\
+br
+br
+br
+br
+br
+`The first time she opened her eyes, afraid of what she might see,@
+`like a dead tree about to give way,!w1000
+`like a stone nothing could chip,!w1000
+`the old magus told her.
+\
+br
+br
+br
+br
+br
+br
+`"A familiar must never act of its own will."
+\
+br
+br
+br
+br
+br
+br
+`That was the one and only thing she ever heard the magus say.@
+br
+`She obeyed his teaching.
+\
+bg #ffffff,crossfade,1500
+br
+br
+br
+br
+br
+`It felt like the end of something.@
+`The wind was cold, the windmill turned faster than usual, and the sunset was redder than any she had seen.
+\
+bg "bg/ima_26",crossfade,1500
+br
+br
+br
+br
+`That was why she felt it coming.@
+`She came out from beneath the chair and looked up at the magus.@
+`His face had not changed.@
+`Nothing about him was different. He kept looking at the far-off sunset. Still, she could have sworn his lips had moved.
+\
+br
+br
+br
+br
+br
+`She clambers up.@
+`For the first time, she touched the magus of her own accord.@
+`She climbed onto the books piled on his knees and pricked up her ears.
+\
+br
+br
+br
+br
+`How many decades since the last time?@
+`The first. The second.@
+`Now, at last, there would be another.!w1000For the first time, she looked up at her master expecting something.
+\
+bg "event/ren_e07",crossfade,1500
+br
+br
+br
+br
+`A gnarled hand stroked her.@
+`She was so startled she could no longer move.@
+`She hadn't known.@
+`She hadn't known a hand on her head could make her want to stay that way forever. Could keep her from moving at all.
+\
+br
+br
+br
+br
+br
+`It could only have been a moment, she thought.@
+`Still looking into the distance, he took his hand away. He said nothing, and his long, long life was over.
+\
+br
+br
+br
+br
+br
+`An ending that meant nothing.@
+`His life hadn't meant anything either. She supposed it couldn't have ended any other way.
+\
+br
+br
+br
+br
+`Except at the very end, the magus made a mistake.@
+`Even if he hadn't meant to, he should never have touched her.@
+`Because then he didn't die a magus. He died a lonely old man.
+\
+br
+br
+br
+br
+br
+br
+`[line=8]Without knowing why, she cried out.
+\
+br
+br
+br
+br
+`Because it was too much. Far too much.@
+`How could he go and show her a feeling as ordinary as that? It wasn't fair.@
+`At the very last, it had made him wonder whether all his proud solitude had been nothing but loneliness.
+\
+!w2000
+bg "bg/ima_26",crossfade,1500
+br
+br
+br
+br
+br
+br
+`She listened to the funeral bell from the top of the chair.
+\
+br
+br
+br
+br
+br
+br
+`[line=5]The empty chair rocks her, and she dreams.
+\
+br
+br
+br
+br
+br
+`The master she'd only ever touched once.@
+`The master who'd only ever touched her once.@
+`The silent magus who said goodbye at the cost of spoiling his own ending.
+\
+br
+br
+br
+br
+`...And that's why it hurts.@
+`How much the old man had needed her. How much he'd loved her.@
+`What good was it finding that out once she was alone? There'd never be anyone in the chair again.
+\
+bg #000000,crossfade,1500
+!w1000
+br
+br
+br
+br
+br
+`And so autumn ended. The steel-gray winter came.@
+`She knows nothing of what happened afterward.@
+`A new master came for her and took her away. That's all.
+\
+br
+br
+br
+br
+`So there are only three scenes she remembers.@
+`The rusted gold, the first thing she saw and the thing she went on looking at.@
+`Her master's back. He never said a word.@
+`And[line=3]
+\
+!w2000
+br
+br
+br
+br
+br
+`And[line=3]
+`the reddest sunset of the year, the only one she'd seen from the magus's lap, and the gnarled[line=5]
+\
+!w1000
+bg #ffffff,crossfade,1500
+playstop
+!w1000

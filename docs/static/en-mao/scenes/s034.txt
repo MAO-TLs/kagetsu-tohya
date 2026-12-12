@@ -1,0 +1,36 @@
+playstop
+monocro off
+wavestop
+bg "bg/bg_06a",notrans,0
+`...No. There was something I had to make sure of.@
+`"Sorry.@ I have something to do in the courtyard.@ I'm eating alone, so you'll have to do the same."@
+ld c,"tachi/ari_t04",crossfade,400
+`"...Sure.@ That's fine, but what's wrong?@ You look grim."@
+`"Do I? ...@Sorry, Arihiko. For today, let's say you're imagining it."@
+`"Hmm.@ Well, if that's what you say, Tohno."@
+cl a,lshutter,400
+`...Perhaps he understood how I felt. Arihiko strode off down the hall without another word.
+\
+bg #000000,lcartain,800
+bg #ffffff,crossfade,1500
+play "*10"
+bg "bg/bg_04",crossfade,1500
+`I stepped into the courtyard.@
+`The sunlight was pleasantly warm, the breeze gentle against my skin.@
+`Perfect picnic weather.@
+`If I lay down right here, that girl would come out of the bushes like always[line=3]
+br
+`"[line=3]Except she's not coming, is she?"@
+br
+`Of course not.@
+`She had gone to settle things with that bastard.@
+`...She couldn't win.@ Going to meet her own death like that. How... how stupid.
+\
+playstop
+`"[line=3]!"@
+`And I knew it. I knew it, and I was still standing here. It made me furious.@
+`Soon, the dream would end.@
+`Before it did, I had to go and save her. At least that much[line=3]
+\
+bg #000000,crossfade,1500
+!w1000

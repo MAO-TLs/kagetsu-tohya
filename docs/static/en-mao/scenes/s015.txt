@@ -1,0 +1,8 @@
+playstop
+monocro off
+wavestop
+bg "bg/bg_03a",notrans,0
+`Well, I still had some time before homeroom.@
+`In that case[line=5]
+br
+!w1000

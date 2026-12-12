@@ -1,0 +1,69 @@
+playstop
+monocro off
+wavestop
+bg "bg/bg_40d",notrans,0
+br
+br
+br
+br
+br
+`[line=4]Which meant—@
+`[center]There was only one thing I had truly forgotten.
+\
+bg "bg/bg_24a",crossfade,400
+bg "bg/bg_40d",crossfade,400
+`"[line=4]It was an accident."@
+`Yes. An accident.@
+`Had I been on my way to school?@
+`A dump truck had come barreling toward me. It nearly ran me over. Somehow I'd gotten hurt.@
+`Then I lost consciousness, and[line=4]
+bg "bg/bg_51",crossfade,400
+bg "bg/bg_40d",crossfade,400
+`They took me to the hospital.
+\
+`"In other words, I'm—"@
+`If this world was a dream—@
+`"Still asleep in a hospital bed."@
+`The world went black before my eyes.@
+`Anybody would feel faint if you told them, bright as anything, Oh, by the way, you were hit by a car and now you're in a coma.@
+`"...I see.@ Then that girl[line=4]"@
+`She had been running herself ragged to keep this dream alive somehow.
+\
+`Once I knew what was going on, it wasn't much of a mystery.@
+`It wasn't the repeating dream that kept me asleep. My body just couldn't wake up.@
+`I'd forgotten the one thing I didn't want to remember, the accident, and went on dreaming through a haze.
+\
+`"...Great.@ So what, I'm just never going to wake up?"@
+`There was no way to know what condition Shiki Tohno's body was in back in reality.@
+`I'd spent the same day dozens of times. Worst case, I might be lying there like a vegetable by now.@
+`"...Mm... No, that doesn't feel quite right either."@
+`Something about it did not fit.@
+`Shiki Tohno had been in an accident.@
+`That much was certain. Anything after that, I didn't know.@
+`And if I didn't know, what could I say about it?
+\
+bg #000000,crossfade,400
+bg "bg/bg_40d",crossfade,400
+bg #000000,crossfade,1500
+`"[line=8]!"@
+`The familiar drowsiness had returned.@
+`So much for thinking it through tonight. Next stop, another morning with the slate wiped clean.@
+`"[line=4]But was it really that[line=4]"@
+`I spoke to her without expecting an answer.@
+`Of course, none came.@
+`Just the tinkle of a bell, and I dropped fast into the dark.@
+br
+`In that narrow gap—@
+`Between sleep and oblivion, I murmured the rest of my question.
+\
+!w1000
+br
+br
+br
+br
+br
+`So tell me, black cat.@
+`Was that accident really such a big deal?
+\
+playstop
+!w1000

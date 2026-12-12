@@ -1,0 +1,165 @@
+playstop
+monocro off
+wavestop
+bg #000000,crossfade,1500
+play "*3"
+bg "bg/bg_06a",crossfade,1500
+`...So that's how I ended up waiting tables at Low Kick, the dine-and-dash café.@
+`We have twenty kinds of cake and a steady stream of customers. Whatever else you can say about it, our booth is a hit.
+\
+`"Wow, we're doing great."@
+`I'm off behind the counter, in the break area for waiters on dine-and-dash duty. I say it mostly to myself.@
+`"No kidding.@ For a cake café, we sure get a lot of men."@
+`A classmate working as another waiter answers.@
+`There are three of us in the break area: me and two others.@
+`At any moment somebody built like a pro wrestler might try to skip out on the bill, and the three of us would have to stop them. Not exactly reassuring.@
+`Munch, munch.
+\
+`"So who do you think's taking first this year?@ I've got my money on the third-years' boxing gym."@
+`"Oh yeah, I heard!@ They turned the whole classroom into a gym and you can do pretty much anything. Sounds great.@ I've always wanted to sock one of the seniors."@
+`"[line=3]Hey.@ You can't just say something like that and keep talking."@
+`"Aww, Tohno, what a good little junior you are.@ Guess you never joined a club, so the third-years never gave you a reason to hate them."@
+`"Idiot. Tohno's just a decent human being, unlike a hypocrite like you."@
+`Munch, munch.@
+`One of the girls dropped a cream puff. I'm eating the wreckage.
+\
+`"...Well, if you put it that way, every year has a big draw.@ The first-years have that haunted house, and I hear 2-G is pulling something ridiculous.@ Somebody even said we're in the running."@
+`"Ahahahaha!@ If a dine-and-dash café wins first place, the principal's comments should be fun!@ Something like, 'Class 2-C, nice low kick!'"@
+`Munch, munch, munch.@
+`Shortcake just isn't the same without the strawberry.
+\
+`"You overheard that? Oh, right, Tohno.@ You've been out and about till just now, haven't you?"@
+`"Yeah.@ I took a quick lap around the whole school. What about it?"@
+`"...@Oh, so that explains it.@ It's been bugging me for a while.@ You too, right?"@
+`"Yep, same here, Kira.@ Tohno never said a thing. I started thinking I must be seeing things."@
+`"...Hold on.@ What are you two talking about?"
+\
+`".................."@
+`".................."@
+`They look at each other. Then, in perfect, slightly unnerving unison,
+br
+`"[line=3]So.@ Who's that girl?"@
+br
+`they point behind me.
+\
+ld c,"tachi/ren_t01",notrans,0
+`"[line=6]Pfft!"@
+`I nearly spit out the shortcake in my mouth.@
+`"..........................."@
+`The girl in the black coat is sitting quietly behind me.@
+`...I never noticed her, but from what those two said, she must have been here all along.
+\
+`"Wh-what are you doing here[line=4]"@
+`"..........................."@
+`The girl says nothing. She only stares at me.@
+`"Wait, isn't that your sister?@ I heard you had a little sister a lot younger than you."@
+`"Right?@ I assumed Tohno had brought her along."@
+`"I-idiots, of course she isn't[line=4]"@
+`No. 'Of course she isn't' is not a great way to finish that sentence.@
+`...I've got no idea how she got here. But if they want to think she's Miyako—the daughter of the Arimas, who took me in—that works for me.
+\
+`"Oh—well, actually, she is. Yeah.@ So what brings you here today?"@
+`I turn to the girl, trying not to think about the two of them staring.@
+ld c,"tachi/ren_t15",crossfade,800
+`"..........................."@
+`...Right. Not a word. Figures.@
+`Which suits me fine, but we can't just sit here all day.@
+`It's just these two for now. If the girls start to gather round, there'll be no getting out of it.
+\
+`"Huh, Tohno. She's awfully quiet."@
+`"Y-yeah.@ She's always been quiet. I never know what to do with her either."@
+`What I don't know is what she's doing here. What she's come for.
+\
+cl a,crossfade,400
+`"...Well, this is a pickle.@ Hey, would you two mind if I stepped out for a minute?"@
+`"Sure, go ahead.@ Take care of your family."@
+`"Aww, and leave me alone with Kira?@ Oh no, he might have his way with me!"@
+`Whap.@
+`...Those two have a routine of their own. They'll get along just fine without me.
+\
+`"Let's go outside for a minute.@ You can tell me what you need there."@
+`I speak to the girl.@
+`"..........................."@
+`Only she stays right where she is.@
+`"What's this, Tohno? Your sister says she doesn't want to move."@
+`"Yep, yep.@ She says she wants to stay here."@
+`And then I hear a tiny,@ rather endearing rumble from her stomach.
+\
+ld c,"tachi/ren_t05",crossfade,400
+`"..........................."@
+`She looks at me like she's about to cry.@
+`Is she hungry enough to cry, or embarrassed enough to cry?@
+`...Well, one way or the other, it amounts to the same thing.
+\
+bg #000000,crossfade,800
+!w2000
+bg "event/ren_e08",lshutter,800
+`Which is how I ended up serving her a great big pile of cake.
+\
+`"[line=9]"@
+`Oh, come on. Here I am just staring, completely taken with the sight.@
+`"Is it good?@ There's plenty more, so take your time."@
+`"......................"@
+`She's nodding away. I can't tell if she's answering me or that's just what happens when she eats cake.@
+`I've seen her plenty of times by now. I don't think I've ever seen her this happy.
+\
+`"Look, you've got cream on your mouth.@ There you go. A girl has to mind her manners, you know.@ Here, try some tea. Makes it taste twice as good."@
+`"Here," I say, offering her a teacup.@
+`I've let the tea cool, of course. I doubt that cat tongue of hers can take it hot.
+\
+`"[line=9]"@
+`At this point I don't think she even sees me.@
+`...She wouldn't touch it when I first offered her some. Then she took one bite, just to try it, and here we are.@
+`Her surprise and delight make it seem as though she has never tasted cake before.@
+`There she is, fork in hand, happily munching like any girl her age would. There's something oddly reassuring about it.
+\
+`"Hmm?@ You like cheesecake?@ Want to try some of the other cheesecakes, then?"@
+`"[line=11]"@
+`She nods furiously.@
+`...Ugh.@ Before I say anything else, I'm too young to start feeling paternal.@ I know that. But watching her eat makes me feel something I can't quite put into words.@
+`...Like I could sit here like this forever,
+`or I'd like to make her even happier,
+`or I just can't help smiling and thinking, she's so cute. That sort of thing.
+\
+`"[line=3]No, that's perfectly normal!"@
+`She's adorable and putting her whole heart into eating cake. My reaction has to be normal.@
+`Yes. I insist this is the perfectly ordinary response of a healthy young man...!@
+`"[line=9]?"@
+`The girl tilts her head in confusion.@
+`...Oh no. If she looks at me now, I'm going to lose my composure.
+\
+`"Oh—sorry, it's nothing!@ You want seconds, right? Wait here. I'll bring them at once...!"@
+bg #000000,lcartain,1500
+`I spring from my seat and dash into the kitchen.@
+`Back in the kitchen the girls give me an earful, but I make off with a pile of the best cakes and bring them to her while she's waiting for seconds.
+\
+playstop
+!w1000
+bg "bg/bg_10a",crossfade,1500
+play "*4"
+`After she's finished eating, I see her off.@
+`She ate like she hadn't had a bite in decades. At any rate, she looks pleased as can be.
+\
+`"[line=3]I guess this is where we say goodbye.@ If you liked the cake, come back anytime. I'll give you all you can eat."@
+ld c,"tachi/ren_t04a",crossfade,400
+ld c,"tachi/ren_t04b",crossfade,800
+ld c,"tachi/ren_t04a",crossfade,800
+`The girl nods without a word.@
+cl a,crossfade,400
+`...I'd rather not say goodbye again, really.@ But that's how she is. We can't stay together all the time.@
+`I don't remember when I learned that about her. She comes and goes as she pleases. It wouldn't be right to hold her back just because I want her to stay.
+\
+`"Goodbye.@ I hope we can meet again some night."@
+ld c,"tachi/ren_t08",crossfade,400
+`"..........................."@
+cl a,crossfade,400
+`She smiles as if in answer, and then the black coat melts into the crowd.@
+`"[line=10]"@
+`Black, growing fainter.@
+`I watch her go. It's a sight I've gotten used to by now, and still—
+`"[line=3]She really was adorable..."@
+`I actually said that out loud. Good thing Arcueid wasn't around to hear it.
+\
+bg #000000,crossfade,1500
+playstop
+!w2000

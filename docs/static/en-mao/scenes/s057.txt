@@ -1,0 +1,136 @@
+playstop
+monocro off
+wavestop
+bg "bg/bg_46b",notrans,0
+`[line=3]A man needs guts. Come on, just go in!
+\
+bg #000000,tcartain,400
+!w1000
+bg "event/yume_e19",bcartain,800
+!w1000
+br
+br
+br
+br
+br
+br
+`[center]Oh.@ Kohaku was playing a game.
+\
+bg #000000,crossfade,800
+play "*14"
+bg "bg/bg_39",crossfade,800
+ld c,"tachi/koha_t14",crossfade,400
+`"Oh! Shiki!?"@
+`Kohaku seemed to notice me at last. She put down the controller and hurried to the door.
+\
+`"I-I'm so sorry!@ Have you been knocking all this time?"@
+`"You don't need to apologize.@ I'm the one who let myself in. Sorry."@
+`I bowed, then stole a glance deeper into the room.@
+`"So, Kohaku.@ What's that?"@
+ld c,"tachi/koha_t11",crossfade,400
+`"[line=3]Ah, ahaha. Whatever could that be?"@
+`Kohaku very conspicuously looked the other way.@
+`...Not like Kohaku. Usually she could smile her way out of anything.@ Could it be...?
+\
+`"It's just a game.@ Lots of girls are into them these days."@
+`"Wh-what are you suggesting, Shiki!?@ I am a servant of the Tohno household. I would never indulge in such a vulgar pastime!"@
+`"Oh?@ How very dutiful of you,@ Kohaku.@ So what you're saying is,@ you found a console and just wanted to try it out?"
+\
+`"Yes, you've got it exactly right, Shiki.@ I found it in Lord Makihisa's room and thought I'd give it a try, just to see what it was.@ Only a try, mind you."@
+`I nodded along solemnly.@
+`"I see.@ Then can I have it?"@
+playstop
+ld c,"tachi/koha_t08",crossfade,400
+`"Absolutely not."@
+`She didn't miss a beat.@
+`"Really."@
+`I stared at her.@
+play "*14"
+ld c,"tachi/koha_t11",crossfade,400
+`Kohaku looked away again. ...@Cute, really, how hard she was trying to hide it when we both knew she'd been caught.
+\
+`"I like games too, Kohaku.@ Arihiko and I play against each other all the time. During summer vacation, we'll stay up gaming for three days straight."@
+ld c,"tachi/koha_t03b",crossfade,400
+`"Really!?@ You look like you don't have a hobby in the world, Shiki, but all this time you've been a die-hard gamer!"@
+`"[line=3]Well, I suppose I do like them."@
+`...Neither Arihiko nor I was exactly a game junkie, but I'd let her think what she liked.
+\
+ld c,"tachi/koha_t15",crossfade,400
+`"Well, why didn't you say so sooner? Yes!@ I've finally got somebody in this house to play with!"@
+`She clapped her hands together, delighted. She must have been dying to find someone else who liked games.@
+ld c,"tachi/koha_t03b",crossfade,400
+`"Do you have time, Shiki?@ If you're free, you simply must join me!"@
+`Kohaku seized my hand.@
+`Her eyes said, Free or not, you are going nowhere until we play.
+\
+`"Sure. I'd love to.@ Oh, but this is[line=3]"@
+`"Yes, we're keeping it a secret from Lady Akiha.@ If she finds out, she'll throw the console out again, games and all."@
+cl a,crossfade,400
+`Kohaku tugged me eagerly toward the television.@
+`...Hmm.@ So Akiha and Hisui really were in the anti-game camp...
+\
+bg #000000,tshutter,1500
+!w1000
+bg "event/yume_e19",tshutter,1500
+`...She was good.@
+`I'd had a feeling she would be, but Kohaku was good enough to take all the fun out of it.
+\
+wave se_34
+`Two students faced each other on the screen.@
+wave se_35
+`Kohaku had the guy with the slicked-back hair. I had the one who fought with a staff.@
+wave se_36
+`The two students traded spirited punches and kicks, pausing now and then to spray each other with pistol and shotgun fire.@
+`It's Bloody Royale 3, or BR3 for short! ...@Which is to say, the third game in a fighting series where the characters turn into beasts.
+\
+`"And the opening hit is mine!"@
+`The instant the round began, Kohaku's student used a suspicious-looking throw.@
+`My student sailed merrily into the air.@
+`What followed was an absolutely merciless combo.@
+`"Whoa, wait! What kind of filthy combo is that!?"@
+`"Hee hee. Once I launch you, you won't touch the ground again alive.@ I can be quite cruel, you know!"
+\
+`Clack-clack-clack-clack.@
+`It was like a guitarist shredding across all six strings.@
+`Kohaku's fingers flew over the controller as if they each had a life of their own.@
+`...She'd even let me use an arcade stick to even things up, and it still wasn't a contest.@
+`I lost without getting a single attack out.
+\
+`"...That's dirty.@ You've practiced this game to death, haven't you?"@
+`If it had been Arihiko, he'd have said something like, "I don't have to answer that." But Kohaku wasn't about to give me a comeback that obvious.@
+`"Oh, no. It just came out today.@ I picked it up while I was getting groceries for dinner.@ I've only been playing for an hour or so."@
+`Even as she spoke, Kohaku worked the controller at the speed of sound.@
+`...And there went my student again, dead in seconds without his feet ever touching the ground.@ Couldn't you at least tech in this game!?
+\
+`"Oh, teching won't do you much good in this one.@ Once you get launched, you can kiss half your health goodbye.@ You can transform to get out of it once, if you really can't stand it."@
+`"Oh?@ This is how I transform?"@
+`One press of the button, a brilliant flash across the screen, and my student transformed.@
+`...I expected a mole in a school uniform. Instead, he merely changed from his uniform into gym clothes.
+\
+`"Wow. Subtle."@
+`"Oh, not at all. Female students move twice as fast.@ Here, let me show you."@
+`At some point, Kohaku had switched characters. Now she was tearing up the screen with a girl from the track team.@
+`"Oh, this girl's animations are beautiful.@ Even her crouch looks like Hisui. How adorable!"@
+`The girl in gym clothes tore all over the screen.@
+`...We were playing the same game, right? So why did it look like Street Fighter on my side and some kind of mutant on hers?
+\
+`"...Okay, that is impressive. Though it looks more like a school sports day than a fighting game."@
+`"That's the selling point this time.@ They got bored with surviving on a deserted island, so they went back to school to find out who's best in the world. At sports day."@
+`...Best in the world at what, exactly? It was a school sports day.
+\
+`"Enough. No more competitive games.@ Please pick something where I have the slightest chance."@
+`"Really?@ Then how about a racing game?"@
+`Kohaku said, "Here," and produced a game with a three-letter title.
+\
+`"Pfft—!@ Th-that's not a racing game!@ Sure, you drive cars and motorcycles and stuff, but mostly you go around wreaking havoc on your boss's orders! It's a crime game!"@
+`"Oh.@ You don't like Grand The○t Auto, Shiki?"@
+`"If you want a delivery game, please settle for Paper○oy!"@
+`"Tch." Kohaku gave in without a fight.
+\
+bg #000000,crossfade,1500
+playstop
+`...And so began my afternoon of fun and games with Kohaku. It certainly was fun for Kohaku.@
+`I never came close to winning, but in its own way it was fun for me, too.@
+`Most of all, it was worth it just to see Kohaku get as excited as a kid and be there with her. Really, it was[line=3]
+\
+!w1000

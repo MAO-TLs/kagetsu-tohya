@@ -1,0 +1,99 @@
+monocro off
+wavestop
+bg #000000,lcartain,1500
+bg "bg/bg_27a",lcartain,1500
+play "*14"
+`I made my way to the park.@
+`Though it was still morning, the park was bustling with all sorts of people.@
+`What caught my eye was the line of cats meowing their way deeper and deeper into the park.@
+br
+`"[line=5]Oh."@
+br
+`It hit me.@
+`The cats must be headed toward[line=4]
+\
+bg #000000,lcartain,800
+bg "bg/bg_29a",lcartain,800
+`"I knew it."@
+`When they got where they were going, the cats split up and settled wherever they pleased.@
+`Under a tree, behind the clock tower, all over. Every last one of those spots had something in common.@
+`In other words...
+bg #000000,tshutter,1500
+bg "event/ren_e02b",tshutter,1500
+`...from each one, a cat could keep an eye on this bench.
+\
+`"Hey.@ There you are again."@
+`"........................"@
+`The girl gave a small nod.@
+`...I couldn't really remember her, still. But she seemed to remember me.
+\
+`"Quite a crowd you've got today.@ Oh, do you mind if I sit here?"@
+`I pointed to the bench beside hers.@
+`"........................"@
+`She didn't say anything.@ The cat in her arms didn't complain either, so I figured it was okay.@
+`"Then excuse me.@ ...Still, this is quite a gathering.@ I never knew there were so many cats in this park."@
+`"........................"@
+`The girl lowered her head shyly and stroked the cat in her hands.
+\
+`"Oh, a black cat."@
+`"..................?"@
+`"Oh, no, it's nothing.@ I've been running into a black cat lately. That's all."@
+`"........................"@
+`Those eyes. Right on me.@
+`...I had no idea what she wanted to say, but there was something embarrassing about being looked at that hard.
+\
+`"That one's a white cat.@ Its coat is beautiful—it looks like a princess."@
+`"[line=9]"@
+`"...?@ I wasn't saying anything bad about the black cat."@
+`"........................"@
+`She looked at me a little harder.@
+`...Hmm. Was she mad because I was only saying nice things about the white cat?@
+`"That brown tabby's nice, too.@ A cat shouldn't be too standoffish, you know."@
+`I tried complimenting the brown-striped cat as well.@
+`"........................"@
+`...Oh.@ I'd only made it worse.
+\
+`"No, wait, that's not what I meant!@ I think they're all equally adorable. Every one of them!"@
+`"........................"@
+`She continued to regard me with suspicion.@
+`...Right.@ She loved them all so much she couldn't stand the thought of anyone playing favorites. That had to be it.
+\
+`"I see.@ Do you like cats?"@
+`"........................"@
+`She tilted her head.@
+`I still couldn't tell if she liked them or didn't.@
+`"Yeah, I like them too.@ ...Not that I'm much good with them. I don't think they like me back."@
+`That black cat, especially. After all the times we'd met, I still couldn't get close enough to pet it.
+\
+`"........................"@
+`"What?@ You don't think so?"@
+`"........................"@
+`She tilted her head again.@
+`...Which told me exactly nothing about whether they liked me.
+\
+bg #000000,crossfade,1500
+!w1000
+bg "bg/bg_29a",tshutter,1500
+`As the clock's hands neared twelve, the girl rose from her seat.@
+ld c,"tachi/ren_t04a",crossfade,400
+`"..........................."@
+`She always went somewhere about now. She always gave me that look, too, without a word.
+\
+`"Oh, is it time to go already?@ That went by fast."@
+`It no longer surprised me, and the words came naturally.@
+`"All right, then. See you again.@ ...Or would you like me to come with you?@ It could be dangerous on your own."@
+cl c,crossfade,400
+ld c,"tachi/ren_t02a",crossfade,800
+ld c,"tachi/ren_t02b",crossfade,800
+cl a,crossfade,400
+`She shook her head with a trace of sadness.@
+`With that look on her face, I couldn't press her. It was daylight, anyway. She'd probably be all right.@
+`And so she left with the cats.
+\
+`"[line=4]Now then."@
+`It was noon already.@
+`I got up and went for a walk, nowhere in particular.
+\
+bg #000000,lcartain,1500
+playstop
+!w2000

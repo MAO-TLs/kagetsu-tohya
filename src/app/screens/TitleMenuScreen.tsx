@@ -145,6 +145,9 @@ const TitleMenu = () => {
 				<TitleMenuButton audio={audio} onClick={() => navigate(SCREEN.GALLERY)} attention={extraAttention} nav-auto={1}>
 					{strings.title.extra}
 				</TitleMenuButton>
+				<TitleMenuButton audio={audio} onClick={() => window.location.assign(import.meta.env.BASE_URL)} nav-auto={1}>
+					{strings.id === "jp" ? "終了" : "Exit"}
+				</TitleMenuButton>
 			</div>
 		</nav>
 	)
@@ -163,6 +166,7 @@ const TopActions = () => {
 				<button
 					nav-auto={1}
 					className={classNames("action-icon", { inactive: conf < 0 })}
+					onContextMenu={e => e.preventDefault()}
 					aria-label={strings.config['volume-master']}
 					onClick={()=> settings.volume.master = -settings.volume.master}
 				>

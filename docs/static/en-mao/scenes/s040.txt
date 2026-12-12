@@ -1,0 +1,141 @@
+playstop
+monocro off
+wavestop
+bg "bg/bg_10a",notrans,0
+`[line=3]I couldn't bring myself to sit through class.@
+br
+`"Right. I'm cutting class. Out the back!"@
+`Once I'd made up my mind, the rest was easy.@
+`I would escape by Arihiko's go-to secret route behind the school.
+\
+bg #000000,lcartain,1500
+!w2000
+play "*14"
+bg "bg/bg_05a",lcartain,800
+`Keeping out of sight, I snuck around behind the school.@
+`Now all I had to do was slip through the fence hidden in the bushes.@
+`Only a few people knew the way out: one bent bar in the iron fence. No idea who'd bent it.
+\
+bg #000000,lcartain,800
+bg #ffffff,crossfade,1500
+playstop
+`"[line=8]!"@
+`I stepped into the bushes and the sunlight burned across my eyes.@
+`"What the—it's so bri[line=4]"@
+`Still, I stepped forward.
+\
+wave se_01
+br
+br
+br
+br
+br
+`[line=8]Squelch.@
+br
+`It felt like I'd planted my foot in the guts of some enormous living thing.
+\
+bg #000000,crossfade,1500
+!w1000
+br
+br
+br
+br
+br
+br
+`[center]My glasses came off.
+\
+play "*5"
+bg "bg/ima_23",crossfade,1500
+`"[line=4]Huh?"@
+`Was this an illusion?@
+`The place I'd stepped into was a world I'd never seen before.
+\
+bg #ffffff,notrans,0
+bg "bg/ima_23",crossfade,400
+wave se_31
+`A bell pealed.@
+br
+`[right]Clang... clang...@
+br
+`What kind of bell was that?@
+`It came from very far away.@
+`Far, far below.@
+`News of a burial, from the village down there in the narrow valley below the cliff.
+\
+`"[line=9]"@
+`Not good.@
+`It was my eyes, not my brain, that knew it wasn't good to be here.@
+`Because this was a world my eyes knew well.@
+`The edge of a world quietly beginning to rot, collapsing where no one would notice.@
+br
+`Past this point there was no such thing as a place.@
+`You could call it the end of the world.
+\
+`[line=5]Slither.@
+br
+`My foot slipped as I tried to back away.@
+`"Oh, sh[line=5]"@
+`By the time the rest of the thought formed, it was already too late.@
+`I sank backward into the entrails.@
+`"No—wait, hold on[line=3]!"@
+`The arm I flung out sank with me.@
+`There was nothing to grab.@
+`The ground under me—the world itself—was sinking. There was nothing I could do about that.
+\
+`"Wh[line=8]y?"@
+`It was so sudden.@
+br
+`And yet—@I had the feeling I'd been through something like this yesterday.@
+br
+`Not that it helped. If I couldn't remember yesterday, I couldn't remember how I'd gotten out.
+\
+bg #000000,crossfade,1500
+`I sank.@
+`,
+`,
+`,
+`,
+`,
+`,
+`,
+`,
+`,
+`,
+`As if I'd stepped into a bottomless bog, I could do nothing as the end of the world swallowed me.
+\
+playstop
+!w2000
+wave se_03
+bg #ffffff,crossfade,1500
+bg "bg/bg_05a",crossfade,1500
+play "*14"
+`The ringing school chime woke me.@
+`"Oh... fifth period's over."@
+`That's what I mumbled, before I realized I was lying on the ground.@
+`"...?@ Why am I on the ground?"@
+`I looked around. At my feet lay a banana peel.@
+`"Owwww."@
+`The back of my head hurt too.
+\
+`"This whole setup...@ Don't tell me I slipped, cracked my head, and lay here unconscious through the entire period."@
+`...No answer.@ Well, of course not.@
+`"So was that thing just now a dream?"@
+`A vision of the end of the world.@
+`That horribly real sensation of entrails beneath my feet.@
+`"[line=9]"@
+`It would be easy enough to check.@
+`All I had to do was go through the bushes and take the escape route again, just as before.
+\
+bg #000000,lcartain,800
+!w500
+bg "bg/bg_60",lcartain,800
+`"[line=8]"@
+`After a moment's thought, I went through the bushes and out the other side.@
+`Nothing strange, of course. So it had been a dream after all.@
+`"...Well, that killed the mood."@
+`I didn't feel like going anywhere for fun now.@
+`I might as well go quietly back to class and sit through sixth period[line=3]
+\
+bg #000000,lcartain,1500
+playstop
+!w1000

@@ -1,3 +1,6 @@
+html:has(.mao-game-runtime) { font-size: clamp(1.1rem, min(2.13vh, 1.2vw), 1.75rem); }
+body:has(.mao-game-runtime) { touch-action: pan-x pan-y; }
+
 :root {	
 	--safe-area-max-inset-bottom: env(safe-area-max-inset-bottom, 0px);
 	--sunset-night: #160807;

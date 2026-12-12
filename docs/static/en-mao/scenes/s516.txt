@@ -1,0 +1,17 @@
+monocro off
+wavestop
+play "*14"
+bg "bg/bg_18a",notrans,0
+`...Ugh. It does sound tempting. It also sounds like a trap.@
+`Breakfast with Ciel, a nice easy morning, and next thing I know I've skipped school.
+\
+`"...Uh, I've got a bad feeling about this, so I'll pass.@ I'll go on ahead. See you later, Ciel."@
+`I raise one hand in farewell and dash outside.@
+bg #000000,lcartain,1500
+`"What a shame. He got away."@
+`I leave the apartment with her little tsk at my back.@
+`Not quite ten minutes to school from here.@
+`If I run flat out, I might just make it[line=4]
+\
+playstop
+!w1000

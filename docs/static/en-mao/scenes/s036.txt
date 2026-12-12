@@ -1,0 +1,41 @@
+playstop
+monocro off
+wavestop
+bg "bg/bg_10a",lcartain,1500
+play "*14"
+`I walked down a hall full of students.@
+`Maybe the halls were always loudest just before lunch break ended.@
+`Laughter ran through every conversation. Not the faintest shadow of unease existed here.@
+br
+`Yesterday.@ Today.@ Tomorrow.@
+br
+`All around me, people were talking about things you couldn't help smiling at.
+\
+`"The festival being so close probably has something to do with it."@
+`I'd let my guard down, too. I looked toward the window.@
+`Sure enough, I looked at ease in the glass.@
+`A day without a single worry.@
+`I'd had no headaches or dizzy spells lately. Nothing that made me take these glasses off, either.@
+`My reflection watched me with the same calm gaze it seemed to cast over the clamor of the hall.@
+`A transparent self-portrait.@
+`Shiki Tohno hung in the glass like an image that couldn't reach into this world. Which, of course, was exactly what he was.
+\
+playstop
+!w2000
+br
+br
+br
+br
+br
+br
+`[line=8]Without warning.@
+`[center]I was left behind.
+\
+`The noise was gone.@
+`The corridor was empty.@
+`A second ago it had been bustling. Now it was as quiet as a ruin.@
+`It was the hollow feeling of being the only one to miss the train.@
+`Left alone while something precious went on ahead without me.@
+`My reflection watched it all with the same gentle eyes.
+\
+!w2000

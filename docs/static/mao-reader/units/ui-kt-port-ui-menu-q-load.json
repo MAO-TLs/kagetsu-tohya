@@ -1,0 +1,1 @@
+{"schema":"mao-kagetsu-reader-unit/1","id":"ui-kt-port-ui-menu-q-load","unit_id":"ui:kt:port:ui:/menu/q-load","label":null,"display_label":"kt:port:ui:/menu/q-load","kind":"ui","order":934,"line_count":1,"bound_count":1,"pending_count":0,"rows":[{"ordinal":23052,"ref":"kt:port:ui:/menu/q-load","kind":"ui","japanese":"クイックロード","mao_english":"Quick Load","english_status":"bound"}]}

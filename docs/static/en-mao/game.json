@@ -1,0 +1,1933 @@
+{
+  "scripts-dir": "./scenes",
+  "choices": {
+    "s2": [
+      "1. Go to school.",
+      "2. Spend the day at the mansion."
+    ],
+    "s3": [
+      "1. Go to Arcueid's apartment.",
+      "2. Stop by Ciel's apartment.",
+      "3. Go straight to school.",
+      "4. Raid the Inui place!?"
+    ],
+    "s4": [
+      "1. ...I'd better just go to school.",
+      "2. Stay and flirt with Arcueid a little longer."
+    ],
+    "s5": [
+      "1. ...I can't just go along with this.",
+      "2. ...No, actually, I want to go along with it."
+    ],
+    "s11": [
+      "1. Walk to school with Akiha.",
+      "2. Walk to school alone."
+    ],
+    "s15": [
+      "1. Stop by the tea room.",
+      "2. Go straight to the classroom.",
+      "3. ...Stop by the courtyard?"
+    ],
+    "s22": [
+      "1. I'll eat in the cafeteria, damn it!",
+      "2. I'll get Ciel to share some with me in the tea room!",
+      "3. A quiet little lunch in the courtyard!"
+    ],
+    "s260": [
+      "1. I'll eat in the cafeteria, damn it!",
+      "2. I'll get Ciel to share some with me in the tea room!",
+      "3. A quiet little lunch in the courtyard!"
+    ],
+    "s29": [
+      "1. Have lunch with Akiha.",
+      "2. Have lunch alone."
+    ],
+    "s39": [
+      "1. Skip class.",
+      "2. No. Go to class like a responsible student."
+    ],
+    "s43": [
+      "1. Stop by the tea room.",
+      "2. Stay in the classroom.",
+      "3. Go straight home.",
+      "4. Head into town."
+    ],
+    "s51": [
+      "1. Go home with Akiha.",
+      "2. Go home alone."
+    ],
+    "s53": [
+      "1. Stay in my room.",
+      "2. Go to Akiha's room.",
+      "3. Talk to Hisui.",
+      "4. Go to Kohaku's room."
+    ],
+    "s56": [
+      "1. ...Better not. One careless move could mean instant death.",
+      "2. ...M-maybe just for a minute?"
+    ],
+    "s248": [
+      "1. The murders taking place in town.",
+      "2. The vision of the end of the world.",
+      "3. Something I have forgotten.",
+      "4. Taking care of the monster cat at the annex.",
+      "5. Walking through town at night.",
+      "6. ...Um, a dream?"
+    ],
+    "s250": [
+      "1. Probably Arcueid.",
+      "2. Maybe Ciel.",
+      "3. Could be Akiha, too.",
+      "4. It could even be Hisui.",
+      "5. Maybe Kohaku, too.",
+      "6. ...For some reason, I pictured that girl.",
+      "7. What about Hisui and Kohaku together?"
+    ],
+    "s401": [
+      "1. It's an ordinary day of classes.",
+      "2. No—today is the school festival!",
+      "3. ...The sports festival... was it?"
+    ],
+    "s223": [
+      "1. Dine-and-Dash Café Low Kick.",
+      "2. Costume Rental & Photo Studio Marble Phantasm.",
+      "3. Mystery Cinema Planetarium."
+    ],
+    "s227": [
+      "1. Fourth floor: first-year classrooms.",
+      "2. Third floor: second-year classrooms.",
+      "3. Second floor: third-year classrooms."
+    ],
+    "s231": [
+      "1. I have to help my class!",
+      "2. For now, keep strolling."
+    ],
+    "s91": [
+      "1. A little rest in my room might be nice...",
+      "2. Go to Nanaya Forest.",
+      "3. Let's go to Akiha's room.",
+      "4. Maybe I should help Hisui.",
+      "5. Go visit Kohaku in her room.",
+      "6. Sit in the sun in the courtyard.",
+      "7. Sit in the sun by the annex.",
+      "8. ...I'm tired of the mansion. Time to head outside!"
+    ],
+    "s96": [
+      "1. Seize the opening...!",
+      "2. ...An opening this small won't be enough[line=2]!"
+    ],
+    "s505": [
+      "1. Strike under cover of the falling tree...!",
+      "2. ...An opening this small won't be enough[line=3]!"
+    ],
+    "s507": [
+      "1. ...Your neck is mine...!",
+      "2. ...An opening this small won't be enough[line=3]!"
+    ],
+    "s98": [
+      "1. Stop Akiha from going back to sleep at all costs!",
+      "2. ...No, wait. If she's tired, it would be wrong to bother her."
+    ],
+    "s307": [
+      "1. ...She stared at the blood on my finger.",
+      "2. ...She frowned and shook her head."
+    ],
+    "s113": [
+      "1. Sleep in my room.",
+      "2. Go to Akiha's room.",
+      "3. Look for Hisui.",
+      "4. Help Kohaku.",
+      "5. Go to the annex.",
+      "6. Maybe there's something in Makihisa's room...?"
+    ],
+    "s118": [
+      "1. ...It's here!",
+      "2. ...Is it here?"
+    ],
+    "s140": [
+      "1. Let's go out for dinner!",
+      "2. Dinner at the mansion is fine, isn't it?"
+    ],
+    "s145": [
+      "1. Messian, the Indian restaurant.",
+      "2. Mobile Food Stall Chinese Restaurant Mark II.",
+      "3. Yakiniku Dai Teito in the neighboring town."
+    ],
+    "s194": [
+      "1. Go to Arcueid's apartment.",
+      "2. Go to Ciel's apartment.",
+      "3. ...Head for the back alleys."
+    ],
+    "s197": [
+      "1. ...Behave myself and go home.",
+      "2. ...I want to search around the bed!",
+      "3. ...Now what might be inside her dresser, meow?"
+    ],
+    "s202": [
+      "1. I wanted to ask about the cat I just saw.",
+      "2. I wanted to ask about the strange things happening lately.",
+      "3. I wanted to ask about yesterday."
+    ],
+    "s209": [
+      "1. ...Be good and go home.",
+      "2. ...Invite myself in for just a moment.",
+      "3. ...I wonder what's inside Ciel's dresser, woof!"
+    ],
+    "s214": [
+      "1. ...The killer.",
+      "2. ...School.",
+      "3. ...Yesterday."
+    ],
+    "s156": [
+      "1. Go see Arcueid.",
+      "2. Take it easy at the café.",
+      "3. Go to the park.",
+      "4. Drop in on Arihiko.",
+      "5. Pay a visit to Jinan Clinic.",
+      "6. Go see Ciel."
+    ],
+    "s158": [
+      "1. To hell with it. Whatever happens, happens!",
+      "2. No! Cool, collected, and a paragon of good breeding!"
+    ],
+    "s161": [
+      "1. Part ways with Akira.",
+      "2. Have lunch with Akira."
+    ],
+    "s174": [
+      "1. That's right—I need to study for the test!",
+      "2. No, studying can wait until tomorrow!"
+    ],
+    "s176": [
+      "1. ...Leave Ciel behind and run...",
+      "2. ...If it's poison, so be it. I'll see this through."
+    ],
+    "s180": [
+      "1. Go back to the mansion.",
+      "2. No, stay in town a little longer."
+    ],
+    "s183": [
+      "1. To the main avenue.",
+      "2. To the intersection."
+    ],
+    "s184": [
+      "1. To the main avenue.",
+      "2. To the intersection."
+    ],
+    "s185": [
+      "1. To the main avenue.",
+      "2. To the intersection."
+    ],
+    "s520": [
+      "1. Turn toward Arcueid.",
+      "2. Run out in front of the dump truck."
+    ],
+    "s524": [
+      "1. Expert",
+      "2. Beginner"
+    ],
+    "s525": [
+      "1. Expert",
+      "2. Beginner"
+    ],
+    "s526": [
+      "1. Expert",
+      "2. Beginner"
+    ],
+    "s527": [
+      "1. ...Um, what if it still doesn't end after that?",
+      "2. ...Um, um, what if it still won't end even then?"
+    ],
+    "s547": [
+      "1. Do nothing.",
+      "2. Do something."
+    ],
+    "s534": [
+      "1. Seek Kohaku.",
+      "2. Seek Hisui.",
+      "3. Seek them both."
+    ]
+  },
+  "images": {
+    "words": {
+      "fin": "#ffffff$c`[center][noline][color=black][font=serif]Fin`",
+      "end": "#ffffff$b`[right][noline][color=black][font=serif]END`"
+    }
+  },
+  "scenario": {
+    "scenes": {
+      "s528": "Go, Professor Ciel!",
+      "s529": "A Story for the Evening",
+      "s530": "Crimson Moon",
+      "s531": "Red Demon God",
+      "s532": "Nanako SOS!",
+      "s533": "Sisterbane",
+      "s534": "Flower of Thanatos",
+      "s535": "Hisui, Inversion Impulse!",
+      "s536": "The Tohno Family Con Game",
+      "s537": "Dawn",
+      "s543": "Drinking, Dreaming Moon"
+    }
+  },
+  "credits": [
+    {
+      "center": "[center][font=serif][i]Planning / Takashi Takeuchi, Kinoko Nasu"
+    },
+    {
+      "center": [
+        "​",
+        "[right][font=serif][i]Original Concept / Scenario / Scenario Programming /",
+        "[right][font=serif][i]Kinoko Nasu"
+      ]
+    },
+    {
+      "bottom": [
+        "[right][font=serif][i]Assistant Scenario Programmer /[hide]OKSG",
+        "[right][font=serif][i]OKSG"
+      ]
+    },
+    {
+      "center": [
+        "​",
+        "[right][font=serif][i]Character Design / Original Art / CG /",
+        "[right][font=serif][i]Takashi Takeuchi"
+      ]
+    },
+    {
+      "bottom": [
+        "[right][font=serif][i]CG Assistance /[hide]Micchi",
+        "[right][font=serif][i]Fumicchi"
+      ]
+    },
+    {
+      "center": [
+        "[center][font=serif][i]Backgrounds / [hide]Mamoru Kuki",
+        "[center][font=serif][i][hide]Backgrounds /[/] Mamoru Kuki",
+        "[center][font=serif][i][hide]Backgrounds /[/] Takashi Takeuchi"
+      ]
+    },
+    {
+      "top": [
+        "[left][font=serif][i]Programming / Stagecraft /",
+        "[center][font=serif][i]Kiyobee"
+      ]
+    },
+    {
+      "top": [
+        "[left][font=serif][i]Composition / Arrangement / Sound Effects",
+        "[center][font=serif][i]KEITA HAGA"
+      ]
+    },
+    {
+      "bottom": [
+        "[right][font=serif][i]Special Thanks /[left=8/]",
+        "[right][font=serif][i][left=8]Naoki Takahashi",
+        "[right][font=serif][i][left=8]B46"
+      ]
+    },
+    {
+      "bottom": [
+        "[right][font=serif][i]Special Thanks /[left=8/]",
+        "[right][font=serif][i][left=8]OKSG",
+        "[right][font=serif][i][left=8]SUBTLE",
+        "[right][font=serif][i][left=8]Kotori Kirihara",
+        "[right][font=serif][i][left=8]Yoko Hayashi",
+        "[right][font=serif][i][size=80%](Honorifics omitted)"
+      ]
+    },
+    {
+      "bottom": [
+        "[right][font=serif][i]Playtesting /[left=3/][left=12]Hironori Uetsugi",
+        "[right][font=serif][i][left=12]EDF Sakata",
+        "[right][font=serif][i][left=12]K-1",
+        "[right][font=serif][i][left=12]Shiten",
+        "[right][font=serif][i][left=12]Derochi",
+        "[right][font=serif][i][left=12]NOCKy"
+      ]
+    },
+    {
+      "bottom": [
+        "[right][font=serif][i]Playtesting /[left=3/][left=12][size=80%]B46",
+        "[right][font=serif][i][left=12]Mikage",
+        "[right][font=serif][i][left=12]Taro Yamaguchi",
+        "[right][font=serif][i][left=12]Seiji Yamazaki[left=2/][size=80%](Honorifics omitted)",
+        "​",
+        "​"
+      ]
+    },
+    {
+      "bottom": [
+        "[right][font=serif][i]Playtesting /[left=15/]",
+        "[right][font=serif][i]ALL TYPE-MOON STAFF",
+        "​",
+        "​",
+        "​",
+        "​"
+      ]
+    },
+    {
+      "center": "[center][font=serif][i]Game Director /[left=3/]Kinoko Nasu"
+    },
+    {
+      "center": "[center][font=serif][i]Executive Producer /[left=3/]Takashi Takeuchi"
+    },
+    {
+      "center": "[center][font=serif][i][left=5/]Production /[left=3/]TYPE-MOON"
+    },
+    {
+      "bottom": "[right][font=serif][noline][color=black][copy/] 2000 TYPE-MOON. All rights reserved.",
+      "delay": 21500,
+      "bg": "#ffffff"
+    }
+  ],
+  "plus_disc_scenario": {
+    "pd_alliance": "Alliance of Illusionary Eyes",
+    "pd_geccha": "Geccha",
+    "pd_geccha2": "Geccha 2",
+    "pd_experiment": "Kinoko's Masterpiece Experimental Theater"
+  },
+  "daily-messages": {
+    "random": [
+      {
+        "text": [
+          "Today's fortune:",
+          "...........................................",
+          "...........................................",
+          "........................ All right!"
+        ]
+      },
+      {
+        "text": [
+          "Today's fortune:",
+          "...........................................",
+          "...........................................",
+          "................................... So-so!"
+        ]
+      },
+      {
+        "text": [
+          "Today's fortune:",
+          "...........................................",
+          "...........................................",
+          ".............................. Or then again!"
+        ]
+      },
+      {
+        "text": [
+          "Today's fortune:",
+          "...........................................",
+          "...........................................",
+          ".......................... Let alone!"
+        ]
+      },
+      {
+        "text": [
+          "Today's fortune:",
+          "...........................................",
+          "...........................................",
+          "................................ No luck in sight!"
+        ]
+      },
+      {
+        "text": [
+          "Today's fortune:",
+          "...........................................",
+          "...........................................",
+          "......................... Oh, what a letdown!"
+        ]
+      },
+      {
+        "text": [
+          "Today's fortune:",
+          "...........................................",
+          "...........................................",
+          "................................ Just right!"
+        ]
+      },
+      {
+        "text": [
+          "Today's fortune:",
+          "...........................................",
+          "...........................................",
+          "...................... Knew I was right!"
+        ]
+      },
+      {
+        "text": [
+          "Today's fortune:",
+          "...........................................",
+          "...........................................",
+          "............................ Packed tight!"
+        ]
+      },
+      {
+        "text": [
+          "Today's fortune:",
+          "...........................................",
+          "...........................................",
+          "........................... Too beat to fight!"
+        ]
+      },
+      {
+        "text": [
+          "Today's fortune:",
+          "...........................................",
+          "...........................................",
+          "........................... Taking it easy!"
+        ]
+      },
+      {
+        "text": [
+          "Today's fortune:",
+          "...........................................",
+          "...........................................",
+          "....................... A grin ear to ear!"
+        ]
+      },
+      {
+        "text": [
+          "Today's fortune:",
+          "...........................................",
+          "...........................................",
+          ".................... Money's tight!"
+        ]
+      },
+      {
+        "text": [
+          "Today's lucky item:",
+          "...........................................",
+          "...........................................",
+          ".............................. A doujinshi"
+        ]
+      },
+      {
+        "text": [
+          "Today's lucky item:",
+          "...........................................",
+          "...........................................",
+          "...................... Pretty much anything"
+        ]
+      },
+      {
+        "text": [
+          "Today's lucky item:",
+          "...........................................",
+          "...........................................",
+          "................................... A broom"
+        ]
+      },
+      {
+        "text": [
+          "Today's lucky item:",
+          "...........................................",
+          "...........................................",
+          "............................... Curry bread"
+        ]
+      },
+      {
+        "text": [
+          "Today's lucky item:",
+          "...........................................",
+          "...........................................",
+          "................................ Curry rice"
+        ]
+      },
+      {
+        "text": [
+          "Today's lucky item:",
+          "...........................................",
+          "...........................................",
+          ".................................... A heart"
+        ]
+      },
+      {
+        "text": [
+          "Today's lucky item:",
+          "...........................................",
+          "...........................................",
+          "................................. A black cat"
+        ]
+      },
+      {
+        "text": [
+          "Today's lucky item:",
+          "...........................................",
+          "...........................................",
+          "........................ A toy switchblade"
+        ]
+      },
+      {
+        "text": [
+          "Today's lucky item:",
+          "...........................................",
+          "...........................................",
+          "............................. A white ribbon"
+        ]
+      },
+      {
+        "text": [
+          "Today's lucky item:",
+          "...........................................",
+          "...........................................",
+          ".................................... Glasses"
+        ]
+      },
+      {
+        "text": [
+          "Today's lucky item:",
+          "...........................................",
+          "...........................................",
+          ".............................. Canned coffee"
+        ]
+      },
+      {
+        "text": [
+          "Today's lucky item:",
+          "...........................................",
+          "...........................................",
+          "............................... A travel bag"
+        ]
+      },
+      {
+        "text": [
+          "Today's lucky item:",
+          "...........................................",
+          "...........................................",
+          "............................. A black ribbon"
+        ]
+      },
+      {
+        "text": [
+          "Today's lucky item:",
+          "...........................................",
+          "...........................................",
+          "..................... Black thigh-high socks"
+        ]
+      },
+      {
+        "text": [
+          "Today's lucky item:",
+          "...........................................",
+          "...........................................",
+          "......................... A white turtleneck"
+        ]
+      },
+      {
+        "text": [
+          "Today's lucky item:",
+          "...........................................",
+          "...........................................",
+          "............................... A flat chest"
+        ]
+      },
+      {
+        "text": [
+          "Today's lucky item:",
+          "...........................................",
+          "...........................................",
+          ".................................. A spider"
+        ]
+      },
+      {
+        "text": [
+          "Today's lucky item:",
+          "...........................................",
+          "...........................................",
+          ".................................. A carrot"
+        ]
+      },
+      {
+        "text": [
+          "Today's lucky item:",
+          "...........................................",
+          "...........................................",
+          "........................ Innocent cheer"
+        ]
+      },
+      {
+        "text": [
+          "Today's lucky item:",
+          "...........................................",
+          "...........................................",
+          "..................................... A dog"
+        ]
+      },
+      {
+        "text": [
+          "Today's lucky item:",
+          "...........................................",
+          "...........................................",
+          ".................................... A deer"
+        ]
+      },
+      {
+        "text": [
+          "Today's lucky item:",
+          "...........................................",
+          "...........................................",
+          "................................. A leopard"
+        ]
+      },
+      {
+        "text": [
+          "Today's lucky item:",
+          "...........................................",
+          "...........................................",
+          "................................... A lion"
+        ]
+      },
+      {
+        "text": [
+          "Today's lucky item:",
+          "...........................................",
+          "...........................................",
+          "................................. A headband"
+        ]
+      },
+      {
+        "text": [
+          "Today's lucky item:",
+          "...........................................",
+          "...........................................",
+          "................................... Origami"
+        ]
+      },
+      {
+        "text": [
+          "Today's lucky item:",
+          "...........................................",
+          "...........................................",
+          "............................ A plum sandwich"
+        ]
+      },
+      {
+        "text": [
+          "Today's lucky item:",
+          "...........................................",
+          "...........................................",
+          "............................... A maid outfit"
+        ]
+      },
+      {
+        "text": [
+          "Today's lucky item:",
+          "...........................................",
+          "...........................................",
+          "............................ A cooking smock"
+        ]
+      },
+      {
+        "text": [
+          "Today's lucky item:",
+          "...........................................",
+          "...........................................",
+          "............................ A curry croquette"
+        ]
+      },
+      {
+        "text": [
+          "Today's lucky item:",
+          "...........................................",
+          "...........................................",
+          "....................... A curry steamed bun"
+        ]
+      },
+      {
+        "text": [
+          "Today's lucky item:",
+          "...........................................",
+          "...........................................",
+          "............................... Curry udon"
+        ]
+      },
+      {
+        "text": [
+          "Today's lucky item:",
+          "...........................................",
+          "...........................................",
+          "............................. Curry ramen"
+        ]
+      },
+      {
+        "text": [
+          "Today's lucky item:",
+          "...........................................",
+          "...........................................",
+          ".............................. Curry juice"
+        ]
+      },
+      {
+        "text": [
+          "Today's lucky item:",
+          "...........................................",
+          "...........................................",
+          "..................................... Chaos"
+        ]
+      },
+      {
+        "text": [
+          "Today's lucky item:",
+          "...........................................",
+          "...........................................",
+          ".................................. A snake"
+        ]
+      },
+      {
+        "text": [
+          "Today's lucky item:",
+          "...........................................",
+          "...........................................",
+          "................................. A strawberry"
+        ]
+      },
+      {
+        "text": [
+          "Today's lucky item:",
+          "...........................................",
+          "...........................................",
+          "............................... An undercut"
+        ]
+      },
+      {
+        "text": [
+          "Today's lucky item:",
+          "...........................................",
+          "...........................................",
+          "........................... A mushroom suit"
+        ]
+      },
+      {
+        "text": [
+          "Today's lucky item:",
+          "...........................................",
+          "...........................................",
+          ".................................. A letter"
+        ]
+      },
+      {
+        "text": [
+          "Today's lucky item:",
+          "...........................................",
+          "...........................................",
+          ".................................. The moon"
+        ]
+      },
+      {
+        "text": [
+          "The scenario writer's self-portrait: the “Monster Mushroom.”",
+          "​",
+          "It started when the writer tried to draw",
+          "an old anime character entirely from memory.",
+          "Somehow it ended up as his self-portrait.",
+          "...Can you guess the original?"
+        ]
+      },
+      {
+        "text": [
+          "Before TYPE-MOON was chosen as the circle's",
+          "name, another candidate was “The Order of",
+          "the Slash Emperor.”",
+          "​",
+          "​",
+          "...Good thing they didn't go with that."
+        ]
+      },
+      {
+        "text": [
+          "New additions to the scriptwriter's room",
+          "between Tsukihime and the festival disc:",
+          "​",
+          " One electric fan.",
+          "​",
+          " It was such a relief the poor man wept.",
+          "“What an incredible invention! The Shiz*ma",
+          "Drive's got nothing on this!”",
+          " So he says. Good for him."
+        ]
+      },
+      {
+        "text": [
+          "The character artist shares his dream:",
+          "​",
+          "“I want to spend an entire day goofing off at a manga café.”"
+        ]
+      },
+      {
+        "text": [
+          "The webmaster, on the character artist:",
+          "​",
+          "“To him, eighty percent of all the adorable things in the world are rocks.”"
+        ]
+      },
+      {
+        "text": [
+          "TYPE-MOON wrap parties always mean yakiniku.",
+          "The sound guy is the handsomest—and eats the most meat."
+        ]
+      },
+      {
+        "text": [
+          "TYPE-MOON's regular steakhouse.",
+          "The webmaster ordered the best cut and got a stomachache.",
+          "​",
+          "​",
+          "“That's it! You're not getting any more!”"
+        ]
+      },
+      {
+        "text": [
+          "All right, settle down."
+        ]
+      },
+      {
+        "text": [
+          "The character artist's next-door neighbor.",
+          "Belts out songs at full volume, day and night."
+        ]
+      },
+      {
+        "text": [
+          "The systems guy's favorite thing:",
+          "“Meat.”"
+        ]
+      },
+      {
+        "text": [
+          "The scenario writer's nickname:",
+          "“The Liar from Outer Space.”"
+        ]
+      },
+      {
+        "text": [
+          "The scenario writer's favorite food:",
+          "“Cheese.”"
+        ]
+      },
+      {
+        "text": [
+          "Words of wisdom from the systems guy:",
+          "“My brain cells are dying.”"
+        ]
+      },
+      {
+        "text": [
+          "The systems guy's motto:",
+          "“Never skimp on the work it takes to make life easier.”"
+        ]
+      },
+      {
+        "text": [
+          "The scenario writer's motto:",
+          "“All humanity is mighty.”"
+        ]
+      },
+      {
+        "text": [
+          "The character artist's mail-order mistake:",
+          "“A maid body pillow.”"
+        ]
+      },
+      {
+        "text": [
+          "Today's novel recommendation from the systems guy:",
+          "Of Stars, the Pleiades / Kōshū Tani"
+        ]
+      },
+      {
+        "text": [
+          "Today's novel recommendation from the systems guy:",
+          "The Door into Summer / Robert A. Heinlein"
+        ]
+      },
+      {
+        "text": [
+          "Today's novel recommendation from the systems guy:",
+          "Found in Death / Keiichirō Ryū"
+        ]
+      },
+      {
+        "text": [
+          "Today's novel recommendation from the systems guy:",
+          "The Wind from the Sun / Arthur C. Clarke"
+        ]
+      },
+      {
+        "text": [
+          "Read any of them yet?",
+          "                         —The systems guy"
+        ]
+      },
+      {
+        "text": [
+          "Today's novel recommendation from the systems guy:",
+          "The Caves of Steel / Isaac Asimov"
+        ]
+      },
+      {
+        "text": [
+          "Today's novel recommendation from the systems guy:",
+          "Prelude to Space / Arthur C. Clarke"
+        ]
+      },
+      {
+        "text": [
+          "Today's novel recommendation from the systems guy:",
+          "Catchworld / Chris Boyce"
+        ]
+      },
+      {
+        "text": [
+          "[How to See a Rare Event]",
+          "Skip both Arcueid and Ciel in the morning. Then head to the tea room at lunch for a rare event!"
+        ]
+      },
+      {
+        "text": [
+          "[How to See a Rare Event]",
+          "Make a meal with Hisui at the mansion, then try wandering the halls during the school festival..."
+        ]
+      },
+      {
+        "text": [
+          "Miyako Arima is described as an elementary schooler in the glossary but a middle schooler in the main story.",
+          "Elementary school is the correct one.",
+          "Her finishing move is the Hell Tackle!"
+        ]
+      },
+      {
+        "text": [
+          "Arcueid is spelled A-R-C-U-E-I-D.",
+          "And if it looks a little like Dracula spelled backward, that's pure coincidence, of course."
+        ]
+      },
+      {
+        "text": [
+          "Character Profile 1",
+          "Arcueid",
+          "Arcueid Brunestud",
+          " Birthday: December 25 (according to her)",
+          " Blood Type: Unknown",
+          " Height / Weight: 167 cm / 52 kg",
+          " Measurements: B88 / W55 / H85 cm"
+        ],
+        "fg": "msg/ran_t01"
+      },
+      {
+        "text": [
+          "Character Profile 2",
+          "Ciel",
+          "Ciel",
+          " Birthday: May 3",
+          " Blood Type: O",
+          " Height / Weight: 165 cm / 52 kg",
+          " Measurements: B85 / W56 / H88 cm"
+        ],
+        "fg": "msg/ran_t02"
+      },
+      {
+        "text": [
+          "Character Profile 3",
+          "Akiha",
+          "Akiha Tohno",
+          " Birthday: September 22",
+          " Blood Type: A",
+          " Height / Weight: 160 cm / 45 kg",
+          " Measurements: B73 / W57 / H79 cm"
+        ],
+        "fg": "msg/ran_t03"
+      },
+      {
+        "text": [
+          "Character Profile 4",
+          "Hisui",
+          "Hisui",
+          " Birthday: March 12",
+          " Blood Type: B",
+          " Height / Weight: 156 cm / 43 kg",
+          " Measurements: B76 / W58 / H82 cm"
+        ],
+        "fg": "msg/ran_t04"
+      },
+      {
+        "text": [
+          "Character Profile 5",
+          "Kohaku",
+          "Kohaku",
+          " Birthday: March 12",
+          " Blood Type: B",
+          " Height / Weight: 156 cm / 43 kg",
+          " Measurements: B78 / W58 / H80 cm"
+        ],
+        "fg": "msg/ran_t05"
+      },
+      {
+        "text": [
+          "Character Profile 6",
+          "Satsuki Yumizuka",
+          "Satsuki Yumiduka",
+          " Birthday: August 15"
+        ],
+        "fg": "msg/ran_t06"
+      },
+      {
+        "text": [
+          "Character Profile 7",
+          "Len",
+          "Len",
+          " Birthday: September 9"
+        ],
+        "fg": "msg/ran_t07"
+      },
+      {
+        "text": [
+          "Bonus Character Profiles",
+          "Roa",
+          "Michael Roa",
+          "                         Valdamjong",
+          "​",
+          "Nero",
+          "Nero Chaos"
+        ]
+      },
+      {
+        "text": [
+          "Chobitz."
+        ]
+      },
+      {
+        "text": [
+          "Wait a pine-ute!"
+        ]
+      },
+      {
+        "text": [
+          "The Dachshund Modification Project",
+          "             ~Faster Than a Bullet~"
+        ]
+      },
+      {
+        "text": [
+          "Meat, Sliced into Seventeen Pieces"
+        ]
+      },
+      {
+        "text": [
+          "Ooh, mambo! Ya-ya-ya!"
+        ]
+      },
+      {
+        "text": [
+          "“How romantic.”"
+        ]
+      },
+      {
+        "text": [
+          "Kinoko's in a pinch."
+        ]
+      },
+      {
+        "text": [
+          "...Love."
+        ]
+      },
+      {
+        "text": [
+          "La la la la laaa."
+        ]
+      },
+      {
+        "text": [
+          "A secret from the making of Kagetsu Tohya:",
+          "See these random messages?",
+          "There are about two hundred of them.",
+          "There are hidden characters too, so keep trying!",
+          "And on certain special days, you'll get a special message."
+        ]
+      },
+      {
+        "text": [
+          "“I'm gonna marry Coquelicot!”"
+        ]
+      },
+      {
+        "text": [
+          "A secret from the making of Kagetsu Tohya:",
+          "See these random messages?",
+          "There are about two hundred of them.",
+          "There are hidden characters too, so keep trying!",
+          "And on certain special days, you'll get a special message."
+        ]
+      },
+      {
+        "text": [
+          "“I'm not fat...!”"
+        ]
+      },
+      {
+        "text": [
+          "Cats! Cats! Cats!"
+        ]
+      },
+      {
+        "text": [
+          "Yaaay, I'm in terrible shape."
+        ]
+      },
+      {
+        "text": [
+          "That last one was a lie."
+        ]
+      },
+      {
+        "text": [
+          "Heh heh heh, mrowr!"
+        ]
+      },
+      {
+        "text": [
+          "Oh, by the way, Kinoko's enrolling in detective school.",
+          "All together now—U-Q~..."
+        ]
+      },
+      {
+        "text": [
+          "For now, I'm off to train."
+        ]
+      },
+      {
+        "text": [
+          "A secret from the making of Kagetsu Tohya:",
+          "See these random messages?",
+          "There are about two hundred of them.",
+          "There are hidden characters too, so keep trying!",
+          "And on certain special days, you'll get a special message."
+        ]
+      },
+      {
+        "text": [
+          "The character artist's place during the final crunch.",
+          "One man down.",
+          " “Hey, is the art done?”",
+          "No response. It's just a corpse."
+        ]
+      },
+      {
+        "text": [
+          "Love, morality, platypuses... Aren't they wonderful?"
+        ]
+      },
+      {
+        "text": [
+          "Wail, my guitar! JANGGG!"
+        ]
+      },
+      {
+        "text": [
+          "Kyaaa."
+        ]
+      },
+      {
+        "text": [
+          "Take that. Tap! Five hundred million damage."
+        ]
+      },
+      {
+        "text": [
+          "A secret from the making of Kagetsu Tohya:",
+          "See these random messages?",
+          "There are about two hundred of them.",
+          "There are hidden characters too, so keep trying!",
+          "And on certain special days, you'll get a special message."
+        ]
+      },
+      {
+        "text": [
+          "Every try, I get wiped. Bye-bye, darling!"
+        ]
+      },
+      {
+        "text": [
+          "Eating cake at machine-gun speed."
+        ]
+      },
+      {
+        "text": [
+          "Flower meaning: candied chestnuts."
+        ]
+      },
+      {
+        "text": [
+          "“Really?! I can be a ninja!”",
+          "Don't."
+        ]
+      },
+      {
+        "text": [
+          "A secret from the making of Kagetsu Tohya:",
+          "See these random messages?",
+          "There are about two hundred of them.",
+          "There are hidden characters too, so keep trying!",
+          "And on certain special days, you'll get a special message."
+        ]
+      },
+      {
+        "text": [
+          "Is this the work of a new enemy Sta*d?!",
+          "Before I knew it, every bill in my wallet had turned into play money!"
+        ]
+      },
+      {
+        "text": [
+          "Two-sword style. With sharks. Pretty strong."
+        ]
+      },
+      {
+        "text": [
+          "This feels kinda gooood!"
+        ]
+      },
+      {
+        "text": [
+          "If it's cut, it's cut."
+        ]
+      },
+      {
+        "text": [
+          "Want some ramen, yes?"
+        ]
+      },
+      {
+        "text": [
+          "The Sleep-Talk Series.",
+          "“I know your secret.”"
+        ]
+      },
+      {
+        "text": [
+          "The Sleep-Talk Series.",
+          "“But the operation was already underway.”"
+        ]
+      },
+      {
+        "text": [
+          "The Sleep-Talk Series.",
+          "“Eko Eko Azarak...”"
+        ]
+      },
+      {
+        "text": [
+          "The Sleep-Talk Series.",
+          "“You're no match for me.”"
+        ]
+      },
+      {
+        "text": [
+          "The Sleep-Talk Series.",
+          "“Dead End: A Love Song!”"
+        ]
+      },
+      {
+        "text": [
+          "The Sleep-Talk Series.",
+          "“...Eating's the only thing I have left to look forward to...”"
+        ]
+      },
+      {
+        "text": [
+          "A secret from the making of Kagetsu Tohya:",
+          "See these random messages?",
+          "There are about two hundred of them.",
+          "There are hidden characters too, so keep trying!",
+          "And on certain special days, you'll get a special message."
+        ]
+      },
+      {
+        "text": [
+          "Tsukihime 2: Sister Princess—now with twelve little sisters!",
+          "Big Bro will hold your hand, YO!",
+          "Look forward to it."
+        ]
+      },
+      {
+        "text": [
+          "In Tsukihime 2, the Tohno mansion becomes a girls' dorm!",
+          "Love! Hina! Hot springs! Total chaos!",
+          "Look forward to it, okay?"
+        ]
+      },
+      {
+        "text": [
+          "Rumor has it Enhance would star in Tsukihime 2, if it ever happened.",
+          "Word is he looks exactly like the lead from Devil May Cr*. Oh, boy."
+        ]
+      },
+      {
+        "text": [
+          "Our scenario writer is also known as the Liar from Outer Space.",
+          "First he tells us, “The first Dead Apostle Ciel fought was the Indian Dead Apostle Curry de Marche.” Then, just the other day, he announces, “There's no such Dead Apostle.”",
+          " We don't know what to believe anymore..."
+        ]
+      },
+      {
+        "text": [
+          "The first adult game the scenario writer ever bought:",
+          "“○yona Picona.”"
+        ]
+      },
+      {
+        "text": [
+          "The webmaster plays Sakur* 3.",
+          " A few days later, a mysterious email turns up in the writer's inbox.",
+          "“I'm gonna marry Coquelicot!”"
+        ]
+      },
+      {
+        "text": [
+          "The much-requested Satsuki scenario.",
+          "Rumor has it the whole thing is already finished. Maybe it'll see the light of day someday?"
+        ]
+      },
+      {
+        "text": [
+          "Our sound man used to sing lead in a band back in college.",
+          "Maybe someday we'll get a theme song with him belting it out..."
+        ]
+      },
+      {
+        "text": [
+          "One of the scenario writer's habits:",
+          " He likes to decide things that could change his whole life with rock-paper-scissors.",
+          "And then he loses."
+        ]
+      },
+      {
+        "text": [
+          "Once again, B46 caught a mountain of typos and missing characters for us.",
+          "Thank you so much. —The entire staff"
+        ]
+      },
+      {
+        "text": [
+          "The character artist took a liking to the theme song from a certain Ren'ai Ch*.",
+          "“Put something like that on a CD for me—something that'll melt my brain,” he asked the webmaster.",
+          " Ever since, call the artist and, sure enough, the Sakura Wars 3 theme starts playing. Spooky."
+        ]
+      },
+      {
+        "text": [
+          "Arihiko, we're doing this maki today.",
+          " Maki means you're playing for real. There's also hira: no cheating today.",
+          "The scenario writer seems to think everyone uses these words."
+        ]
+      },
+      {
+        "text": [
+          "The scenario writer's picks from Kagetsu Tohya:",
+          "“Anything Aka-related.”"
+        ]
+      },
+      {
+        "text": [
+          "The character artist's favorite Kagetsu Tohya character:",
+          "“Soka Tsukihime.”"
+        ]
+      },
+      {
+        "text": [
+          "The character artist says making the Tsukihime Reader used up two years' worth of ideas.",
+          " To make Tsukihime, the writer sold off ten years' worth of manga, CDs, you name it.",
+          "The whole stash that made him the nerd he is, gone. He's still mourning it."
+        ]
+      },
+      {
+        "text": [
+          "The theme songs for each heroine came up on Geccha.",
+          "Hisui's was the only one chosen purely to suit the character artist's own taste.",
+          "To everyone who thought it was nothing like her—sorry."
+        ]
+      },
+      {
+        "text": [
+          "The Tsukihime Reader, our guide to the world of Tsukihime.",
+          "We went for a practical cover. Everyone says it looks like a cram-school textbook, and now we can't unsee it."
+        ]
+      },
+      {
+        "text": [
+          "The very first person to cosplay Hisui was, believe it or not, TYPE-MOON's own booth attendant.",
+          "Ahem."
+        ]
+      },
+      {
+        "text": [
+          "When we sold Tsukihime: Half-Moon Edition, many buyers told us they'd stopped because the maid at the booth caught their eye.",
+          "Our booth attendant may have been the project's greatest contributor. (laughs)"
+        ]
+      },
+      {
+        "text": [
+          "In Tsukihime's earliest plan, the game was going to span an entire month.",
+          "We could've achieved the glorious feat of making a game that took 120 hours to finish..."
+        ]
+      },
+      {
+        "text": [
+          "In Tsukihime's earliest plan, Nero existed only as a name and was never going to appear.",
+          "Bow-wow panic!"
+        ]
+      },
+      {
+        "text": [
+          "In Tsukihime's earliest plan, Ciel was adorable and much beloved by the production staff.",
+          " Oh, where did we go wrong? Look how plain she turned out... (sob)"
+        ]
+      },
+      {
+        "text": [
+          "In Tsukihime's earliest plan, seeing the lines of death had apparently left Shiki with a fairly twisted personality..."
+        ]
+      },
+      {
+        "text": [
+          "The Twenty-Seven Ancestors Series.",
+          "1 / Primate Murder",
+          "The slayer of primates. The white beast. A monster of Gaia that serves Altrouge alone as her demon hound.",
+          "Though not a Dead Apostle, it took to drinking human blood in imitation of Altrouge.",
+          "Because it possesses an absolute right to kill humans, it is counted among the strongest."
+        ]
+      },
+      {
+        "text": [
+          "The Twenty-Seven Ancestors Series.",
+          "2 / The Dark Six",
+          "The first Dead Apostle. The first system. Yet it remains incomplete."
+        ]
+      },
+      {
+        "text": [
+          "The Twenty-Seven Ancestors Series.",
+          "3 / Brunestud of the Crimson Moon",
+          "The Ultimate One."
+        ]
+      },
+      {
+        "text": [
+          "The Twenty-Seven Ancestors Series.",
+          "4 / Zelretch",
+          "The Wizard Marshal. Absolutely insufferable, and a man of justice all the same.",
+          "Reminds you of a certain Jotaro Kujo. Supposedly he picked a fight with Brunestud of the Crimson Moon just because he couldn't stand him."
+        ]
+      },
+      {
+        "text": [
+          "The Twenty-Seven Ancestors Series.",
+          "5 / ORT",
+          "ORT. A Dead Apostle dwelling deep in the South American jungle. It possesses the encroaching alien world Crystal Valley.",
+          "If one had to compare its form to anything, it would be a spider."
+        ]
+      },
+      {
+        "text": [
+          "The Twenty-Seven Ancestors Series.",
+          "6 / Rizo-Waal Strout",
+          "Strout the Black Knight. Wielder of the demonic sword Niardark; one of the three oldest Ancestors.",
+          "He is rumored to be immortal because he suffers from the curse of time. One of Altrouge's guardians.",
+          "In Tsukihime 2, he is the Killer of Death's rival. (laughs)",
+          "...No, really. There is no Tsukihime 2."
+        ]
+      },
+      {
+        "text": [
+          "The Twenty-Seven Ancestors Series.",
+          "7 / Einnashe",
+          "The Forest of Einnashe, also called the Forest of Thought. It was originally an ordinary Dead Apostle. The present Einnashe is the second generation."
+        ]
+      },
+      {
+        "text": [
+          "The Twenty-Seven Ancestors Series.",
+          "8 / Fina-Vlad Svelten",
+          "The White Knight. The Demon of Stratovalis. A troublesome fellow who has a taste for pretty boys and drinks blood only from men.",
+          "He has the Reality Marble Parade and captains a ghost fleet. I mean, what?",
+          "One of Altrouge's guardians."
+        ]
+      },
+      {
+        "text": [
+          "The Twenty-Seven Ancestors Series.",
+          "9 / Altrouge Brunestud",
+          "The vampire princess of the Dead Apostles. A hybrid between a True Ancestor and a Dead Apostle.",
+          "She could be called Arcueid's elder sister, yet looks like a delicate girl of about fourteen.",
+          "Ordinarily, her abilities are nothing exceptional, and she cannot use Marble Phantasm.",
+          "But apparently she transforms in two stages, like a magical girl. Or something."
+        ]
+      },
+      {
+        "text": [
+          "The Twenty-Seven Ancestors Series.",
+          "10 / Nrvnqsr Chaos",
+          "See the main Tsukihime story, 'kay?"
+        ]
+      },
+      {
+        "text": [
+          "The Twenty-Seven Ancestors Series.",
+          "11 / Calhin",
+          "Stanrobe. Also known as the City Devourer.",
+          "They call him the Duke of Predation. The Church killed him, but his spite lingers as a vortex powerful enough to destroy everything around it.",
+          "A complete and utter nuisance."
+        ]
+      },
+      {
+        "text": [
+          "The Twenty-Seven Ancestors Series.",
+          "13 / ????",
+          "An Ancestor rumored to exist. TATARI.",
+          "What's left of an Ancestor who tried to turn himself from a being into a phenomenon."
+        ]
+      },
+      {
+        "text": [
+          "The Twenty-Seven Ancestors Series.",
+          "14 / Van-Fem",
+          "One of the oldest Dead Apostles. Though he lacks finesse, he is the finest puppetmaster when it comes to creating things on an immense scale.",
+          "He boasts seven great golems called Demon Castles, but Vlad the White Knight's ghost fleet brought one of them down. He and Vlad have been bitter enemies ever since.",
+          "His real name is Vandelstam. He heads one of the world's largest conglomerates: a demon king, they say, but his kingdom is high finance, not the underworld.",
+          "Apparently he's been on an environmental kick these past few hundred years."
+        ]
+      },
+      {
+        "text": [
+          "The Twenty-Seven Ancestors Series.",
+          "15 / Rita Rozay-en",
+          "The archetypal aristocratic vampire.",
+          "A second-generation vampire who inherited her master's domain, she lives entirely for pleasure. Maybe she's just twisted, but this noblewoman is never satisfied. Nothing keeps the boredom away.",
+          "She and Sumire are close. So close that she believes, if either of them ever dies, it will be at the other's hand. ...Hm? Are you two really friends?"
+        ]
+      },
+      {
+        "text": [
+          "The Twenty-Seven Ancestors Series.",
+          "16 / Gransurg Blackmore",
+          "The Roc. The Black Wing Lord. A Dead Apostle who commands Nevermore, a Reality Marble that is also a form of magecraft.",
+          "The Church has sealed him away for being an intolerable nuisance.",
+          "Originally a human who became a bloodsucker after pursuing magecraft to its end, he has since taken on a different form: a colossal crow said to measure several kilometers from end to end."
+        ]
+      },
+      {
+        "text": [
+          "The Twenty-Seven Ancestors Series.",
+          "17 / Trhvmn Ortenrosse",
+          "The White Wing Lord.",
+          "One of the oldest Dead Apostles. He sees no need for extraordinary powers like Nero's, Gransurg's, or Nacht's. Being very good at being a vampire is quite enough.",
+          "An aristocrat who embodies “simple is best”—and as a result, he is ranked seventeenth.",
+          "His domain is the largest of any Ancestor's. If the Dead Apostles have a king at present, it is he."
+        ]
+      },
+      {
+        "text": [
+          "The Twenty-Seven Ancestors Series.",
+          "18 / Enhance",
+          "The Knight of Vengeance. He killed his master, the eighteenth Ancestor, and took his place.",
+          "Much of his humanity remains, and if measured by strength of will alone, he surpasses the other Ancestors."
+        ]
+      },
+      {
+        "text": [
+          "The Twenty-Seven Ancestors Series.",
+          "20 / Merem Solomon",
+          "An unusual Ancestor who belongs to the Burial Agency, an organization supposedly devoted to killing vampires.",
+          "He commands familiars known as the Four Great Demon Beasts.",
+          "Ordinarily he would be branded a traitor, yet for some reason the other Ancestors tolerate him.",
+          "Apparently, he is a secret Arcueid fan."
+        ]
+      },
+      {
+        "text": [
+          "The Twenty-Seven Ancestors Series.",
+          "21 / Sumire",
+          "Sumire the Water Demon. She is an unusual strain of Dead Apostle who lives underwater.",
+          "She alone among the Dead Apostles can use Marble Phantasm.",
+          "She falls outside the rules for interfering with nature. In a sense, you might call her a psychic.",
+          "She's a pessimist, a layabout, and permanently drunk, but she can have fun doing next to nothing.",
+          "Incidentally, in Tsukihime 2 she is apparently just a drunken older woman who pesters the Killer of Death."
+        ]
+      },
+      {
+        "text": [
+          "The Twenty-Seven Ancestors Series.",
+          "27 / Caubac Alcatraz",
+          "The Dead Apostle of the Millennium Lock.",
+          "A magus whose research eventually led him to become a Dead Apostle.",
+          "The clever fellow built a vault no one could break into. Then he couldn't get out.",
+          "He is said to be the comic relief among the Twenty-Seven Ancestors.",
+          "But as for what he can do—well, he is the comic relief.",
+          "An old acquaintance of Zelretch, he is a great magus one step short of a Magician."
+        ]
+      },
+      {
+        "text": [
+          "The Twenty-Seven Ancestors Series.",
+          "EX / Michael Roa Valdamjong",
+          "See the main Tsukihime story.",
+          "He, too, was a magus who became a Dead Apostle in pursuit of Magic."
+        ]
+      },
+      {
+        "text": [
+          "A secret from the making of Kagetsu Tohya:",
+          "Both the writer and the character artist say they thought this was the time they wouldn't pull it off..."
+        ]
+      },
+      {
+        "text": [
+          "A secret from the making of Kagetsu Tohya:",
+          "A great deal was cut from the project, starting in the planning stages.",
+          "The largest cut was the Satsuki scenario.",
+          "Next came the adult scenes for each character.",
+          "Some of it we cut with tears in our eyes, but we think the game hangs together better for it. What do you think?"
+        ]
+      },
+      {
+        "text": [
+          "A secret from the making of Kagetsu Tohya:",
+          "The staff were split over whether Akiha should cut her hair in her epilogue, A Story for the Evening.",
+          "As for what they decided, see A Story for the Evening."
+        ]
+      },
+      {
+        "text": [
+          "Watch out! All It*lians are h*mos!"
+        ]
+      },
+      {
+        "text": [
+          "A secret from the making of Kagetsu Tohya:",
+          "One thing we absolutely had to do: an adult scene with Hisui and Kohaku together.",
+          "It was scaled back from the original plan, but we somehow managed to make it happen.",
+          "Moe, moe~!"
+        ]
+      },
+      {
+        "text": [
+          "A secret from the making of Kagetsu Tohya:",
+          "Hirokazu Koyama did the coloring on the event art. Behold the work of a master!"
+        ]
+      },
+      {
+        "text": [
+          "A secret from the making of Kagetsu Tohya:",
+          "As before, the lead artist colored the character sprites. Cut me some slack, would ya? I had a hundred of 'em to do in three days! (sob)"
+        ]
+      },
+      {
+        "text": [
+          "A secret from the making of Kagetsu Tohya:",
+          "So many Tsukihime fans sent us their work this time. Thank you!"
+        ]
+      },
+      {
+        "text": [
+          "A secret from the making of Kagetsu Tohya:",
+          "The scenario writer wrote his seven stories for Ten Nights of Dreams at a rate of one a day. A new Tsukihime every day!"
+        ]
+      },
+      {
+        "text": [
+          "A secret from the making of Kagetsu Tohya:",
+          "The scenario writer's room had no air conditioning. It was hot!"
+        ]
+      },
+      {
+        "text": [
+          "A secret from the making of Kagetsu Tohya:",
+          "[Ti] made the promo video. Pretty cool, right? So is the guy who made it!"
+        ]
+      },
+      {
+        "text": [
+          "A secret from the making of Kagetsu Tohya:",
+          "We added over a hundred character sprites, but so many show up only once that you'd hardly know it.",
+          "Damn it!"
+        ]
+      },
+      {
+        "text": [
+          "A secret from the making of Kagetsu Tohya:",
+          "Tsukihime is the blue of night; Kagetsu Tohya is the gold of dusk. We think the covers look nice together."
+        ]
+      },
+      {
+        "text": [
+          "A secret from the making of Kagetsu Tohya:",
+          "The soundtrack includes ten new tracks. Our sound guy worked hard!"
+        ]
+      },
+      {
+        "text": [
+          "A secret from the making of Kagetsu Tohya:",
+          "The systems guy was swamped at his day job, too, right in the middle of our final crunch.",
+          "“What?! A virus?!”"
+        ]
+      },
+      {
+        "text": [
+          "Eternal Maiden"
+        ]
+      },
+      {
+        "text": [
+          "A notice to all concerned:",
+          "We know the names are confusing, but please stop mixing up Nero and Roa already."
+        ]
+      },
+      {
+        "text": [
+          "You're sure I can do whatever I want with this guy?!"
+        ]
+      },
+      {
+        "text": [
+          "But I'm a computer! My plan for victory is set!"
+        ]
+      },
+      {
+        "text": [
+          "The “Say This and You Lose” Series",
+          "That's nothing compared to the real ladies in cheongsams..."
+        ]
+      },
+      {
+        "text": [
+          "This ain't even a hill."
+        ]
+      },
+      {
+        "text": [
+          "“I shall pass judgment upon you!”",
+          "People often mistake this for an Enhance line, but the webmaster actually copied it verbatim from a certain anime as a joke when announcing the popularity-poll results."
+        ]
+      },
+      {
+        "text": [
+          "Shiki, I'll buy you as much coffee as I feel like."
+        ]
+      },
+      {
+        "text": [
+          "Mmm... I can't eat 350 grams... mmm..."
+        ]
+      },
+      {
+        "text": [
+          "I was no match for him! ...Heave-ho."
+        ]
+      },
+      {
+        "text": [
+          "It's only Ciel, after all."
+        ]
+      },
+      {
+        "text": [
+          "No drinking until you're twenty."
+        ]
+      },
+      {
+        "text": [
+          "Ciel, this time it's India."
+        ]
+      },
+      {
+        "text": [
+          "Sleepy yet?"
+        ]
+      },
+      {
+        "text": [
+          "Poison Mushroom Style Swordsmanship.",
+          "Paralysis-from-the-Waist-Down Slash, Vegetative State Slash... a whole lineup, and the names tell you exactly what they do."
+        ]
+      },
+      {
+        "text": [
+          "Poison Mushroom Style Martial Arts.",
+          "Massacre Vulcan, Genocide Fun Time, Hyper Vomit... the list of idiotic moves goes on and on."
+        ]
+      },
+      {
+        "text": [
+          "“Why doesn't Ciel ever die?”",
+          "“Well, you see, India.”"
+        ]
+      }
+    ],
+    "dates": {
+      "1-1": {
+        "text": [
+          "Happy New Year!!"
+        ]
+      },
+      "12-25": {
+        "text": [
+          "Merry Christmas—aaand happy birthday to me!",
+          "Everybody, gimme presents!"
+        ],
+        "fg": "msg/ran_t01",
+        "bg": "msg/ran_bg07"
+      },
+      "5-3": {
+        "text": [
+          "Oh, is it my birthday already?",
+          "But how old I am is a mystery for the ages.",
+          "Not even the author really knows, you see."
+        ],
+        "fg": "msg/ran_t02",
+        "bg": "msg/ran_bg07"
+      },
+      "9-22": {
+        "text": [
+          "So it is my birthday today.",
+          "A year passes in the blink of an eye.",
+          "Well then, everyone, I shall see you again on this day next year—"
+        ],
+        "fg": "msg/ran_t03",
+        "bg": "msg/ran_bg07"
+      },
+      "3-12": {
+        "text": [
+          "Apparently it's our birthday today. Thank you for all the time we've spent together. I hope we'll see you for many years to come.",
+          "Well, Master Makihisa just picked a date that was handy.",
+          "​",
+          "...Sister. You could have left that part out."
+        ],
+        "fg": "msg/ran_t10",
+        "bg": "msg/ran_bg07"
+      },
+      "11-28": {
+        "text": [
+          "Mwahhhhhhh!",
+          "Kinoko makes his explosive debut!"
+        ],
+        "fg": "msg/ran_t09",
+        "bg": "msg/ran_bg07"
+      },
+      "8-15": {
+        "text": [
+          "Wait, I get a proper birthday too?!",
+          "Woohoo!",
+          "Now I just have to become one of the heroines, right, Tohno?!"
+        ],
+        "fg": "msg/ran_t06",
+        "bg": "msg/ran_bg07"
+      },
+      "9-9": {
+        "text": [
+          "............ (Today is the day I was born.)"
+        ],
+        "fg": "msg/ran_t07",
+        "bg": "msg/ran_bg07"
+      }
+    }
+  }
+}

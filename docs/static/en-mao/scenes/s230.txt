@@ -1,0 +1,127 @@
+playstop
+monocro off
+wavestop
+bg #000000,lcartain,800
+play "*3"
+bg "bg/bg_10a",lcartain,800
+`"...Whoa. This is incredible."@
+`The moment I come down the stairs, the noise and heat hit me like something solid.@
+`People, people, people, nearly every inch of the hall taken up. Every class has gone all out and every room is doing a roaring trade.@
+`This floor seems to be the big draw so far. Street clothes outnumber uniforms by a mile.
+\
+`"[line=3]Wait, Ciel's class is[line=4]"@
+`I hurry toward the classroom I've visited several times before.@
+`Ciel's class is running a casino.@
+`They've got games of every kind, and the students working the tables look the part.@
+`No actual money on the tables, of course. Trade your festival tickets for chips, win some more, cash them in for prizes.@
+`This class has always had its share of gamblers. Every dealer they picked is an old hand at ch○ating.
+\
+`"...Huh. Their best chea○ isn't here."@
+`No sign of the girl with the glasses who never loses at blackjack and spends lunch winning meal tickets and turning them into curry.@
+`"Excuse me! Where's Ciel?"@
+`I call to a girl in bunny ears carrying drinks.@
+`The bunny girl pauses.
+`"Oh, she's with the student council.@ They're putting on a play this afternoon, remember?@ She's at the planning meeting."@
+`She puts a finger to her glossy red lips as she tells me.
+\
+`"...Right. Ciel did say she was helping the student council."@
+`Well, that means switching my morning and afternoon around.@
+`If I help out in class now and take the afternoon off, I can see the student council's play[line=3]
+\
+bg #000000,lcartain,800
+playstop
+`"[line=3]No.@ I'm afraid it won't work out that way, Tohno."@
+`"Huh? Ciel...?"
+\
+bg "bg/bg_10a",lcartain,800
+ld c,"tachi/cel_t07a",crossfade,400
+`"Yes.@ I'm sorry when you've been so looking forward to it, Tohno, but no matter how hard you try, no matter how you struggle, even if you try every trick in the book, you will not be seeing the student council's play.@ And why is that? Because[line=5]"@
+`Ciel draws a breath, really lets the pause build. Then she swallows whatever she was going to say.@
+`I wait. And wait. She never does finish.
+\
+`"...Um, Ciel?@ You can't just leave it there."@
+ld c,"tachi/cel_t03",crossfade,400
+`"Heh heh heh.@ You want to know, Tohno?"@
+`There is something strangely self-mocking in her chuckle.@
+`"[line=3]Well...@ After all that, of course I want to know.@ Why can't I see the student-council play?"@
+ld c,"tachi/cel_t05",crossfade,400
+play "*15"
+`"Because it was cut."@
+br
+`She says it flatly, almost with delight—!w1000
+br
+`No, I mean the sort of delight you take in your own misery—!w1000
+br
+`Ciel says something that makes absolutely no sense.
+\
+`"...What?@ Um, what do you mean, 'cut'...?"@
+ld c,"tachi/cel_t06a",crossfade,400
+`"You're going to make me say it, Tohno!?"@
+`"Eek! I-I'm sorry...!"@
+ld c,"tachi/cel_t02",crossfade,400
+`"Kidding, kidding!@ I'd never take it out on you just because my entire part got cut."@
+`"Right?" Ciel adds with a bashful smile.@
+`...@Then, um, would anyone care to explain why the music's been getting more ominous this whole time?
+\
+`"R-right. So the student council's play got cut. ...@Um, as long as we're airing all the dirty laundry, how late did they cancel it?"@
+ld c,"tachi/cel_t04",crossfade,400
+`"Last minute doesn't begin to cover it. A week before it would've been finished.@ Imagine taking an Ultimate KO and seeing GAME OVER. About like that."@
+`...Oof. No wonder it still hurts.@
+`After she'd gone around telling everybody she'd be in the play, too.@ This is not going to go over well with Ciel's fans.
+\
+ld c,"tachi/cel_t12",crossfade,400
+`"Well, what do you expect? I came in fifth.@ Two tries and I still can't make the top three.@ Of course Hisui and Akiha get the scenes instead."@
+`"...You don't have to be so pessimistic. I'm sure you'll get a chance to shine somewhere else."@
+ld c,"tachi/cel_t04",crossfade,400
+`"You mean by throwing a cross-counter, or screaming in a curry shop?"@
+bg "event/yume_e16",crossfade,400
+bg "bg/bg_10a",crossfade,400
+`"[line=9]"@
+`Nothing I can say to that.@ Now that she mentions it, this time around she and Kohaku both, well...[line=4]
+\
+`"H-hey, Ciel!@ It's a shame they cut it, but couldn't you at least tell me about it?@ What were you going to put on?"
+\
+ld c,"tachi/cel_t11",crossfade,400
+`"Oh, it was a princess story!@ I'd wear this long wig and play a princess from a little kingdom caught up in a war!"@
+`Ciel lets out a little squeal, half delighted and half embarrassed. Maybe just thinking about it got her laughing again.@
+`"You as a princess?@ I admit, I would have liked to see that[line=3]"@
+`If Arcueid was a princess in white, Ciel would have been a princess in blue.@
+`Ciel in a ball gown instead of her vestments or assassin's clothes. She would have looked...[line=3]
+\
+`"That sounds great!@ Just the thing to close out the festival.@ Why on earth did they cut it?"@
+ld c,"tachi/cel_t12",crossfade,400
+`"Hmm.@ Not enough twenty-five-hour days, shall we say? First it was going to get a whole illustration. Then it was, well, one sprite will do. Then, no, we don't even have time for that, she'll have to go without. I mean, it's only Ciel!@ [line=3]That's how these things go behind the scenes, I suppose."@
+`"[line=9]"@
+`...Nope. Too depressing. I can't think of a thing to say that would help.
+\
+`"...I see.@ What was the title of the play, Ciel?"@
+ld c,"tachi/cel_t08",crossfade,400
+`"Huh...? Th-the title?"@
+`"Yeah, the title.@ Then I can at least picture what it was about."@
+`"............S&B: The Princess of Curry."@
+`She looks away, embarrassed.
+\
+cl a,crossfade,400
+`"[line=8]"@
+`"[line=8]"@
+`Oh.@ I think I know why they cut it now.@
+`"...Ciel.@ That title is—"@
+ld c,"tachi/cel_t13",crossfade,400
+`"Oh, it's started raining.@ If you'll excuse me."@
+`"Wait... Ciel, it isn't raining!"@
+`"...Heh heh.@ You know, of all the characters, Kohaku and I are the only ones with sprites that hold anything."@
+cl a,lshutter,400
+`"We're inside!@ Ciel, we're inside!"@
+`Ciel makes a run for it, umbrella open the whole way.
+\
+playstop
+`"She's gone. ...@But Ciel, the truth is..."@
+`This time around, all sorts of people have all sorts of things in their hands.@
+`"...Still, S&B: The Princess of Curry."@
+`I try to imagine what kind of play has been locked away behind a title like that.
+\
+`There's only one thing I can say for certain right now.@
+`S&B stands for Spicy Beef. At least, I think it does. What do you think?
+\
+bg #000000,crossfade,1500
+!w1000

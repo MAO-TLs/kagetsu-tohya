@@ -39,7 +39,7 @@ export class History extends HistoryBase<ScriptPlayer, PageType,
   ReturnType<typeof ScriptPlayer.defaultBlockContext>, PageContent> {
 
   constructor({limit = settings.historyLength,
-              storageId = "history", restore = false}: Params = {}) {
+              storageId = "kt_history", restore = false}: Params = {}) {
     super({ limit, storageId, restore,
       defaultPage: ScriptPlayer.defaultPageContext(),
       defaultBlock: ScriptPlayer.defaultBlockContext()
@@ -117,7 +117,7 @@ export class History extends HistoryBase<ScriptPlayer, PageType,
 
 export const history = new History({
   limit: HISTORY_MAX_PAGES,
-  storageId:'history',
+  storageId:'kt_history',
   restore: true
 })
 window.h = history

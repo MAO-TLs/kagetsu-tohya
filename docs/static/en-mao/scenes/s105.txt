@@ -1,0 +1,56 @@
+monocro off
+wavestop
+bg "bg/bg_34a",notrans,0
+play "*14"
+`"That's right. It's such a beautiful day outside..."@
+`On a day like this it would be a waste to stay out of the sun.@ For once I'd do something good for my health.
+\
+bg #000000,lcartain,1500
+bg #ffffff,crossfade,1500
+bg "bg/bg_42a",crossfade,1500
+`"[line=6]!"@
+`Sunlight struck my eyes directly.@
+`Perfect weather.@ Blue sky as far as I could see, so clear I got dizzy just looking straight up.
+\
+`"Mmm. This is when you're glad there's a chair."@
+`I sat in one of the chairs placed in the courtyard.@
+`Maybe somebody had put it there with the sun in mind. Sitting down, I got sunshine from the chest down and no farther.@
+br
+`[line=4]Oh. Even better.@
+`I was so comfortable I could've fallen asleep if I'd let myself.
+\
+`"...Wait.@ Are you sunbathing too?"@
+`I glanced down past the chair, under the table.@
+`There—!w700
+ld c,"tachi/ren_t13",crossfade,400
+`was what looked very much like a black cat, lounging with great dignity.
+\
+`"Oh, no, stay there.@ I won't bother you.@ It's nice here, isn't it?"@
+cl a,crossfade,400
+`The black cat went right back to sunbathing. Whether it'd listened to me was anyone's guess.@
+`"[line=8]"@
+`There was something so sweet about it I couldn't help laughing under my breath.@
+`An ear twitched. The cat stayed put all the same.@
+br
+`"Honestly.@ What are we doing, you and me?"@
+br
+`I felt such tenderness all of a sudden that the words slipped out.
+\
+`"[line=4]Still..."@
+`This was very nice.@
+`We knew the other was there. We let each other be.@
+`There was something comforting about someone being there, and I was curious, too. The feeling almost tickled. I should've been bored, but I wasn't.@
+`Time could pass as slowly as it liked, and I wouldn't get bored.@
+`Maybe that was how it felt to sit with somebody you could let your guard down around.@
+`It was easier to feel that way with an animal, I thought. They didn't have all the complicated thoughts people did.
+\
+`...Oh, and there was one other thing.@
+`For no reason I could name, I felt like she really trusted me.@
+`"How odd.@ You won't even let me touch you."@
+`The black cat did not react.@
+`"[line=4]Well, never mind."@
+`And so the black cat and I went on sitting in the sun awhile longer[line=4]
+\
+bg #000000,crossfade,1500
+playstop
+!w1000

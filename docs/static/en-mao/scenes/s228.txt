@@ -1,0 +1,160 @@
+playstop
+monocro off
+wavestop
+bg #000000,lcartain,1500
+play "*3"
+bg "bg/bg_10a",lcartain,1500
+`I reach the fourth floor.@
+`The hall is jammed with first-years giddy about the festival, dads with kids in tow and whole packs of friends visiting from other schools.
+\
+`"Wow. The first-years are really giving it their all..."@
+`Every classroom has gone all out with signs and dummies and whatnot.@ You can practically hear them shouting, 'We're not losing to the class next door!'@
+`Naturally the class next door catches it too. A snake swallowing its tail, on and on forever.
+\
+`"[line=3]Hmm. Too bad. I guess they're still new at this."@
+`They probably have more enthusiasm than anyone in the school. What they don't have is the knack.@ Second-years go right ahead and do what they like, and third-years are so close to graduating that some of their ideas are downright unhinged. The first-years play it safe.@
+`From 1-G at the far end down through 1-B, it's all cafés, game booths, the usual. As for 1-A, right up front—
+\
+`"Hey, Big Brother!@ How about it? Why not stop in!?"@
+`A male student who looks vaguely familiar calls out to me.@
+`".................."@
+`Class 1-A is doing a haunted house.@ The boy out front is dressed as a hunchback.@ He's even got a lantern in one hand. Not bad, as costumes go.@
+`"...@That's great and all, but could you not call me 'Big Brother'?"@
+`"Huh?@ But you are Big Brother, aren't you?@ Lady Tohno's big brother, right?"
+\
+`Lady Tohno? What on earth does Akiha get up to in class?@ Or maybe it's just this kid.@
+`"So, how about it?@ Our haunted house is huge with people in certain lines of work!"@
+`What line of work?@ Is that the line that runs along the inside of your wrist?@
+`"All right, I'll go in.@ One student ticket."@
+`"Yaaay!@ We've got a Big Brother coming through!"@
+`Clang, clang. He rings the thing he's holding.@ ...Oh. It's a bell made to look like a lantern.
+\
+`"Oh, one thing."@
+`"Sure.@ What is it, Big Brother?"@
+`"Little tip. You're dressed for the wrong thing.@ A hunchback isn't a ghost."@
+`"WHAAAAAAT!?@
+`Nobody told me thaaaaat!"@
+`The lantern-bell clangs wildly.@
+`...This is frightening already.@ If this is the sales pitch, who knows what lunacy is waiting inside?@
+`I mean, 1-A put that kid in charge of getting people through the door. Somebody's got a screw loose.
+\
+bg #000000,lcartain,800
+playstop
+bg "bg/bg_87",crossfade,1500
+play "*16"
+`"[line=6]Pfft!"@
+`One step inside and I recoil. This is much too realistic.@
+`"Wh-what was this class thinking...?"@
+`Really, what were they thinking?@
+`You don't go so far as to replace the floor tiles and set up gravestones and dead samurai without losing sight of what you started out to do.@
+`...A joke you can't back out of. And before you know it, you've rolled all the way downhill into utter chaos. A perfect example.
+\
+bg #000000,lcartain,1500
+!w1000
+bg "bg/bg_87",lcartain,1500
+`"Four more rooms to the exit..."@
+`I walk on, guided by signs hanging from yokai mailboxes.@
+`A balcony connects this room to the empty classroom next door. It's less a haunted house than a little maze.@
+`Nice trick, if you happen to be at the end of the hall with an empty classroom and a lecture room next to you.@
+`...Nobody would approve anything this big.@ No class would ever get that kind of budget to begin with. ...@Wouldn't normally, anyway. This class just happens to have a transfer student who can scheme her way past anything. I guess she found a way...
+\
+bg #000000,lcartain,800
+`On I go.@
+`Out here in the dark, the traps are timed to perfection.
+\
+`A slab of konjac dangling from a string—!w500A silver-foil guillotine that can only have been built with murder in mind—!w1000A passage with twenty or so mummies hanging by their necks on either side (students, of course)—!w1000A door in the maze that opens on a balcony, where I nearly fall all the way to the ground—!w1000A little dinner-table skit that goes from a happy family meal to everybody killing everybody. Some kind of joke, I suppose—!w1000And to top it off, a bloody corpse by the path with real bugs crawling all over it.
+\
+`"...Urgh.@ This is definitely bad for the heart, but..."@
+`I think they got something wrong when it started hurting more than it scared me.@
+`I have to hand it to them for the corridor with the bodies dangling on both sides, though.@
+`That one was too much.@
+`Whoever made this really understands that your stomach doesn't care whether you know it's fake.
+\
+`"...Ah. The exit at last."@
+`Next door's the exit, says the mailbox.@
+`I've been in here half an hour.@ Finally, I can get out. I let my guard down and open the door.
+\
+bg "bg/bg_87",lcartain,800
+`"[line=4]So I'm back at the entrance."@
+`Come to think of it, I suppose haunted houses are built that way.@
+`All I have to do now is go through that black curtain and I'm back in the hall, but[line=4]
+\
+`........................shff.@
+br
+`A faint noise in the dark, off to one side.@
+`...I get it. Let them think they're safe, then hit them with the big finish.@ These people are good.@
+`"[line=9]"@
+`I swallow hard.@
+`After everything they've put me through,@ you can bet the last scare is one I'll hate even if I know it's coming.
+\
+`........................shff, shff.@
+br
+`Another step, then silence.@ Planning to jump out at me all at once, is it?@
+`"[line=9]"@
+`...I've come this far. Might as well play along to the end.@
+`Come on, then. Let's see what you've got...!
+\
+bg #000000,crossfade,400
+playstop
+bg "bg/bg_87",crossfade,400
+ld c,"tachi/aki_nt03",notrans,0
+wave se_27
+`"Heh. So you made it this far, Brother...!"@ "[line=4]"@
+`Oh.@ And just like that, the spell's broken.
+\
+play "*3"
+`"But that's as far as you go, meow!@ If you don't want to be my dinner, quake in terror and swear to live a respectable life from now on, meow!"@
+`Meow! Swish, swish. Akiha makes little paws with her hands and throws punches.@
+`...I could look at every inch of that costume under a magnifying glass and still not find anything scary. I think she's supposed to be a nekomata.@
+`She's giving it everything she's got, too.@ She must really like the outfit.
+\
+`"....................."@
+`"Ohoho. Too shocked even to speak, are you, meow!?"@
+`Akiha gets more pleased with herself by the second.@ ...Oh, I'm shocked, all right. And I'm going to have a word with whoever taught her to talk like that.
+\
+`"[line=3]Sorry, Akiha.@ Can I say one thing?"@
+`"Mrrrow?@ It's far too late to beg for your life, but go on. What is it, meow?"@
+`"Well...@ do you actually like that outfit?"@
+`"[line=10]"@
+`Akiha blinks at me.@
+`...I think it finally dawns on her that I'm not shocked. I'm embarrassed for her.
+\
+ld c,"tachi/aki_nt04",crossfade,400
+`"H-how rude...!@ I'm not wearing it because I like it!@ I-I'm only doing my part for the class...!"@
+`"Really?@ Pretty convincing performance you gave just now."@
+`"W-well, of course...!@ They put me in charge of the big finish. What's the point if I don't give people a proper scare?"@
+`"[line=3]Yeah.@ You surprised me, all right."@
+`But that would only work on Tohno Shiki.@
+`I doubt anybody else would be all that surprised to see her like this.
+\
+`"Wh-what is that supposed to mean!?@ Everyone before you trembled with terror and fled outside!@ If you didn't know me, Brother, you would certainly have screamed and run away too!"@
+`"Really.@ Just so I know, what did they do when they saw you?"@
+`"Well, they all went quiet. Then they looked down, rather uncomfortably, and left.@ Although, now that I think of it, every one of them cleared their throat first.@ ...Odd. I wonder what that meant."@
+`Akiha mutters to herself, puzzling it out.
+\
+`...Oh.@ They all left without saying a word. Nobody's had the heart to tell her.@
+`"A-anyway, there's nothing strange about me!@ It's a perfect nekomata costume. You're the only one making fun of it, Brother!"@
+`"You're right.@ If I were anybody else, I'd be terrified.@ [line=3]Now. Let's see that pose again!"@
+wave se_27
+ld c,"tachi/aki_nt03",crossfade,400
+`"Hissss! I'm going to eat you, meow!"@
+`She must have practiced. Cat Akiha doesn't miss a beat.
+\
+`"[line=9]"@
+ld c,"tachi/aki_nt04",crossfade,400
+`"Wh-what is that look for, Brother?"@
+`"[line=9]"@
+`God, I wish Hisui and Kohaku could've seen this.@
+`"No, that was quite a show.@ Have fun with the rest of the day, Akiha."@
+`"Wh[line=3]!@ Wait, Brother! If you have something to say, then say it plainly[line=3]"
+\
+`"All right, hit the pose one more time!"@
+wave se_27
+ld c,"tachi/aki_nt03",crossfade,400
+`"Be a man and say it plainly, meow!"@
+bg #000000,lcartain,800
+`Hissss. The mysterious nekomata tries to intimidate me again. It's more cute than scary.@
+`I slip out of her territory and leave the haunted house behind.
+\
+playstop
+!w3000

@@ -1,0 +1,15 @@
+monocro off
+wavestop
+bg "bg/bg_46a",notrans,0
+play "*14"
+`.........No. Calm down and take a good look.@
+`That god who kept sending me revelations. Were those black wings on his back?@
+`".........Ugh."@
+`A chill ran through me.@
+`A wise man keeps his distance from danger. And if I went into Akiha's room without asking, she'd have one hell of a counterattack waiting for me.@
+`"Nope, nope. I'll go sleep in my room."@
+`I gave myself a nod and walked away from the room.
+\
+bg #000000,lcartain,1500
+playstop
+!w2000

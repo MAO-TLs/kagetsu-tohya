@@ -1,0 +1,160 @@
+monocro off
+wavestop
+bg #000000,lcartain,1500
+wave se_20
+bg "bg/bg_25a",lcartain,1500
+`I made my way to the main avenue.@
+`Only just past noon. The town hadn't even really gotten busy yet.@
+`"Now, what should I do?"@
+`Plenty to do, that was the trouble. I couldn't pick anything.@
+`Well, there was always the arcade. It'd been a while since I'd[line=3]
+\
+wave se_01
+bg #ffffff,crossfade,400
+bg "bg/bg_25a",crossfade,400
+`"[line=4]"@
+`Wait.@ There'd been something in the crowd that had no business being there.@
+wave se_01
+`"That was[line=4]"@
+`It felt as though my heart had been dropped into a blender.@
+`A red thing going thud, thud, gasping for room in a plastic jar.@
+wave se_01
+`"[line=4]No. That's impossible."@
+`But I had not imagined it.@
+`Not me. I couldn't mistake the sight of him.
+\
+wave se_01
+`"[line=4]Wait."@
+`My feet moved.@
+`He'd noticed me.@
+`He knew I was here. He'd let me see him on purpose. He was drawing me out.@
+wave se_01
+`"[line=4]Hah."@
+`One corner of my mouth pulled up into something crooked.@
+`Fine.@ If he was asking for it, I wasn't about to hesitate[line=4]
+\
+bg #000000,lcartain,800
+waveloop se_02
+bg "bg/bg_30a",lcartain,800
+`Grinning all the while, he slipped into an alley.@
+`...Yes. So that was how it was.@
+`There was only one reason he'd come. And nowhere but here would do for the two of us.@
+`Come, then[line=4]
+\
+bg #000000,lcartain,800
+bg "bg/bg_31a",lcartain,800
+br
+br
+br
+br
+br
+br
+br
+`[line=4]Shall we pick up where we left off, killer?
+\
+wavestop
+ld c,"tachi/nanaya_t01",crossfade,400
+`"[line=8]"@
+`He glared at me.@
+`"[line=8]"@
+`God, I hated the sight of him.@ I wouldn't end up looking like that. Hungry for blood.@
+`"[line=4]Hmph.@ Is that so?"@
+`He smiled.@ He was reading my thoughts.@
+`"That fear of yours is always waiting to hatch.@ [line=3]Look at me. Here I am."@
+`"You[line=4]"@
+`The knife.@ It was in my pocket, wasn't it?@
+`I took my stance.@
+`He held his knife in a reverse grip.
+\
+`"And then? What will you do after that, Shiki Tohno?"@
+`"After that[line=4]?"@
+cl a,crossfade,400
+`After this...?@
+`What was he talking about?@ Get the knife up, kill the enemy. That was all.
+\
+`There was nothing else to get ready.@
+`There was nothing else to get ready.@
+`There was nothing else to get ready.@
+`There was nothing else to get ready.@
+`There was nothing else to get ready.@
+`There was nothing else to get ready[line=8]
+\
+bg "bg/bg_40f",crossfade,400
+bg "bg/bg_31a",crossfade,400
+`"[line=8]"@
+`Wait.@
+`What was that bizarre line I had just seen?@
+`What had I forgotten[line=8]?
+\
+wave se_01
+ld c,"tachi/nanaya_t01",crossfade,400
+`"[line=4]I thought as much.@ Outside the true world, neither of us can use what we are."@
+wave se_01
+`"What[line=4] are you..."@
+`Nausea.@ Headache.@ Vertigo.@
+`That faintness coming back.@ [line=4]How could I have forgotten?@
+`This body I couldn't rely on. That hateful shape death took.@
+wave se_01
+`"...So the time's up here too.@ I have to kill you before this world falls apart for good.@ And if you're going to call me a killer, pick a place that suits the name."
+\
+cl a,crossfade,1500
+br
+br
+br
+br
+br
+br
+br
+`[line=4]TONIGHT, I'LL WAIT FOR YOU IN THE WORLD OF SHADOW PLAY.
+\
+`...He vanished without warning.@
+`At the same moment.
+\
+bg #000000,crossfade,1500
+br
+br
+br
+br
+br
+br
+br
+`[center]I removed my glasses.
+\
+play "*6"
+bg "bg/ima_23",crossfade,1500
+`The alley dissolved like wet paint.@
+br
+`"[line=8]!"@
+`Damn it. This was another dead end.@
+`There was nothing past here.@ Sure, the alley was a dead end. But this was a dead end in a much worse sense.@
+`Because this place had no time left.@
+`In other words, this too was the edge of the world.@
+`If I stayed any longer, the "end of the day" would take me with it[line=8]
+\
+bg #000000,crossfade,1500
+playstop
+!w1000
+bg #ffffff,crossfade,1500
+bg "bg/bg_25a",crossfade,1500
+wave se_20
+br
+br
+br
+`[line=4]And then, it was nearly evening.
+\
+`"Wow, did I have fun."@
+`I'd probably had enough fun to last me a year.@
+`It was nice, once in a while, to wander freely through town all by myself.@
+`Let's see. The arcade, my favorite bookstores, a few shops to see what they had for winter. A sit in the sun at the park. Then I read a bit of the paperback I'd bought, at a cafe.
+\
+`"...Huh?"@
+`When had I bought a paperback?@
+`"...Hmmm?"@
+`Come to think of it, hadn't something happened before the arcade? Something I wasn't supposed to just let go? Or hadn't it?@
+`"[line=4]Oh, well.@ If I can't remember it, it couldn't have mattered much."@
+`Anyway, there was one thing I knew for sure. It was nearly dinnertime.@
+`It was about time I returned to the mansion[line=8]
+\
+bg #000000,lcartain,1500
+wavestop
+!w2000

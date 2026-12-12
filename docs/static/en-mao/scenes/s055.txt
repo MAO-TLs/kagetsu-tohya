@@ -1,0 +1,172 @@
+playstop
+monocro off
+wavestop
+bg "bg/bg_40b",notrans,0
+`Yes. If I had nothing better to do, I might as well help Hisui.@
+`At this hour, she was probably somewhere cleaning the mansion[line=3]
+\
+bg #000000,lcartain,800
+bg "bg/bg_33b",lcartain,800
+bg #000000,lcartain,800
+bg "bg/bg_46b",lcartain,800
+bg #000000,lcartain,800
+bg "bg/bg_35",lcartain,800
+play "*12"
+`[line=4]There she was.@
+`Hisui was quietly going about some task in what had to be the last place in the mansion I'd expect to find her.
+\
+`"Hope I'm not interrupting."@
+`I knocked on the wall to announce myself.@
+`"Eek[line=4]!?"@
+`Her back gave a twitch.@ Hisui turned, ever so cautiously.@
+ld c,"tachi/his_t28",crossfade,400
+`"M-Master Shiki...!?@ Um, did you need something...?"@
+`"No, I was bored and thought I might help you.@ What are you doing in here?"
+\
+ld c,"tachi/his_t04",crossfade,400
+`"...It's nothing you need concern yourself with, Master Shiki.@
+`Thank you for thinking of me,@ Master Shiki, but please go back to your room.@ You're the eldest son of the Tohno family. You shouldn't be wandering in here whenever you please."@
+`With a smooth, almost casual motion, Hisui hid something behind her back.@
+`...Now I wanted to know.@ I really wanted to know.
+\
+`"All right.@ If you say so, I'll be good and go back to my room. But first[line=3]"@
+ld c,"tachi/his_t08",crossfade,400
+`"I must refuse.@ Please go straight back to your room without so much as glancing aside."@
+`Hisui shifted to block my view again, even more deftly this time.@
+`"...Stingy.@ You could at least let me see what you're doing."@
+`"[line=8]"@
+`Hisui held her ground without a word.@ Once she dug in like this, there was no talking her around.
+\
+`"Fine. I'm going back to my room.@ Call me when dinner is ready."@
+ld c,"tachi/his_t16",crossfade,400
+`"Certainly.@ I hope you enjoy your rest until dinner."@
+`Hisui dipped her head.@ There was my chance.@
+playstop
+`"Peek."@
+`I ducked to one side and peeked behind her. Gotcha.@
+ld c,"tachi/his_t23",crossfade,400
+`"Ah[line=5]!"@
+`Too late.@
+`And there it was, plain as day: a little fish on the cutting board.
+\
+play "*12"
+ld c,"tachi/his_t12",crossfade,400
+`"Wh-why couldn't you just do as I asked, Master Shiki...?@ Lying to me like that was mean...!"@
+`It must have come as quite a shock. Hisui stared at me with her brows all scrunched up.@
+`"Ugh[line=5]"@
+`I felt a little guilty.@ I had not expected her to mind this much.@
+`"Sorry, it just happened.@ You hide something, I want a look. That's human nature, you see."@
+`"Sorry," I said, raising both hands in surrender.
+\
+`"But what's there to hide? It's a kitchen.@ What else would you be doing in here?"@
+ld c,"tachi/his_t13",crossfade,400
+`"Yes... That is true, but..."@
+`"Right?@ I come in to make a late-night snack sometimes, and this is the only usable kitchen in the mansion...@ Wait. Does this mean you're making dinner tonight!?"@
+`I blurted it out, half delighted and half terrified.@
+ld c,"tachi/his_t17",crossfade,400
+`...Uh-oh.@ Hisui really didn't know what to do.
+\
+`"Oh, no—of course not.@ Kohaku does the cooking, and you look after the mansion!@ Everybody's good at something, right?@ You've got plenty of other talents. Who cares if you can cook?"@
+`I tried to laugh it off.@
+ld c,"tachi/his_t05",crossfade,400
+`"...Yes.@ A servant incapable of preparing even a single fish has no place in a kitchen."@
+`I could almost see the weights piling up on Hisui's shoulders.
+\
+`"Uh... I mean, cleaning a fish is pretty tricky. You don't have to feel quite that bad about it... do you?"@
+`"[line=8]"@
+`Oof. This went deeper than I'd thought.@ Maybe Hisui had spent all day wrestling with that fish.
+\
+`"Hey, if you're really stuck, why not ask Kohaku to show you?@ I'm sure she'd be happy to."@
+ld c,"tachi/his_t26",crossfade,400
+`"No, it's just... She's already shown me how. Quite thoroughly. Apparently there's nothing left for her to show me."@
+`"[line=9]"@
+`...Right. Hisui wasn't the only one having a hard time, then.@
+`"[line=3]Fish aren't so bad once you get the knack.@ Here, can I borrow that knife?"@
+cl a,crossfade,400
+`I rolled up my sleeves and took my place beside the frozen Hisui.
+\
+`All right, then.@ I'd go slowly enough for Hisui to see what I was doing.
+\
+bg #000000,tshutter,800
+playstop
+!w1000
+bg "bg/bg_35",tshutter,800
+play "*14"
+`"[line=8]"@
+`Hisui drew an admiring breath.@
+`I'd reduced several saury to neat piles of bones and flesh.@ ...Hisui looked so impressed every time I took one apart that I got carried away and cleaned the lot.@
+ld c,"tachi/his_t04",crossfade,400
+`"[line=3]Master Shiki... You're very good at that."@
+`Still sighing with wonder, Hisui applauded softly.@
+`I wasn't good at much besides handling a blade. This much I could do.
+\
+`"Thank you, thank you.@ But I can't cook either.@ I'm good with knives and taking things apart, but I don't know how to do anything after that."@
+`"Really?@ I'm the other way around. I can't even handle a kitchen knife. I envy you, Master Shiki."@
+`...Hmm.@ Maybe knives just weren't her thing. Still, there wasn't much teaching could do for that.@ You had to get used to them.
+\
+`"I'd put this knife away for now.@ It's the right size for me, but I think it's too heavy for you.@ How about starting with a paring knife and practicing on an apple?"@
+`"...Very well.@ Beginning tomorrow, I will practice with a paring knife."@
+`"Just don't overdo it.@ Oh, and why not get Akiha to practice with you?@ I've got to get her peeling apples at least. I worry about her future, I really do."@
+cl a,crossfade,400
+`"Here." I handed the knife back to Hisui.@
+`Blade toward me, handle toward her. Of course.
+\
+playstop
+`"I'm going back to my room.@ See you later, Hisui."@
+`I told her I was sorry for making a fuss and left the kitchen.@
+ld c,"tachi/his_t28",crossfade,400
+`"Ah... Please wait, Master Shiki."@
+`Hm?@ I stopped and looked back.@
+ld c,"tachi/his_t26",crossfade,400
+`"May I ask you something, Master Shiki? What sort of food do you like...?@ Um, it'd help if it were something a beginner could make[line=3]"@
+`"[line=10]"@
+`What man could resist being asked a question like that, with her all shy and fidgeting?
+\
+`"Hahaha!@ Anything you make for me is my favorite!"
+`I fought the urge to say it and tried to give her a serious answer.@
+`"Let's see. I like rice porridge.@ I hate plums themselves, but a touch of plum flavor makes it especially easy to eat."@
+ld c,"tachi/his_t19",crossfade,400
+`"[line=3]Yes, Master Shiki.@ I don't know how long it'll take me, but I'll do my very best."@
+cl a,crossfade,400
+`Hisui bowed.@
+`"Oh... Yeah. I'll be waiting."@
+`That was the best answer I could manage. I left the kitchen.
+\
+bg #000000,lcartain,800
+bg "bg/bg_33b",lcartain,800
+play "*3"
+!w1000
+`"Hee hee hee hee hee."@
+ld c,"tachi/koha_t05",crossfade,400
+`[line=4]That's when I heard it.@
+`At some point, a maid had appeared behind me, barely containing that knowing laugh.@
+`"Wh-what is it, Kohaku?@ It's not nice sneaking up on people."@
+`"Hee hee. Hee hee. Hee hee hee hee hee!"@
+`Still laughing, Kohaku pounded me on the shoulder.@
+`Oh.@ I had a bad feeling about this.
+\
+`"...@You weren't watching, were you?"@
+ld c,"tachi/koha_t18",crossfade,400
+`"Oh, absolutely. I made sure to watch the whole thing from start to finish."@
+`She sounded delighted enough to end the sentence with a heart.@
+`...Careless of me.@ The kitchen had no door. Of course it was easy to spy on us.@
+`"Kohaku.@ Not a word of this to Akiha."@
+`"Ahaha! I'm afraid I can't promise that."@
+`Now her voice bounced brightly enough to end with a musical note.
+\
+`"...@You're not angry, are you?"@
+`"Not at all.@ Now, I must prepare dinner.@ I'll make good use of the fish you cleaned for us, Shiki."@
+`"[line=3]Kohaku.@ You aren't planning to serve that story with dinner, are you?"@
+`"Oh, Shiki, you must be a mind reader.@ Hee hee. I think Lady Akiha will enjoy dinner tonight."@
+cl a,lshutter,400
+`"W-wait, Kohaku...!"@
+`She was gone before I could get another word out.@
+`Did her uniform come with Rollerblades? She went whizzing into the kitchen.
+\
+`[line=4]Only my shadow and I remained, rooted there in shock.@
+`"...I see.@ I think I'm starting to get how that woman works..."@
+`I heaved a leaden sigh and trudged back to my room.
+\
+bg #000000,crossfade,1500
+playstop
+!w1000

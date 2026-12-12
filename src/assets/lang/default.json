@@ -34,8 +34,8 @@
     "help-lesson": "",
     "help-bonus": "",
     "daily-messages": "",
-    "daily-messages-random": "",
-    "daily-messages-dates": ""
+    "daily-messages-random": "Messages",
+    "daily-messages-dates": "Special days"
   },
   "config": {
     "on": "",
@@ -122,7 +122,7 @@
     "quick-save": "",
     "local-storage-warning": "",
     "local-storage-last-export": "",
-    "progress-discard": "",
+    "progress-discard": "Discard progress?",
     "progress-new": "",
     "progress-start-hint": "",
     "progress-save-hint": ""
@@ -171,8 +171,8 @@
   "ok": "",
   "back": "",
   "close": "",
-  "hint-confirm": "",
-  "hint-navigate": "",
+  "hint-confirm": "Confirm",
+  "hint-navigate": "Navigate",
   "later": "",
   "operation-failed": "",
   "operation-successful": "",

@@ -1,0 +1,37 @@
+bg #000000,notrans,0
+monocro off
+wavestop
+!w1000
+bg "bg/bg_16c",lcartain,1500
+`And so, I arrived at Ciel's apartment.@
+`The sky was clear and it felt wonderful out. Maybe I could talk her into going on a date.
+\
+bg #000000,lcartain,800
+wave se_22
+!w1000
+play "*14"
+bg "bg/bg_18a",lcartain,800
+ld c,"tachi/cel_t04",crossfade,400
+`"Good morning, Tohno.@ Did you sleep well after you got home yesterday?"@
+`That was the first thing she said when she let me in.@
+`"Yeah.@ Slept like a log. Same as always."@
+`I tilted my head,@ asking silently whether that meant something.@
+ld c,"tachi/cel_t02",crossfade,400
+`"Oh, no reason. You seemed tired.@ I just wondered if you got home all right."@
+cl a,crossfade,400
+`She gave a shy little smile and started straightening up and getting out the low table, like she didn't know what else to do with herself.
+\
+`"...............Hm."@
+`Did something happen yesterday?@ Asking her that would spoil the good mood she was in. I kept my mouth shut.@
+`I didn't know why she was in such a good mood. Best not to say more than I had to.
+\
+ld c,"tachi/cel_t03",crossfade,400
+`"So, Tohno, what brings you here so early?"@
+`"Well, you see[line=4]"@
+`I was about to say I'd come to ask her out. Then something caught at the back of my mind.@
+`...The table Ciel had set out was covered with study guides and notebooks.@
+cl c,crossfade,400
+`Hm?@ Hmmmmm............
+br
+playstop
+!w1000

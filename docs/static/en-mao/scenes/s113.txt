@@ -1,0 +1,16 @@
+monocro off
+wavestop
+bg #000000,notrans,0
+!w1000
+bg "bg/bg_40a",tshutter,1500
+play "*14"
+`[line=4]And with that, lunch was over.@
+br
+`Hisui and Kohaku didn't sit down with us at breakfast or dinner. But lately all four of us had been eating lunch together.@
+`Maybe it was the brightness of the hour. Lunch was always so pleasant and unhurried, it put me at ease.
+\
+`"Well then. What should I do this afternoon?"@
+`I put a hand on my full stomach and thought it over.@
+`I had the day off. Might as well[line=4]
+\
+playstop

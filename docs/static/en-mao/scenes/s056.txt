@@ -1,0 +1,22 @@
+playstop
+monocro off
+wavestop
+bg "bg/bg_40b",notrans,0
+`Kohaku seemed to be in her room. Why not go see her?
+\
+bg #000000,lcartain,800
+bg "bg/bg_46b",lcartain,800
+wave se_04
+`"Kohaku? Are you in there?"@
+`I knocked on the door.@
+`"...Huh. No answer."@
+wave se_04
+`I knocked again.@
+`Still no answer, but a merry chorus of "Eek!"@ and "Hyaah!"@ and "Aiyah!"@ was coming from inside.@
+`"...?"@
+`Was she watching television with the volume turned all the way up?
+\
+`"[line=3]Ugh."@
+`...Now I was curious.@
+`Curious, sure, but was that a good enough reason to let myself in...?
+\

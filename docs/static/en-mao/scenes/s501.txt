@@ -1,0 +1,266 @@
+monocro off
+wavestop
+bg "bg/bg_06a",notrans,0
+play "*13"
+`"...Hmm...?"@
+`Puzzled, I tilt my head.@
+`Come to think of it, I remember getting ready for a festival. Even so[line=3]
+ld c,"tachi/ari_t05",crossfade,400
+`"Hey, get changed and get out on the field!@ You're first up in the fifty meters, aren't you, Tohno?"@
+`"Huh? I am...? It's the sports festival today?"@
+`"What, are you out of it?@ Look around. Everybody's putting on their gym clothes.@ If we don't get changed, we'll miss the opening ceremony."@
+cl a,crossfade,400
+`Whip. Arihiko's out of his pants and into his tracksuit.
+\
+`"Whoa, wait!@ I'm changing too, so hold on. ...@Now where did I put my track suit, shorts, and headband...?"@
+`"Don't forget your name tag!@ See you out there!"@
+`Thud-thud-thud. He takes off at full speed.@
+`"[line=5]Right. Can't forget the name tag."@
+`I fish my clothes out of the locker and get ready as fast as I can.
+\
+bg #000000,lcartain,1500
+play "*14"
+!w1000
+bg "bg/bg_02c",lcartain,1500
+`The opening ceremony ends, and each class moves to its assigned cheering section.@
+`We go to a prep school. They don't exactly go all out for the sports festival.@
+`Same events, same schedule. Honestly, it's nothing like the school festival.
+\
+`[line=3]All entrants in the fifty-meter dash, report immediately to the first track.@
+`We repeat: all entrants in the fifty-meter dash[line=3]
+br
+`"...Oh. This is no time to stand here thinking."@
+`I shake the fog from my head and start for the first track.@
+playstop
+`"Oh, Tohno!"@
+`Before I can get there, Ciel calls me to a halt.@
+`"Yes? What is it, Cie[line=4]"@
+`I turn around and my head goes even fuzzier.
+\
+play "*14"
+ld c,"tachi/ciel_nt06",crossfade,400
+`.........That's cheating.@
+`There's such a thing as looking good in gym clothes. This is way past the wholesome kind.@
+`"...Ciel.@ Um[line=3]I know this is going to sound wrong, but[line=3]"@
+`"Yes?@ Sound wrong in what way?"@
+`"Everything looks awfully tight on you.@ Did you get the wrong size?"@
+`"What?@ It is the right size. Does it look that strange?"@
+`Ciel looks down at her clothes, a little worried now.@
+`[line=3]Mm. They're doing just fine, actually. Best not say another word.
+\
+`"No, not at all.@ Anyway, what did you want to see me about, Ciel?"@
+`"Oh, of course.@ Is the fifty-meter dash your next event, Tohno?"@
+`"Yeah.@ Just a quick run. Why?"@
+`"And what event do you have after that?"@
+`"...Let's see.@ High jump and acrobatics.@ Then lunch, then the cavalry battle and the relay."@
+`"Oh, good!@ So you don't have anything scheduled during lunch?"@
+`"Right.@ The high jump might run over, but I'll probably be out in the first round."
+\
+`"Perfect. I'd like to book you for lunch, then.@ I packed something. Want to eat together?"@
+`She asks it looking right up at me.@
+`"...@Ciel, you ask a guy that in that outfit and there's no way he'll say no.@ I'd love to."@
+`"Wonderful. I'll let you go, then.@ Don't forget, it's a promise!"@
+cl a,lshutter,400
+`Ciel waves and runs back to her cheering section.
+\
+`"[line=5]Yes!"@
+`Lunch with Ciel...@
+`...Wait, no time to stand here grinning.@ I'll miss the fifty meters if I don't[line=3]
+playstop
+br
+`"Oh, thank goodness.@ Wait, Brother!"@
+br
+`[line=3]Akiha this time.@
+`"Oh, come on, Akiha, what now?@ Can't you see I'm in a hurry?"@
+`Naturally, I turn around anyway.
+\
+play "*14"
+ld c,"tachi/aki_nt01",crossfade,400
+`[line=8].@
+`No. This is good in its own way.
+\
+`"B-Brother...?@ I understand that you are busy, but may I have a moment first?"@
+`Maybe it's the gym clothes embarrassing her. She's as meek as a cat in a strange house.@
+`Nothing like Ciel. But a perfectly ordinary pair of gym shorts has its charms, too. Or something.
+\
+`"[line=3]Yes. This is good too."@
+`"...What?@ Brother, may I speak now?"@
+`Akiha looks up at me timidly.@
+`...That's cheating, too.@ It's been nothing but fouls since I got here.
+\
+`"Go ahead.@ But I'm in a hurry, so keep it short."@
+`"I'll be brief.@ Kohaku packed enough for two. There's no need to go to the cafeteria at lunch."@
+`"Oh, did she?@ You can always count on Kohaku to think ahead."@
+`"Yes.@ She says she went to some extra trouble today. I think we'll have a lovely lunch."@
+`"Right.@ I'd better run my hardest, then. Lunch'll taste better that way!"@
+`All right! I fire myself up.@
+`...Something about that nags at me. Still, I can't say I'm not grateful for Kohaku's lunch.
+\
+`"Well, I won't keep you.@ Oh, and Brother? Don't come back with anything less than first place."@
+cl c,lshutter,800
+`And after that very Akiha thing to say, off she goes to her section.
+\
+playstop
+`"........................"@
+`Little intermission.@ I think back on Ciel and Akiha and thank God things can turn out like this.@
+play "*4"
+ld c,"tachi/kuga_t01",notrans,0
+`"Ah, gym clothes truly are magnificent."@
+`"Whoa! W-what are you doing here!?"@
+`"Ha ha ha! I came to watch as a relative.@ Until today, I had never been privileged to see Lady Akiha in bloomers."@
+`The fat man who appeared from nowhere laughs merrily.@ ...In one sense he is larger than life; in another, he simply never learns. Either way, this nuisance is Toba Kugamine.@
+`Yes, that Kugamine family. He's the eldest son.
+\
+`The Kugamines rank highest among the Tohno branch families.@ Money's where their power lies. They've got their fingers in a full third of the Tohno Group, which is set up as a foundation.@
+`So the Tohnos can't just brush the Kugamines off. And the fat guy... excuse me, Toba, was Akiha's fiancé till not long ago.@
+`He's got some rather troublesome tastes... no, traits. I hear he gave Hisui quite a time while he was staying at the mansion.@
+`...He seems to have reformed and become a reasonably good person since then, though.
+\
+`"...Is this a good idea?@ If Akiha spots you, she'll kill you for real this time."@
+`"Ha ha ha! If I worried about a risk like that, I'd never manage to run a company.@ See what you want to see.@ And anything you can see, see while you still can.@
+`Still, what a pity.@ Had my engagement to Lady Akiha continued, I could have dressed her in anything I pleased..."@
+`The fat man gazes wistfully at the girls in the cheering section.@
+`He is examining with particular intensity the exact boundary where bloomers meet bare skin.
+\
+ld c,"tachi/kuga_t02",crossfade,400
+`"Well, I'll be on my way.@ My photography team is waiting for orders."@
+`"...@You still taking pictures without asking?"@
+ld c,"tachi/kuga_t01",crossfade,400
+`"Ha ha ha!@ If we get a really good shot, I'll give you a copy, Shiki.@ Oh, and a word to the wise.@ Chase two hares and they'll both turn around and beat the stuffing out of you."@
+cl a,lshutter,400
+`Whoosh!@ He disappears into the stands, moving much too fast for a man his size.
+\
+playstop
+`"...Well, that was weird."@
+`Still, he doesn't bother me like he used to.@
+`He's mellowed since he and Akiha called off the engagement. And I think he likes me, for some reason. It's hard to brush him off.@
+`"But what's this about chasing two hares?"@
+`The moment I say it, I get that same feeling I had when Akiha was talking to me.
+\
+bg #000000,crossfade,400
+bg "bg/bg_02c",crossfade,400
+`"[line=3]Huh?@ Why am I in a cold sweat?"@
+`My back feels cold, too.@ I'm shaking like my body's spotted trouble before I have.@
+`"Pre-race nerves?"@
+`I laugh and pretend that explains it.@
+`Well. Off to the first track.
+\
+bg #000000,lcartain,1500
+!w1000
+br
+br
+br
+br
+br
+`[line=4]And later, I couldn't believe I'd been that dense.@
+`Of course this was going to happen. How did I not think of it until it did?
+\
+play "*3"
+bg "bg/bg_04",lcartain,1500
+`Rrrrrrrrrumble!@
+`There's enough tension here to shake the ground, which the rest of the school could probably do without.@ The birds in the courtyard take off all at once.@ Even the guys who were calling me lucky suddenly remember something urgent and run back to class.
+\
+bg "event/yume_e18a",crossfade,1500
+`"[line=14]"@
+`"[line=14]"@
+`They're still staring each other down. Ten minutes, not a word, and then every so often,
+`"[line=14]Hmph."@
+`"[line=14]Heh heh heh..."@
+`one of them lets out a little laugh.@
+br
+`Very bad for my heart.
+\
+`"[line=4]Well, Ciel.@ What's that sad little bundle you're holding?"@
+`"Oh, Akiha, haven't you seen a lunch box before?@ You've been brazen enough to come to this school for a while now. I thought you'd have picked up a little general knowledge."@
+`"Quite right. I'm ashamed I've still got so much to learn.@ But I was told a packed lunch ought to keep.@ I don't think dumping curry over plain rice counts."
+\
+`"How rude. You haven't even looked inside.@ I went to a great deal of trouble to make a lunch that Tohno and I could share.@
+`[line=3]There's no comparison, in quality or affection, with something you quite obviously got Kohaku to make for you."@
+`Millimeters to kilometers, shall we say? Ciel adds with a smile.@
+`"[line=9]"@
+`Akiha grinds her teeth.@ ...That rumbling's getting louder.@
+`All we need now is a dragon and a tiger going BAM!@ in the background, and we've got ourselves a picture.
+\
+`"[line=3]I see, Ciel. It must be hard for you.@ With no skill to impress Brother, you've got no choice but to bring up love and time spent in the kitchen. Why, you couldn't even feed that to a dog.@
+`Yes, I do feel sorry for you.@ You can't fill a stomach on make-believe.@ And poor Brother's had to swallow that all this time."@
+`"Ha ha. I'd say exactly the same to you, Akiha.@ If all Tohno had to deal with was Kohaku's cooking, he'd have enjoyed his lunch enormously."
+\
+`"...Wait.@ What exactly do you mean by that?"@
+`"I meant exactly what I said.@ A good cook isn't enough to make a meal enjoyable, you know."@
+br
+`Crackle crackle crackle crackle.@
+bg "event/yume_e18b",crossfade,800
+br
+`Oh! It did complete the picture!
+\
+`"...Very well. No point arguing with you any longer.@ I'm going to have lunch with Brother now. Do feel free to eat yours alone on top of a streetlight."@
+`"You really won't listen, will you, Akiha?@ I've been telling you all along, I asked him first.@ Why don't you go back to the annex for lunch?@ I'll look the other way today. You can have Kohaku.@ Come on. No need to try quite so hard to pass for human."@
+br
+`Oh no. Oh no, no, no.
+\
+`"[line=3]I see.@ Looks like you and I have something to settle, Ciel."@
+`"Agreed.@ I let you off because you're Tohno's flesh and blood. But there is such a thing as a worm in the lion's belly.@ I should have dealt with you first, Akiha Tohno."@
+br
+`Oh no, no, no, no, no.
+\
+`"Then let's agree on the rules.@ How about a third person to judge, so neither of us can complain after?"@
+`"What a coincidence. I was thinking exactly the same thing."@
+`"Exactly.@ Whoever made the lunch Brother picks wins.@ That way it hardly matters what either of us can do. Whoever wins or loses, it's all down to him over there."@
+`Side-eye from my demon of a sister.@ Oh, I know what she means.@
+br
+`Oh no, no, no, no, no, no, no, no, no!
+\
+`"W-wait a minute!@ Those rules are incredibly unfair to me!"@
+`"Why, not at all.@ All you have to do is pick whichever lunch you like best, Brother.@ We start eating, quite peacefully, and I've settled my argument with Ciel.@ What could be more reasonable?"@
+`"Agreed.@ Two birds, one stone.@ There's only one little problem. Whoever loses will take it out on the judge instead of the winner."@
+`Side-eye from the demon in glasses.@ I know what she means, too.
+\
+`"Then it is decided.@
+`[line=4]Brother,@ make your choice like a man."@
+`Akiha thrusts her lunch toward me.@
+`"Yes.@ And if you start spouting nonsense like 'I can't choose' or 'I want both,' you won't get off lightly."@
+`Ciel thrusts her lunch toward me.
+\
+bg #000000,tshutter,1500
+bg "bg/bg_04",tshutter,1500
+`"Well?"@
+`Step.@
+`"Well?"@
+`Step.@
+`"Well!?"@
+`Step-step!@
+`"Well!?"@
+`Step-step-step!
+\
+`I back up till my foot bumps the bench.@
+`There is nowhere left to run.@
+`And in front of me, two devils who've stopped going after each other and started going after me.@
+`"Ha[line=9]ha."@
+`Checkmate.@
+`There isn't a single choice left where Shiki Tohno gets out of this in one piece...!
+\
+bg #000000,tshutter,1500
+playstop
+`"[line=5]No more! I can't eat another bite!"@
+bg "bg/bg_40d",crossfade,1500
+waveloop se_11
+br
+`And I bolt upright in bed.
+\
+`"[line=4]Hmm?"@
+`I look around, still panting.@
+`...This is my room.@
+`Just past four in the morning. Tick, tock. The clock makes it all the quieter.@
+`"...A dream?"@
+`Yep. It was a dream.@
+`Not that I remember the details. Something about having my hands tied while somebody made me eat two lunches. Felt like torture, whatever it was.
+\
+`"...I'm not even hungry."@
+`I flop back onto the bed.@
+`I'm still plenty sleepy. Might as well go back to sleep.@
+`[line=3]Now then.@
+`Here's hoping the next dream isn't another one like that[line=2]
+\
+bg #000000,crossfade,1500
+wavestop
+!w2000

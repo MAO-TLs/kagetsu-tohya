@@ -1,0 +1,165 @@
+bg #000000,notrans,0
+monocro off
+wavestop
+monocro off
+!w1000
+play "*14"
+bg "bg/bg_96",lcartain,1500
+ld c,"tachi/seo_t02",crossfade,400
+`"I do, but I've got a little time right now.@ Once winter gets close, it's one thing after another. For now, I guess it's a warrior's day off."@
+`With that, Akira sank her knife into the strawberry pie.@
+`She had changed things up today: no quarter slice, no half. She had ordered an entire pie.@
+`The pie was huge, perfectly round, and took up most of the table. It reminded me of a flower that grows somewhere in the wilds of Southeast Asia.@
+`World's biggest flower, or something. ...@Well, I'd managed to put myself off my pie.
+\
+ld c,"tachi/seo_t06",crossfade,400
+`"But I won't get to do much of what I like next year.@ In the high school dorms, there'll be three of us to a room. They check your things more often, and I'll probably be split up from the girls who like the same things I do.@
+`...I mean, if you get grades like Akiha's, nobody checks your things. My grades are especially bad, though."@
+`Akira continued between eager mouthfuls of pie.
+\
+`"...................."@
+`This was Akira Seo. She went to the same school as Akiha, a couple of years below her.@
+`We'd met last winter when we got caught up in a little trouble, and we'd been friends ever since.@
+`Akira was shy about speaking up and didn't tend to make the first move. Underneath that, she was full of energy and always looking on the bright side.@
+`The contrast was simply adorable.@
+`She made me think, So this is what having a little sister would be like. I liked that about her. We'd been seeing a lot of each other lately.
+\
+playstop
+bg #000000,crossfade,800
+br
+br
+br
+br
+br
+br
+`[line=3]Oh?@ What having a little sister would be like?@ As I recall, you've got a little sister already, Brother. A real one.
+\
+bg "bg/bg_96",crossfade,800
+`"..................Urk."@
+`I could've sworn I heard a voice that didn't sound very sisterly at all. Best to forget it.@
+play "*14"
+ld c,"tachi/seo_t05",crossfade,400
+`"Um, Shiki...?@ You've been quiet for a while. Is your stomach bothering you...?"@
+`Akira bent forward and looked up at me, a little worried.@
+`"What—? Oh, no, it's nothing like that.@ I was just thinking."
+\
+ld c,"tachi/seo_t01",crossfade,400
+`"Oh, can I guess?@ You were thinking about Akiha, weren't you?"@
+`...She was sharp.@ How did girls always know these things?
+\
+`"[line=5]Well,@ you're half right.@ How'd you know, Akira?"@
+ld c,"tachi/seo_t02",crossfade,400
+`"Whenever somebody mentions Akiha, you get this look.@ You're happy and sort of worried, and I don't know how else to describe it."@
+`Akira herself was smiling happily as she said it.@
+ld c,"tachi/seo_t01",crossfade,400
+`"Oh, but I was only half right. ...@Then, if the other half was, um..."@
+cl a,crossfade,400
+`Akira trailed off. She put the fork in her mouth and looked down.
+\
+`"What?@ What about the other half?"@
+ld c,"tachi/seo_t06",crossfade,400
+`"Oh... I just thought it'd be nice if the other half was me."@
+`"Oh, you got that too.@ I was thinking about you."@
+cl a,crossfade,400
+`"Oh, I knew it. Of course. As if that could ever... Wait, whaaaaaaaaat!?"
+\
+quakey 4,375
+ld c,"tachi/seo_t04",crossfade,400
+`Akira shot to her feet with a clatter.@
+`Every eye in Ahnenerbe turned toward our table at once.@
+`"[line=10]"@
+`Akira went red right up to her ears. Everybody looking at her probably hadn't helped.@
+`"Ah—ah, um—auh[line=2]!"@
+`"It's all right. No one's laughing. See?@ They've already stopped looking, so sit down and take a breath."@
+`"Y-Yes! I'm sitting down!"
+\
+cl a,crossfade,400
+quakey 4,375
+`...And then.@
+`Akira banged her knee hard against the table.@
+`The glass toppled with a crash, soaking the hem of her skirt.@
+ld c,"tachi/seo_t04",crossfade,400
+`"Aaaaaaaaaah!"@
+`Akira cried out.@
+`Every eye on us. Again.@
+`...The one saving grace was that the glass had contained water.
+\
+`"I-I'm sorry, Shiki. I need to excuse myself for a moment...!"@
+cl a,lshutter,400
+`Her voice on the verge of tears, Akira fled into the restroom.
+\
+bg #000000,tshutter,1500
+!w1000
+bg "bg/bg_96",tshutter,1500
+`Akira returned after a little while.@
+`She gave me a sheepish smile and tried her hardest to make conversation like nothing had happened. That was Akira all over.@
+`Come to think of it, that was how I'd gotten here in the first place. That determination to look on the bright side had practically dragged me through the door.
+\
+ld c,"tachi/seo_t01",crossfade,400
+`"Anyway, her name is Soka, and she's nothing like Akiha. Well, at school she is, a little.@ But you should see her back at the dorm. She's a different person. How do I put it?@ She likes wearing chains and things that shine. All over."@
+`"Shiny things? Necklaces and jewels?@ Akiha really does have some unusual friends."@
+`"Mmm, no, not like that. Let's see..."@
+`Unable to find the right description, she kept cutting the pie as she thought.
+\
+`She cut a piece with practiced ease and lifted it onto her plate.@
+`Only one slice of the strawberry pie remained on the table.@
+`"Should we order another?@ I heard the raspberry torte should be ready soon."@
+`"Really!? Yes!@ I mean, what's the point of going to Ahnenerbe if you don't get something raspberry?"@
+`Akira's face lit up.@
+`Seeing her that delighted made me genuinely happy too.
+\
+ld c,"tachi/seo_t05",crossfade,400
+`"[line=4]Oh."@
+`And@ just like that her shoulders sank.@
+`"...Actually, never mind.@ I don't need anything else."@
+`She put her fork down reluctantly.@ The pie on her plate was untouched.@
+`"Hm?@ Are you full already, Akira?"@
+`"Ah—no, it isn't that. ...@It's just, I'm the only one eating, so..."@
+`—Ah. I understood.@
+`I'd only eaten the one slice the whole time we'd been here.
+\
+`"Don't mind me. I don't eat much.@ One slice is plenty for me.@ And lunch isn't far off. I ought to leave some room."@
+`"But—you're full after only two slices, Shiki?"@
+`"Yes.@ I like sweets, but I can't have too much sugar.@ That's why I hold back."@
+`I also preferred Japanese sweets to Western pastries, but I kept that to myself.
+\
+`"........................."@
+`And then...@
+`Somehow, Akira looked even more dejected.@
+`"I've had enough too.@ If I fill up now, I won't be able to eat lunch."@
+`"Okay.@ I like seeing you enjoy your food, though. You get so much life in you. But if you're done, you're done."
+\
+ld c,"tachi/seo_t06",crossfade,400
+`"Ah[line=3]wow. That's so embarrassing. It makes me happy, though."@
+`Akira brightened again, blushing happily.@
+`...Though being embarrassed and happy at once seemed a little contradictory to me...
+\
+bg #000000,crossfade,1500
+`We talked a while longer, then left Ahnenerbe.@
+`Akira had looked so longingly at the two slices we left that I bought her a raspberry torte in the end.@
+`I said it was for her friends back at the dorm. She was happy to take it on those terms.
+\
+playstop
+!w1000
+bg "bg/bg_27a",lcartain,1500
+`And so we came to the usual park.@
+`Nearly noon. The park was as busy as you'd expect on a day off.@
+ld c,"tachi/seo_t01",crossfade,400
+`"Your school festival is coming up soon, isn't it, Shiki?"@
+`She must have heard from Akiha.@
+`"Yeah.@ My school's more about getting into college, so everyone makes a bigger deal of the school festival than sports day.@ ...If you're free, you should come, Akira.@ I'll show you around as long as I've got time."
+\
+ld c,"tachi/seo_t06",crossfade,400
+`"Ah... Yes, I'll be there!@ I don't care how scary Akiha is. I'm absolutely going!"@
+`She said that with an awful lot of conviction.@
+`"Then I'll send you a ticket.@ Though I might only be able to show you around in the morning.@ Since you're coming all this way, how about having Akiha guide you in the afternoon?"@
+ld c,"tachi/seo_t04",crossfade,400
+`"N-no, no, no! Please don't do anything that scary!@ Shiki, I'm begging you. Don't tell Akiha if you can help it!"@
+cl a,crossfade,400
+`"...?"@
+`If she wanted it that way, I wouldn't tell Akiha unless she asked.
+\
+`"Oh, it's almost noon."@
+`"...Yes. It's noon already."@
+`Now then, what should I do after this?
+\

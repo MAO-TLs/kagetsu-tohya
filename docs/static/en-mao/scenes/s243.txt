@@ -1,0 +1,125 @@
+monocro off
+wavestop
+bg "bg/bg_10a",notrans,0
+play "*3"
+`I still don't feel like going back to class. Maybe I'll look around a little longer.@
+`I should stay close enough to hurry back, so I'll stick mostly to the second-year section. They say our year has the most elaborate attractions anyway.
+\
+`"[line=3]Wasn't 2-E supposed to be doing a haunted house?"@
+`The rules allow only one haunted house per grade.@
+`A haunted house gets the biggest budget, and they'll let you get away with ideas they'd never approve anywhere else. So of course everybody wants to do one.@
+`So to be fair, all the class reps have to face off in some kind of contest. Whoever wins gets the haunted house.
+\
+`"My class lost, but..."@
+`After what happened when I worked in one last year, I wanted no part of it this time.@
+`So losing was about as convenient as it gets, if you ask me.@
+`"I think I've played a ghost enough for one lifetime."@
+`Right, right. Better to enjoy somebody else's haunted house and let them pour their souls into it[line=3]
+\
+`"You nitwit! What's all this mushy talk, hmm? What's gotten into youuuu?"@
+quakex 4,375
+`"Bwegh...?!"@
+`Th-that hurts...!@
+`Something nails me in the stomach out of nowhere...!?
+\
+`"Wh-what the hell was that for?!"@
+`I spin around to face Arihiko behind me.@
+`That was definitely his voice. Only, um...
+ld c,"tachi/ari_t07",notrans,0
+`"Y-you... That costume[line=3]"@
+`"Heh heh heh! You remember me now!@ And you remember what you did!@ After everything you got away with last year, you think you can play good little boy? God might let you off, but I won't, no I won't!"@
+`The freak in the costume whips his Miracle Hammer back and forth.
+\
+`"Let me off?@ Arihiko, why are you wearing that?@ We burned that costume at last year's afterparty.@ Into the bonfire it went, right along with my Yakanzuru."@
+`"Yes we did, didn't we?@ Oh, it was a sad, sad day.@ They throw the heroes in the fire and up they go. That's how they become stars, isn't it?"@
+`Nod, nod. The Ghost Mushroom looks positively moved.
+\
+`"Right.@ Then how'd it get out without a scratch? You know what?@ Just take it off, idiot."@
+`"Heh heh heh. Oh no, I can't do that!@ Little Akiha heard what happened and made it for me all over again. Behold, the True Ghost Mushroom, made with love!@ As long as I'm wearing this, I am Akiha's to command!"@
+`Arihiko bellows it at the top of his lungs.@
+`...Must be nice to enjoy yourself that much all the time.
+\
+`"And that's where you come in, Tohno!@ Little Akiha wants you for 1-A's haunted house. Hee hee hee.@ This time you're the Jet Yakanzuru. It's a kettle, only with wings and an engine.@ And if you're going to be a crane, let's see you really fly, shall we?"@
+`"...Wow. That could become an entirely new urban legend, Arihiko."@
+`"Mm-hm.@ About as rare as Turbo Granny."@
+`...Well, if a carrot can fly with a jet engine, I guess there's nothing odd about a kettle or two that runs on spirit particles.
+\
+`"So there you are. Come quietly!@ Or I'll show you what thirty-six chambers' worth of staff training can do!"@
+`Whish-whish-whish-whish.@
+`That Miracle Hammer is all over the place.@
+`...Come to think of it, this really isn't funny.@ What do they say about putting a blade in the hands of a...? If I try to take him on, I really could end up flying.@
+`"Heh heh heh. What's the matter, Tohno? You've gone awfully quiet. You're not up to something, are you?"@
+`"No, I wouldn't call it a plot."
+\
+playstop
+cl a,crossfade,400
+`Ready, set[line=3]!w1000
+br
+br
+br
+br
+br
+`"HEEEEEEEY!@ THERE'S A GHOST MUSHROOM OVER HEEEEEEEEERE!"
+\
+quakey 4,375
+`My voice rings through the entire hall.@
+`An army of footsteps answers without a moment's delay.
+\
+play "*3"
+`"A Ghost Mushroom!@ There's a Ghost Mushroom on the loose!"@
+`"Not again!@ All right, time to pay it back for last year!"@
+`"Call the committee members on the other floors!@ We'll catch it together and throw it straight into the bonfire!"
+\
+`Thudududududududu. The festival committee bears down on us like a tidal wave.@
+ld c,"tachi/ari_t07",crossfade,400
+`"[line=9]Ah."@
+`The True Ghost Mushroom finally seems to get the message. It hurries to open a window.
+\
+cl a,crossfade,400
+`"We've got it surrounded!@ You can't get away. Come quietly!"@
+`"Hey, he just said exactly what you did, Arihiko."@
+`"Shut up! You're unbelievable, selling out your own best friend!"@
+`Even as he protests, Arihiko puts one foot on the windowsill.@
+`"Y-you're not going to jump, are you?!"@
+`"Waaah, stop!@ Are you trying to cause another incident?!"@
+`"Stop him!@ Stop the mushroom!"@
+`...Pretty sure I've heard that line before.
+\
+ld c,"tachi/ari_t07",crossfade,400
+`"Fwahahaha! What, let a bunch of clipboard-carrying killjoys catch me? I haven't sunk that low! ...@And now, farewell. Don't buy that fly!@ / The panda chews bamboo / and swallows a ball."@
+bg #000000,lcartain,400
+`Arihiko hops up, forces the costume through where it's snagged on the frame, and jumps.@
+`...Oh. So this is what he wrote that death poem for.
+\
+bg "bg/bg_10a",tshutter,400
+`"Wh-who actually jumps!?"@
+`"Eeeee! What is that guy even THINKING!?"@
+`The festival committee is losing its collective mind.@
+`...And Arihiko keeps going, all the way to the ground.@
+`It goes something like wheeeee, splat, boing, boing-boing-boing.
+\
+`"Oh. He bounced."@
+`"H-he's bouncing?!"@
+`"Ah! He just crashed into Fujiya's crepe stand!"@
+`"Whoa! He's still rolling with chocolate smeared all over him!"@
+`Even from up here you can see the damage he's done.@
+`Worse, he's still doing it.
+\
+`"What are you standing around for?!@ Get to the athletic field and capture that idiot!"@
+`"Uh-oh. The upperclassmen whose stands he wrecked are chasing the mushroom with kitchen knives."@
+`"...Look at it roll. It's not a Ghost Mushroom anymore. It's a Tsuchikorobi."@
+`"Oh, a Tsuchikorobi! Now that's an obscure one!"@
+`The festival committee members trot away.@
+`...And that's how the hall went back to normal in under ten seconds.
+\
+`"Tsuchikorobi sounds strangely delicious."@
+`I say what I think, then turn to go.@
+`This has gotten ridiculous. I'll keep my head down and help out in class till the afterparty[line=3].
+\
+bg #000000,lcartain,1500
+playstop
+`Ah.@
+`In case you were wondering, a Tsuchikorobi is a yokai you might meet on a mountain path.@
+`You're going up the mountain, it appears at the top of the slope, and down it rolls, right at you. An absolute nuisance. Looks a lot like a giant ohagi, one of those sticky rice cakes covered in sweet bean paste.
+\
+!w3000

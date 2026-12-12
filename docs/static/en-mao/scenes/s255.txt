@@ -1,0 +1,124 @@
+monocro off
+wavestop
+bg "bg/bg_69",notrans,0
+bg "event/yume_e09c",crossfade,1500
+play "*14"
+`"[line=8]Ah."@
+`I hear myself say it.@
+`No mistaking the boy in that faded picture. That's me as a kid.@
+`And that's the courtyard at the mansion.@
+`From how faded it is, this has to be from eight years ago, but[line=3]
+`"Why Arcueid, of all people?"@
+`I tilt my head,@ wondering how on earth,
+`"[line=8]"@
+`while Kohaku looks at the picture without a word.
+\
+`"...Still..."@
+`Setting aside its many contradictions, little Arcueid is so adorable I want to rub my cheek against hers.@
+`Did she wear her hair long as a kid? All that gold blowing in the breeze, looking soft as silk.@
+`Those soft-looking cheeks are bad enough. But that blissful little face, eagerly waiting to be kissed, is downright unfair.
+\
+`"...Yeah.@ Not bad at all."@
+`I forget Kohaku's right behind me and say it out loud.
+\
+bg "bg/bg_69",crossfade,1500
+play "*15"
+ld c,"tachi/koha_t17",crossfade,400
+`"................................"@
+`"Ah—no, Kohaku, it's not what it looks like!@ It's some nasty prank, or some crazy thing she imagined that went wrong, or[line=3]"@
+`"...How disappointing.@ I see you've been like this since you were little, Shiki.@ Going around kissing whoever you liked, and you even snuck Arcueid into the mansion! I'm shocked.@ ...Oh dear. How am I ever going to tell Lady Akiha...?"@
+`She follows this terrifying prospect with a very heavy sigh.
+\
+`"H-hold on...!@ You've got it all wrong. This didn't happen!@ It's got to be one of Arcueid's tricks!"@
+`...Though it's a pretty elaborate trick. Less like something Arcueid would do and more like the work of the person standing in front of me.
+\
+ld c,"tachi/koha_t04b",crossfade,400
+`"Really, Shiki!@ Trying to pin your own misdeeds on somebody else!@ An excuse-making, serial-kissing Shiki who goes around planting kisses on everybody deserves[line=3]"@
+`Tug.@
+`Kohaku has a cord in her hand. I don't know where it came from, but it looks like one good pull would open the floor under me.
+\
+`"[line=3]Oh, I don't like where this is going!@ Look, just so we're clear, I do not go around kissing everybody!@ I might've kissed Akiha and Hisui on the forehead when we were kids, but this is a bum rap!@ A bum rap, so please don't pull that cord."@
+`That cord looks like the express route to a bad ending.
+\
+ld c,"tachi/koha_t12",crossfade,400
+`"I'm sorry, but no.@ A Shiki who goes to see Arcueid in the morning and then comes straight back to the mansion needs to be taught a lesson."@
+`Kohaku gives the cord a tug.@
+`"[line=9]!"@
+`Clap.@
+`The floor opens up. Only the bit directly under my feet, of course.
+\
+playstop
+wave se_19
+bg #000000,bcartain,400
+`"Waaaaaah! I knew it would end like thiiiiis!"@
+`Wheeeeeee. Down I go into a bottomless pit.@
+`"Don't worry! There's a mat at the bottom!"@
+`Kohaku's carefree voice follows me down.@
+`...Oh, good.@ If there's a mat at the bottom, then maybe I won't get hurt[line=3]
+`"A mosquito-repellent mat, that is!"@
+`"Ugh, that joke was so laaaaaame!"@
+`I thrash around, but I'm not falling any slower.@
+`...Well. This time I really might be done for...
+\
+!w2000
+bg "bg/cmo_14",crossfade,1500
+play "*16"
+`[line=3]And that's how I end up in the dungeon.
+\
+`"Ow, owowowow............"@
+`I must've landed hard on my lower back. My whole body creaks when I stand up.@
+`"Damn it. This really is a dungeon..."@
+`Clink. I wipe the sweat off my forehead.@
+`Hm? Clink...?@
+`"Wait—waaaaaah!@ M-my hands and feet are chained up!"@
+`Thorough, isn't she.@
+`If Kohaku's going to be that thorough, does that mean she's actually serious?
+\
+`"Ugh. Cold..."@
+`Shivering, I wrap my arms around myself.@
+`Clink again. That sound alone is enough to get a guy down.@
+`"This isn't funny. One day in a place like this and I'd lose my mind."@
+`I grab a rock and bang it against the bars. ...@What are they made of, some superalloy? The rock breaks like nothing.@
+`"Mmm. This is a problem."@
+`Still, didn't someone once sing that basements were comforting?@ ...Hm. If anything, that song might as well be SHIKI's theme.
+\
+`"[line=3]Wait. This is happening to me.@ If I'm not out by sundown, I'm in real trouble."@
+`I look around for a stone that might serve in place of my knife.@
+`I find one easily.@
+`"[line=4]Huh?"@
+`What exactly did I mean to do with it once I found it?@
+`You can't cut through bars with a rock.@ Why was I so sure I could do it that easily?
+\
+`"Hee hee. No, Shiki.@ You mustn't remember such dangerous things."@
+`Footsteps ring against the stairs as someone comes down.@
+`"K-Kohaku!?"@
+`"That's me. Sorry for the wait.@ Just a second and I'll have you out."@
+`With a rusty groan, the cell door opens.@
+`...Thank goodness.@ A nasty joke, but at least it was only a joke... Wait. Wait a minute!
+\
+bg "event/yume_e14",tshutter,1500
+`"K-Kohaku, what are you holding!?"@
+`"What does it look like?@ Time for your shot. Believe me, it pains me to do this.@ But you won't learn your lesson, Shiki, so I'm going to give you a little something to help you behave."@
+`"Liar!@ That's a total lie!@ You're having the time of your life!"@
+`"Oh, no, no.@ I don't like pain, you know."@
+`"Idiot! Everyone hates pain!"@
+`The demon in the apron comes closer, all smiles.@ ...No, the demon who's taken her apron off.
+\
+`"All right, I understand!@ I won't leave any dinner on my plate again!@ I'll eat out less, too!@ I'll even start getting up early!"@
+`"Hee hee. You're not getting out of it that easily, Shiki.@ Now hold still and it won't hurt. Let's get this over with, shall we?"@
+`"W-w-wait! How about this?@ You've got a point, Kohaku.@ You really do. Just please, only use one of them!"@
+`"Oh, don't worry about that.@ The other one's a spare in case I miss the first time."@
+`Smiling brightly, Kohaku drives the syringe into my arm.
+\
+bg #ffffff,notrans,0
+bg "event/yume_e14",crossfade,400
+bg #000000,crossfade,1500
+!w1000
+`"Can you hear me, Shiki?@ Listen. This is your room now.@ So please don't even think about leaving.@
+`...That's right. As long as you do that, I won't have to be rough.@ I'll keep you as my pet, and I'll be so gentle with you, you won't be able to think at all[line=4]"@
+`Kohaku chuckles softly.
+\
+`...Ugh. I've had plenty of bad endings, but this one takes the cake...
+\
+playstop
+!w2000

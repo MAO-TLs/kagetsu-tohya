@@ -1,0 +1,32 @@
+monocro off
+wavestop
+bg #000000,lcartain,1500
+play "*2"
+bg "bg/bg_28a",crossfade,1500
+`[line=4]I sat on a bench and ate my lunch.
+\
+`A day off at noon, and the park was full of people.@
+`Parents with children, couples passing by, the laughter of boys racing toward the grass.@
+`It was a scene as peaceful and contented as any scene could be.@
+`Blue sky without an edge. Sunlight almost too clear.@
+`And I couldn't bring myself to believe any of it was natural.
+\
+`"[line=4]Damn it."@
+`Whenever I was alone, there it was again. A thorn growing in my chest.@
+`A loneliness without reason.@
+`A morning. You'd waited so long for this day, and now they told you that this year, finally, you could go to the festival.@
+`An afternoon spent trying as hard as you could to hide the hope that something might change.@
+`Then night. The father who was supposed to take you was dead. You watched the festival fires from far away, same as always.
+\
+`"Ngh[line=4]"@
+`My chest hurt.@
+`I didn't know whose memory that was. I felt it like my own, but it was somebody else's. I could understand.@ I couldn't make it hurt any less for them.@
+br
+`[line=4]And so.@
+`[center]Maybe that's what I meant by lonely.
+\
+`"...@So who's lonely, then? Who is it?"@
+`I muttered to myself and stood.@
+`Well, I was tired of sitting in the sun. Time to go somewhere else[line=4]
+\
+playstop

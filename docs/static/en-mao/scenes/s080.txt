@@ -1,0 +1,157 @@
+playstop
+monocro off
+wavestop
+bg "bg/bg_40d",notrans,0
+`"...Here we go again."@
+`I murmured from somewhere between sleep and reality.@
+`Tomorrow I'd wake up and not even remember I'd seen how the trick worked.@
+`A day that never changed.@
+`A miniature garden I couldn't get out of.@
+`Without end[line=4]
+br
+`"...Without... end?"@
+br
+`No. That was wrong.
+\
+`[line=4]How could I have missed it?@
+`I'd been so sure I'd seen through the trick. At least at this hour.@
+`"...There is an end.@ Of course there's an end."@
+bg "bg/ima_23",crossfade,400
+bg "bg/bg_40d",crossfade,400
+`What a fool I was.@
+`I'd already admitted the world had an end. How had I still thought the loop could go on forever?@
+br
+`"...Whatever that thing is, if it's a dead end, then there's an end.@ Even if that means[line=3]"@
+br
+`this world falling apart.
+\
+`".................."@
+`Come to think of it, perhaps that thing was like a cancer cell.@
+`A black stain, spreading bit by bit.@
+`I'd never heard of an end eating away at a world. But as long as that thing was there, the ground under all of this would keep crumbling until the world died.@
+`And then[line=3]this day that kept seeming to repeat would end too.@
+`Surely after that there'd be ordinary life again. Just the usual thing, only the days wouldn't repeat.
+\
+`"[line=14]"@
+`And yet, that did not feel right.@
+`"[line=4]Something's wrong."@
+`There was something I had overlooked.@
+`Perhaps that was why I could not remember yesterday.@
+`"...Guess I'll go see."@
+`I climbed out of bed and went outside.
+\
+bg #000000,crossfade,1500
+play "*5"
+bg "bg/bg_48d",crossfade,800
+bg #000000,crossfade,400
+bg "bg/bg_22c",crossfade,800
+bg #000000,crossfade,1500
+bg "bg/bg_27b",crossfade,800
+`"...That's a surprise.@ I was sure that girl would come and get in my way."@
+`To my surprise, I got out just like that.@
+`That girl... Who was I talking about?@
+bg "event/ren_e01",crossfade,400
+bg "bg/bg_27b",crossfade,400
+`"     "@ didn't seem to mind me trying to see how the trick worked.
+\
+bg #000000,crossfade,800
+monocro #0000ff
+bg "bg/bg_52",crossfade,400
+`I reached the main avenue.@
+`The town was as quiet as it had been that other night. Whenever that was.@
+`I walked through a shadow play.@
+bg "event/yume_e03",crossfade,400
+bg "bg/bg_52",crossfade,800
+`Clack.@
+bg "event/yume_e19",crossfade,1500
+bg "bg/bg_52",crossfade,800
+`Clack.@
+bg "event/yume_e04",crossfade,800
+bg "bg/bg_52",crossfade,1500
+`Clack.@
+bg "event/yume_e01",crossfade,800
+bg "bg/bg_52",crossfade,400
+`Clack.@
+bg "event/ren_e01",crossfade,800
+bg "bg/bg_52",crossfade,1500
+`Cla... ck[line=4]
+\
+`"[line=6]!"@
+`With every step, more of a tomorrow I had no business knowing came back to me.@
+`Was I going backward into the past? Or just remembering things that weren't supposed to have happened, but had?@
+`Either way, I was still heading into a future already covered in footprints.@
+`I had to keep going. Farther and farther, without losing my nerve.
+\
+bg "bg/ima_18",crossfade,1500
+`The moon was out.@
+`I reached the deserted station and slipped inside.@
+`The platform was still solid underfoot. I crossed it and was about to jump down onto the tracks when[line=3]
+\
+bg #000000,crossfade,1500
+monocro off
+playstop
+br
+br
+br
+br
+br
+br
+`[center]I took off my glasses.
+\
+!w1000
+bg "bg/ima_23",crossfade,1500
+br
+br
+br
+br
+br
+br
+`Like water thrown across a picture, death swept over that whole patch of world.
+\
+play "*15"
+`"[line=6]!"@
+`The rot turned to sludge beneath my feet. I sank.@
+`By the time I realized it, I was too late.@
+`I was already in up to my waist. The death of this whole place would take me with it.@
+br
+`"Damn[line=4]!"@
+br
+`I took off my glasses to fight it, as I'd done so many times before.
+\
+bg #000000,crossfade,400
+`[line=4]Right. Take off the glasses.@
+br
+`How had I forgotten something so much a part of Shiki Tohno?@
+`Those strange eyes that could see death.@
+`What made me Shiki Tohno more than that?@
+`I'd forgotten them. No, the memory had been pushed down where I couldn't reach it. That was what felt so wrong about this world.
+\
+`That girl must have taken care to keep Shiki Tohno from seeing death.@
+`I was the only one who could see death. The only one who could peek behind the scenery.
+\
+bg "bg/ima_23",crossfade,400
+`...The decay spread.@
+`If this rot meant something was about to fall apart, then it was a sort of death.@
+`In that case, perhaps I could see it.@
+`What it really was.@
+`Whatever was putting an end to this blurry day.
+\
+ld c,"tachi/kouma_t01",crossfade,1500
+`In other words—@
+`You. The real shape of the shadow of death that's been going around killing this world.@
+`"[line=4]So it was you."@
+`"[line=8]"@
+`The man did not answer.@
+`Of course not.@ He'd always been stubborn as a rock.@ He wasn't the sort to say goodbye to someone about to vanish in a few seconds.
+\
+`"Damn it. So this is as far as I go[line=4]"@
+`Torso, neck, face. All of it sank into the rot.@
+bg #000000,crossfade,1500
+br
+`...If this was death, there was no escaping it.@
+br
+`In the final instant—@
+`it came to me that I had no idea why I'd been so sure he was the "shadow of death"[line=4]
+\
+playstop
+!w1000

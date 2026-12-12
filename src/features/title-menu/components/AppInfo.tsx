@@ -1,7 +1,6 @@
 import { Dispatch, useState } from "react"
 import { MdCopyAll, MdGetApp, MdInfoOutline, MdOpenInNew, MdShare } from "react-icons/md"
 import { toast } from "react-toastify"
-import tsukiCover from "@assets/images/game_cover.webp"
 import { Button, MessageContainer, Modal } from "@tsukiweb/common/ui-core"
 import { bb } from "@tsukiweb/common/utils/Bbcode"
 import { audio } from "engine/audio"
@@ -9,8 +8,9 @@ import { usePWA } from "@tsukiweb/common/hooks"
 import { useStrings } from "translation/lang";
 import { APP_INFO, APP_VERSION } from "app/utils/constants";
 import { SCREEN } from "app/utils/display";
+import {kagetsuReleaseState as release} from "features/mao-site/release-state"
 
-type Props = Omit<React.ButtonHTMLAttributes<HTMLButtonElement>, 'onClick'>
+type Props = Omit<React.ButtonHTMLAttributes<HTMLButtonElement>, 'onClick'|'onContextMenu'>
 
 const AppInfo = (props?: Props) => {
 	const [show, setShow] = useState<boolean>(false)
@@ -19,6 +19,7 @@ const AppInfo = (props?: Props) => {
 			<button
 				{...props}
 				aria-label="show information modal"
+				onContextMenu={e => e.preventDefault()}
 				onClick={()=>setShow(true)}>
 				<MdInfoOutline aria-hidden />
 			</button>
@@ -39,7 +40,7 @@ const ModalInfo = ({show, setShow}: ModalInfoProps) => {
 	const { canInstallPWA, installPWA } = usePWA()
 	
 	const copyCurrentUrl = () => {
-		navigator.clipboard.writeText(window.location.origin)
+		navigator.clipboard.writeText(new URL(import.meta.env.BASE_URL + "play", window.location.origin).href)
 		toast(strings.title.copied, {
 			toastId: "copy-url",
 			type: "info",
@@ -75,8 +76,12 @@ const ModalInfo = ({show, setShow}: ModalInfoProps) => {
 						</div>
 
 						<div>
+							This MAO-TLs edition contains translation v{release.version} by GPT-6.2 Astra, translated independently from the Japanese.
+						</div>
+
+						<div>
 							{bb(strings.title.about.data
-								.replace('%0', `[url='${SCREEN.CONFIG}?tab=advanced']`)
+								.replace('%0', `[url='${import.meta.env.BASE_URL}${SCREEN.CONFIG.slice(1)}?tab=advanced']`)
 								.replace('%1', "[/url]"))}
 						</div>
 
@@ -95,15 +100,6 @@ const ModalInfo = ({show, setShow}: ModalInfoProps) => {
 				</div>
 
 				<div className="sidebar">
-					<img
-						src={tsukiCover}
-						alt="Game box cover with the heroines"
-						className="tsuki-cover"
-						draggable={false}
-						width={200}
-						height={204}
-					/>
-
 					<MessageContainer className="card actions">
 						<Button variant="select" onClick={copyCurrentUrl} nav-auto={1}>
 							<MdShare aria-hidden /> {strings.title.share}

@@ -1,0 +1,303 @@
+playstop
+monocro off
+wavestop
+bg "bg/bg_40d",notrans,0
+`The random killings I'd heard about in town.@
+`Back from the dead, the killer was probably out in the streets again tonight, looking for someone else to kill.
+\
+bg #000000,crossfade,800
+monocro #ff0000
+ld c,"tachi/nanaya_t01",crossfade,1500
+bg #000000,crossfade,800
+monocro off
+bg "bg/bg_40d",crossfade,800
+`"[line=3]That bastard."@
+`I did not know who or what that thing was.@
+`The only certainty was that he was a killer.@
+`He was drawing Shiki Tohno out.@
+`He had made a point of showing himself to me; clearly, he wanted a fight to the death.@
+`"[line=3]Fine.@ If you want to settle this, I'll settle it."@
+`I got out of bed and changed into street clothes.@
+`I felt for the cold knife and put my glasses back on. The ones that kept my eyes in check.
+\
+bg #000000,crossfade,1500
+br
+br
+br
+br
+`"[line=8]"@
+`Still, something about it felt wrong.@
+`I knew I'd met someone who looked like me.@
+`But where? When, for that matter? No matter how hard I tried, I couldn't remember[line=3]
+\
+!w2000
+play "*5"
+bg "bg/bg_47",crossfade,1500
+bg #000000,crossfade,800
+bg "bg/bg_27b",crossfade,800
+bg #000000,crossfade,1500
+bg "bg/bg_52",crossfade,1500
+`The city was unchanged.@
+`Night after night, I'd stepped outside and found the world silent.@
+`No trace of another person. Not even the touch of wind.@
+`I walked down the middle of a shadow-play street, dragging my puppet shadow after me.
+\
+bg #000000,crossfade,1500
+br
+br
+br
+br
+br
+br
+`[line=10]And then.
+\
+br
+br
+br
+br
+br
+br
+`[center]A road enclosed by tall buildings like grave markers.@
+`[center]He stood in the heart of that dry, artificial valley.
+\
+bg "event/yume_e06a",crossfade,1500
+br
+br
+br
+br
+br
+br
+`[center]Above us hung a moon of cracked glass.@
+`The frozen moonlight shone on the souls of the dead, on and on.@!w2000
+\
+`"[line=3]So you've come."@
+`That shadow, so like me, said it coldly.@
+`"There's no time.@ This time I'll kill you before the night ends."@
+`The shadow's left hand flashed.@
+`With a snap, the knife's blade appeared and caught the moonlight.
+\
+`"This time[line=3]?"@
+`This time? That didn't make sense.@ This should be our first fight. I didn't remember fighting him before[line=3]
+bg #ffffff,crossfade,400
+bg "event/yume_e06a",crossfade,400
+br
+`[line=5]No memory at all.@
+br
+`I couldn't remember meeting him. I couldn't remember not meeting him, either. I couldn't remember anything.@
+`How was I supposed to find my way by a memory like that?
+\
+`"What are you?"@
+`"I wouldn't know.@ Worry over things you needn't know and you'll lose your way on the road to Yomi.@ Better to go to your death in ignorance.@
+`That goes for you[line=3]and, naturally, for me as well."@
+`The shadow sank.@
+`Before I realized he'd dropped into a crouch, my knife was already up.@
+`The instant I took my stance—@
+`the shadow was right in front of me. He'd covered the distance in one literal leap.
+\
+playstop
+bg #000000,bcartain,400
+play "*6"
+`Low and fast, a beast's leap, like a pebble skipping over water.@
+bg "bg/ima_14",notrans,0
+`"[line=5]!"@
+`The knife came unerringly for my throat.@
+`There was no time to dodge. I struck the rising blade down with my own.@
+`Perhaps I met the attack instead of evading it because I had already survived my share of fights to the death.
+\
+`A rasp. The feeling of flesh splitting, not deep.@
+br
+`His knife grazed my throat. Mine did the same to his.
+\
+bg #000000,crossfade,400
+`"[line=8]"@
+`He'd thrown himself at me. It'd take him much longer than me to recover.@
+`I flipped the knife in my outstretched hand and drew my arm back in one breath.@
+`My target: his defenseless back.@
+`Drive between the ribs and pierce the heart[line=2]!
+\
+bg #ffffff,notrans,0
+bg #000000,crossfade,400
+`"[line=5]!"@
+`But the target was gone.@
+`I checked my arm mid-motion.@
+`He'd jumped[line=3]freakishly fast[line=3]to my side.@
+`So low both hands nearly touched the ground.@
+`Nobody could move sideways that fast. A spider might.@ No, that speed was a beast's.
+\
+`"[line=3]Tch."@
+`I spun and swept the knife in a horizontal arc.@
+bg "bg/ima_25a",lcartain,400
+bg "bg/ima_25b",lcartain,400
+br
+`Useless again.@
+`I slashed at his neck, down around my waist. He ducked lower and the knife went over his head.@
+`"[line=8]"@
+bg #000000,crossfade,400
+`A flash.@
+`He'd dropped below my knee. Those bright eyes locked on my throat.
+\
+`"[line=8]!"@
+`A chill down my spine.@ I saw myself a second from now, my head gone, and stopped thinking altogether.@
+`The knife point shot upward like an arrow.@
+br
+`[line=5]No dodging that.@
+br
+`Not like this. I couldn't even jerk my head back.@
+`"You[line=5]bastard...!"@
+`So I threw my outstretched arm up across my throat.
+\
+wave se_13
+bg "bg/ima_13b",notrans,0
+bg #000000,crossfade,400
+`A click of the tongue.@
+`He pulled his knife out of my upper arm.@ All the strength had gone out of that arm. I took my own knife in my left hand.@
+`"[line=5]"@
+`A streak of moonlight.@
+`Three strikes in the space of a blink.@
+br
+`I knocked every one aside with my own blade.
+\
+playstop
+bg "event/yume_e06a",tshutter,400
+`Maybe he figured there was nothing to gain trading blows up close. He backed away with that uncanny footwork.@
+`He went skidding backward without even seeming to move his feet. He really was like a spider.@
+br
+`...He moved so strangely it felt like I was the one being dragged backward, ground and all.@
+br
+`...That movement.@
+`Good thing my body remembered. Against someone it didn't know, I'd have lost my head for sure.
+\
+`"[line=3]Pathetic."@
+`He unfolded himself slowly as he spoke.@
+`"So skill won through training is only a tower of rubble.@ I was taught that unless you constantly plaster it back together, it will collapse without warning[line=3]but I never imagined such a ruin as this."@
+`The knife spun in the shadow's hand.@
+`He raised the hilt and caught the blade between his fingers.
+\
+`"You are the one who should disappear.@ I cannot exist with another me in the world."@
+`So he declared.@
+`I couldn't agree more.@ But if he was my shadow, of course he'd think the same way. Of course he would.@
+`"...I get it.@ We're in each other's way, and nothing could be worse than that."@
+`"Yes.@ Another me besides me. That is a contradiction."@
+`That too was obvious.
+\
+br
+br
+br
+br
+br
+br
+`[center]Therefore[line=3]!w1000
+\
+bg "bg/ima_13b",crossfade,400
+br
+br
+br
+br
+br
+br
+`[center]"Therefore[line=3]you die here."
+\
+br
+`[line=5]The instant we formed the same thought—@
+br
+br
+br
+br
+br
+br
+br
+br
+br
+br
+!w2000
+`[line=5]everything had already ended.
+\
+bg #000000,crossfade,1500
+`He raised his arm.@
+`A throw. My body had read it ahead of time and was already braced for the knife.@
+`We each had one weapon.@
+`If I deflected the knife he threw, my victory would be all but assured.
+\
+br
+br
+br
+br
+br
+br
+textcolor #ff0000
+`[line=10]Extreme Death.
+\
+textcolor #ffffff
+`The shadow spoke.@
+`His raised arm swept sideways.@
+`Maybe he'd put everything into killing me. The swing carried him around so far he clumsily turned his back on me.@
+`The shadow spun like a top.@
+`A glint of steel, whistling straight at me.@
+`"[line=8]"@
+`I picked up the trajectory. Plenty of time to knock it aside. And just as I thought that,@
+`I saw him spring high into the air at the very instant he let the knife go.
+\
+`"[line=3]What?"@
+`What kind of stunt was that?@
+`His back still turned, he leapt as if he were dancing in the moonlight.@
+`Headfirst.@ He turned the world upside down as he flipped through the air.@
+`Nightmare-fast, he was on me, keeping pace with his own knife.
+\
+`"[line=8]"@
+`By the time I saw what he'd done, I was out of moves.@
+`The knife was coming so fast that if it hit, it might take every organ I had, never mind my heart.@
+`Don't knock it aside and you die.@
+`"[line=8]"@
+`So what happened next couldn't be helped.@
+`Without thought, I knocked the knife aside.@ The impact shook my body.@
+`I was still reeling from the impact when he caught me by the head, one hand clamped tight, still turning in the air.
+\
+wave se_19
+`"[line=9]Ah."@
+`Crk.@ The sound, of the bones in my neck, twisting.
+\
+bg #000000,crossfade,400
+br
+br
+br
+br
+br
+br
+textcolor #ff0000
+`[line=11]Nanaya.
+\
+textcolor #ffffff
+`The shadow sang.@
+`...He'd moved like a monster from the start. This last move was beautiful. Almost a miracle.@
+`With one hand gripping my skull, he twisted, then dragged my head free of my torso.@
+`My spinal cord hanging loose like a tail, I looked down from his hand upon my own body.
+\
+br
+br
+br
+br
+`The shadow landed without a sound.@
+`In the road, a headless body still stood there, not knowing yet that it was dead. And@
+`I, just a head now, realized I was dead before the body did.
+\
+monocro #ff0000
+bg "bg/ima_18",crossfade,1500
+br
+br
+br
+br
+br
+br
+`[line=5]And here, the killer came back to life.
+\
+br
+br
+br
+br
+br
+`Just before I lost consciousness,@
+`I remembered. That miracle, that dance in the moonlight, belonged to the man I'd once called my father.
+\
+bg #000000,crossfade,1500
+monocro off
+!w2000

@@ -1,0 +1,9 @@
+playstop
+monocro off
+wavestop
+bg "bg/bg_10a",notrans,0
+`"Well, class only just started. Maybe I can still get there before they mark me late."@
+`Right, I tell myself, and run for the classroom.
+\
+bg #000000,lcartain,1500
+!w2000

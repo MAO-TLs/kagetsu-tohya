@@ -1,0 +1,88 @@
+playstop
+monocro off
+wavestop
+bg #000000,lcartain,800
+!w1000
+bg "bg/bg_06a",lcartain,800
+play "*14"
+`"Mornin'."@
+`I walked in with a greeting that couldn't quite make up its mind how awake it was.@
+`There wasn't a girl in sight. Several boys had gathered in the middle of the room and were working on something.@
+`"Hey, guys! Reinforcements!"@
+`One of the crouching guys looked up.@ ...The biggest one by a long shot: Yoshinobu Kira, ace of the judo club.
+\
+`"Oh? Who is it?"@
+`Following Kira's lead, the rest of the mysterious group raised their heads one after another.@
+`"Why, it's only Tohno.@ Coming this early—you must have time on your hands too, hm?"@
+`"Morning. You're early, Tohno."@
+`"Excuse me? Are you saying I have nothing better to do either!?"@
+`"I'm telling you, you have to leave this kind of thing to somebody with artistic talent."@
+`"I'll have you know I won a bronze prize in elementary school."@
+`"We're not bored. We're just the kind of idiots who'd do this for fun.@ Also, the girls are heartless."
+\
+`"Hey, I told whoever had a free hand to shut Inui up."@
+`"No, it's because we're the sports guys. We're no use on the main job, so they dump the odd jobs on us."@
+`"So Tohno's not quite either one. Does that make him our all-purpose guy?"@
+br
+`"...I don't remember signing up to be that useful..."@
+`I answered that last one and sighed.@ It was impressive how little order there was in that classroom.@
+`Including Kira, six burly men stood armed with paint, markers, and the like.
+\
+`"...So that's what takes five or six grown men. One very suspicious-looking sign."@
+ld c,"tachi/ari_t02",crossfade,400
+`"I keep telling you, leave the colors to me!@ Time you saw what the tragically unappreciated genius Arihiko Inui can do.@ Seriously, you'll dream about this!"@
+`And who, exactly, was this creature shouting with a can of pink paint in one hand?
+\
+cl a,crossfade,400
+`"Oh, then you'll have to die, Inui.@ A genius never gets recognized while he's still alive."@
+`Munch, munch.@
+`In the corner sat a boy shaped like a stack of New Year's rice cakes.@ Takada must've had time to kill, because there he was, eating a sweet bun and watching this pack of unwashed guys.
+\
+ld c,"tachi/ari_t01",crossfade,400
+`"[line=3]There, my final masterpiece!@ Now, right here, a death poem. ...Don't buy that fly!@ / The panda chews bamboo / and swallows a ball... Arihiko."@
+`"Oh, no! Inui's scribbling nonsense again!"@
+`"Eeeek, stop him!@ Stop Inui!"@
+`"Oh, yeah. I can see that showing up in my dreams."
+\
+ld c,"tachi/ari_t02",crossfade,400
+`"Yes, that's perfect! This is Hokusai-level work.@ No one will ever imagine it's a sign for the school festival!"@
+`"Forget the school festival. That isn't even a sign."@
+`"Enough! Dream on by yourself!"@
+wave se_19
+ld c,"tachi/ari_t08",notrans,0
+quakey 4,375
+cl a,crossfade,1500
+`There was a satisfying thud, and Arihiko sailed through the air.@
+`I watched my good-for-nothing friend fall in slow motion. Yep, critical hit.
+\
+`"Paint it out! Cover that garbage in white!@ Hey, Tohno, if you're free, get over here and help!@ The sign's due by homeroom today!"@
+`Kira had the lungs to match the rest of him.@ Forget the next classroom; they could probably hear him two doors down.@
+`I'd planned to help anyway. It looked like fun.@
+`All right. I rolled up my sleeves and joined the group.
+\
+`"You don't have to ask me to heckle.@ Wait, weren't we doing something like this yesterday too?"@
+`"Yep. Yesterday's got rejected on sight."@
+`"Really?@ I thought yesterday's was pretty good.@ The festival committee couldn't stop praising it."@
+`"Yeah, till some idiot decided a little red would 'pull the composition together.'@ It's not a daruma for election night!"@
+`Yoshinobu Kira grumbled under his breath.@
+`...Now I understood why Arihiko was here first thing in the morning.@ This was punishment duty.
+\
+`"Well, Kira darling, what are we doing with this?@ If we're trying to bring in customers, I'd say pick one look and go all in."@
+`Tokiwa, the one member who seemed to possess any artistic sense, struck a coy pose.@
+`...Hard as it was to believe, he belonged to the judo club just like Kira. The world was a vast place.
+\
+`"I don't understand that artsy stuff.@
+`Oh, perfect timing.@ What do you think we should do, Tohno?"@
+`"Mmm, I trust Shiki's taste.@ What should it be, sweetie?@ A maid?@ Or a kitchen smock?"@
+`"[line=3]@Why are you asking me such an incredibly specific question?"@
+`"I wonder why," Tokiwa said, striking another coy pose.
+\
+`"............Well, fine.@ If I had to pick, the kitchen smock.@ It feels homier."@
+`"Aha. So the rumors about Shiki preferring Japanese style were true."@
+`Pleased with himself, Tokiwa got his brush moving.@ We left the picture to him and worked on the lettering.
+\
+bg #000000,crossfade,1500
+`...Though I liked maid outfits too.
+\
+playstop
+!w2000

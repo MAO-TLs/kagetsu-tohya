@@ -1,0 +1,216 @@
+bg "bg/ima_31a",notrans,0
+!w3000
+waveloop se_25
+!w3000
+bg "bg/ima_31b",crossfade,1500
+br
+br
+br
+`Night fell.@
+`The day's stifling heat was scarcely a memory now. Dusk had passed, lonely somehow, and there was just enough warmth left in town to bring out a light sweat.@
+`A dry breeze cooled the sweat on my skin.@
+`After sundown, summer began to lose its colors. In the night you could hear autumn's quiet footsteps approaching.
+\
+wavestop
+bg #000000,crossfade,1500
+br
+`[line=5]Let's go to the festival tomorrow.@
+br
+`I'd asked Kohaku yesterday; she's always so busy.@
+`She'd said yes with a smile, and today she'd been working nonstop since morning.@
+`I helped with as much of the cleaning as I could, of course.@
+`Then evening came. The sun went down, and it was time for the festival.
+\
+play "*8"
+bg "bg/bg_48b",lcartain,800
+ld c,"tachi/koha_nt07",tshutter,800
+`"Sorry to keep you waiting!"@
+`Kohaku came up to me with a shy little smile.@
+`[line=6]@
+`Me, I'd taken one look at Kohaku in her yukata and forgotten to say anything.@
+ld c,"tachi/koha_nt06",crossfade,400
+`"Shiki?@ What's the matter? Why are your eyes so wide all of a sudden?"@
+`"N-no, nothing at all.@ It's just, you look... That yukata..."@
+`I couldn't tell her she looked so cute I'd forgotten to breathe.
+\
+`"Do I look odd?@ I wear kimono all the time. I didn't think a yukata would look that different on me."@
+`She was quite serious.@
+`"W-what could possibly look odd about it?@ You look wonderful, Kohaku.@ If you don't look right in that, then every kimono in Japan is wrong!"@
+`Oh.@ I'd gone and raised my fist to make the point.
+\
+ld c,"tachi/koha_nt07",crossfade,400
+`"Oh, Shiki, that's going a bit far.@ But I'm glad you think so."@
+`Kohaku smiled shyly.@
+`"Urgh[line=4]"@
+`Maybe it was the cherry-blossom pink of the yukata.@
+`Maybe it was that I usually saw her in such quiet colors. Tonight she looked so young even the way I usually said her name felt too formal.
+\
+ld c,"tachi/koha_nt06",crossfade,400
+`"Come along, Shiki.@ The festival's going to start without us."@
+`It was like getting a little push from behind.@
+`"Ah—right. I know."@
+`Kohaku was in even higher spirits than usual. She hurried me along, and out of the mansion we went.
+\
+bg #000000,crossfade,1500
+bg "bg/bg_103",bcartain,1500
+`[line=4]Festival music drifted down from the hill.@
+br
+`A long flight of steps.@
+`Clack, clack went Kohaku's wooden sandals.@
+`People all around us, headed for the shrine just as we were.@
+`And from above, not only the music but the din of the crowd and the smells from the food stalls.@
+`There was probably a little while yet before the fireworks.@
+`The festival had only just begun.
+\
+ld c,"tachi/koha_nt06",crossfade,400
+`"Is this your first time at this festival, Shiki?"@
+`"No, I've come every year since I moved in with the Arimas.@ I was usually on Miyako duty, though. Less a festival than a war, really."@
+`"Oh, I see.@ This is all new to me.@ I've been out to see a festival a couple of times, but tonight's the first time I've actually gone in.@ And I get to go with you, Shiki. I couldn't be happier."@
+`Kohaku's voice was bright with excitement.
+\
+`"Oh.@ Then I'd better show you around. First festival and all.@ We want this to be one you'll remember."@
+`"Yes. I'm counting on you, Shiki."@
+`Kohaku beamed at me.@
+`...Hm. No small responsibility, this.
+\
+bg #000000,tcartain,800
+!w1000
+bg "bg/bg_104",crossfade,800
+`The shrine grounds were overflowing with people.@
+`Forty stalls in a row all the way to the shrine, people streaming past without a gap.@
+`The place was so loud and lively we had to shout just to hear each other.
+\
+`"Kohaku, what should we do first?!"@
+`I called to her beside me.@
+ld c,"tachi/koha_nt06",crossfade,400
+`"That's up to you!@ Oh, but I do want to try that cotton candy stuff!"@
+`"Okay!@ Then follow me!"@
+cl c,crossfade,400
+`I set off, threading my way through the crowd.@
+`Kohaku came after me, wooden sandals clattering.
+\
+bg #000000,tcartain,800
+!w1000
+bg "bg/bg_104",bcartain,800
+`And so Kohaku and I began making the rounds of the stalls.@
+`Kohaku seemed happy just to look. She hardly bought a thing, just followed me from stall to stall.@
+`...Even that took some doing.@ The path was too narrow, or there were just too many people.@
+`We couldn't go more than a few steps without nearly losing each other.
+\
+`Even so, Kohaku was plainly enjoying herself.@
+`She'd been grinning the whole time, going "Wow!" and "Oh!" at everything like a kid. I'd never seen her so happy.
+\
+`"Hey!@ Shiki, can I ask you something?"@
+`She@ came right up close so I could hear.@
+`"Yes?@ What is it, Kohaku?"@
+ld c,"tachi/koha_nt07b",crossfade,400
+`"Well—um, Shiki? Can I hold your hand?"@
+`She was blushing as she asked. I'd wanted to ask her the very same thing.
+\
+`[line=7]@
+`I could feel my own cheeks burn.@
+`"Good idea.@ We won't get separated if we're holding hands."@
+`I tried to sound calm about it, and squeezed her hand back.
+\
+bg #000000,crossfade,1500
+playstop
+waveloop se_40
+bg "bg/bg_105",crossfade,800
+play "*8"
+`Then one firework after another went up into the night.@
+`Kohaku and I watched the sky from the hill behind the shrine, the whole town spread out below us.
+\
+ld c,"tachi/koha_nt07",crossfade,400
+`"Oh, wow! Did you see that one, Shiki?@ The way it all came raining down!@ It really looked like a willow!"@
+`"I saw, I saw.@ Looked like it was coming down right on top of us."@
+`"Yes!@ It was so beautiful it was almost scary!"@
+cl c,crossfade,400
+`But it wasn't just the fireworks that were beautiful.@
+`I watched the fireworks, and I watched Kohaku beside me, having the time of her life.
+\
+ld c,"tachi/koha_nt06",crossfade,400
+`"Shiki?@ What's wrong? You've been awfully quiet."@
+`She asked if I felt sick.@ No, I said, shaking my head.@
+`"Not that.@ I've just got one regret.@ If I'd known you'd have this much fun, I'd have taken you out to all sorts of places a lot sooner.@
+`Summer's nearly over. A fine time to be thinking of all this, I know."@
+`I hung my head as I said it.
+\
+`And that—@
+`"[line=3]Oh, honestly.@ Listen to yourself, Shiki. That's not like you at all."@
+`Kohaku swept it all aside with a smile.
+\
+`"Of course summer's going to end.@ But what does that matter?@ After summer there's fall, and after fall there's winter.@
+`...And if it's summer you really want, Shiki, well[line=3]"@
+bg #ffffff,crossfade,400
+bg "bg/bg_105",crossfade,400
+br
+`"Next summer will be here before you know it."@
+br
+`Just as she said it, an especially big firework went off with a crack.
+\
+`"Oh, look, Shiki!@ A star mine! A star mine!@ Don't miss it!"@
+`She caught my face between both palms and made me look up.@
+`And there—
+playstop
+bg "bg/bg_107",crossfade,400
+br
+`Sure enough, the sparks scattering across the sky were too beautiful to miss.
+\
+`"See? Beautiful, isn't it?@ We came all this way. It'd be rude not to look properly.@ They're gone in an instant as it is. Think how disappointed the poor fireworks would be if we didn't remember them."@
+`Kohaku smiled.@
+`She smiled, utterly unguarded. You could tell she was enjoying every fleeting moment of the festival.
+\
+`"[line=3]Yeah. You're right.@ If it's going to be gone that quickly, that's all the more reason to[line=3]"@
+`"Exactly.@ Enjoy it for all it's worth. It'd be a waste to come away with regrets."@
+`[line=4]Yes. She was absolutely right.@
+`What's the point of spending the time I have regretting what's behind me or worrying about what's ahead? It would be a waste not to enjoy what's here.
+\
+`Even when the fireworks die out, the festival ends, and summer turns to fall.@
+`As long as we go on like this, there'll be another time for us to meet.
+\
+`"[line=3]Oh, I'm done for."@
+`I said it absently, looking up at the flowers as they burst and fell away.@
+`"Hm?@ Done for? How do you mean?"@
+`I knew perfectly well.@
+`If I was done for, it was this hot summer that did it. That, and the woman beside me[line=3]
+br
+`"Yeah.@ I was just thinking how much I love you, Kohaku."@
+br
+`the one who always smiles, tells me off, and forgives me.
+\
+`[line=6]@
+`Kohaku drew in a breath and went quiet.@
+`She's not used to being given anything. Tell her how you feel, straight out, and she goes all red and doesn't know what to do.@
+`"[line=4]Hehe."@
+`One more reason I was done for, right there.
+\
+`"Hey, Kohaku.@ When summer ends..."@
+`Where should we go next? What should we do? I almost asked her, then stopped myself.@
+br
+`A crack, and a great flower opened in the night sky.@
+br
+`Summer was not over yet.@
+`We'd run through what was left of summer together, so we'd have nothing to regret.@
+wavestop
+play "*9"
+`The festival ends here.@
+`Thank you for everything so far, and for everything still to come. I said it without making a sound.
+\
+bg #000000,crossfade,800
+br
+br
+br
+br
+br
+br
+`[line=4]And that's where this story ends.
+\
+br
+br
+br
+`That doesn't mean the curtain's come down.@
+`There are still new moments ahead,
+`and we still have happier times to make together.@
+`Some things continue even after the festival is over.@
+`Come on, then.@ When we wake in the morning, a new day will be waiting, with its own encounters in store[line=4]
+\

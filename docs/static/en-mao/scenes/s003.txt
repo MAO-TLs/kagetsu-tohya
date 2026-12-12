@@ -1,0 +1,46 @@
+monocro off
+wavestop
+play "*13"
+bg #000000,lcartain,800
+bg "bg/bg_34a",lcartain,800
+`I got dressed and went to the sitting room. There was Akiha with her tea, as usual.@
+ld c,"tachi/aki_t01b",crossfade,400
+`Akiha looked up from the courtyard.@
+ld c,"tachi/aki_t04b",crossfade,400
+`"Good morning, Brother.@ I'm glad to see you're looking well this morning."@
+`That pleased little smile probably meant, "You're up early for once."
+\
+`"Mm. 'Ning."@
+`I tossed off the greeting and headed for the dining room.@
+ld c,"tachi/aki_t03b",crossfade,400
+`"[line=3]I take that back.@ You're just the same as ever, Brother.@ What sort of greeting was that?"@
+`Akiha gave me a look.@
+`...What a shame.@ She had failed to grasp the deep, deep affection contained in that single syllable.
+\
+`"It wasn't rude.@ Saying 'good morning' every day gets boring.@ So today I decided to shake things up and go for the native-speaker approach."@
+ld c,"tachi/aki_t18b",crossfade,400
+`"I see.@ To me it sounded like sheer laziness, but if that's what you say it was, then I suppose it must be so.@
+`Then I'll greet you the same way starting tomorrow. Would that suit you?"@
+`"Sure, that's exactly what I want[line=5]"@
+`I started to answer, then pictured Akiha greeting me cheerfully.
+\
+!w1000
+`"[line=8]"@
+`That couldn't be good for my mental health.@ Something that far out of character, first thing in the morning? With my anemia I might keel right over.@
+`".........On second thought, let's not.@ I see now that a proper greeting is a matter of good manners.@ I'll be more careful from now on."@
+ld c,"tachi/aki_t03b",crossfade,400
+`"As long as you understand.@ Brother, I know I've said this many times, but please don't make me waste my breath on such foolishness first thing in the morning."
+\
+cl a,crossfade,400
+`Akiha sipped her tea with perfect elegance.@
+`So much for getting up early. Mornings at the Tohno house never changed.@ Akiha and I were used to this by now.@
+`So this, too, was the same old morning as ever.
+\
+bg #000000,crossfade,1500
+playstop
+bg "bg/bg_33a",crossfade,1500
+`Once I was ready, I went out to the foyer.@
+`It had only just turned seven.@ With more time to spare than usual, I could even stop somewhere along the way.@
+`Now then[line=5]
+br
+!w1000

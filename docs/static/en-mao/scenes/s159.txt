@@ -1,0 +1,215 @@
+monocro off
+wavestop
+bg "bg/bg_15a",notrans,0
+play "*14"
+`"All right, I'll sleep.@ I'll sleep with you!"@
+`I announced it like I owed somebody invisible an explanation.@
+`...Arcueid and I were well past the point where I'd get nervous about sharing a bed with her.@ There was no reason to hesitate. And if one thing led to another, well, I wasn't going to complain.
+\
+`"Then move over a little.@ If you take up the middle like that, there won't be any room for me—"@
+`As I lay down, I nudged Arcueid's body aside.@
+br
+`—And then.@
+br
+bg "event/yume_e10",crossfade,1500
+`"...Wow. She's already asleep."@
+`She must've been tired. There she was, fast asleep, breathing softly and looking completely happy.
+\
+`"...Hey, Arcueid.@ Are you asleep?"@
+`I whispered beside her ear, but she showed no sign of waking.@
+`"...Oh.@ She really did just want me to sleep next to her."@
+`All at once I felt embarrassed about what I'd been hoping for a minute ago.@
+`"...Still. She thinks she'll have a bad dream, so she wants me here. Hm."@
+`It wasn't like Arcueid, but it was undeniably sweet.
+\
+`...Not quite the morning I'd planned, but if this was what she wanted, there were worse ways to spend it.@
+`I couldn't sing her a lullaby. But if being there was all it took to make her feel safe, that was enough.
+\
+`"[line=8]"@
+`Watching Arcueid sleep in peace, I settled back against the bed.@
+playstop
+bg #ffffff,crossfade,1500
+`...The morning light filtering through the curtains felt wonderful.@
+`I closed my eyes too, just to keep her company. And then,@
+`even after all the sleep he'd already had, Shiki Tohno slipped straight into a dream.
+\
+bg #000000,crossfade,1500
+!w2000
+waveloop se_11
+bg "bg/cmo_07",crossfade,1500
+`[line=5]I was running.@
+br
+`I didn't know why.@
+`I just ran as hard as I could.@
+`Knife in one hand, I ran through a castle I'd never seen before. Big as a maze, and just as easy to get lost in.
+\
+`"Hah, hah, hah, hah[line=9]!"@
+`My breath came ragged.@
+`My heart was telling me I'd gone as far as I could.@
+`Still, I ran.@
+`Because if I stopped, whatever had been following me would catch up.
+\
+`"Hah, hah, hah[line=5]huh?"@
+`Catch up?@
+`So somebody was chasing me?@
+`But I had no idea why anyone would.@
+`I couldn't remember doing anything unforgivably wrong.@
+`I had a knife in my hand. I was running. That was all. I had no idea why.
+\
+`"A knife[line=4]?"@
+`...Yes. Now that I thought about it, I was holding a knife.@
+`Hadn't I done something unforgivably wrong once, with a knife?@
+`Like following a woman I didn't know and killing her so thoroughly there was nothing left of her in one piece.
+\
+`"[line=2]Hah—hah, hah, hah[line=4]"@
+`My breath came ragged.@
+`My heart screamed that it could run no farther.@
+`...Right. I remembered something like this, too.@
+`I hadn't had a knife then, or been in any castle like something out of a story. But I'd run. And run.@
+`Why had I been running that time?@
+`I had thought I would be killed if I failed to escape.@
+`I'd known I would. I'd killed somebody, and now somebody would kill me.
+\
+`But who it was that would kill me,!w1000I couldn't quite remember.
+\
+bg #000000,lcartain,800
+!w1000
+wavestop
+bg "bg/bg_65",lcartain,800
+`"Hah[line=5]hah."@
+`I emerged into a vast chamber.@
+`Maybe I'd run so far I'd reached the heart of it. The air was darker here.
+\
+`—There was something wrong with this castle.@
+br
+`It was only a building, but I could feel what it felt, as if it were alive.@
+`They say a great building holds the dream of whoever built it. Was that what this was?@
+`When I first entered, it had seemed merely quiet.@
+`The farther in I went, the more I could feel it.@
+`Profound despair, perhaps.@
+`I could almost see it painted on the walls, thicker the farther I went. Whatever it was, it wanted no visitors.
+\
+`And then there was this cathedral.@
+`Even my own footsteps sounded like screams here. I might have been in the ruins of a castle.@
+`"Hah—hah—huh?"@
+`When I stopped to catch my breath, I noticed what appeared to be a window.@
+`It must have been high up. From the window, it looked like you could see all the way down to the ground.@
+`"[line=5]But..."@
+`If I had the layout right, that side looked into the very heart of the castle.@
+`In other words—@
+`"...It's a peephole. You could watch the throne through there."
+\
+`Now I wanted to see.@ I forgot all about being chased.@
+`The throne was the sanctuary of the castle's master.@
+`Why put in a window to spy on that?@
+`None of this castle made sense, and I was sure that window was the key to all of it.
+\
+`"[line=8]"@
+`My footsteps rang out as I approached.@
+`I leaned against the railing and peered down at the throne far below.@
+bg #000000,crossfade,1500
+wave se_29
+bg "event/yume_e12",crossfade,1500,top
+`What I saw was—
+\
+`"Do not look upon it, human."@
+`"[line=4]!"@
+bg #000000,tcartain,400
+bg "bg/bg_65",tcartain,400
+`I whirled toward the voice behind me, knife raised—
+play "*5"
+ld c,"tachi/hime_t03",crossfade,400
+`"[line=4]A-Arcueid...!?"@
+`I hurriedly lowered the knife.@
+`For some reason she had long hair and a gown. Hm, she seemed to say, and her mouth softened in something like approval.@
+ld c,"tachi/hime_t01",crossfade,800
+`"Indeed. I am Brunestud. ...Hm.@ I took you for no one of consequence. So you are a human with ties to that one."@
+`Arcueid regarded me with quiet, composed eyes.
+\
+`"[line=4]You..."@
+`Even I got it then.@
+`The Arcueid before me was not the Arcueid I knew.@
+br
+`The Arcueid Shiki Tohno knew was the woman from moments ago—
+br
+`"Who are you?"@
+`"I believe I said Brunestud.@ Though I suppose you might call me her nightmare.@ She fears neither the past nor the future. Hence she exists twice over."
+\
+`"[line=4]What?"@
+`Arcueid—who wasn't Arcueid, but still felt like Arcueid, so Arcueid would have to do—had said something I couldn't begin to understand.@
+`"A nightmare? You mean all of this[line=4]?"@
+ld c,"tachi/hime_t02",crossfade,800
+`"In terms you might understand, yes.@ But I could not take shape in that way.@ It is your kind that can be swallowed by nightmares.@ I need no dream demon's power to be here.@ You are not seeing her nightmare. You have simply come between us."@
+`Her voice was flat, but her eyes shifted. She looked almost troubled.
+\
+`"...I don't really understand.@ But you're saying you're not the Arcueid I know, right?"@
+ld c,"tachi/hime_t01",crossfade,800
+`"Yes.@ If I have a name, it would be Crimson Moon.@ She has yet to set herself free. I suppose that is why I remain here, like this."@
+cl a,crossfade,800
+`Arcueid turned. Her gown swept after her as she walked away.@
+`Click, click. Her footsteps rang through the cathedral.
+\
+`"W-Wait! What am I supposed to do now!?"@
+`Arcueid stopped dead.@
+ld c,"tachi/hime_t03",crossfade,800
+`"Is it not obvious?@ This is her world. Your nightmare has no place here.@ And if it is not your nightmare, there is only one way for you to wake."@
+`"That's what I'm asking! I don't know what that one way is!"@
+`She didn't turn around. Her shoulders went up, then down.
+\
+`...The long-haired Arcueid sighed. Then—
+playstop
+br
+`"[line=4]Die."@
+ld c,"tachi/hime_t03b",crossfade,800
+br
+`Those golden eyes fixed on Shiki Tohno.
+\
+bg "bg/ima_13",notrans,0
+!w1000
+`A mesh of light shot across the room.@
+`Shiki Tohno came apart like an egg in an egg slicer.@
+`Eighteen pieces in all.@
+`...That one extra piece did seem just a little like Arcueid's idea of a joke.
+\
+bg #ffffff,crossfade,1500
+!w2000
+`"Aaaaaaaaaaaaaaaaaaah!"@
+`I shot upright in bed.@
+bg "event/yume_e10",crossfade,1500
+play "*4"
+`"Haaah, haaah, haaah... ah."@
+`I checked that my arms and legs were still attached. Only then did my brain start working again.@
+`"...God, that was horrible."@
+`The thrill hadn't quite worn off, as they say. Was this what they meant?@
+`I wiped the clammy sweat from my brow and looked toward Arcueid.
+\
+`"[line=10]"@
+`"...You.@ Sleeping like nothing in the world could be wrong."@
+`She looked so peaceful it made the dream seem silly.@
+br
+`—Inside that dream.@
+`There were things in it I really ought to think about. But Arcueid looked so happy that none of them mattered just then.
+\
+`"..................Tch."@
+`I couldn't very well wake her up to ask her about it.@
+`Arcueid was sleeping.@
+`Sleeping happily beside me. Not anyone else. Me.@
+`What more could I possibly need right now?
+\
+`"[line=3]Right.@ The dark stuff can wait till it comes around again."@
+`With another soft whump, I let myself fall back onto the bed.@
+bg #000000,crossfade,1500
+`...If I closed my eyes, would I meet that other Arcueid again?@
+`If I got that lucky, I'd try to get a smile out of that high-and-mighty princess next time. Not the sort of idea you'd have if you valued your life.
+\
+playstop
+br
+br
+br
+br
+`And so I slept.@
+`When I woke, the same morning as always would have returned.@
+`But in the space between—@
+`as if I could spend a little time in a future that was never possible, I dream once more of her and of her dream[line=4]
+\
+!w2000

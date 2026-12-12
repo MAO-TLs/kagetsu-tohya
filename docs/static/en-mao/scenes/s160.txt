@@ -1,0 +1,6 @@
+wavestop
+bg "bg/bg_48a",notrans,0
+`I'd find a cafe, sit down, and figure out what to do next.
+\
+bg #000000,lcartain,1500
+!w1000

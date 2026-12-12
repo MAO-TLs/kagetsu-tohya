@@ -1,0 +1,67 @@
+monocro off
+wavestop
+bg "bg/bg_06a",notrans,0
+play "*14"
+`The classroom was still bustling.@
+`School was over, but a few of my classmates had stayed to work.@
+`It was the girls on props.@ The festival was almost here; they must've been scrambling to get ready.
+\
+`"Tohno! If you're free, come help us!"@
+`They were making backdrops for the photo booth. ...@Normally you'd use plain white, but they seemed to be doing a tropical one and a Guiana Highlands one for the funkier customers.@
+`...What exactly was our class doing that required any of this?@
+`"Sure, I'll help."@
+`I said it without much enthusiasm, but I picked up a can of paint and joined them.
+\
+bg #000000,tshutter,1500
+!w1000
+bg "bg/bg_06a",tshutter,1500
+`"We did it! We actually met our quota!"@
+`Applause broke out around the room.@
+`"All right, everyone, excellent work!@ Group B's work on the costume-rental shop is officially complete.@ Now all you have to do is pray we beat Groups A and C in the vote!"@
+`"Okaaay!" they all sang out in unison.@ ...One boy in the chorus.@ Shiki Tohno, naturally.
+\
+`"Thanks, Tohno.@ We're heading out now. What about you?@ Want to come to karaoke?"@
+`"Hmm... I think I'll clean up.@ I didn't do much, and I can at least put the tools away by myself."@
+`Everybody said they'd help. I talked them out of it and sent them on their way.
+\
+bg #000000,tshutter,1500
+!w1000
+bg "bg/bg_06a",bshutter,1500
+`Once I had returned the backdrop supplies to the art club—
+`"[line=8]Oh."@
+`It hit me all at once.@
+`"What am I doing? If I don't score at least eighty in every subject on the next test, I'll spend winter break in remedial classes!"@
+`Oh, crap. What was I doing messing around with festival stuff?@
+`"This is bad. I haven't studied at all!"@
+`Bad did not begin to describe it.@
+`I still hadn't made up what I'd missed when I was out sick all that time in the summer. An eighty average? In my dreams.
+\
+`"Ugh. If only I knew someone who was good at teaching..."@
+`Fat chance.@ There wasn't a soul Shiki Tohno knew who could pass for a tutor.@
+`"Oh, but there is."@
+`"Really?@ I can't think of anyone."@
+`"She's right here:@ a smart girl in the year above you, with every afternoon entirely free."@
+`Hmm?@ Did I know someone like that?@
+`"Nope, sorry. Can't think of anyone.@ Come to think of it, who are you? You've been talking to me this whole time."@
+`I turned around.
+\
+ld c,"tachi/tiel_t01",crossfade,400
+`"Hello,@ Tohno."@
+`"[line=10]"@
+`Huh.@ Was I having some kind of bizarre dream?
+\
+`"Are you... one of the teachers at our school?"@
+`"Yes.@ I'm new. Today's my first day.@ I look forward to working with you."@
+`The mysterious teacher bowed politely.@
+ld c,"tachi/tiel_t02",crossfade,400
+`"Then I'll say goodbye for now.@ As for those private lessons, I'll be waiting whenever you're ready, Tohno."
+\
+cl a,lshutter,400
+`She walked away.@
+`I watched her go in a daze, then pinched my own cheek.@
+`"[line=3]Hm."@
+`It didn't hurt much.
+\
+bg #000000,crossfade,1500
+playstop
+!w1000

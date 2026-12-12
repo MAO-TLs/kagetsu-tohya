@@ -1,0 +1,24 @@
+monocro off
+wavestop
+bg "bg/bg_01a",notrans,0
+play "*14"
+`I hadn't been by that morning. I might as well drop in on my way home.@
+`"It's already evening. She should be waking up around now."@
+`Right. I'd hurry over to Arcueid's place.
+\
+bg #000000,lcartain,1500
+!w1000
+bg "bg/bg_13a",lcartain,1500
+`I rang the bell. Nobody opened the door.@
+`"...Huh? Is she still asleep?"@
+bg #000000,tcartain,800
+bg "bg/bg_14a",bcartain,800
+`I used my spare key and went inside.@
+`"Hey, are you awake?"@
+`I called into the back room. ...@Nothing.@ It didn't even feel like anybody was asleep in there. So that meant[line=4]
+\
+`"She's obviously not home... right?"@
+`I was alone in the apartment.@
+`I wasn't about to sit here doing nothing until she got back. So[line=4]
+\
+playstop

@@ -1,0 +1,47 @@
+monocro off
+wavestop
+bg "bg/bg_40a",notrans,0
+play "*14"
+`All right. I'd help Kohaku.@
+`She'd said she was going to the first-floor guest room once she finished clearing away lunch.
+\
+bg #000000,lcartain,800
+!w1000
+bg "bg/bg_69",lcartain,800
+`"Kohaku, I'm coming in."@
+`I called out as I entered.@
+`"....................."@
+`Kohaku seemed lost in thought in a corner of the room.@
+`"Kohaku, what are you doing?"@
+`I came up behind her and spoke.
+\
+ld c,"tachi/koha_t10",notrans,0
+`"!?"@
+`Kohaku jerked upright and turned around.@
+ld c,"tachi/koha_t14",crossfade,400
+`"[line=3]Oh, Shiki.@ You startled me, coming out of nowhere like that."@
+`She put a hand to her chest and took a long breath.@ ...I'd really startled her, hadn't I?@
+`"Sorry for sneaking up on you.@ I thought I might lend a hand, but so far all I've done is get in the way."
+\
+ld c,"tachi/koha_t12",crossfade,400
+`"You haven't gotten in my way at all.@ I just wasn't paying attention. Don't worry about it."@
+`Looking a little embarrassed, she turned her eyes back to what she'd been studying.@
+`In the corner of the room—@
+`a safe with the look of something that had a story behind it.@
+`"So that's what you were looking at.@ ...I've never seen it before. What's inside?"@
+ld c,"tachi/koha_t17",crossfade,400
+`"I don't know either.@ It was Lord Makihisa's. Nobody's opened it since he died. It really is a safe that won't open."
+\
+`"Huh. A safe that won't open.@ But there should be a key, right?@ Wouldn't Akiha know what's inside?"@
+ld c,"tachi/koha_t12",crossfade,400
+`"No. Lady Akiha does not know either.@
+`See those two keyholes?@ Both keys went missing eight years ago. It hasn't been opened since."@
+`"[line=8]"@
+`A safe that had gone unopened for eight years...
+\
+playstop
+cl a,crossfade,400
+`"Hm...?@ Two keys. Wait, I'm sure[line=4]"@
+`Something about that caught at the back of my mind.@
+`Come to think of it, hadn't I seen one of those keys somewhere...?
+\

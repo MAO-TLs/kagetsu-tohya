@@ -1,0 +1,51 @@
+monocro off
+wavestop
+bg "bg/bg_06a",notrans,0
+play "*14"
+`...Maybe the costume rental.@
+`We put the most work into that one, and nobody else in the whole school has thought to run a costume rental.@
+`...There was one snag we didn't see coming. Or maybe it's more that things didn't quite go the way the girls had in mind—
+\
+`"Wait.@ Don't tell me you want the costume rental too, Tohno!?"@
+`"No, no, no!@ No costume rental!"@
+`"Yeah! Crush the perverted boys!"@
+`"..................Hm."@
+`Uh-oh. No way can I say I'm voting for costume rental now.@
+`So I put it in writing and drop the ballot in the box.
+\
+`"And the last vote goes to costume rental.@ That settles it. Class 2-C will be running a costume rental."@
+`Mr. Kunifuji promptly reads out the result.@
+`"WHAT!?@ Tohno, you're the worst!"@
+`Whoa. Almost all the girls boo me at once! ...@I knew what I was getting into, but still.
+\
+ld c,"tachi/ari_t01",crossfade,400
+`"Heh.@ Now we know what you're really like, you enemy of womankind."@
+`"...Tch. The dead have risen."@
+ld c,"tachi/ari_t02",crossfade,400
+`"Of course I've risen!@ There's Tohno, too cool to care about girls. Or so he wants us to think. And now we see what he's really like.@ Yes, very nice.@ Very nice indeed. This'll work out just fine for me!"@
+`Ah ha ha. Arihiko's having a wonderful time.@
+cl a,crossfade,400
+`Meanwhile the boys in my class line up to shake my hand,@ all but calling me comrade.
+\
+`"All right. Girls, please change into your assigned uniforms.@ We expect a crowd, so make absolutely sure you know when your staff rotation begins.@
+`And boys, if through some unfortunate accident you happen to see the girls changing, we're shutting down.@ I trust nobody will have an accident that gets our booth closed. Clear?"@
+`Mr. Kunifuji fires off his instructions with crisp efficiency.@
+`They can't exactly say no to the teacher.@ The girls start getting ready, booing as they go.
+\
+`"...Wow. First time I've ever seen Kunifuji this excited."@
+`"Right?@ The guys all hated the idea at first.@ Then somehow the rules said girls only on staff, maid outfits or hakama. Suddenly it was the girls who hated it."@
+`"Look at the costumes we collected, too. The boys' stuff is all over the map, but the girls only get those, right?@ Old-fashioned dresses, and then the only other thing is..."@
+`Right.@ The only other dresses are qipao.
+\
+`"Remember him going on about how every guy who has a girlfriend is bound to bring her here?@ If we do costume rental, Kunifuji says he's staying right here. To supervise, of course."@
+`"Our teacher's not hard to figure out, is he?"@
+`"Oh, I knew what kind of guy he was the moment I saw how much the name Kunifuji resembles Takifuji."@
+`"........................"@
+`S-so that's what happened.@ I'd heard the girls wanted to round up cute clothes and have a photo shoot, and that the plan had gone a little off course.@ I had no idea how far off.
+\
+`"Ugh, I'm so mad!@ Just you wait, Tohno—we'll string you up later...!"@
+`...Yikes.@ On that chilling note, the girls troop off to the changing room to put on their anachronistic uniforms.
+\
+bg #000000,crossfade,1500
+playstop
+!w1000

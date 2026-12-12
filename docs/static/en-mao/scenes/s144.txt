@@ -1,0 +1,203 @@
+bg #000000,notrans,0
+monocro off
+wavestop
+playstop
+!w2500
+play "*15"
+bg "bg/bg_28b",crossfade,1500
+`[line=4]She was running.@
+`Out of breath, clothes torn open, glasses slipping down her nose. She didn't stop to fix a thing. She just ran.
+\
+`"I can't take this anymore[line=4]Why is this happening...?"@
+`She could hear the beast breathing behind her. Her courage gave out, and the words came anyway, useless as they were.@
+`Of course, saying it wasn't going to save her.@
+`It only made her feel more cornered.@
+`Her heart was pounding, she could barely breathe, and even getting those words out slowed her down.
+\
+`"Hah, hah, hah, hah[line=9]!"@
+`She ran, fighting for breath.@
+`She'd thought if she got somewhere with people around, somewhere like this park, she'd be safe.@
+`But there was no one left anywhere.@
+`She'd gone out shopping late on a whim. She'd underestimated what a string of killings did to a town after dark.@
+`No, more to the point, she hadn't had nearly enough imagination to picture who, or what, had been doing the killing.
+\
+`"Hah[line=4]Ah, ah............!"@
+`She ran through the park.@
+`It had to be two kilometers from the factories on the edge of town to here.@
+`She'd run all the way, and she was almost out of strength.
+\
+`"Why[line=3]Why should this happen to me[line=3]!?"@
+`Her vision blurred with frustration.@
+`She hadn't taken the murderer lightly.@ She knew full well it was dangerous to go out so late. She'd even made preparations in case anything happened.@
+`In fact, if the killer showed his face, she'd planned to turn the tables and catch him herself.
+\
+`[line=4]Because—@
+`This wholly unremarkable girl, who quite clearly had nothing to do with the main story, happened to be the sole inheritor of a secret art of brainwashing karate: the Dark Hisui Fist!
+\
+`"Oh, come on! How did this happen...?"@
+`She could hardly get the words out. Something was coming up fast behind her.@
+`She'd gotten two things wrong.@
+`The first was[line=4]
+br
+`"Damn it! Nobody told me the killer wasn't human...!"@
+br
+`Yes. The murderer was not human.@
+`A black beast like a feral dog, racing along the ground on four legs.@
+`So that was what had been prowling the streets at night, hunting people down.
+\
+`But that was not the problem.@
+`A feral dog or two? To her, that was as much trouble as a parrot that hadn't learned to talk yet.@
+`It was the second thing she'd gotten wrong that kept her running.@
+`And that was—@
+`"You[line=3]haven't you had enough already!?"@
+`Still running, she looked back.@
+`And there—
+ld c,"tachi/kemo_t05",notrans,0
+`"Grrrrr. I'm going to eeeat you!"@
+`—was an oddly cheerful wild deer.
+\
+cl a,crossfade,400
+`"Eeeeeek!@ The deer—the deer can talk...!"@
+`And that was the second thing she'd gotten wrong. She was done for.@
+`She'd never had the imagination to think, Well, maybe there's a deer out there that can talk and goes around attacking people at night. It happens.
+\
+`"A deer! Of all things, a deer! And it looks like the Forest Spirit!"@
+`She might have been confused. In any case, she wasn't making a very convincing point.@
+`Then again, one could hardly blame her.@
+`The old trauma came rushing back.@
+`When she was little, she'd snuck into the deer park at Kashima Shrine for a lark. Twenty-two deer had used her as a soccer ball. You don't just get over that.
+\
+ld c,"tachi/kemo_t05",crossfade,400
+`"Now, now, wait, miss!@ Look, you dropped your handkerchief."@
+`Clackety-clack, clackety-clack. The deer was gaining on her.@
+`Its antlers were already giving her little jabs in the back.@
+`"Aaaaah, knock it off!@ That's a story about some bear!@ Ow, owowowowow! That hurts, you pervert deer!@ Where do you think you're poking me!?"@
+`"Mwahahaha!@ Of course I'm a beast. I'm a deer, after all!"@
+cl a,crossfade,400
+`A deft little flick this way, a deft little flick that way. The deer was good with those antlers.@
+`It wove them in a figure eight, tearing one piece of clothing after another.
+\
+`"D-Dempsey!?"@
+ld c,"tachi/kemo_t05",crossfade,400
+`"No!@ I am Eto, the talking deer!@ My name is not Jack!"@
+`Enraged, the wild deer wheeled into a U-turn.@
+`"This ends now!@ Behold: three-dimensional ninja action!"@
+bg #ffffff,crossfade,%smooth
+wait 100
+bg "bg/ima_24b",crossfade,%smooth
+wait 100
+bg #000000,crossfade,%smooth
+wait 100
+bg "bg/ima_24c",crossfade,%smooth
+wait 100
+bg #000000,crossfade,%smooth
+`Bellowing the name of that dubious move, the deer kicked her in the back with both hind legs.@
+wave se_10
+`"Tenchu!?"@
+bg #000000,crossfade,400
+`She went flying with a scream.@
+`None of this made any sense anymore.
+\
+bg "bg/ima_18",lcartain,400
+`"Ah[line=6]"@
+`Even as she struck the ground, the girl somehow managed to raise her head.@
+`The deer towered over her, eyes gleaming.@
+`"All this trouble from some dime-a-dozen extra.@ I'd best get this over with before anyone meddles, forsooth."@
+`Once more, the wild deer whipped its antlers through a figure eight.@
+`Oh, it was eager. You could see that much.
+\
+`"No[line=4]"@
+`"Heh heh! Cry, scream, or call for Sasuke—no one's coming to save you!"@
+`The wild deer's antlers took aim at the girl's throat.@
+`And then—
+`"[line=4]That is enough!"@
+`A clear, commanding voice rang out. Even the cold moonlight seemed to tremble.@
+`"[line=4]What!? Who are you...?"@
+bg #ffffff,crossfade,400
+playstop
+bg "event/cel_e04",crossfade,1500
+`The wild deer looked back in fear.@
+`On top of a streetlight,@ holy black robes billowed against the moon.
+\
+playstop
+`"You're the one who says, 'In the name of the Moon, I'll punish you!'"@
+`"Wrong curry!@ Completely wrong curry!"
+\
+wave se_23
+quakey 4,375
+bg #000000,tshutter,1500
+bg "bg/bg_34b",tshutter,1500
+play "*12"
+`"!?"@
+`Startled, I looked up.@
+ld c,"tachi/aki_t03b",crossfade,400
+`Akiha was looking down at me. She had a complaint, if ever a face had one.
+\
+`"...Akiha.@ Isn't it kind of rude to swat somebody with a paper fan when they're enjoying a manga?"@
+`"Not when they don't answer no matter how many times I call. ...@You've been giggling to yourself this whole time, and it's creepy.@ Is it really so good you can't see or hear a thing around you?"@
+`"Huh?@ No, I'd say it's about average.@ Why, do you want to read it?"@
+`"Want to?"@ I held it out to her.@
+`Akiha looked at it like it was dirty, and gave a sigh she meant for me to hear.
+\
+ld c,"tachi/aki_t06b",crossfade,400
+`"No, thank you.@ I have no interest in such things."@
+`"Really?@ That's too bad. Akira went out of her way to lend it to me."@
+`"[line=8]"@
+`There.@ A little twitch.@
+ld c,"tachi/aki_t11b",crossfade,400
+`"Brother.@ What did you just say?"@
+`"What did I say? Just that it's a shame when Akira lent it to me."@
+`"[line=3]Yes, Brother.@ I'm asking when you and Seo got so close that she's lending you things."
+\
+`Rrrrumble.@
+`".........?"@
+`There was a sound like the floor trying to shake itself apart. Something wrong with the boiler downstairs, surely.
+\
+`"Brother.@ You still have not answered my question. Are you invoking your right to remain silent?"@
+`Akiha's voice carried a peculiar force.@
+`"No, nothing like that.@ Though when you put it that way, it sounds like I've done something wrong."@
+`I laughed.@
+`But Akiha merely replied, "Indeed," with perfect composure.
+\
+`"I see.@ So you saw Seo today, Brother."@
+`"Yeah, we ran into each other in town.@ We talked at Ahnenerbe and went our separate ways.@ Sounds like Akira's been coming around a lot lately.@ I asked if she wanted to stop by, but she said she had to go home today.@ She says hello, by the way."@
+`"[line=5]Is that so?@ I've never once run into her here. Well, well.@ So Seo's been coming around a lot lately."
+\
+`Rrrrrrrumble. Once again, the earth shook.@
+`That was bad.@ At this rate the boiler might start breathing fire.
+\
+`"And?@ When will you next be meeting Seo, Brother?"@
+`"Uh, the school festival, I guess. I promised to show her around.@ I was surprised she knew what day it was."@
+`"[line=8]"@
+cl a,crossfade,400
+`"You told her, right?@ Pretty thoughtful of you, inviting one of the younger girls to our festival.@ Akira says she's looking forward to it."@
+`"[line=3]Oh yes.@ I'm beginning to look forward to it myself. Very much."@
+`Akiha's voice was quiet, yet filled with menace.
+\
+`Rrrrrrrrrrrrrumble.@
+`Again, the earth seemed to shake.@
+`It was starting to feel like an actual earthquake. Was the boiler room going to hold up?
+\
+`"Still, it must be hard on Akira.@ It takes almost two hours by train to get here from Asagami Girls' Academy. Wouldn't it be easier if you simply sent a car to pick her up[line=4]"@
+`I stopped just as I was about to say Akiha's name.@
+playstop
+ld c,"tachi/aki_t28",crossfade,400
+`"Yes?@ What is it, Brother?"@
+`[line=4]Why have you inverted...!?@
+`"A-Akiha! Your hair—your hair...!"@
+`"My hair?@ Oh, this. Please pay it no mind.@ It is not reacting to you, Brother."@
+`Akiha smiled.
+\
+`"Okay, that makes me feel better...wait, no it doesn't!@ Why have you got that rrrrrrrrrrrrumble following you around!?"@
+`"Oh, Brother, you must be hearing things.@ [line=3]Now, if you'll excuse me.@ I've got some plans to make for the school festival."@
+cl a,lshutter,400
+`Akiha disappeared into the lobby, about one evil laugh short of a villainess.
+\
+`"....................."@
+`Could it be Akiha didn't like Akira?@ If that was it, I'd gone and made things worse between them for nothing.@
+`"...Sorry, Akira.@ I'll make it up to you at the festival. I'll keep Akiha off your back."@
+`That was what I muttered to Akira, who wasn't there.@
+`...I talked a good game.@ In practice the best I could do was probably grab Akira and run for it.
+\
+bg #000000,crossfade,1500
+!w2000

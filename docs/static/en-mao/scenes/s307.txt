@@ -1,0 +1,222 @@
+monocro off
+wavestop
+bg #ffffff,crossfade,1500
+bg "bg/bg_61",crossfade,1500
+play "*14"
+`Light filled the courtyard. It looked as if everything might melt into white.@
+`A gentle, radiant morning.@
+`"Mmmmmmm!"@
+`I stretch till I can't stretch any farther and take a deep breath of fresh air.@
+`There's not a shadow anywhere in this world now.@
+`Peaceful days. No nightmares. No trace of death.@
+`Perfect. Like a dream somebody had, a stretch of happiness that never ends.
+\
+`"[line=8]And yet."@
+`Could I really keep dreaming a dream this peaceful?@
+`Because this is everyday life.@
+`Dreams usually give you more of what you want. If I were the one dreaming, I expect one ridiculous thing after another would happen.@
+`...No matter how peaceful it is, if it's just like every other day, it's not the sort of dream I'd hold dear.
+\
+playstop
+`"[line=8]Hey."@
+`I sense someone behind me and turn around.@
+br
+`[line=3]In the morning sun, white enough to vanish in.@
+`The girl in the black coat stands there, quiet and still as anything.
+\
+play "*10"
+ld c,"tachi/ren_t01",crossfade,1500
+`"........................................"@
+`"Good morning.@ I thought I'd find you here."@
+`"........................................"@
+`She doesn't answer. She just looks at me from far away.@
+`...She still looks drained.@
+`Death made flesh is gone, but she looks as if she's telling me a stopgap like that was never going to save her.
+\
+cl a,crossfade,800
+`"Okay. Let's not beat around the bush.@ I'll do the talking for now, if that's all right?"@
+`"........................................"@
+`The girl nods, looking faintly uneasy.
+\
+`"Thanks.@ I'll come right out with it. We're in a dream, aren't we?@ Living the same day over, thinking I'd forgotten yesterday[line=3]it's all pretty simple, really. This is a miniature garden with everything that could happen here already inside it.@
+`You don't even need a thing called 'a day.'@ Everything here could happen. Maybe I've experienced it already. Maybe I haven't yet.@
+`Still, you made a morning and a night. I guess you wanted it to be as much like real life as you could make it."
+\
+ld c,"tachi/ren_t11",crossfade,400
+`"........................................"@
+`"No, listen, I'm not mad.@ I'm grateful.@ I had a really good time here.@ I bet the others did, too.@ They probably wake up smiling every time, thinking, that was another good dream...@ If that's the measure of it, you must be a pretty good dream demon."@
+ld c,"tachi/ren_t09",crossfade,400
+`"Not that I have no complaints.@ Everybody else gets pulled in for a little while, in their ordinary dreams. But the whole thing was from my point of view.@ I was so confused I thought I'd been shut in here. You could've told me a little about it, couldn't you?"
+\
+`I give her a look. I mean it.@
+ld c,"tachi/ren_t10",crossfade,400
+`"........................................!"@
+`Oh. She's flustered. She's flustered all right.@
+`Good, good. I don't want her making a habit of this. Some things you do have to tell people off for.
+\
+`"As long as you know you shouldn't have done it, we're fine.@ ...And I do sort of understand why you kept it a secret."@
+ld c,"tachi/ren_t05",crossfade,800
+`"........................................"@
+`"I know.@ Everything here is seen through my eyes, and I just keep on dreaming. That's because Shiki Tohno got hurt out there, isn't it?@
+`...Uh, I think this is how it went.@
+`I had some kind of accident. They took me to the hospital, but I wouldn't wake up.@ Maybe it had something to do with my old injury, I don't know.@ So Arcueid got worried and put you to work keeping my mind from dying. How am I doing?"
+\
+`"........................................"@
+`Hmm. That's a complicated silence.@
+`Right or wrong? I'm getting a little less sure.
+\
+`"...But let me get back to the point.@
+`So Shiki Tohno goes right on sleeping, taking it easy in the dream while they patch him up out there.@
+`I'm just guessing here,@ but haven't I been better for a while already?@ Which means I won't be dreaming this for much longer."@
+`"........................................"@
+`So you noticed, her eyes tell me.@
+`"Yeah.@ Even I noticed eventually."@
+`[line=3]And one more thing.@
+`You've been running all this time to keep the dream going. And soon you'll disappear, too, just like a dream.
+\
+cl a,crossfade,800
+`"........................................"@
+`She lowers her head slightly.@
+`...A long silence.@
+`I'm ready to wait with her as long as she needs, when she lifts her eyes and looks right at me.
+\
+playstop
+ld c,"tachi/ren_t01",crossfade,400
+br
+br
+br
+br
+br
+br
+`[center]"Wake up now."!w500
+\
+`That's what she says, with no feeling showing in her eyes.@
+br
+`...All alone.@ The same eyes she had when she watched that far-off scene. That's how she says goodbye, without a sound.
+\
+`"[line=16]"@
+`The moment I hear that, I'm sure.@
+`...She has not realized it.@
+`I can't wake up on my own.@
+`This was never a dream Shiki Tohno was having.@
+`Everybody here is an actor. That's what the nightmare said.@
+`I was the only one seeing it all firsthand. That's probably for the reason I just gave.@
+`But somebody put great care into making these ordinary days, like something they'd always wanted and couldn't have. It wasn't me.
+\
+`"...Oh.@ You didn't even notice that much, did you..."@
+br
+`Have you really been alone all this time?@
+br
+cl a,crossfade,400
+`I walk toward her.@
+`She does not run. She looks up at me.@
+`I put a hand on her shoulder.
+\
+`"[line=3]No.@ This isn't my dream."@
+`"........................................?"@
+`She tilts her head, puzzled.@
+`...Yes.@
+`Of course this world is dying. It makes sense now.@
+`Shiki Tohno's life was never in danger. If this were his dream, the world couldn't be dying.
+\
+`...From the beginning, there was only one of us who was dying.@
+br
+`And the last dream, right at the end.@
+br
+`"I think this is what you've wanted to see all this time."@
+br
+`Something ordinary. Nothing special at all[line=3]!w1400
+br
+`"It's your dream, isn't it? The one that means so much to you."@
+br
+`The everyday life a kitten had dreamed of, all alone.
+\
+bg #ffffff,crossfade,800
+play "*10"
+bg "event/ren_e04",crossfade,1500
+`"[line=17]"@
+`The look on her face, stunned.@
+`...Her lips begin to tremble.@
+br
+`My... dream.@
+br
+`As if she's afraid of it. As if she can't believe it.@
+`She just repeats the words, stunned.
+\
+`"........................"@
+`She must have watched our daily lives through Arcueid.@
+`She felt joy and anger, sorrow and pleasure, faintly, without knowing what any of them were. And without knowing it, she'd wanted something.@
+`To talk to somebody. To touch somebody.@
+`She didn't know what that meant. She just wanted to be able to go on like that.@
+`...The way a kitten being stroked doesn't have to know what it means to be happy. It just wants to stay there forever.
+\
+`[line=3]But she had no reason to do any of it.@
+`So however much she wanted to, all she did was watch.@
+`Just as her master had done in the distant past.@
+`That lonely old man. He did nothing but watch the world, trying to stay separate from it. And at the very last he touched her and showed her what warmth was.@
+`All she did was watch, too.@
+`A girl who knew what warmth was, but couldn't come inside. All she could do was watch somebody else be happy.@
+`"[line=8]"@
+`Let's not do that anymore.
+\
+bg "bg/bg_61",crossfade,1500
+`I get down on my knees and put my arms around her, gently.@
+`"It's all right now."@
+`I hold her close. Firm enough to feel it, but not so she can't pull away.@
+`"You've been lonely all this time.@ But now you can come inside."@
+`I say it with my forehead touching hers, a little tap.
+\
+`"........................................"@
+`At first she just looks up, startled.@
+`Then a tear runs down her cheek, as if something that's held her for years has let go.@
+`"........................................"@
+`Thin fingers reach for me, uncertain.@
+`One tear on her cheek, she holds on to me as tight as she can.
+\
+`Thank you.@
+`She says it again without a voice, the way a kitten cries.@
+playstop
+`"...Silly.@ I'm the one who ought to say thank you.@ You looked after me the whole time I was getting better, didn't you?@ Let me do something for you now.@
+`...I'm not much to rely on, but if I'm good enough[line=3]"@
+`I release her, then bite hard enough to split the skin of my index finger.@
+br
+`Red blood runs down.
+\
+`"Could I help you this way?@ If this is enough, I'll give you as much as you need."@
+`"........................................"@
+`I hold out my finger, slick with blood.@
+`She looks flustered, and a little worried. She doesn't seem to know what to do.@
+`"I know what this is. It's a contract, right?@ If Arcueid can't give you any of her power, I'll make a contract with you."@
+ld c,"tachi/ren_t09",crossfade,400
+`"........................................"@
+`She lets out a blissful little breath.
+\
+cl a,crossfade,400
+`[line=4]She looks down, shyly. Then
+br
+!w3000
+`she gives a little shake of the head. No.
+\
+ld c,"tachi/ren_t09",crossfade,800
+`"................................"@
+cl c,crossfade,800
+`Still looking down, she glances up at me. There's something she can hardly bring herself to say.@
+`"...@You don't want the contract, then?"@
+ld c,"tachi/ren_t02c",crossfade,800
+ld c,"tachi/ren_t02d",crossfade,800
+ld c,"tachi/ren_t02c",crossfade,800
+cl c,crossfade,800
+`"....................!"@
+`She shakes her head as hard as she can.@
+`"?"@
+`So it's not the contract she minds.@
+`Then why wouldn't she drink my blood?
+\
+ld c,"tachi/ren_t05",crossfade,400
+`"................................"@
+`She looks at me like she's asking me to understand.@
+`"[line=3]I don't really know what you're trying to tell me, but... you're okay with making the contract itself, right?"@
+`"................................"@
+`She nods.@
+`In that case, once more[line=3]
+\

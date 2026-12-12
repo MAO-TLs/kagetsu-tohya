@@ -1,0 +1,59 @@
+monocro off
+wavestop
+bg #000000,crossfade,%smooth
+playstop
+wait 100
+bg "bg/ima_14",crossfade,%smooth
+`[line=5]Got him...!@
+br
+`I catch myself in an instant and go straight for his heart with the knife...!
+\
+bg #000000,crossfade,400
+wave se_19
+!w2000
+bg "bg/ima_12b",notrans,0
+wave se_02
+`A gush of bright blood.@
+br
+`"[line=5]Heh."@
+br
+`My mouth twists into a smile.@
+`It really was that easy.@
+br
+`"[line=5]Heh heh... Heh heh heh."@
+br
+`Was there never anything to it in the first place?@
+`He takes my arm in his one good hand, the left. Almost idly,
+\
+`"[line=5]Hya ha ha ha ha ha ha!"@
+br
+`he crushes it.
+\
+bg #9c0120,crossfade,1500
+monocro #ff0000
+bg "bg/bg_80",crossfade,400
+`"Ha[line=3]ha ha ha... ha... ah[line=4]"@
+`I stagger back, pulling away an arm that's not there past the elbow.@
+`It pours out, thick and heavy.@
+`My left arm's a great big hose now. Everything inside me is pouring out of it.@
+ld c,"tachi/kouma_t02",crossfade,400
+`"[line=11]"@
+bg "bg/ima_24d",crossfade,400
+bg #ffffff,crossfade,400
+wave se_19
+bg #9c0120,notrans,0
+`Shiki Tohno is losing his mind. The man reaches for him without hesitation.@
+`Here's what happens when that hand gets hold of your head.@
+`His five fingers close as smoothly as though grasping empty air. Without pause, they pulverize my skull, spray out the fluid around my brain, and compress the brain itself.
+\
+br
+br
+br
+br
+`[line=4]An awful way to end.@
+`There was one good thing, though.@
+`It was over so fast I didn't feel a thing[line=4]
+\
+bg #000000,crossfade,1500
+monocro off
+!w2000

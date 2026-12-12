@@ -1,0 +1,377 @@
+playstop
+monocro off
+wavestop
+bg "bg/bg_40d",notrans,0
+`"Maybe it's that girl... What am I thinking?"@
+`Nighttime or not, she's not going to come to my room.@ I don't even know her name. What am I doing thinking about her like that?@
+`"......Maybe I've been sexually frustrated lately."@
+`Maybe it's my memory being all foggy these past few days. I've had all this worry and irritation building up, and now I'm picturing a girl I've only met a few times.@ Haven't even heard her voice. What's wrong with me?@
+`"...I'm going to sleep."@
+`Best thing I can do right now is sleep.@
+`Once I've slept and cleared my head, these thoughts should disappear—
+\
+bg #000000,crossfade,1500
+!w3000
+waveloop se_11
+`What kind of sleep was that?@
+br
+`Hot for no reason,!w500
+`with no idea what I was doing!w500,
+`or what I even wanted to do,!w500I wandered in search of water.
+\
+`Maybe I was in a desert. That's what I thought, drifting in and out of sleep.@
+`But my throat wasn't dry.@
+`The air wasn't hot. My body was. There was a heat inside my head, too.@
+`Hah.@
+`I gasped, louder this time.
+\
+`Hot.@
+`Like I'd swallowed some awful mud with no idea what it was.@
+`The mud settled in my stomach like lava. You can't digest lava. It just sits there bubbling, burning you from the inside.@
+`Maybe I just couldn't stand the listless heat anymore. Whatever it was, I kept walking.@
+`I couldn't stay still.@
+`Hot.@
+`My breathing got rougher. I just got more and more restless.
+\
+`Hot.@
+`...Hot.@
+`Hot.@
+`...Hot.@
+`Someone.@
+`...Something.@
+`Please,!w500
+`...hot.@
+`put out!w500
+`...hot.@
+`this heat.@
+`...Hot.@
+`Please.
+\
+wavestop
+bg "bg/bg_40d",crossfade,1500
+play "*5"
+`"[line=9]"@
+`Unable to escape that accusatory arousal, I let out a breath.@
+`...A faint sheen of sweat.@
+`Even in sleep, my nerves are taut, and my genitals are engorged as if I'd been masturbating.@
+`"[line=9]"@
+`My own thing was rigid and straining, awake in spite of my drowsy consciousness.
+\
+`I was asleep,
+`but I couldn't seem to get the hang of dreaming,
+`so I decided to go out for a walk in the dark.
+\
+`"...So tired..."@
+`I force open my heavy eyelids and try to sit up in bed.@
+bg #000000,crossfade,400
+ld c,"tachi/ren_t04b",crossfade,800
+cl c,crossfade,800
+`That's when I notice her watching me.@
+wave se_01
+bg "bg/bg_40d",crossfade,400
+`"Wha[line=4]"@
+`Just like that, I'm wide awake.@
+`I'd sweated a little in my sleep. Now I'm really sweating.@
+`"You—what are you doing here?"@
+`My voice comes out rough.@
+`...My breathing is uneven.@
+`My throat was panting and gasping, as though—like I'd really been masturbating until just now.
+\
+ld c,"tachi/ren_t14",crossfade,800
+`"……………………"@
+`She stares at it in silence.@
+`Me, parched.@
+`My body, burning.@
+`At my own self, painfully rigid inside my pants.@
+`"[line=9]!"@
+`My face turns red with shame.@
+`I hadn't been doing anything like that, but with her seeing me—and myself—in this state of arousal, I couldn't help feeling filthy.
+\
+`"No, I mean—this is just—"@
+`I wave my hands frantically, trying to explain.@
+`But that looks ridiculous too.@
+`It's only a physiological response, after all. Maybe hiding it out of embarrassment is even more embarrassing.@
+`"……………………"@
+`She watches me in silence,
+ld c,"tachi/ren_t15",crossfade,800
+br
+`Liar.
+br
+`she says,@ with nothing but an accusing look.
+\
+eroskip 33
+cl c,crossfade,800
+`"Wha—"@
+`My heartbeat quickens.@
+`The girl approaches as casually as if out for a stroll and lightly touches her finger to my engorged thing.@
+`"Y-you idiot! Where do you think you're touching!?"@
+`I shout without thinking.@
+`She gives a tiny sigh,
+ld c,"tachi/ren_t03",crossfade,800
+`and looks down at me with bored eyes.
+\
+cl c,crossfade,800
+br
+`Thump.
+\
+`"Ah—what?"@
+br
+`Everything in front of me warps.@
+br
+`"W-wait. What is this...?"@
+br
+`Something's wrong.@ I feel sick.@ I'm so hot, so hot, any second now—
+br
+`"Hah—ah—"@
+br
+`I can't breathe. I gulp for air.@
+`I go limp and sink back into the bed, gasping for air.
+\
+`"Hah... ah... what...?"@
+`It's as if my arms and legs have been cut off.@
+`I fight for breath, my arms and legs gone.@
+ld c,"tachi/ren_t15",crossfade,800
+`She watches me struggle.@
+`...Red eyes.@
+`...I'm fading.@
+`...I can't think straight.@
+`The air in the room is wrong. The more I breathe, the thirstier I become.@
+`The thirst turns into heat, pouring the urge to burst into my engorged genitals.
+\
+cl c,crossfade,800
+`"……ah……a[line=4]"@
+`I lift the only part of me I can move—my face—and simply draw breath.@
+ld c,"tachi/ren_t08",crossfade,800
+`……An innocent smile.@
+`She looks at me panting helplessly, and slowly...@
+cl c,crossfade,800
+`Like peeling off skin, she strips away my clothes.
+\
+bg #000000,crossfade,800
+`"Idiot, what are you[line=4]"@
+`I try to sit up, then remember that my arms and legs have been severed.@
+`Right now I'm helpless.@
+`All I can do is raise my head and struggle to breathe.@
+`"[line=4]ngh"@
+`Then.@
+`Her tongue touches my bare chest with a slow lick.
+\
+`"Ngh…………"@
+`Honestly, I could barely make out the sensation of her tongue.@
+`Maybe because my body is parched, my head is feverish, and my normal reason is fading.@
+`But just the fact that that girl...@
+`presses her cheek to my chest as if nuzzling, licking it like a cat, is enough to send my mind spinning.
+\
+`Then I hear something hard.@
+`A zzz... sound.@
+`The sensation of a sense freed from the cramped place it had been confined in.@
+`"Wh—stop"@
+`The words barely come out.@
+`She smiles as if she can't hear me.@
+br
+`Her coat slips lightly to the floor.@
+br
+`When I dimly accept what that means, the shock arrives.
+\
+bg "event/ren_h08",crossfade,800
+`"Ngh……!?"@
+`I think it was a wet, squelching shock.@
+`The shock of something rough and simple attacking and enveloping my engorged shaft.@
+`"Ngh[line=4]Stop. I said stop, Le[line=3]!"@
+`"……………………"@
+`Once more.@
+`As if punishing me for breaking the rules and nearly remembering her name, she presses hard with both feet.
+\
+`"Hah[line=4]"@
+`A breath escapes me.@
+`Her two feet seem rough, yet are remarkably delicate.@
+`Are they like two large fingers?@
+`The soft soles of a still-young girl's feet.@
+`Two twisting motions, skillful and at times rough, trying to milk my cock from the base.@
+`"Ow……that hurts, it hurts, I said……!"@
+`She won't even listen to me.@
+`The girl is simply playing with the thing growing grotesquely from the man.@
+`Testing my cock out of curiosity.
+\
+`There, she torments me with feet wrapped in black fibers.@
+`……What if I do this?@
+`……Does this feel good?@
+`Her feet move without mercy, speaking for the silent girl.@
+`"Kgh[line=4]hah[line=4]"@
+`A breath escapes.@
+`Squeezed and rubbed, my genitals swell even harder, and she becomes absorbed in the toy.
+\
+`"……………………"@
+`A faint smile.@
+`The girl, oblivious to her disheveled clothes, simply delights in the thing writhing between her feet.@
+`With eyes like she was playing with a favorite toy,
+`and a smile like she was training an obedient pet.@
+`"K[line=6]"@
+`The more I endure it, the more heated her play becomes.@ In time, perhaps it grows used to the dull sensation of her two feet, and pleasure overtakes pain.@
+`"Ngh……ah……kgh"@
+`The organ gives a sudden, especially strong twitch.@
+`Leaking a little pre-ejaculate, the red-black thing is about to climax.
+\
+`But.@
+br
+`[line=4]Not yet.@
+br
+`She tells me so, and I have no way to resist.
+\
+`"Hah[line=4]ngh……!"@
+`The pain of having my ejaculation forcibly held back.@
+`She starts stroking my dampening genitals with her toes.@
+`Shlick, shlick.@
+`She pinches my shaft between her big toes and squeezes upward from the base to the glans.@
+`Maybe those tiny toes have trouble getting a grip on me; for all the roughness of her handling, she applies herself with desperate earnestness.
+\
+`"Ngh[line=4], ngh……!"@
+`Her five small toes flick my scrotum.@ Squishily, toes wrapped in black fibers press down on the taut sac.@
+`"[line=8]ngh"@
+`……I desperately choke back the voice rising in my throat.@
+`But how much longer can I endure?@
+`Her toes stroke the shaft slick with glandular fluid.@
+`Crushed and kneaded from the base, the suppressed urge to ejaculate surges again.
+\
+`"Nghhh……!"@
+`I summon every scrap of reason to suppress the sensation threatening to spill over.@
+`"…………"@
+`The girl wears a faint smile.@
+`She was clearly enjoying herself.@
+`Enjoying the engorged thing between her feet, the heat of flesh touching through the fibers, and the wet, throbbing mass she kept playing with.
+\
+`The flush coloring her white cheeks.@
+`Perhaps her body is heating up from playing with me, reduced to nothing but a sex organ, unable to move.@
+`Even the girl's breath is now purely one of pleasure.@
+`"Ngh[line=4]!"@
+`Caught between the two arches of her feet, I'm stroked hard from the base.@
+`"Come hard—make a real mess."
+`That's what the girl tells me through the skin.
+\
+br
+`[line=4]But I won't allow that.@
+br
+`……What a terrible little tyrant.@
+`The girl lets out a lewd laugh, and ejaculation is forbidden once more.
+\
+`"Hah[line=6]ngh……!"@
+`A dull pain.@
+`My breathing grows more labored, while the penis embodying that suffering is tormented further by the girl.@
+`"[line=9]ah"@
+`...I'm about to pass out.@
+`This is a dream.@ A dream. I finally understand.@
+`This can't possibly be happening.
+\
+`……A body I can't control.@
+`That girl playing with it.@
+`I'm parched, desperate for relief, yet my penis only grows more engorged, deaf to anything I say.@
+`Unable to climax, I gasp grotesquely for oxygen.@
+`The girl's eyes and feet smile at, caress, and torment me.@
+`The girl and I gradually bring our breathing into time with the endless torment[line=4]
+\
+bg #ffffff,crossfade,1500
+bg #000000,crossfade,800
+`...And then, after long enough for my thoughts to start melting away.@
+`The rough caresses stop, and something wet is pressed against me.@
+`Something soft yet weighty touches the cock still rigid and straining, unable to climax.
+\
+`"[line=8]"@
+`A warm, damp sensation.@
+`Soft flesh rests against that thing, so separate from me it feels like it is no longer part of my body, still unable to ejaculate.@
+`……No. It's not merely resting against it.@
+`Slide, slide.@
+`Something soft glides along the top of my erect shaft.@
+`Again and again.@
+`Over and over, a sweet sensation envelops me as it rubs against me.@
+`The gentleness seems to soothe the organ on the verge of bursting.
+\
+`"Le[line=4]"@
+`...Perhaps it is because this is a nightmare.@
+`I can remember her name with ease, yet I can never bring myself to say it.@
+`Still, I try to call her name, rousing my failing consciousness.
+\
+bg "event/ren_h09",crossfade,1500
+br
+br
+br
+br
+br
+br
+`"……,……,……ngh"
+\
+`Those are the sighs of the girl repeating the caress with single-minded devotion.@
+`Slide, slide.@
+`The girl's slit, enclosed in her underwear, is wet.@
+`Is it mine, or the girl's own?@
+`With wet, obscene sounds, the girl collapses her hips against me and moves them with single-minded purpose.
+\
+`"……,……,……ngh"@
+`Her ragged breathing mingles pain and pleasure.@
+`……A body far too small to call a woman's.@
+`A slender back, and legs white and smooth from their youth.@
+`Her long hair is disheveled; she presses herself against me and begs, like a spoiled child.
+\
+`Squish, squish.@
+`As obscene sounds fill the room, the girl's underwear overflows with honey, and the thing she rubs against me is soaked through too.@
+`Each time the girl raises her hips, the fluids mix and spatter.@
+`"[line=9]"@
+`A teasing pleasure, as though my groin were being tickled.@
+`Once everything is this wet, the underwear is meaningless.@ The feel, shape, and heat of her pressed sex are transmitted directly to me.
+\
+`"Ngh……Le……, ngh……"@
+`The sweet sensation draws a sound from me before I can stop it.@
+`"[line=5]"@
+`The girl doesn't answer.@
+`I can feel her young slit through her underwear.@
+`……Maybe this is all she can manage; her breathing is already beginning to give out.
+\
+`She lets out a breathless, plaintive pant.@
+`Maybe neither of us can reach climax, no matter how we try.@
+`I am at a loss with my arched erection, while she doesn't know what to do with her heated body and is equally at a loss.
+\
+`"……,……,ngh……!"@
+`Even so, the girl's hips don't stop.@
+`A grotesque cock, so unlike the girl's body.@
+`Trying to take it in, the girl repeats the act forever.@
+br
+`And then—@
+`I understand what kind of dream this is.
+\
+`"Nn……it's enough now, so……Le[line=4]"@
+`"……,……,……ngh!!"@
+`She shakes her head so hard she might as well be shouting, and cuts me off.@
+`……Her body moving up and down.@
+`It is passionate rather than erotic.@
+`Her heated breaths and trembling body are so dear I want to embrace her from behind[line=4]
+\
+`"……,……,[line=7]!"@
+`With unusual force, the girl presses her soft flesh tightly against my thing.@
+`Even though she can't take it in, as if wishing that doing so might make us one.@
+`"……,……,……ngh!"@
+`She calls me by name, without making a sound.
+\
+`……This is that kind of dream.@
+`This maddeningly beloved little room isn't my lewd dream, but the girl's.@
+`"……ngh,……ngh,…………!"@
+`Her body seeks me single-mindedly despite the pain.@
+br
+`It is so lewd, !w1000
+`so amorous, !w1000
+`a young girl's masturbation, before she is mature.
+\
+playstop
+bg #000000,crossfade,1500
+`"[line=4]"@
+`...All I can do is watch.@
+`So this too can be called a nightmare akin to being tortured without release.@
+`……I can't answer a girl who seeks me with such single-minded devotion.@
+`My arms and legs won't move. And even if they did—touching her would wake me.
+\
+`So this goes on until I wake.@
+`She can never take me in, and I can never touch her.@
+`...It has to be a nightmare.@
+`A bad dream shut up inside the night, gone from memory by morning—
+\
+bg #ffffff,crossfade,1500
+playstop
+!w3000

@@ -1,0 +1,7 @@
+playstop
+monocro off
+wavestop
+bg "bg/bg_06a",notrans,0
+`But before that—@
+`Going home was settled. The question was how.
+\

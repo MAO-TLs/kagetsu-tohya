@@ -1,0 +1,188 @@
+{
+  "translation": {
+    "name": "Original Japanese",
+    "desc": "​",
+    "url": "​",
+    "vndb": "​"
+  },
+  "disclaimer": [
+    "This is a web version of TYPE-MOON's 2001 visual novel Kagetsu Tohya.",
+    "This title is intended only for adults 18 and older."
+  ],
+  "title": {
+    "start": "New Game",
+    "resume": "Continue",
+    "load": "Load",
+    "config": "Settings",
+    "extra": "Extras",
+    "about": {
+      "port": "This is a web version of TYPE-MOON's 2001 visual novel Kagetsu Tohya.",
+      "project": "This project is hosted on %0GitHub%1. Star it if you like it; contributions are welcome.",
+      "feedback": "Send feedback or report a bug %0here%1.",
+      "data": "This game stores data in your browser and doesn't collect it. Manage your data %0here%1."
+    },
+    "install": "Install",
+    "share": "Share",
+    "copied": "Copied to clipboard"
+  },
+  "extra": {
+    "gallery": "Gallery",
+    "scenes": "Flowchart",
+    "summer-fes": "Summer Festivals",
+    "dreams": "Ten Nights of Dreams",
+    "help": "Help",
+    "help-lesson": "Lesson %0",
+    "help-bonus": "Bonus",
+    "daily-messages": "Daily Messages"
+  },
+  "config": {
+    "on": "On",
+    "off": "Off",
+    "reset": "Reset to Defaults",
+    "default": "Default",
+    "tab-game": "Game",
+    "tab-audio": "Audio",
+    "tab-controls": "Controls",
+    "tab-advanced": "Advanced",
+    "volume-master": "Master Volume",
+    "volume-track": "BGM Volume",
+    "volume-se": "SFX Volume",
+    "volume-title-track": "Title BGM Volume",
+    "volume-system-se": "System SFX Volume",
+    "track-source": "Music Source",
+    "track-sources": {
+      "original": "Original (2001)",
+      "tsukibako": "Tsuki-Bako (2003)"
+    },
+    "track-source-help": [
+      "[b]Original[/b]: The original soundtrack from the complete 2001 release.",
+      "[b]Tsuki-Bako[/b]: The remixed soundtrack included with the 2003 Tsukihime + PLUS-DISC + Kagetsu Tohya collection."
+    ],
+    "auto-mute": "Mute Audio in the Background",
+    "ratio": "Aspect Ratio",
+    "ratio-auto": "Auto",
+    "ratio-4-3": "4:3",
+    "ratio-16-9": "16:9",
+    "text-speed": "Text Delay: %0 ms",
+    "text-speed-test": "I wake with a touch of vertigo.",
+    "auto-play-delay-text": "Auto Mode Text Delay: %0 s",
+    "auto-play-delay-page": "Auto Mode Page Delay: %0 s",
+    "adult-title": "Adult Content",
+    "adult-blur": "Blur Adult Imagery",
+    "adult-blur-help": [
+      "Blur images in adult scenes when they're available."
+    ],
+    "adult-warn": "Warn Before Adult Content",
+    "fullscreen": "Fullscreen",
+    "daily-message": "Daily Message",
+    "language": "Language",
+    "show-locked-content": "Reveal Locked Content",
+    "show-locked-content-help": [
+      "Reveals the complete Gallery, Flowchart, and other locked content.",
+      "You can turn this on or off at any time."
+    ],
+    "smooth-flashes": "Reduce Background Flashes",
+    "smooth-flashes-low": "Low",
+    "smooth-flashes-high": "High",
+    "smooth-flashes-help": [
+      "Replace instant background changes with a fade-in transition.",
+      "The transition lasts 0.08 s (%0) or 0.15 s (%1)."
+    ],
+    "game-font": "Game Text Font",
+    "game-font-help": [
+      "The default font comes with the game.",
+      "To select a different font, enter its name. It will be loaded from %0 when available, or from your device."
+    ],
+    "display-badges": "Display Affection Points and Flags",
+    "data": "Data Storage",
+    "data-export": "Export",
+    "data-import": "Import",
+    "data-erase": "Delete",
+    "data-erase-warning": "Delete all save data and reset every setting to its default?",
+    "data-erase-confirm": "All save data has been deleted. If you leave without changing any settings or starting a new game, no data will remain stored on your device.",
+    "len-images": "Manage Len's Images",
+    "controls": {
+      "next": "Next",
+      "graphics": "Show or Hide Text",
+      "back": "Back / Toggle Menu",
+      "bg_move": "Move Background Image",
+      "auto_play": "Auto Mode",
+      "page_nav": "Next or Previous Page",
+      "history": "Show or Hide History",
+      "flowchart": "Show or Hide Flowchart",
+      "load": "Open Load Panel",
+      "save": "Open Save Panel",
+      "q_save": "Quick Save",
+      "q_load": "Quick Load",
+      "config": "Open Settings Panel",
+      "_hold": "hold",
+      "_layer-text": "when text is visible",
+      "_layer-graphics": "in graphics mode",
+      "_layer-menu": "when the menu is open"
+    }
+  },
+  "saves": {
+    "title-load": "Load",
+    "title-save": "Save",
+    "create": "New Save",
+    "empty": "No save data found.",
+    "import": "Import a save file?",
+    "export": "Export",
+    "delete": "Delete",
+    "delete-warning": "Delete this save?",
+    "overwrite-warning": "Overwrite this save?",
+    "quick-save": "Quick Save",
+    "local-storage-warning": "Save files and settings are stored locally in your browser and may be deleted after a period of inactivity. Export your data regularly.",
+    "local-storage-last-export": "Last full data export: %0",
+    "progress-new": "Start from Scratch",
+    "progress-start-hint": "Choose which saved progress to carry into a new loop.",
+    "progress-save-hint": "Choose where to save this loop's progress."
+  },
+  "game": {
+    "skip-viewed": "You have already seen this scene.",
+    "skip-hcontent": "This scene contains adult content.",
+    "skip-prompt": "Skip this scene?",
+    "toast-qsave": "Quick save complete.",
+    "toast-qload": "Quick load complete.",
+    "toast-load-success": "Load complete.",
+    "toast-save-fail": "Save failed.",
+    "toast-load-fail": "Load failed.",
+    "toast-autoplay-stop": "Auto Mode stopped."
+  },
+  "menu": {
+    "graphics": "Graphics",
+    "history": "History",
+    "save": "Save",
+    "load": "Load",
+    "config": "Settings",
+    "auto-play": "Auto Mode",
+    "ffw": "Fast Forward",
+    "title": "Return to Title",
+    "q-save": "Quick Save",
+    "q-load": "Quick Load",
+    "copy-scene-url": "Share Scene"
+  },
+  "history": {
+    "load-warning": "Rewind to this scene? Unsaved progress since this point will be lost.",
+    "load": "Load",
+    "skipped": "Scenes skipped: %0"
+  },
+  "characters": {
+    "aki": "Akiha",
+    "ark": "Arcueid",
+    "cel": "Ciel",
+    "his": "Hisui",
+    "koha": "Kohaku",
+    "seo": "Akira",
+    "ren": "Len",
+    "yume": "Dream"
+  },
+  "yes": "Yes",
+  "no": "No",
+  "ok": "OK",
+  "back": "Back",
+  "close": "Close",
+  "later": "Later",
+  "operation-failed": "Operation failed.",
+  "operation-successful": "Operation successful."
+}

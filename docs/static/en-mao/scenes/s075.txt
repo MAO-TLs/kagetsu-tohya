@@ -1,0 +1,120 @@
+playstop
+monocro off
+wavestop
+bg "bg/bg_40d",notrans,0
+`They said the random killings in town still hadn't stopped.@
+`Murder, committed over and over.@
+br
+`"...I can't pretend that has nothing to do with me."@
+br
+`Once, a vampire had been the source of a string of grotesque murders.@
+`I'd been mixed up with the vampire responsible. I couldn't just ignore the killings happening now.
+\
+bg #000000,crossfade,1500
+wave se_11
+bg "bg/bg_40d",crossfade,1500
+`I got out of bed and changed into street clothes.@
+`"...A vampire that got away, maybe."@
+`Since that incident, Ciel had dealt with nearly every one of the Dead hiding in town.@
+`Apparently she hadn't gotten them all. She was still in town to finish the job.@
+`Then[line=3]maybe the killer wandering the streets was one of the vampires left over.
+\
+bg #000000,lcartain,1500
+wavestop
+!w1000
+bg "bg/bg_27b",crossfade,1500
+play "*5"
+`A dead city.@
+`From the moment I stepped outside the mansion, I hadn't sensed another soul.@
+`"[line=10]"@
+`It was so quiet I tried muttering something, but even that never came out as sound.@
+`A night so quiet even breathing felt like a lie. As though there were no air to draw into my lungs.
+\
+bg #000000,crossfade,1500
+bg "bg/bg_52",crossfade,1500
+`Nothing moved, no matter how far I went.@
+`It felt like walking through a movie nobody went to see.@
+br
+`A movie with a name nobody knew.@
+`A silver screen in a theater nobody had come to.@
+`A reel turning on its own, with a ruined city on the film.@
+`The film kept rattling through for no reason.@
+`A deserted town up on the screen.@
+`And in the gray rain, the lone shadow walking through that town was me.
+\
+bg #000000,crossfade,1500
+bg "bg/bg_30b",crossfade,1500
+`Even in this cavern, the law of silence held.@
+`Death had left its stain along this passage time and again, but even here nothing could break tonight's silence.@
+br
+`[line=4]But there was no need to mourn it.@
+br
+`Tonight had its law, and it was absolute. So was the law that had grown up in this place.
+\
+bg #000000,crossfade,1500
+monocro #ff0000
+!w1000
+bg "bg/bg_31b",crossfade,1500
+`"[line=9]"@
+`I clenched my teeth and made myself look.@
+`Corpses lay scattered through the alley.@
+`At a glance, enough human pieces for three bodies.@
+`Arms, legs, torsos in pieces. The cuts were so clean they were almost beautiful.@
+`"[line=9]"@
+`I readied my knife.@
+`I looked up from the limbs scattered across the ground. There, right in front of me,@
+ld c,"tachi/nanaya_t01",crossfade,1500
+`stood the killer, back from the dead.
+\
+playstop
+bg #000000,crossfade,1500
+waveloop se_02
+monocro off
+bg "bg/ima_14",notrans,0
+`"[line=12]"@
+`"[line=12]"@
+`Like a pair of reflections, we lunged at almost the same instant.@
+`Knife rang against knife. We seized each other and went tumbling across the ground.
+\
+bg #000000,crossfade,800
+`Rolling.@ Rolling.@
+br
+`Around and around we went, and I hung on to this thing that looked like me.@
+br
+`Rolling.@ Rolling.@ Rolling.@
+br
+`I was starting to feel sick.@ We'd gone around so many times I couldn't tell up from down.@
+br
+`Rolling.@ Rolling.@ Rolling.@ Ro—
+\
+`I couldn't tell anymore.@ Was I on the bottom now?@ Was I on top?@ Who was I holding?@ Who was the me holding him?@ Which one was me?@ Which one was I?@ Were we both me?@ Then who was I?
+\
+!w1000
+br
+br
+br
+br
+br
+br
+`Rolling,!w1000 rolling,!w1000 rolling,!w1500 stab.
+\
+wavestop
+bg "bg/bg_31b",crossfade,1500
+`We grappled and rolled. When we stopped, the one on top had won.@
+`The knife comes down into the heart of the one pinned to the ground.@
+bg "bg/ima_13b",crossfade,%smooth
+wait 100
+bg "bg/bg_31b",crossfade,%smooth
+`And that was the end.@
+`Beneath the moon, I wiped the mud from my face and stood.@
+`The shadow stretching across the wall was mine. No question.
+\
+bg #000000,crossfade,1500
+`So I left the killer sealed away in the alley and went to sleep.@
+br
+`The one who survived. The one lying dead in the alley.@
+br
+`[line=5]Well.@
+`Which Shiki Tohno was which? A minor detail, surely.
+\
+!w1000

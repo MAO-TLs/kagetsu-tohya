@@ -1,0 +1,104 @@
+monocro off
+wavestop
+play "*13"
+bg "bg/bg_33a",notrans,0
+`[line=4]Right. I'll go to school on my own.@
+br
+`"...Wait. Akiha goes to Asagami Girls'. We can't exactly go to school together."@
+`Akiha takes the car to a girls' school over in the next prefecture.@
+`Mine is coed and a half hour away on foot.
+\
+bg #000000,lcartain,800
+bg "bg/bg_32a",lcartain,800
+`I leave the mansion just ahead of Akiha.@
+ld c,"tachi/his_t01",crossfade,400
+`"Master Shiki, have you forgotten anything?"@
+`Hisui has come to see me off. That's an unusual question for her.@
+`"Forgotten anything...?@ No, I think I've got everything."@
+`I open my bag and check inside, just to be sure.@
+`Pens, my student ID, the notebooks I need today—and a knife slipped in among them. Just like me.
+\
+`"Looks like I have everything.@ I'm off, then.@ I might be home late, so don't worry if I am."@
+ld c,"tachi/his_t19",crossfade,400
+`"Yes, the school festival preparations.@ If you'll be staying overnight, I'd appreciate a call."@
+`"Okay.@ I'm off...!"@
+ld c,"tachi/his_t16",crossfade,400
+`Hisui sees me off with her usual courtesy. I turn and run for the familiar road down the hill.
+\
+cl a,crossfade,400
+bg #000000,lcartain,1500
+playstop
+bg "bg/bg_25a",lcartain,1500
+wave se_20
+`Down the hill, through the neighborhood, out onto the avenue.@
+`The avenue to the station is a crush at this hour.@ Rush hour's the same wherever you go.@
+`Everybody's in a hurry, almost running.@
+`People seem to be moving every which way, but there's an order to it. Like fish, everybody's found a path of their own.
+\
+`One person doesn't fit.@
+`Me, standing there in my school uniform, staring at the avenue.
+\
+`"I went the wrong way."@
+`...Honestly. What am I doing?@
+`The shortcut to school leads from the residential district to the intersection.@
+`Coming out to the avenue is about as roundabout as it gets. The only thing it has going for it[line=3]
+`"It takes me around the intersection, I guess... There's a lot less chance I'll run into Arihiko."@
+`Hm.@ That might actually count for quite a lot.
+\
+`"Still, the crowds over here are incredible."@
+`People, people, people, overflowing in every direction.@
+`Not one face I recognize. I probably don't know even a hundredth of this town.@
+`The human tide streams past.@
+`No reason that should bother me. Though one familiar face would make the detour worth it[line=3]
+\
+wavestop
+bg "event/ren_e01",crossfade,%smooth
+wait 100
+bg "bg/bg_25a",crossfade,%smooth
+wave se_01
+`"[line=9]What?"@
+`Trick of the eye?@ Just now, someone.@
+bg "event/ren_e01",crossfade,1500
+`...There she is.
+\
+wave se_01
+`"[line=3]Is she looking... at me?"@
+`In the crush, with everybody walking by, a girl I don't know stands looking at me.
+\
+`A girl I don't know...?@
+`Don't be stupid. Shiki Tohno knows that girl. He has to.@
+`He's just forgotten. That's why she looks like a stranger.
+\
+wave se_01
+`...The girl I don't know keeps staring.@
+`Why can't I take my eyes off her?@
+`Because she's standing still in the middle of all these people?@
+`Or because she stands out, dressed entirely in black?@
+br
+`[line=4]I don't know.@
+`All she has to do is look at me, and I feel so[line=3]
+br
+wave se_01
+`My heart pounds. Something's wrong. It won't let me ignore it.
+\
+`"[line=5]You."@
+`I call out.@ Too far away.@
+`I have to get closer. Say something. My feet won't move.@
+bg #ffffff,crossfade,400
+bg "bg/bg_25a",crossfade,1500
+wave se_20
+!w1000
+`"[line=8]"@
+`The girl is gone.@
+`Did she melt into the crowd? I can't feel her looking at me anymore.@
+`[line=4]I missed her again.@
+`I'm clawing at my chest in frustration. And I don't even know why[line=3]
+\
+`While I stand there, the minutes keep slipping away.@
+`"Uh-oh. I need to get moving."@
+`The school is nearly fifteen minutes from the avenue.@
+`So much for getting up early.
+\
+bg #000000,crossfade,1500
+wavestop
+!w3000

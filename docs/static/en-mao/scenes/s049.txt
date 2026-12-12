@@ -1,0 +1,24 @@
+monocro off
+wavestop
+bg "bg/bg_06a",notrans,0
+play "*4"
+`The classroom was still bustling.@
+`Usually I was the only one who stayed after school, but today several of my classmates were still hard at work.@
+`The festival was coming up. They were probably using every last minute to get ready.
+\
+`"Tohno! If you're staying, come help us!"@
+`A group making what looked like a wreath had called me over.@ Almost everyone still inside was a girl. Maybe the guys were out on the field doing carpentry.@
+`"Sure thing."@
+`I wasn't exactly fired up, but I gave them a hand with the wreath.
+\
+bg #000000,tshutter,1500
+!w2000
+bg "bg/bg_01b",lcartain,1500
+`In the end, I helped until it was time for everyone to leave school.@
+`I rolled my stiff shoulders as I walked out the front gate.@
+`"Oh, come to think of it, what is our class doing for the festival...?"@
+`What was it again? I left school still wondering.
+\
+bg #000000,lcartain,1500
+playstop
+!w1000

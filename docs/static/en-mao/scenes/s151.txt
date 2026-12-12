@@ -1,0 +1,120 @@
+playstop
+monocro off
+wavestop
+bg "bg/ima_08",crossfade,1500
+play "*14"
+`"...Come to think of it, I heard Dai Teito was running an all-you-can-eat special for a thousand yen..."@
+`Dai Teito was a famous yakiniku restaurant in the neighboring town.@
+`Top-quality meat at prices so low you wondered how they made any money. Paradise.@
+`Yes, you'll have to take the train to the next town over. But the food and prices more than make up for the trip.
+\
+`"[line=3]It's decided. Tonight, I feast!"@
+bg #000000,lcartain,800
+`I grabbed my wallet and dashed out.@
+`Forgive me, Kohaku! A boy my age can't live on fine cooking alone. Sometimes he needs something he can really sink his teeth into!
+\
+playstop
+!w1000
+bg "bg/bg_91b",lcartain,1500
+bg "bg/bg_91a",crossfade,1500
+`I got off the train in the next town over, and right away[line=3]@
+`"[line=9]Huh?"@
+`Maybe my eyes were tired. All the color had gone out of the town.@
+`"W-wait a minute[line=4]"@
+`I rubbed my eyes hard.@
+bg #000000,crossfade,400
+bg "bg/bg_91a",crossfade,400
+bg #000000,crossfade,400
+play "*14"
+bg "bg/bg_91b",crossfade,1500
+`"Ah. It's back."@
+`After I blinked several times, the town returned to its familiar appearance.@
+`"...Phew."@
+`I let out a breath of relief.
+\
+`There was no way I'd just seen that.@
+`I mean, the whole town had looked like a movie set. A bunch of flimsy facades, to put it mildly.
+\
+bg #000000,tshutter,1500
+!w1000
+bg "bg/bg_91b",tshutter,1500
+`"All right. Time to eat!"@
+`Heh heh. My stomach was growling. I made a beeline for Dai Teito.@
+`...They did this once a month at Dai Teito. Anybody who set a record got their name on the wall.@
+`Still up there in pride of place: Aoko Aozaki and Touko Aozaki. Must be two other people with those names.
+\
+`And then, the moment I stepped still deeper into the neighboring town—@
+bg #ffffff,notrans,0
+bg "bg/bg_91b",crossfade,400
+playstop
+wave se_01
+ld c,"tachi/nanaya_t01",crossfade,1500
+`I caught sight of him among the crowd.
+\
+`"[line=8]!"@
+`My good mood dropped straight out of the sky.@
+`The killer from the rumors.@
+`I'd only ever heard rumors about him. Now he was right there, smiling.@
+cl a,crossfade,1500
+`"W-wait[line=4]!"@
+`He went farther in.@
+`...Farther and farther, as if he meant to ruin all the work that girl was doing, scrambling to build whatever lay ahead.
+\
+`I wasn't going to catch him at a walk.@
+`But if I rushed ahead[line=3]I knew I had to go slowly. I just couldn't stop myself.@
+`I broke into a run without another thought.@
+`And as a result—
+monocro #0000ff
+`The town froze. Then[line=4]
+bg #000000,crossfade,1500
+`It began to collapse without a sound.
+\
+play "*5"
+br
+br
+br
+br
+br
+br
+br
+`[center]My glasses fell.
+\
+monocro off
+bg "bg/ima_23",crossfade,1500
+`Everything collapsed into a viscous sludge.@
+`The ground had already melted beneath me. The buildings sloughed and ran like something horribly alive.@
+`There were no veins, but it was like standing inside the body of some living creature.@
+`"Ngh... This is bad[line=4]!"@
+`I had already sunk to my ankles.@
+`...That's right. I was never supposed to come here.@
+`This was the edge of the world.@
+`This world was barely bigger than a miniature garden to begin with. Only my town could exist in it, really exist.
+\
+`"Damn it! Is this happening again...?"@
+`I was already in up to my waist.@
+`It was too late now.@
+`The world was coming apart at the seams, and it was going to take me with it.@
+`But before that[line=4]
+`"...Again...? What do I mean, again?"@
+`I hadn't meant to say it. It had just come out.@
+`Had I—had Shiki Tohno—met an ending like this before?
+\
+ld c,"tachi/nanaya_t01",crossfade,400
+`"[line=3]Yes.@ Though you'll forget as soon as you wake."@
+`The killer smiled.@
+`"But this gets us nowhere.@ You'll come back, and the choice will still be yours."@
+`What was he[line=4]
+`"If you want to kill me, call me somewhere fit for it."@
+cl a,crossfade,1500
+`The killer was caught in the collapse and disappeared.
+\
+bg #000000,crossfade,1500
+`"[line=8]Ah."@
+`And then it swallowed me too.@
+`But it wouldn't last.@ Not even this wound could kill the world.@
+`As long as that girl came with her first-aid kit, she'd stitch the world back up.@
+`I had the easy part.@
+`All I had to do was let sleep take me. When I woke up, everything would be as it had been[line=4]
+\
+playstop
+!w4000

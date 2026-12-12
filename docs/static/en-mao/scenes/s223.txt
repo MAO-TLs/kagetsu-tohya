@@ -1,0 +1,45 @@
+monocro off
+wavestop
+bg "bg/bg_06a",notrans,0
+play "*14"
+`"Wait—the school festival is today!"@
+quakey 4,375
+`KRA-KA-KOOM!@ The shock hits like lightning blasting the schoolyard!@
+ld c,"tachi/ari_t05",lshutter,400
+`"Hey, Tohno! Look at you, all fired up this early!"@
+`Inui Arihiko comes wandering over.@
+`If he's here this early, there's no mistaking it. It's that one day a year the whole school gets to cut loose: the school festival!
+\
+`"Wow, that caught me off guard.@ I forgot all about it."@
+ld c,"tachi/ari_t02",crossfade,400
+`"Seriously?@ Well, actually, I didn't remember till this morning either!"@
+`Ha ha ha. Look at us, two idiots laughing together.@
+`The other thirty-eight people in our class just sit there staring.@
+`"...Arihiko, let's stop.@ We keep this up and the whole class is going to disown us."@
+ld c,"tachi/ari_t01",crossfade,400
+`"Yeah.@ We didn't exactly help much."
+\
+`"Hey, don't lump me in with you.@ I'll have you know I did plenty.@ I made the café menu, went to the market for ingredients, scrounged up old clothes for the costume rental. I even put the movie screen together!"@
+`"Well, well.@ Hearing all that, I have absolutely no idea what our class is supposed to be doing."@
+`"[line=8]Hm."@
+`Can't say I disagree.
+\
+cl a,crossfade,400
+`"Hey, everybody!@ Did we ever decide what our class is doing!?"@
+`I shout to the room.@
+`"..........................."@
+`Oh.@ Here come the cold stares again.
+\
+`"Listen, Tohno.@ Whose fault do you think it is we still haven't decided?"@
+`"Exactly!@ We still don't know what we're doing because you haven't voted, Tohno!"@
+`"Yeah! Quit fooling around with Inui and vote already."@
+`"For the record, it's thirteen for the cake café, thirteen for costume rental and thirteen for the Amazing 3-D Movie Theater.@
+`So there you are. Our fate's in your hands."
+\
+`"Wait, really...!?"@
+`Whoa.@ This got serious while I wasn't looking.@
+`"............Hmmmm."@
+`Urgh. What am I supposed to do?@
+`They all sound fun. But if I really have to pick one...[line=4]
+\
+playstop

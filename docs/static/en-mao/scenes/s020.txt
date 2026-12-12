@@ -1,0 +1,27 @@
+playstop
+monocro off
+wavestop
+bg "bg/bg_03a",notrans,0
+`...I would stop by the courtyard.@
+`Perhaps I would find that girl there, as usual.
+\
+bg #000000,crossfade,800
+play "*5"
+bg "bg/bg_04",crossfade,1500
+`I'd been right about the courtyard. The air was wonderful.@
+`That clean morning smell, I guess you'd call it.@
+`Most arriving students went straight from the front gate into the school building. The courtyard lay on the building's far side, and not another person was in sight.@
+`A quiet place.@
+`The same quiet courtyard as ever.@
+`"[line=8]"@
+`Except she wasn't there.
+\
+`"[line=3]What am I doing?"@
+`I gritted my teeth. I was useless.@
+`Coming here could never help her.@
+`That place.@
+`Back in that dark forest, I was supposed to settle things with them once and for all[line=4]
+\
+bg #000000,crossfade,1500
+playstop
+!w1000

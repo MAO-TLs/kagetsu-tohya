@@ -1,0 +1,10 @@
+playstop
+monocro off
+wavestop
+wave se_03
+bg "bg/bg_06a",crossfade,1500
+`[line=4]And so the morning comes to an end.@
+`Half the school festival remains.@
+`As soon as lunch is over, it's on to the second half, whether I'm ready or not.@
+`So what do I do with the afternoon? I want to make the most of it.
+\

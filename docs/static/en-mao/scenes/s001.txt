@@ -1,0 +1,102 @@
+monocro off
+wavestop
+bg #000000,crossfade,1500
+br
+br
+br
+br
+br
+br
+`[line=4]My consciousness opened its eyes.@
+`[center]Morning seems to have come while I wasn't looking.
+\
+bg #ffffff,crossfade,1500
+bg "bg/bg_40a",crossfade,1500
+play "*13"
+`Soft sunlight woke me.@
+`I must have gone to sleep early last night. I wasn't the least bit groggy.@
+`I couldn't have felt more refreshed.
+\
+`"Nn[line=9]"@
+`I sat up and stretched.@
+`It was autumn sunlight through and through. The air was neither warm nor cold; it couldn't have been more comfortable.@
+`But no breeze came in, so Hisui probably hadn't been here yet.@
+`Hisui always came in while I was still asleep, opened the window, and left.@ A little later she'd come back to wake me.
+\
+`"...Then it isn't seven yet."@
+`The clock read a little past six thirty.@ Right on schedule, Hisui would be here any minute.@
+`"...I don't usually wake up before Hisui gets here.@ Not like I did anything yesterday, either."@
+`Yesterday. Yesterday. Yesterday.@
+`What time had I gone to bed last night? I tried to remember, and my mind stopped dead.
+\
+`"[line=8]Huh?"@
+`Yesterday.@ What happened yesterday?@
+`I couldn't seem to recall what I had done. ...@Maybe it had simply been such an ordinary day that nothing stood out. But not even remembering what time I'd gone to sleep left me uneasy.@
+`"Wait, wait. Then what did I do two days ago?"@
+`I pressed a finger to my forehead and thought hard.
+\
+`"..."@
+`The day before yesterday.@ The day before yesterday... Let's see, today was Wednesday, so that would have been Monday. Probably.@
+`"............"@
+`Monday meant school.@ So I must have gone.@
+`"........................"@
+`Then.@ What did I do at school?@
+`"................................................"@
+`Well, it probably went much the same as yesterday.
+\
+`"................................................................ Come on."@
+`...Was I actually still half asleep?@
+`Whenever I tried to remember anything further back, my mind seemed to go completely blank.@
+`It was as if I could remember every last detail of how I'd become who I was, but nothing else.@
+`[line=3]No. Or was it...@
+`One thing.@
+`It felt as though I'd left something enormous behind—or as though someone had done something OUTRAGEOUS to me, and I'd forgotten SOMETHING because of it.
+\
+`"[line=3]Ow."@
+`Ugh. All that thinking, and now the back of my head was starting to hurt.@
+`It throbbed so badly that I reached up to feel it—and, for some reason, found a bump.@
+`".........?"@
+`Had I bumped my head in my sleep? I tilted my head, wondering, and just then—@
+wave se_04
+`Knock, knock. The usual knock at the door.
+\
+ld c,"tachi/his_t01",lshutter,800
+`"Excuse me, Master Shiki."@
+`Hisui murmured the words as she opened the door.@
+`"Hey.@ Morning, Hisui."@
+`I threw up a hand in greeting.@
+`"[line=10]"@
+`Hisui's eyebrows flickered in surprise. Then—
+ld c,"tachi/his_t16",crossfade,400
+`"Good morning, Master Shiki."@
+`She bowed deeply.
+\
+ld c,"tachi/his_t01",crossfade,400
+`"I see you're awake already.@ I'll bring your clothes right away. Please wait here a moment."@
+cl a,crossfade,400
+`Hisui turned to leave with her usual composure.@
+`...No.@ I couldn't remember how Hisui had behaved yesterday or the day before, yet somehow I knew this was "the way she always was." That felt strange.
+\
+`"Hey, wait.@ There's something I want to ask. Is that all right?"@
+ld c,"tachi/his_t01",crossfade,400
+`"Yes.@ What is it, Master Shiki?"@
+`"It's nothing important, but... can you tell me what I did yesterday?"@
+ld c,"tachi/his_t17",crossfade,400
+`Oh.@ She looked completely at a loss.
+\
+`"I don't need the details.@ Just what time I got home, or what we had for dinner, or what Akiha chewed me out for—anything like that."@
+ld c,"tachi/his_t05",crossfade,400
+`".................."@
+`Hisui lowered her head as if to apologize.@ Maybe she just didn't know. Maybe I'd done something too shameless to tell me about. Either way, she hunched her shoulders and seemed reluctant to speak.@
+`...It was starting to feel like I was bullying her. I was going to hate myself for this.
+\
+`"[line=3]Sorry. That was a strange thing to ask.@ It just crossed my mind, so don't worry about it."@
+ld c,"tachi/his_t04",crossfade,400
+`Hisui looked up, still apologetic.@
+`"Come on, you don't have to worry. Just go get my clothes.@ I can't exactly go down to the dining room in my pajamas, can I?"@
+ld c,"tachi/his_t01",crossfade,400
+`"[line=8]"@
+cl a,lshutter,400
+`Hisui looked as though she still wanted to say something. Then she bowed once and left.
+\
+bg #000000,crossfade,1500

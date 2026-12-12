@@ -1,0 +1,10 @@
+monocro off
+wavestop
+bg "bg/bg_48a",notrans,0
+play "*14"
+`Hm. A day off. Why not go see Ciel at her apartment?@
+`The day had barely begun. If everything went well, I might even have Ciel to myself for the entire day!
+\
+bg #000000,lcartain,1500
+playstop
+!w1000

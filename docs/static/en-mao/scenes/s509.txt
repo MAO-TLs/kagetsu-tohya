@@ -1,0 +1,247 @@
+monocro off
+wavestop
+bg #000000,notrans,0
+play "*11"
+`"Gh........................!"@
+`I sink to the left.@
+`My left leg goes out from under me. There's no strength in it anymore. Down I go.@
+quakey 3,500
+`"Hah...!"@
+`Thud. My back hits the ground before I can break the fall.@
+`It hurts, but I get my eyes open.@
+`Above me[line=3]@
+bg "bg/bg_80",bcartain,400
+ld c,"tachi/kouma_t03",crossfade,400
+`the Reaper, coming for prey that can't even run anymore.
+\
+bg #9c0120,crossfade,400
+wave se_01
+`[line=5]It's over.@
+`This time it really is over.@
+`...Three exchanges. That was my limit, just like I thought at the start.@
+`I couldn't find a way to beat him in three. And here I am.
+\
+`...Down comes the Reaper's scythe.@
+`The second he gets hold of me, there goes my head.@
+`It probably won't hurt.@
+`He's that strong.@ There won't be a lag. One squeeze and it's done. I might not even know I'm dead.@
+br
+`[line=4]Oh. I see.@
+`So I never had to be afraid of dying at all.
+\
+bg #000000,crossfade,400
+playstop
+`Trust me to figure that out at the very end.@
+`I can see that hand coming down.@
+br
+bg "event/ren_e10",crossfade,400
+bg #000000,crossfade,400
+`...Except, out of the corner of my eye,@
+`something small. Soft-looking. Its belly rises and falls, as if every breath hurts.
+\
+bg "bg/ima_24d",notrans,0
+waveloop se_02
+`[line=5]The blow is coming.@
+br
+`This is the end?@ Who says this is the end?@
+`It can't be. My right leg still works. I've still got the knife,!w1000 I'm still thinking as clearly as ever and I haven't been wounded,!w1000 and above all, I haven't[line=3]!w600 I haven't done a damn thing yet...!
+\
+`"You[line=4]"@
+br
+`[line=5]Like hell. I haven't even
+br
+bg #ffffff,crossfade,1500
+`The blow comes down, crushing.@
+`And I rise to meet it.
+br
+`[line=4]started fighting, have I...!@
+br
+bg "bg/ima_14",notrans,0
+wave se_12
+`The knife in my hand cuts steel.
+\
+bg #000000,crossfade,400
+bg "bg/bg_80",lcartain,400
+play "*11"
+`Sparks scatter.@
+`Steel on steel. My knife and his arm grinding against each other.
+\
+`"Haaaaah[line=3]!"@
+`The knife grazes his arm.@
+`Our strikes cross as I spring upright from the ground, on the strength of my right ankle alone.@
+br
+`[line=3]Even I knew a body shouldn't move like that.
+\
+ld c,"tachi/kouma_t03",crossfade,400
+`"[line=9]"@
+`No time to get excited about the miracle.@
+`His arm comes at me again, a gust of wind in its own right.
+\
+bg "bg/ima_24d",notrans,0
+bg #ffffff,crossfade,400
+`I throw everything into getting out of the way. If he catches me, it's over.@
+`Another blow, right where I thought I'd got clear.@ It grazes me.@ Another escape I had no right to make.@ His little finger catches my left shoulder and that's all it takes to wrench it apart.@
+`"[line=8]Hah."@
+`He doesn't have to grab me. Touch me and I'm dead.@
+`He keeps doing it. Every blow like a missile. It's ridiculous.
+\
+bg "bg/bg_80",crossfade,400
+bg #ffffff,crossfade,400
+bg "bg/bg_80",crossfade,400
+bg #ffffff,crossfade,400
+bg "bg/bg_80",crossfade,400
+`Close enough to make me sick.@
+`Close enough to hear each other's heart. And that wind of death won't let up.@
+`"Ha... ha ha."@
+`One touch, and it ends.@
+`Dodging the seventh was a miracle. Nothing could have topped it. And then my body makes the eighth, harder still, like it's nothing.@
+`"Haa[line=3]ha ha... ha[line=4]!"@
+`My nerves are shot. My mouth twists into a grin.
+\
+`And I still get out of the way.@
+`Three was my limit? Don't make me laugh.@
+`I'm fighting.@ I'm holding my own against the thing.@
+`It was supposed to be impossible. It's the image of my death. I still haven't given it an inch[line=4]!
+\
+`"Ngh[line=5]!"@
+`For the first time.@ Something human in his reaction.@
+bg "bg/ima_24d",notrans,0
+bg #ffffff,crossfade,400
+`His left arm flashes out.@
+`I'm still off-balance from dodging his right arm. His left hand grabs me by the stomach.@
+quakex 4,375
+wave se_19
+`In that instant[line=3]@
+bg #9c0120,notrans,0
+`"Guh[line=5]"@
+`my body breaks.
+\
+playstop
+bg "bg/bg_81a",tcartain,400
+quakey 4,375
+waveloop se_02
+`"A[line=4]gh...!!!!!!!!!!!!!!!!"@
+`A dull pain in my back.@ I must've hit a tree when he threw me, because I stopped.@
+`Blood comes back up from my heart and I spit it out. Still alive, then.@
+br
+`"Hah... ah... ghh...!"@
+br
+`My stomach.@ I look at it. I can't keep looking.@
+`I don't want to believe it's part of me. By the look of it, I'm missing half my insides.
+\
+`"...You... You think you can do whatever you damn well please[line=4]"@
+`He got a grip on my stomach with that left hand of his and crushed most of it in an instant.@
+`Then, as if that wasn't enough, he picked me up one-handed and threw me all the way here. Like it was nothing.@
+`"...Ngh. That streak of blood. Is that what's inside me?"@
+`How is my lower half still attached?@
+`Or rather, how am I still alive?@
+`"[line=9]"@
+`That's what really doesn't make sense.@
+`That arm should kill me every time.@
+`So why am I alive after he got hold of me like that?
+\
+ld c,"tachi/kouma_t02",crossfade,400
+`...There he is.@
+`"...............Hah.........ah."@
+`I take a big breath.@
+`Guess there was still air in my lungs.@
+`...There I go again. Figuring it out at the very end.@
+`I haven't taken a breath since I came face-to-face with him.@
+`[line=4]How pathetic.@
+`How was I supposed to fight him like that, let alone kill him?
+\
+`"You're still alive?"@
+`"[line=13]"@
+`...Oh, great. Now he talks.@
+`I could choke on how much I hate myself right now.@ Just like that killer Shiki Nanaya, I gave this one a shape too. And it grew.@
+`It can even talk now.@
+`That about settles which of us won.
+\
+`"What a nuisance.@ Did you get that desperate clinging to life from your father?"@
+`He advances as he speaks.@
+`"[line=5]What... what did I make?"@
+`I remove my glasses.@
+ld c,"tachi/kouma_t02b",crossfade,400
+`Was I so afraid of that thing I'd forgotten even this, the way I forgot to breathe?
+\
+`"But this is the end. Accept it.@ Take the road to Yomi."@
+bg #000000,crossfade,1500
+`He comes to a halt before me and slowly extends his arm.@
+`His fingers clamp down.@
+`That arm takes hold of Shiki Tohno's head.
+\
+`"[line=3]Please. Just stop."@
+`I hadn't meant to say it. I was too full of regret to keep quiet.@
+`"Begging for your life?@ Don't disappoint me."@
+`...God. What did I make?@
+`A thing like this.@
+br
+`"[line=3]Stop talking.@ He'd never waste his breath like that."@
+br
+`This pathetic fake.
+\
+bg "bg/bg_81a",crossfade,1500
+`Up I go, swaying.@
+`He's lifting me by my head.@
+ld c,"tachi/kouma_t02b",crossfade,400
+`He looks over the dying Shiki Tohno. Something about what he sees seems to please him.@
+`"[line=3]Die."@
+wavestop
+`"You first."@
+bg "bg/ima_14",notrans,0
+`I cut through the arm holding my head.@
+`No, that's not quite it. I ran the blade down a 'line.'
+\
+bg #000000,crossfade,400
+`"Ngh[line=5]!?"@
+`The monster recoils.@
+`Too late. It was already done.@
+`Before he's even realized I've cut his arm off, I've turned the knife back into his heart.@
+br
+`[line=4]That's his 'point,' of course.
+\
+bg "bg/bg_81a",crossfade,400
+`...Looking back[line=3]@
+`Three exchanges, or whatever limit I'd set. If that were really my death, I wouldn't have been able to fight it at all.@
+`But I held it off.@
+`It was only a fake wearing the shape I'd given death.@
+`Every blow I got past made that image a little weaker. By the end all that was left was this third-rate thing, not even worth a second thought.
+\
+`"Wh[line=5]y?"@
+`"...Hmph.@ What the hell do you mean, why?"@
+`He's fading.@ Maybe only for now. But death is fading all the same.@
+`"Simple.@ [line=4]The real one was nothing like you."@
+`...That's ironic too, I guess.@
+`Even the worst death I can imagine doesn't stand a chance against those red eyes.
+\
+`"...Get out of here.@ If I ever fight him, it won't be here. You hear me?@ Don't ever show up in this world looking like that again...!"@
+bg #000000,crossfade,400
+`My knife flashes.@
+`A flash almost like that time I cut a body apart. It breaks into pieces and vanishes.
+\
+bg "bg/bg_80",crossfade,1500
+play "*10"
+`"[line=8]Ngh."@
+`Down I go with a thump.@
+`"Ow... Oh, right. I don't have a stomach anymore."@
+`With an injury like this, I might die and wind up back at the start before morning gets a chance to send me there.@
+`"...What a lousy finish.@ It's been like this the whole time."@
+`I sigh it out to nobody in particular.
+\
+`...Well. I think that does it.@
+`Emergency first aid, probably. No more than a stopgap. But I got rid of 'death.'
+\
+bg #000000,crossfade,400
+bg "bg/bg_80",crossfade,400
+bg #000000,crossfade,1500
+`Out of the corner of my eye, a black cat gets up and comes padding over.@
+`...There. All taken care of.@
+`The world's not going to come apart now. All that's left is to talk to her.@
+`"[line=8]"@
+`Only I'm in no shape to talk right now.@
+`So, see you tomorrow. For now.@
+`We can meet where you've made yourself at home and throw our hands up and cheer. That wouldn't be so bad[line=4]
+\
+bg #ffffff,crossfade,1500
+playstop
+!w2000

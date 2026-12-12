@@ -1,0 +1,161 @@
+playstop
+monocro off
+wavestop
+bg #000000,crossfade,1500
+play "*3"
+bg "bg/bg_10a",crossfade,1500
+`...Which is how I ended up working at Marble Phantasm Costume Rental.@
+`They've put me at the front desk for now.@
+`You wouldn't think a place like this needed many hands. Turns out it does.@
+`The girls aren't just showing people around. They've got alterations to do and costumes to fix as they come back. And from what I hear, the guys are up to their necks at the photo studio next door.
+\
+`"[line=3]You're visiting from outside the school? May I see your ticket, please?"@
+`I stamp the Class 2-C square on the back of the ticket.@
+`You get a stamp for every class you visit and turn in your ticket on the way out. They count up the stamps at the afterparty to see which class got the biggest crowd.@
+`"You're welcome to wear your costume around the school,@ but please bring it back within the hour.@ And if you'd like a picture in it, we have a photo studio right next door."
+\
+`I bow and send the customer into the classroom.@
+`We didn't exactly turn heads this morning. But then people started talking, and by noon we had a crowd.@
+`Back when we were planning this,@ all you heard was 'Kunifuji, you tyrant!'@ and 'Perverts, the lot of you!' And now that we're open, the visitors love it. Especially the women.
+\
+`"...Well, that's all fine, but..."@
+`Fine, sure. But I can't see a thing from out here. This job could not be more boring.@
+`It must be like a hundred flowers in bloom in there. So why am I out here punching tickets? When did I become the captain of a top-secret unit? I suppose that guy has his problems too. On and on I go, brooding over nothing.
+\
+`"[line=3]Shiki!"@
+br
+`Even the photo studio would be better than this.@ All I'd be doing is lugging reflectors around and fixing the lights, but I'd take it.@
+br
+`"Shiki, should I write my name here?"@
+br
+`Or I could slip Kunifuji a little something and get him out of the way.@ Then I'd be free to take his place. It'd all work out beautifully.
+\
+`"Hmm, it needs a last name too.@ What should I put, Shiki?@ Would Kohaku Tohno do?"@
+br
+`...Oh, will somebody give it a rest?@ I'm trying to figure out how to enjoy what's left of the festival, and all I can hear is names and Kohaku and[line=3]!w1000
+br
+`"Huh? K-Kohaku[line=4]!?"
+\
+ld c,"tachi/koha_t03b",crossfade,400
+`"Kohaku Tohno will do, won't it, Shiki?@ Here's my ticket."@
+`Kohaku places the ticket on the table with a tap.@
+`...The back is practically covered in stamps. She's already been to every first-year booth.
+\
+`"K-Kohaku, you're here! Why didn't you tell me? I'd have made time to show you around!"@
+`Damn it, I think, springing from my chair.@
+cl a,crossfade,400
+`"No, wait, we've still got time.@ Hang on, Kohaku. I'll find somebody to cover the desk!"@
+`I hurry to remove my front-desk uniform.@
+`And then[line=4]
+`"You mustn't!"@
+`Kohaku actually sounds angry.
+\
+ld c,"tachi/koha_t04b",crossfade,400
+`"You can't just walk away halfway through a job!@ They trusted you to sit there and take care of things, Shiki. You shouldn't give it up on a whim!"@
+`"Urgh[line=4]"@
+`Sh-she makes a good point.@
+`We're practically the same age and she keeps the Tohno house running. Hearing it from her, I'm ashamed I was so quick to hand off one little job.
+\
+`"...@Y-yes, of course you're right. The thing is, I still really want to show you around..."@
+`That's about as much of a fight as I can put up, small as I feel.@
+cl a,crossfade,400
+`"If somebody's free, I can ask them to cover and make it up to them later, any way they like. ...@Come on, when do we ever get to go out and have fun like this?@ School matters to me, but you, Kohaku, you matter[line=3]"@
+`More. I put as much of what I felt into that word as I could.
+\
+ld c,"tachi/koha_t12",crossfade,400
+`"...Thank you, Shiki.@ Just hearing you say that made it worth coming.@
+ld c,"tachi/koha_t04b",crossfade,400
+`But that's beside the point!@ You're still in your second year, Shiki. Your friends at school should come first this year."@
+`"[line=3]Hmm. This year?@ So when I'm in my third year, it'll be all right?"@
+ld c,"tachi/koha_t03b",crossfade,400
+`"Yes.@ By your final year you'll be almost ready to leave the nest. School needn't be your whole life then.@ But until that point you're setting an example for the younger students. I think you should give this festival everything you've got."
+\
+`"[line=3]Hm. Hmmm.@ Thank you for making yet another very good point."@
+`Ugh.@ She's so earnest I actually thanked her for that.@
+`"...All right.@ But after all that, you'd better come round the festival with me next year."@
+ld c,"tachi/koha_t15",crossfade,400
+`"Of course.@ Then we can visit Lady Akiha's classroom and cheer her on together!"@
+`H-how can she say something like that and keep smiling?
+\
+playstop
+ld c,"tachi/koha_t03b",crossfade,400
+`"Well, I'll go and see what your class has to offer, Shiki.@ I hope they've got an outfit like Hisui's."@
+cl a,crossfade,400
+`Kohaku goes into the classroom, her kimono rustling crisply.@
+`"................"@
+`Ugh.@ She's absolutely right. And I'm still bored out of my mind.@
+`She's in there looking through the costumes. It's all I can do not to peek.@
+`And what was that about wanting something like Hisui's outfit...?[line=4]
+\
+`"[line=3]Wait. Wouldn't that make her look exactly like Hisui?"@
+`Oh. I've already seen that a few times.@
+`The thought of Kohaku in a maid's outfit got me all excited. But come to think of it, it wouldn't be anything new.
+\
+bg #000000,crossfade,800
+`[line=4]OOOOOOOOOOOOOOH!@
+`...A cheer rises from inside the classroom.@
+`Listening closely, I hear—
+`"Whoa, I didn't think anybody would actually put that@ on!"
+`And—
+`"Oh wow, it looks perfect on her!@ Is she a professional or@ something!?"
+`And—
+`"Hey, camera!@ Somebody get a— Wait,@ would you please come next door to the studio for a picture!?"
+`And—
+`"Sorry. Bathroom."
+`And on and on it goes.
+`Oh, it just goes on.
+\
+bg "bg/bg_10a",crossfade,800
+`"...That's got to be Kohaku.@ Of course the maid outfit suits her. She does this for a living."@
+`I couldn't sit still around Hisui in that outfit either, when I first came back to the mansion.@
+`What self-respecting schoolboy or schoolgirl wouldn't lose their head at the sight of a picture-perfect maid?@
+`"...Hmph. I see it every day. Why would I be jealous?"@
+`I poke at the table and keep muttering, as if I don't care.
+\
+`"Shiki!"@
+`The door opens, and Kohaku—
+\
+play "*3"
+ld c,"tachi/koha_nt04",lshutter,400
+`"Look, Shiki! A qipao! A real qipao!"@
+`"[line=9]"@
+`No, a person who looks like Kohaku is all but bouncing up and down in front of me.@
+`"K-K-Kohaku, that outfit...!"@
+`I-it's a bit much for an impressionable young man, I mean,
+`"Isn't it adorable?@ I fell in love the instant I saw it!"@
+`I mean, I'd rather take her home.
+\
+`"C-cute isn't the word. That's a whole other level, Kohaku.@ You haven't come out dressed like that because you're going to—"@
+`"Yes, I liked it so much I rented it!@ I've always wanted to wear one.@ Don't I look like a Chinese secretary who knows every secret route through Hong Kong?"@
+`"Aiya!" cries Kohaku, striking a kung-fu-like pose.
+\
+`...Well, if someone like Kugamine stood beside her now in a Chinese cap, the picture would be almost too perfect. Or something.@
+`"Then I'll bring it back in an hour.@ Oh, I know! I'll go show it off to Hisui!"@
+`"[line=3]What!?@ W-wait, Kohaku!@ Show Hisui? Is she here too!?"@
+`"Hee hee. No deal!@ Information like that doesn't come free.@ You want to see Hisui? First you defeat me!"@
+`"........................"@
+`She really doesn't have to commit to the part this hard, but Kohaku's having the time of her life.
+\
+`"Wow.@ You really must have dreamed of playing a shady Ch○nese operator, Kohaku."@
+`"Kohaku? No Kohaku here! You speak to the mysterious information broker, Mister Chen!"@
+`"M-Mister? Since when are you a mister!?"@
+`"Ha ha, you're good at playing along, Master Shiki!@ Here, a little hint for you.@ Talk with Hisui about boxed lunches on a weekday, then wander about at the festival. Good things might happen, yes?"
+\
+`A great round of applause rises from the gathering crowd.@
+`That's Mister Chen for you! Giving out tips that are practically against the rules!@ That sort of thing.@
+`"Heh heh, that's nothing.@ There's a much better tip in it for you if you pay up. What do you say?"@
+cl a,crossfade,400
+`The crowd gathering around us once more erupts in cheers.@
+`...Uh-oh.@ All that dark power of hers is starting to bend the rules of the universe, I swear.
+\
+`"No, thanks.@ I don't need any tips that break the whole game. Could you please come to your senses?"@
+`I keep my voice perfectly calm. Kohaku gives a little disappointed tsk.@
+ld c,"tachi/koha_nt04",crossfade,400
+`"Oh, Shiki, you're so serious.@ Then I'll move on to the next class.@ I know—I'll visit Lady Akiha's classroom one more time in this outfit!"@
+cl a,lshutter,400
+`Kohaku departs in her usual high spirits.@
+`With a whole line of boys following behind her.
+\
+bg #000000,crossfade,1500
+playstop
+!w1000

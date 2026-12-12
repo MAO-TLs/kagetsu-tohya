@@ -1,0 +1,144 @@
+play "*6"
+bg "bg/bg_88",crossfade,800
+ld c,"tachi/osiete_b",tshutter,800
+!w1500
+cl c,tshutter,800
+bg #000000,crossfade,800
+playstop
+play "*3"
+ld c,"tachi/ark_t30",lshutter,800
+`"Heh heh heh. Welcome to the final sanctuary of Kagetsu Tohya, meow."@
+`Professor Ciel thinks she tied it all up nice and neat,!w700 but she shouldn't count her chickens before they're toast.@ Or something.@ And no, it's not a typo, meow.@
+`Right, you lovable little know-nothings.@ This cat's going to tell you how to unlock the Ten Nights, quick as you like.
+\
+cl c,lshutter,800
+ld c,"tachi/neko_t02",bscroll,800
+br
+`1. Drop Dead, Professor Ciel.@
+br
+`Mmm, not that I care, but I guess I can tell you.@
+`Start by going into town and visiting Ciel's room.@ Then actually do your studying, okay?@
+`After that, start another day, go to school and stay in the classroom after class.@ Some weirdo will show up to make trouble, meow.
+\
+ld c,"tachi/neko_t01a",crossfade,400
+br
+`2. Yoi Machi Kanwa.@
+br
+`This one's about your little sister's school, meow.@
+`Keep listening to people talk about Asagami Girls' Academy and it'll show up sooner or later.@
+`For instance, walk to school alone, then go to your little sister's room when you get home.@ Or talk booze with the girl who sees the future.@ Or hang out in the second-year classroom at the festival.@
+`That's about it, meow.@ There's one other point somewhere, but get two of the ones I told you about and it'll show up.
+\
+ld c,"tachi/neko_t01b",crossfade,400
+br
+`3. Crimson Air.@
+br
+`This one's mandatory. Watch it.@
+`Easy to get. Just go to sleep in my room!@
+`...Not that I followed the story, meow.@ Do they have to use so many big words?
+\
+ld c,"tachi/neko_t01a",crossfade,400
+br
+`4. RED LION.@
+br
+`...Mrrr.@ Is this about Shiki's old man?@
+`Pretty serious, meow. Not a single sprite in the whole thing.@
+`Take a nap in your room after school and a strange woman should turn up.@ Listen to what she tells you, then go to the hospital. That's it.@
+`How do you get to the hospital? Mmm... I think you start by choosing to go out for a while, meow.
+\
+ld c,"tachi/neko_t01b",crossfade,400
+br
+`5. The Day Arihiko Stood Still: The Black Seventh Scripture.@
+br
+`Not two people you'd usually put together, meow.@
+`It was supposed to be one big dumb joke. Then we opened it up and look what we got.@
+`After school, go home alone or get ramen with Arihiko. You want to hear at least two bits of a certain story.@
+`Then stop by Arihiko's house on your way to school in the morning.@ You'll run into somebody weird.
+\
+ld c,"tachi/neko_t01a",crossfade,400
+br
+`6. Murder at Tohno Manor: The Housekeeper Was Mita.@
+br
+`Easy one, meow.@
+`Sleep all day.@ Stay at the mansion and keep going back to your room. Done.@
+`...Except I'm not in it, so how much fun can it be, meow?
+\
+ld c,"tachi/neko_t01b",crossfade,400
+br
+`7. Aerial Showdown: Glasses vs.@ Twins.@
+br
+`It's sexy stuff!@
+`...Apparently this was cut from the original Tsukihime, meow.@
+`Waste of a good scene, so now it's back as one of the Ten Nights.@ It's even got branches.@
+`The conditions for seeing it are a little complicated.@
+`In Twilight Glass Moon, get Len to like you a whole lot before that thing kills Shiki Nanaya.@ Keep going to the courtyard or park to see her, meow.@
+`You'll get a new dream option at night. Pick the twins and you're set, meow.
+\
+`...It also unlocks once you see the epilogue, so don't knock yourself out.@ Next.
+\
+ld c,"tachi/neko_t01a",crossfade,400
+br
+`8. Hisui Goes Wild.@
+br
+`One of the stories readers sent in, meow.@
+`Don't you just love it when Hisui goes right off the rails?@
+`Stop at Ciel's on your way to school, then go straight to class.@
+`After school, go to my room and take a look at the bed.@
+`Thanks for sending it in, meow!@
+`...By the way, am I Tama?
+\
+ld c,"tachi/neko_t01b",crossfade,400
+br
+`9. The Tohno Family's Conde Koma.@
+br
+`Another story readers sent in, meow.@
+`Even unlocking it's fun.@ And look how much I get to do!@ You ever get the feeling TYPE-MOON forgets I exist, meow? Maybe it's just me.@
+`Same idea as 'Hisui Goes Wild.'@ Go to my room in the morning, then go to Ciel's room after class and choose 'Drop in.'@
+`Thanks for sending it in, meow!@
+`Cool-To is so cute, meow.
+\
+ld c,"tachi/neko_t01a",crossfade,400
+br
+`10. Cold Noodles.@
+br
+`Another story readers sent in, meow.@
+`It's about a Chinese restaurant, just like the title says. Right?
+\
+!w1000
+br
+br
+br
+br
+br
+br
+br
+br
+br
+br
+br
+br
+br
+br
+`Meow. I lied.
+\
+`It really is a story somebody sent in, though.@
+`For what it's actually about, you'll have to read it.@
+`The writer read it and said,
+`"What's dis? You don't need me at all.@ You should just make all ten of these out of the stories people sent in, you weally should."
+`Or did he?@ Who knows, meow?@
+`To get it, just go to the back alley.@ Why there, you ask?@ Go and you'll find out, meow.@
+`Thanks for sending it in, meow!
+\
+playstop
+ld c,"tachi/ark_t30",tshutter,400
+`"Ta-da! So is that the end, meow?@
+`There's one more special story, actually. That one I leave thee to uncover with thine own hands!@
+`And now I sound all elegant and mysterious. Go me.@
+`Right. Time to say goodbye for real, meow.@
+`To everybody who played this far, everybody who made something of their own for the festival, every last one of you: thank you, meow!@
+`Fwoooosh! Arcueid rocket, liftoff!"
+\
+wave se_33
+quakey 5,100
+cl c,bscroll,400
+!w2000

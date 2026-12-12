@@ -9,6 +9,12 @@ import { AssetsCache } from "@tsukiweb/common/utils/AssetsCache"
 import { assetPath, imageFormat } from "@tsukiweb/common/utils/images"
 import { WORD_IMAGE_IDS } from "@assets/game/word-images"
 import { APP_VERSION } from "../app/utils/constants"
+import { isRestrictedSceneImage } from "./media-policy"
+
+export const DEFAULT_ORIGINAL_MEDIA_BASE = "https://ktweb.holofield.fr"
+export const originalMediaBase = (
+  import.meta.env.VITE_TSUKIWEB_MEDIA_BASE || DEFAULT_ORIGINAL_MEDIA_BASE
+).replace(/\/+$/, "")
 
 export const assets = new AssetsCache<{
   'audio': AudioBuffer|undefined
@@ -40,6 +46,12 @@ function textImageToStr(textImg: TextImage): string {
   return `${bg}${text??""}`
 }
 
+function remotePath(path: string, root: "static" | "res"): string {
+  if (/^\w+:\/\//.test(path))
+    return path
+  return `${originalMediaBase}/${root}/${path.replace(/^\.?\//, "")}`
+}
+
 //##############################################################################
 //#                                   PUBLIC                                   #
 //##############################################################################
@@ -52,12 +64,16 @@ export function scenesDir() {
 }
 
 export function spriteSheetImgPath(file: string) {
-	return `./res/flowchart-spritesheets/${file}.${imageFormat}?v=${APP_VERSION}`
+	return `${remotePath(`flowchart-spritesheets/${file}.${imageFormat}`, "res")}?v=${APP_VERSION}`
+}
+
+export function characterImgPath(char: string | null) {
+  return remotePath(`chars/${char}.webp`, "res")
 }
 
 function audioPath(formats: string|string[], trackName: string) {
   const format = typeof formats == 'string' ? formats : formats[0]
-  return assetPath(`${format.replace('%', trackName)}.webm`)
+  return remotePath(`${format.replace('%', trackName)}.webm`, "static")
 }
 
 export function audioTrackPath(track: string,
@@ -82,16 +98,18 @@ export function imageSrc(img: string, res: ResolutionId = "src"): string {
   const imported = importedImages.urls[img]
   if (typeof imported === 'string') return imported
 
-  const [dir, name] = splitFirst(img, '/')
-  if (dir == 'word' && Object.hasOwn(strings.images.words, name!))
-    return strings.images.words[name!]
-  if (!name)
-    throw Error(`Unimplemented image format ${img}`)
+  // The MAO release does not redistribute or remotely load the omitted scene
+  // artwork. A user-supplied local import still takes precedence above.
+  if (isRestrictedSceneImage(img)) return "#000000"
 
+  const [dir, name] = splitFirst(img, '/')
+  if (dir === 'word' && name && Object.hasOwn(strings.images.words, name))
+    return strings.images.words[name]
+  if (!name) throw Error(`Unimplemented image format ${img}`)
   const dirs = strings.images.dir
-  const langDir = Object.hasOwn(dirs, img) ? dirs[img] : dirs[""]
-  const folder = res == 'thumb' ? 'images_thumb' : 'images'
-  return assetPath(`${langDir}${folder}/${img}.${imageFormat}`)
+  const langDir = dirs[img] ?? dirs[""] ?? "./jp/"
+  const folder = res === 'thumb' ? 'images_thumb' : 'images'
+  return remotePath(`${langDir}${folder}/${img}.${imageFormat}`, "static")
 }
 
 /**

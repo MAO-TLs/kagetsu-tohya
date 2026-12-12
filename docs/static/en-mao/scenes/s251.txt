@@ -1,0 +1,17 @@
+playstop
+monocro off
+wavestop
+bg "bg/bg_40d",notrans,0
+`"Oh, right. Somebody did show me a dream like that once."@
+`...That cursed memory comes back to me.@
+`No, wait. It wasn't cursed. I rather appreciated it, actually. But those sorts of dreams can't be good for you.@
+`"...I mean, how am I supposed to look them in the eye after a dream like that?"@
+`I rake my fingers through my hair, then flop onto my back.
+\
+bg #000000,crossfade,1500
+`I close my eyes.@
+`Do me a favor. No more dreams like that tonight.@
+`"...Hmm. Unless it's somebody who wasn't in the lineup last time..."@
+`Wow. The nerve of me. I fall asleep disgusted with myself.
+\
+!w2000
