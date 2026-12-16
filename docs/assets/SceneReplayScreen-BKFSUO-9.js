@@ -1,1 +1,0 @@
-import{D as e,b as t,d as n,f as r,i,w as a}from"./index-DcabwVNW.js";import{K as o}from"./graphics-BpyheZhm.js";import"./hooks-BfG16RbO.js";var s=e(a(),1),c=()=>{i(n.SCENES);let{sceneId:e}=t();return(0,s.useEffect)(()=>{let t=e;r.replaceNavigation=!0,r.navigationState={replayReturnTo:n.SCENES},o(t,{singleScene:!0,viewedOnly:!1})},[e]),null};export{c as default};
