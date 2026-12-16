@@ -25,7 +25,7 @@ export default function KagetsuTohyaReleasePage() {
 							<p className="tsuki-release-dek">A complete English browser edition of <em>Kagetsu Tohya</em> (2001)—translated from the Japanese for accuracy, character voice, and natural literary English.</p>
 							<div className="tsuki-release-actions">
 								<PlayLink className="mao-site-button mao-site-button-primary">Play online <span aria-hidden>→</span></PlayLink>
-								<Link className="mao-site-button mao-site-button-secondary" href={SCREEN.SCRIPT}>Script <span aria-hidden>→</span></Link>
+								<Link className="mao-site-button mao-site-button-secondary" href={SCREEN.SCRIPT}>Read script <span aria-hidden>→</span></Link>
 							</div>
 							<p className="tsuki-release-compatibility">No download required · Original music, art, and game presentation · Modern desktop browser recommended</p>
 						</div>
@@ -33,9 +33,9 @@ export default function KagetsuTohyaReleasePage() {
 				</section>
 				<section className="tsuki-release-strip" aria-label="Edition information">
 					<div className="mao-site-shell tsuki-release-grid">
-						<div><span>Version</span><strong>v{release.version}</strong></div>
-						<div><span>Script coverage</span><strong>Full game · 256 scenes</strong></div>
-						<div><span>Passages</span><strong>23,087</strong></div>
+						<div><span>Web version</span><strong>v{release.version}</strong></div>
+						<div><span>Coverage</span><strong>Full game · 256 scenes</strong></div>
+						<div><span>Reader passages</span><strong>23,087</strong></div>
 						<div><span>Status</span><strong>{release.complete ? "Released" : "Unpublished"}</strong></div>
 					</div>
 				</section>
@@ -74,7 +74,8 @@ export default function KagetsuTohyaReleasePage() {
 						<div><dt>Special Thanks</dt><dd>gambs</dd></div>
 						<div><dt>Browser Engine</dt><dd><a href="https://github.com/loicfrance/tsukiweb-kt">Tsukiweb KT</a></dd></div>
 					</dl>
-				</section>
+        <p className="report-link">Found a problem? <a href="mailto:mao-tls@proton.me">Email MAO</a> with the browser and device and a screenshot or passage link.</p>
+      </section>
 			</main>
 			<MaoSiteFooter />
 		</div>

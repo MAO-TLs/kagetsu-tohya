@@ -20,9 +20,9 @@ export default function KagetsuTohyaEditorialPage(_props: {page?: "script"}) {
 		<header className="reader-header">
 			<MaoSiteNav currentPage="script" />
 			<div className="shell reader-intro">
-				<p className="eyebrow">Script version v{release.version}</p>
+				<p className="eyebrow">Kagetsu Tohya · Script version v{release.version}</p>
 				<h1>Script browser</h1>
-				<p>Search all 23,087 passages or browse the 969 script units. Read the Japanese beside the v{release.version} MAO English translation and link directly to any passage.</p>
+				<label className="reader-help"><input type="checkbox" aria-controls="reader-guide" />Reader help</label><p id="reader-guide">Search all 23,087 passages or browse the 969 script units. Read the Japanese beside the v{release.version} MAO English translation and link directly to any passage.</p>
 			</div>
 		</header>
 		<main className="mao-reader-main" id="mao-reader-top">

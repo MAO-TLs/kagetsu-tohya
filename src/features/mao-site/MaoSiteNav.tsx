@@ -2,6 +2,7 @@ import {Link} from "wouter"
 import {SCREEN} from "app/utils/display"
 import "./mao-site.scss"
 import "./wordmark.css"
+import "./publication-v2.css";
 import {PlayLink} from "./PlayLink"
 
 export type MaoSitePage = "release" | "play" | "script"
