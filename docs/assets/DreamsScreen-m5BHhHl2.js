@@ -1,0 +1,1 @@
+import{d as e,i as t,r as n}from"./index-DRG1dfX4.js";import{o as r}from"./hooks-DkOWUnJ9.js";var i=n(),a=()=>(t(e.DREAMS),(0,i.jsx)(`div`,{id:`dreams`,children:(0,i.jsx)(r,{})}));export{a as default};

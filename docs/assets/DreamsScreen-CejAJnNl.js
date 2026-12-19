@@ -1,1 +1,0 @@
-import{d as e,i as t,r as n}from"./index-CsmcuAZd.js";import{o as r}from"./hooks-CulRubff.js";var i=n(),a=()=>(t(e.DREAMS),(0,i.jsx)(`div`,{id:`dreams`,children:(0,i.jsx)(r,{})}));export{a as default};
